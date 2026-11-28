@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T19:59:49.183Z",
+ "generated": "2026-11-28T20:10:04.181Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3402,
+ "verifiedAiHits": 3404,
  "logsScanned": 16,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-28",
- "totalHits": 52244,
- "aiHits": 39650,
+ "totalHits": 52256,
+ "aiHits": 39659,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16059,
+   "hits": 16066,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 3916,
-   "verifiedHits": 3916,
+   "hits": 3919,
+   "verifiedHits": 3919,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
    "topPaths": [
@@ -132,7 +132,7 @@
     },
     {
      "path": "/tags/reportive",
-     "hits": 19
+     "hits": 20
     },
     {
      "path": "/search",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 495,
-   "verifiedHits": 485,
+   "hits": 496,
+   "verifiedHits": 486,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
    "topPaths": [
     {
      "path": "/",
-     "hits": 322
+     "hits": 323
     },
     {
      "path": "/wire.html",
@@ -476,8 +476,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 450,
-   "verifiedHits": 449,
+   "hits": 451,
+   "verifiedHits": 450,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
    "topPaths": [
