@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-11-28T21:01Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-28T21:11Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -126,12 +126,12 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 110 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 73 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 59 crawler fetches
-- /posts/best-open-source-vector-database-2026.html  — 36 crawler fetches
+- /posts/best-open-source-vector-database-2026.html  — 37 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 36 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 29 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 24 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 23 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 22 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 17 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 16 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
