@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-28T17:13:49.375Z",
+ "generated": "2026-11-28T17:24:19.486Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2656,
-  "reads": 159,
+  "views": 2652,
+  "reads": 157,
   "completes": 40,
   "plays": 1,
-  "sessions": 2568
+  "sessions": 2564
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2449,
-   "reads": 110,
-   "sessions": 2400
+   "views": 2445,
+   "reads": 108,
+   "sessions": 2396
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2449,
-   "reads": 110,
+   "views": 2445,
+   "reads": 108,
    "completes": 35,
-   "sessions": 2400,
-   "read_rate": 0.045,
+   "sessions": 2396,
+   "read_rate": 0.044,
    "complete_rate": 0.014,
    "pages_per_session": 1.02,
    "median_dwell_sec": 6
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2420,
-   "reads": 147,
-   "sessions": 2332
+   "views": 2416,
+   "reads": 145,
+   "sessions": 2328
   },
   {
    "device": "mobile",
@@ -331,16 +331,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-ranking-november-2026",
-   "title": "Open-Source LLM Rankings (November 2026): How to Read the Leaderboards — and Why They Disagree",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "indexer",
-   "views": 17,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
@@ -386,6 +376,16 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
+   "views": 16,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-llm-ranking-november-2026",
+   "title": "Open-Source LLM Rankings (November 2026): How to Read the Leaderboards — and Why They Disagree",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "indexer",
    "views": 16,
    "reads": 2,
    "plays": 0
@@ -493,20 +493,20 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-ranking-november-2026",
-   "title": "Open-Source LLM Rankings (November 2026): How to Read the Leaderboards — and Why They Disagree",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "indexer",
-   "views": 17,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -605,22 +605,22 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-ranking-november-2026",
-   "title": "Open-Source LLM Rankings (November 2026): How to Read the Leaderboards — and Why They Disagree",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "indexer",
-   "views": 17,
-   "reads": 3,
+   "slug": "2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week",
+   "title": "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 16,
+   "reads": 2,
    "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 484,
+   "views": 483,
    "reads": 1,
-   "sessions": 484,
+   "sessions": 483,
    "avg_dwell_sec": 13
   },
   {
@@ -702,10 +702,10 @@
   },
   {
    "path": "/about.html",
-   "views": 8,
-   "reads": 2,
-   "sessions": 8,
-   "avg_dwell_sec": 101
+   "views": 7,
+   "reads": 1,
+   "sessions": 7,
+   "avg_dwell_sec": 54
   },
   {
    "path": "/agents.html",
@@ -715,7 +715,7 @@
    "avg_dwell_sec": 7
   },
   {
-   "path": "/authors/priya",
+   "path": "/authors/rosalinda",
    "views": 6,
    "reads": 0,
    "sessions": 6,
