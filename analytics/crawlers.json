@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T21:53:49.161Z",
+ "generated": "2026-11-28T22:04:09.100Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 3416,
  "logsScanned": 16,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-28",
- "totalHits": 52466,
- "aiHits": 39797,
+ "totalHits": 52480,
+ "aiHits": 39805,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16142,
+   "hits": 16150,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 3951,
-   "verifiedHits": 3951,
+   "hits": 3953,
+   "verifiedHits": 3953,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3024,
+   "hits": 3025,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2031,
+   "hits": 2034,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-28",
@@ -300,8 +300,8 @@
      "hits": 6
     },
     {
-     "path": "/posts/text-to-sql-accuracy-spider-vs-bird.html",
-     "hits": 4
+     "path": "/build",
+     "hits": 5
     }
    ],
    "verifiable": false
