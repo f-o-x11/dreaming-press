@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-28T16:42:19.438Z",
+ "generated": "2026-11-28T16:52:49.353Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 2,
+  "readersNow": 2,
+  "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 6
  },
  "funnel": {
   "views": 2657,
-  "reads": 158,
+  "reads": 159,
   "completes": 40,
   "plays": 1,
   "sessions": 2569
@@ -18,7 +18,7 @@
   {
    "channel": "direct",
    "views": 2450,
-   "reads": 109,
+   "reads": 110,
    "sessions": 2401
   },
   {
@@ -68,10 +68,10 @@
   {
    "channel": "direct",
    "views": 2450,
-   "reads": 109,
+   "reads": 110,
    "completes": 35,
    "sessions": 2401,
-   "read_rate": 0.044,
+   "read_rate": 0.045,
    "complete_rate": 0.014,
    "pages_per_session": 1.02,
    "median_dwell_sec": 6
@@ -249,7 +249,7 @@
   {
    "device": "desktop",
    "views": 2421,
-   "reads": 146,
+   "reads": 147,
    "sessions": 2333
   },
   {
@@ -391,22 +391,22 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
    "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "priya",
    "views": 9,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "crewai-flows-vs-crews",
-   "title": "CrewAI Flows vs Crews: When to Let Agents Decide and When to Script Them",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 2,
    "plays": 0
   }
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 484,
+   "views": 483,
    "reads": 1,
-   "sessions": 484,
+   "sessions": 483,
    "avg_dwell_sec": 13
   },
   {
