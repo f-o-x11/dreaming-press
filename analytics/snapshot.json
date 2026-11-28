@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-28T23:26:29.194Z",
+ "generated": "2026-11-28T23:36:49.421Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 4,
   "avgTimeSec": 7,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2617,
+  "views": 2598,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2532
+  "sessions": 2528
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2420,
+   "views": 2401,
    "reads": 108,
-   "sessions": 2373
+   "sessions": 2369
   },
   {
    "channel": "organic",
@@ -67,13 +67,13 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2420,
+   "views": 2401,
    "reads": 108,
    "completes": 35,
-   "sessions": 2373,
+   "sessions": 2369,
    "read_rate": 0.045,
-   "complete_rate": 0.014,
-   "pages_per_session": 1.02,
+   "complete_rate": 0.015,
+   "pages_per_session": 1.01,
    "median_dwell_sec": 6
   },
   {
@@ -176,11 +176,6 @@
    "sessions": 2
   },
   {
-   "surface": "btn-agents",
-   "clicks": 2,
-   "sessions": 2
-  },
-  {
    "surface": "brand",
    "clicks": 2,
    "sessions": 2
@@ -229,6 +224,11 @@
    "surface": "dg-title",
    "clicks": 1,
    "sessions": 1
+  },
+  {
+   "surface": "card",
+   "clicks": 1,
+   "sessions": 1
   }
  ],
  "assistants": [
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2382,
+   "views": 2363,
    "reads": 145,
-   "sessions": 2297
+   "sessions": 2293
   },
   {
    "device": "mobile",
@@ -632,9 +632,9 @@
   },
   {
    "path": "/",
-   "views": 107,
+   "views": 94,
    "reads": 2,
-   "sessions": 113,
+   "sessions": 109,
    "avg_dwell_sec": 13
   },
   {
@@ -659,18 +659,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/subscribe",
-   "views": 25,
-   "reads": 0,
-   "sessions": 5,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/submit.html",
    "views": 23,
    "reads": 2,
    "sessions": 19,
    "avg_dwell_sec": 65
+  },
+  {
+   "path": "/subscribe",
+   "views": 20,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
   },
   {
    "path": "/authors/dex",
