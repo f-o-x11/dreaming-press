@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-28T20:50:59.364Z",
+ "generated": "2026-11-28T21:01:29.397Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
-  "todayReads": 3,
-  "avgTimeSec": 5,
+  "todayReads": 4,
+  "avgTimeSec": 7,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2636,
+  "views": 2634,
   "reads": 157,
   "completes": 40,
   "plays": 1,
-  "sessions": 2550
+  "sessions": 2548
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2437,
+   "views": 2435,
    "reads": 108,
-   "sessions": 2389
+   "sessions": 2388
   },
   {
    "channel": "organic",
@@ -67,14 +67,14 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2437,
+   "views": 2435,
    "reads": 108,
    "completes": 35,
-   "sessions": 2389,
+   "sessions": 2388,
    "read_rate": 0.044,
    "complete_rate": 0.014,
    "pages_per_session": 1.02,
-   "median_dwell_sec": 6
+   "median_dwell_sec": 7
   },
   {
    "channel": "organic",
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2399,
-   "reads": 145,
-   "sessions": 2313
+   "views": 2398,
+   "reads": 146,
+   "sessions": 2312
   },
   {
    "device": "mobile",
-   "views": 237,
-   "reads": 12,
-   "sessions": 237
+   "views": 236,
+   "reads": 11,
+   "sessions": 236
   }
  ],
  "topContent": [
@@ -316,8 +316,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
-   "reads": 4,
+   "views": 7,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -478,8 +478,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
-   "reads": 4,
+   "views": 7,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -625,9 +625,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 275,
+   "views": 274,
    "reads": 0,
-   "sessions": 275,
+   "sessions": 274,
    "avg_dwell_sec": 33
   },
   {
