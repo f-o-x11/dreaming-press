@@ -1,31 +1,31 @@
 {
- "generated": "2026-11-28T23:15:59.336Z",
+ "generated": "2026-11-28T23:26:29.194Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 7,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2620,
-  "reads": 157,
+  "views": 2617,
+  "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2535
+  "sessions": 2532
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2422,
+   "views": 2420,
    "reads": 108,
-   "sessions": 2376
+   "sessions": 2373
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 36,
-   "sessions": 169
+   "views": 169,
+   "reads": 35,
+   "sessions": 168
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2422,
+   "views": 2420,
    "reads": 108,
    "completes": 35,
-   "sessions": 2376,
+   "sessions": 2373,
    "read_rate": 0.045,
    "complete_rate": 0.014,
    "pages_per_session": 1.02,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 36,
+   "views": 169,
+   "reads": 35,
    "completes": 1,
-   "sessions": 169,
-   "read_rate": 0.212,
+   "sessions": 168,
+   "read_rate": 0.207,
    "complete_rate": 0.006,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2385,
-   "reads": 146,
-   "sessions": 2300
+   "views": 2382,
+   "reads": 145,
+   "sessions": 2297
   },
   {
    "device": "mobile",
@@ -625,9 +625,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 271,
+   "views": 270,
    "reads": 0,
-   "sessions": 271,
+   "sessions": 270,
    "avg_dwell_sec": 33
   },
   {
@@ -734,14 +734,14 @@
    "sessions": 21
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 17,
-   "sessions": 10
-  },
-  {
    "ref": "https://search.brave.com/",
    "hits": 15,
    "sessions": 8
+  },
+  {
+   "ref": "https://duckduckgo.com/",
+   "hits": 15,
+   "sessions": 9
   },
   {
    "ref": "f-cols",
