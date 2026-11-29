@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T00:29:19.134Z",
+ "generated": "2026-11-29T00:39:48.909Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3428,
+ "verifiedAiHits": 3430,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 52780,
- "aiHits": 40000,
+ "totalHits": 52816,
+ "aiHits": 40022,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16257,
+   "hits": 16271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -32,11 +32,11 @@
      "hits": 17
     },
     {
-     "path": "/posts/gross-vs-net-anthropic-revenue-what-your-arr-really-is.html",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 10
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "path": "/posts/gross-vs-net-anthropic-revenue-what-your-arr-really-is.html",
      "hits": 10
     }
    ],
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 3981,
-   "verifiedHits": 3981,
+   "hits": 3988,
+   "verifiedHits": 3988,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -128,7 +128,7 @@
     },
     {
      "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
-     "hits": 23
+     "hits": 24
     },
     {
      "path": "/tags/reportive",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3600,
+   "hits": 3603,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3076,
+   "hits": 3081,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -212,7 +212,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2488,
+   "hits": 2489,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -344,10 +344,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 819,
+   "hits": 820,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -377,10 +377,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 779,
-   "verifiedHits": 778,
+   "hits": 781,
+   "verifiedHits": 780,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 671,
+   "hits": 672,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 36
+     "hits": 37
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
@@ -575,13 +575,17 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 78,
+   "hits": 80,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/stack/openai-codex",
+     "hits": 1
+    },
+    {
+     "path": "/posts/prefix-caching-vs-prompt-caching.html",
      "hits": 1
     },
     {
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/2026-07-20-founders-wire-mcp-locks-kimi-k3-claude-code.html",
      "hits": 1
     }
    ],
