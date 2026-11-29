@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T10:31:49.037Z",
+ "generated": "2026-11-29T10:41:59.045Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3535,
+ "verifiedAiHits": 3537,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 55389,
- "aiHits": 42022,
+ "totalHits": 55412,
+ "aiHits": 42033,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17169,
+   "hits": 17177,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -80,7 +80,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 5581,
+   "hits": 5582,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4170,
-   "verifiedHits": 4170,
+   "hits": 4177,
+   "verifiedHits": 4177,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3291,
+   "hits": 3292,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -245,13 +245,17 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2552,
+   "hits": 2555,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/autojack-ai-agent-localhost-rce.html",
      "hits": 3
     },
     {
@@ -264,10 +268,6 @@
     },
     {
      "path": "/alternatives/heygen",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/airtop",
      "hits": 3
     }
    ],
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 820,
-   "verifiedHits": 819,
+   "hits": 821,
+   "verifiedHits": 820,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 523,
-   "verifiedHits": 512,
+   "hits": 524,
+   "verifiedHits": 513,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 346
+     "hits": 347
     },
     {
      "path": "/wire.html",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 400,
-   "verifiedHits": 316,
+   "hits": 401,
+   "verifiedHits": 317,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
