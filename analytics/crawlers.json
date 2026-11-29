@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T11:34:19.170Z",
+ "generated": "2026-11-29T11:44:49.061Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3649,
+ "verifiedAiHits": 3682,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 55636,
- "aiHits": 42217,
+ "totalHits": 55698,
+ "aiHits": 42275,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17223,
+   "hits": 17238,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8347,
+   "hits": 8348,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4194,
-   "verifiedHits": 4194,
+   "hits": 4196,
+   "verifiedHits": 4196,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3791,
+   "hits": 3798,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1840,
-   "verifiedHits": 1840,
+   "hits": 1872,
+   "verifiedHits": 1872,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 861,
+   "hits": 862,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 824,
-   "verifiedHits": 823,
+   "hits": 825,
+   "verifiedHits": 824,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 705,
+   "hits": 707,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 146
+     "hits": 147
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 406,
-   "verifiedHits": 319,
+   "hits": 407,
+   "verifiedHits": 320,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
