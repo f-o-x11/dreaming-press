@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-11-29T03:57Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-29T04:08Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -93,7 +93,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 19 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 17 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 17 retrieval fetches
-- /posts/serverless-gpu-2026-azure-databricks-modal-runpod-baseten.html  — 16 retrieval fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 17 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 15 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 15 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 14 retrieval fetches
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1707 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×15 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×14
-- OAI-SearchBot (793 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×52 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×19 · /posts/local-llm-for-coding-on-your-own-machine.html ×17
+- OAI-SearchBot (794 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×52 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×19 · /posts/local-llm-for-coding-on-your-own-machine.html ×17
 - ChatGPT-User (499 verified): / ×335 · /wire.html ×13 · /about.html ×9
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -119,11 +119,11 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (136h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 3451 confirmed AI-engine fetches (Perplexity 1707, ChatGPT Search (OpenAI) 793, ChatGPT (user browsing) 499, GPTBot (OpenAI) 452).
+The real answer engines are crawling us — IP-verified: 3452 confirmed AI-engine fetches (Perplexity 1707, ChatGPT Search (OpenAI) 794, ChatGPT (user browsing) 499, GPTBot (OpenAI) 452).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 168 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 151 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 119 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 120 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 75 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 71 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 38 crawler fetches
@@ -131,8 +131,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/gartner-ai-agent-spending-2026.html  — 29 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 24 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 24 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 23 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 17 crawler fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 17 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
