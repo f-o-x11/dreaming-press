@@ -1,31 +1,31 @@
 {
- "generated": "2026-11-29T16:35:49.359Z",
+ "generated": "2026-11-29T16:46:19.607Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
-  "todayReads": 2,
-  "avgTimeSec": 5,
+  "todayReads": 3,
+  "avgTimeSec": 31,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2445,
-  "reads": 155,
+  "views": 2444,
+  "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2409
+  "sessions": 2408
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2251,
+   "views": 2249,
    "reads": 106,
-   "sessions": 2252
+   "sessions": 2251
   },
   {
    "channel": "organic",
-   "views": 167,
-   "reads": 36,
-   "sessions": 166
+   "views": 168,
+   "reads": 37,
+   "sessions": 167
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2251,
+   "views": 2249,
    "reads": 106,
    "completes": 35,
-   "sessions": 2252,
+   "sessions": 2251,
    "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 167,
-   "reads": 36,
+   "views": 168,
+   "reads": 37,
    "completes": 1,
-   "sessions": 166,
-   "read_rate": 0.216,
+   "sessions": 167,
+   "read_rate": 0.22,
    "complete_rate": 0.006,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -244,14 +244,14 @@
   {
    "device": "desktop",
    "views": 2218,
-   "reads": 143,
+   "reads": 144,
    "sessions": 2182
   },
   {
    "device": "mobile",
-   "views": 227,
+   "views": 226,
    "reads": 12,
-   "sessions": 227
+   "sessions": 226
   }
  ],
  "topContent": [
@@ -311,8 +311,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
-   "reads": 4,
+   "views": 7,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -473,8 +473,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
-   "reads": 4,
+   "views": 7,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -627,9 +627,9 @@
   },
   {
    "path": "/",
-   "views": 88,
+   "views": 87,
    "reads": 2,
-   "sessions": 108,
+   "sessions": 107,
    "avg_dwell_sec": 12
   },
   {
@@ -725,8 +725,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 34,
-   "sessions": 20
+   "hits": 36,
+   "sessions": 21
   },
   {
    "ref": "https://search.brave.com/",
