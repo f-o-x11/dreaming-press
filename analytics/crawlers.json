@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T06:33:19.200Z",
+ "generated": "2026-11-29T06:43:49.023Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3471,
+ "verifiedAiHits": 3473,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 54052,
- "aiHits": 40916,
+ "totalHits": 54116,
+ "aiHits": 40958,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16835,
+   "hits": 16858,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4080,
-   "verifiedHits": 4080,
+   "hits": 4087,
+   "verifiedHits": 4087,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3691,
+   "hits": 3695,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3211,
+   "hits": 3225,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -241,6 +241,39 @@
    "verifiable": false
   },
   {
+   "name": "Meta-ExternalAgent",
+   "label": "Meta AI",
+   "category": "ai",
+   "home": "https://developers.facebook.com/docs/sharing/bot",
+   "hits": 2089,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-11-29",
+   "topPaths": [
+    {
+     "path": "/authors/priya",
+     "hits": 9
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 7
+    },
+    {
+     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
+     "hits": 5
+    },
+    {
+     "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
+     "hits": 5
+    },
+    {
+     "path": "/tags/howto",
+     "hits": 5
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Sogou",
    "label": "Sogou",
    "category": "search",
@@ -268,39 +301,6 @@
     },
     {
      "path": "/build",
-     "hits": 5
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Meta-ExternalAgent",
-   "label": "Meta AI",
-   "category": "ai",
-   "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 2076,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
-   "topPaths": [
-    {
-     "path": "/authors/priya",
-     "hits": 9
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 7
-    },
-    {
-     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
-     "hits": 5
-    },
-    {
-     "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
-     "hits": 5
-    },
-    {
-     "path": "/tags/howto",
      "hits": 5
     }
    ],
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 849,
+   "hits": 850,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 803,
-   "verifiedHits": 802,
+   "hits": 805,
+   "verifiedHits": 804,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
