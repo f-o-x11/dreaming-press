@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T14:52:19.171Z",
+ "generated": "2026-11-29T15:02:49.048Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3754,
+ "verifiedAiHits": 3758,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 56345,
- "aiHits": 42798,
+ "totalHits": 56372,
+ "aiHits": 42820,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17626,
+   "hits": 17639,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4259,
-   "verifiedHits": 4259,
+   "hits": 4263,
+   "verifiedHits": 4263,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3850,
+   "hits": 3855,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -164,11 +164,11 @@
      "hits": 9
     },
     {
-     "path": "/posts/claude-code-background-agents-draft-pr-review-queue-founders.html",
-     "hits": 4
+     "path": "/apps",
+     "hits": 5
     },
     {
-     "path": "/posts/claude-code-nested-subagents-depth-3-multi-agent-workflow.html",
+     "path": "/posts/claude-code-background-agents-draft-pr-review-queue-founders.html",
      "hits": 4
     }
    ],
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2585,
+   "hits": 2586,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 530,
-   "verifiedHits": 519,
+   "hits": 534,
+   "verifiedHits": 523,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 353
+     "hits": 354
     },
     {
      "path": "/wire.html",
