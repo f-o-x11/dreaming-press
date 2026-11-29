@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-29T19:43:29.469Z",
+ "generated": "2026-11-29T19:53:49.421Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 3,
   "avgTimeSec": 29,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2435,
+  "views": 2436,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2393
+  "sessions": 2394
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 169,
+   "views": 170,
    "reads": 37,
-   "sessions": 168
+   "sessions": 169
   },
   {
    "channel": "referral",
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 169,
+   "views": 170,
    "reads": 37,
    "completes": 1,
-   "sessions": 168,
-   "read_rate": 0.219,
+   "sessions": 169,
+   "read_rate": 0.218,
    "complete_rate": 0.006,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2208,
+   "views": 2209,
    "reads": 144,
-   "sessions": 2166
+   "sessions": 2167
   },
   {
    "device": "mobile",
@@ -600,13 +600,13 @@
    "plays": 0
   },
   {
-   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
-   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
+   "slug": "vllm-vs-sglang-vs-lmdeploy",
+   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 11,
-   "reads": 5,
+   "views": 12,
+   "reads": 0,
    "plays": 0
   }
  ],
@@ -720,8 +720,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 114,
-   "sessions": 114
+   "hits": 115,
+   "sessions": 115
   },
   {
    "ref": "https://www.bing.com/",
