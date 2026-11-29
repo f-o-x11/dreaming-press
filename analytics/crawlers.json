@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T01:20:49.140Z",
+ "generated": "2026-11-29T01:31:18.981Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3433,
+ "verifiedAiHits": 3434,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 52929,
- "aiHits": 40107,
+ "totalHits": 52969,
+ "aiHits": 40131,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16341,
+   "hits": 16364,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 3993,
-   "verifiedHits": 3993,
+   "hits": 3997,
+   "verifiedHits": 3997,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3094,
+   "hits": 3106,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -189,16 +189,16 @@
      "hits": 12
     },
     {
+     "path": "/authors/dex",
+     "hits": 9
+    },
+    {
      "path": "/comparisons",
      "hits": 9
     },
     {
      "path": "/wire.html",
      "hits": 9
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 8
     },
     {
      "path": "/newsroom",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 784,
-   "verifiedHits": 783,
+   "hits": 785,
+   "verifiedHits": 784,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -392,7 +392,7 @@
     },
     {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 16
+     "hits": 17
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
