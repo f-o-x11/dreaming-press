@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-28T23:57:49.375Z",
+ "generated": "2026-11-29T00:08:19.152Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
-  "todayReads": 4,
-  "avgTimeSec": 7,
-  "postsThisWeek": 6
+  "todayReads": 0,
+  "avgTimeSec": 0,
+  "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2575,
-  "reads": 156,
+  "views": 2550,
+  "reads": 155,
   "completes": 40,
   "plays": 1,
-  "sessions": 2520
+  "sessions": 2514
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2378,
-   "reads": 108,
-   "sessions": 2361
+   "views": 2353,
+   "reads": 107,
+   "sessions": 2355
   },
   {
    "channel": "organic",
@@ -61,19 +61,19 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 14
+   "sessions": 10
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2378,
-   "reads": 108,
+   "views": 2353,
+   "reads": 107,
    "completes": 35,
-   "sessions": 2361,
+   "sessions": 2355,
    "read_rate": 0.045,
    "complete_rate": 0.015,
-   "pages_per_session": 1.01,
+   "pages_per_session": 1,
    "median_dwell_sec": 6
   },
   {
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 14,
+   "sessions": 10,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -157,12 +157,7 @@
  "navSurfaces": [
   {
    "surface": "f-cols",
-   "clicks": 5,
-   "sessions": 4
-  },
-  {
-   "surface": "wire-row",
-   "clicks": 2,
+   "clicks": 3,
    "sessions": 2
   },
   {
@@ -181,17 +176,17 @@
    "sessions": 2
   },
   {
+   "surface": "wire-row",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "un-body",
    "clicks": 1,
    "sessions": 1
   },
   {
    "surface": "rr-card",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "ns-item",
    "clicks": 1,
    "sessions": 1
   },
@@ -206,17 +201,7 @@
    "sessions": 1
   },
   {
-   "surface": "more",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
    "surface": "legal-links",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "feature",
    "clicks": 1,
    "sessions": 1
   },
@@ -227,6 +212,16 @@
   },
   {
    "surface": "card",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "btn-stats",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "article-body",
    "clicks": 1,
    "sessions": 1
   }
@@ -248,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2340,
-   "reads": 145,
-   "sessions": 2285
+   "views": 2315,
+   "reads": 144,
+   "sessions": 2279
   },
   {
    "device": "mobile",
@@ -618,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 474,
+   "views": 473,
    "reads": 1,
-   "sessions": 474,
+   "sessions": 473,
    "avg_dwell_sec": 13
   },
   {
@@ -632,9 +627,9 @@
   },
   {
    "path": "/",
-   "views": 94,
+   "views": 88,
    "reads": 2,
-   "sessions": 109,
+   "sessions": 106,
    "avg_dwell_sec": 13
   },
   {
@@ -694,13 +689,6 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/subscribe",
-   "views": 9,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/agents.html",
    "views": 7,
    "reads": 0,
@@ -716,6 +704,13 @@
   },
   {
    "path": "/stack.html",
+   "views": 6,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/tags/reportive",
    "views": 6,
    "reads": 0,
    "sessions": 6,
@@ -754,11 +749,6 @@
    "sessions": 2
   },
   {
-   "ref": "f-cols",
-   "hits": 5,
-   "sessions": 4
-  },
-  {
    "ref": "https://www.doubao.com/",
    "hits": 4,
    "sessions": 3
@@ -771,6 +761,11 @@
   {
    "ref": "https://cn.bing.com/",
    "hits": 4,
+   "sessions": 2
+  },
+  {
+   "ref": "f-cols",
+   "hits": 3,
    "sessions": 2
   }
  ]

@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T23:57:49.105Z",
+ "generated": "2026-11-29T00:08:18.896Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3427,
- "logsScanned": 16,
+ "verifiedAiHits": 3428,
+ "logsScanned": 18,
  "windowStart": "2026-11-21",
- "windowEnd": "2026-11-28",
- "totalHits": 52707,
- "aiHits": 39960,
+ "windowEnd": "2026-11-29",
+ "totalHits": 52730,
+ "aiHits": 39971,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16231,
+   "hits": 16235,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/build",
@@ -146,10 +146,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3592,
+   "hits": 3595,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -179,10 +179,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3050,
+   "hits": 3061,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/build",
@@ -212,10 +212,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2487,
+   "hits": 2488,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/pydantic-ai-v2-14-durability-capability-deprecates-wrapper-agents.html",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 668,
+   "hits": 669,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 138
+     "hits": 139
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -476,10 +476,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 452,
-   "verifiedHits": 451,
+   "hits": 453,
+   "verifiedHits": 452,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
@@ -575,11 +575,15 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 76,
+   "hits": 78,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
+    {
+     "path": "/stack/openai-codex",
+     "hits": 1
+    },
     {
      "path": "/posts/vllm-0-26-serving-tuning-head-dtype-attention-backends-kv-offload.html",
      "hits": 1
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/2026-07-20-founders-wire-mcp-locks-kimi-k3-claude-code.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/how-to-manage-context-in-a-long-running-agent.html",
      "hits": 1
     }
    ],
