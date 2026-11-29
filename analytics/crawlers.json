@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T15:02:49.048Z",
+ "generated": "2026-11-29T15:13:18.938Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3758,
+ "verifiedAiHits": 3763,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 56372,
- "aiHits": 42820,
+ "totalHits": 56418,
+ "aiHits": 42854,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17639,
+   "hits": 17659,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4263,
-   "verifiedHits": 4263,
+   "hits": 4270,
+   "verifiedHits": 4270,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3855,
+   "hits": 3864,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3322,
+   "hits": 3323,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2586,
+   "hits": 2587,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1924,
-   "verifiedHits": 1924,
+   "hits": 1929,
+   "verifiedHits": 1929,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -326,7 +326,7 @@
     },
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
-     "hits": 15
+     "hits": 16
     },
     {
      "path": "/",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 415,
-   "verifiedHits": 328,
+   "hits": 418,
+   "verifiedHits": 331,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 2
     },
     {
      "path": "/posts/how-to-chunk-code-for-rag.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/claude-code-vs-cowork.html",
      "hits": 2
     }
    ],
