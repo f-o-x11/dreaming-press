@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-11-29T19:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-29T19:43Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -121,11 +121,11 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 3810 confirmed AI-engine fetches (Perplexity 1941, ChatGPT Search (OpenAI) 861, ChatGPT (user browsing) 535, GPTBot (OpenAI) 473).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 189 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 160 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 161 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 136 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 81 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 80 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 42 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 43 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 39 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 31 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 27 crawler fetches
