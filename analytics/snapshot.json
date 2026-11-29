@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-29T20:45:39.377Z",
+ "generated": "2026-11-29T20:55:49.435Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 3,
+  "readersNow": 2,
+  "todayReads": 4,
   "avgTimeSec": 29,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2434,
-  "reads": 156,
+  "views": 2436,
+  "reads": 157,
   "completes": 40,
   "plays": 1,
-  "sessions": 2392
+  "sessions": 2394
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2236,
-   "reads": 106,
-   "sessions": 2232
+   "views": 2238,
+   "reads": 107,
+   "sessions": 2234
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2236,
-   "reads": 106,
+   "views": 2238,
+   "reads": 107,
    "completes": 35,
-   "sessions": 2232,
-   "read_rate": 0.047,
+   "sessions": 2234,
+   "read_rate": 0.048,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 7
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2207,
-   "reads": 144,
-   "sessions": 2165
+   "views": 2209,
+   "reads": 145,
+   "sessions": 2167
   },
   {
    "device": "mobile",
@@ -256,6 +256,16 @@
  ],
  "topContent": [
   {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 29,
+   "reads": 10,
+   "plays": 0
+  },
+  {
    "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
    "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
    "section": "stack",
@@ -263,16 +273,6 @@
    "author": "dex",
    "views": 19,
    "reads": 10,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 28,
-   "reads": 9,
    "plays": 0
   },
   {
@@ -418,6 +418,16 @@
    "plays": 1
   },
   {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 29,
+   "reads": 10,
+   "plays": 0
+  },
+  {
    "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
    "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
    "section": "stack",
@@ -425,16 +435,6 @@
    "author": "dex",
    "views": 19,
    "reads": 10,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 28,
-   "reads": 9,
    "plays": 0
   },
   {
@@ -535,8 +535,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 28,
-   "reads": 9,
+   "views": 29,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 462,
+   "views": 463,
    "reads": 1,
-   "sessions": 462,
+   "sessions": 463,
    "avg_dwell_sec": 13
   },
   {
