@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T01:10:28.919Z",
+ "generated": "2026-11-29T01:20:49.140Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 3433,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 52879,
- "aiHits": 40064,
+ "totalHits": 52929,
+ "aiHits": 40107,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16302,
+   "hits": 16341,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -36,7 +36,7 @@
      "hits": 10
     },
     {
-     "path": "/posts/gross-vs-net-anthropic-revenue-what-your-arr-really-is.html",
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.md",
      "hits": 10
     }
    ],
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 3990,
-   "verifiedHits": 3990,
+   "hits": 3993,
+   "verifiedHits": 3993,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3611,
+   "hits": 3615,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3093,
+   "hits": 3094,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 822,
+   "hits": 823,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -509,10 +509,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 377,
-   "verifiedHits": 300,
+   "hits": 379,
+   "verifiedHits": 302,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
