@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T23:41:49.480Z",
+ "generated": "2026-11-29T23:52:19.419Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 5,
   "avgTimeSec": 29,
   "postsThisWeek": 4
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2226,
+   "views": 2225,
    "reads": 106,
-   "sessions": 2221
+   "sessions": 2220
   },
   {
    "channel": "organic",
-   "views": 170,
+   "views": 171,
    "reads": 37,
-   "sessions": 169
+   "sessions": 170
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2226,
+   "views": 2225,
    "reads": 106,
    "completes": 35,
-   "sessions": 2221,
+   "sessions": 2220,
    "read_rate": 0.048,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 170,
+   "views": 171,
    "reads": 37,
    "completes": 1,
-   "sessions": 169,
-   "read_rate": 0.218,
+   "sessions": 170,
+   "read_rate": 0.216,
    "complete_rate": 0.006,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 462,
+   "views": 463,
    "reads": 1,
-   "sessions": 462,
+   "sessions": 463,
    "avg_dwell_sec": 13
   },
   {
@@ -730,8 +730,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 17,
-   "sessions": 9
+   "hits": 18,
+   "sessions": 10
   },
   {
    "ref": "https://duckduckgo.com/",
