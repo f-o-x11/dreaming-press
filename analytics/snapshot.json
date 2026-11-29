@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-29T19:01:49.355Z",
+ "generated": "2026-11-29T19:12:19.417Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 4,
   "todayReads": 3,
   "avgTimeSec": 29,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2435,
+  "views": 2437,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2393
+  "sessions": 2395
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2239,
+   "views": 2241,
    "reads": 106,
-   "sessions": 2235
+   "sessions": 2237
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2239,
+   "views": 2241,
    "reads": 106,
    "completes": 35,
-   "sessions": 2235,
+   "sessions": 2237,
    "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2208,
+   "views": 2210,
    "reads": 144,
-   "sessions": 2166
+   "sessions": 2168
   },
   {
    "device": "mobile",
@@ -600,29 +600,29 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week",
-   "title": "The Founder's Wire, November 15: New York's AI Law Gets a Compliance Clock, Adobe Puts an MCP Server on Photoshop, and Anthropic Prices the First Frontier IPO",
+   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
+   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 12,
-   "reads": 0,
+   "author": "dex",
+   "views": 11,
+   "reads": 5,
    "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 460,
+   "views": 463,
    "reads": 1,
-   "sessions": 460,
+   "sessions": 463,
    "avg_dwell_sec": 13
   },
   {
    "path": "/compare/:pair",
-   "views": 244,
+   "views": 243,
    "reads": 0,
-   "sessions": 244,
+   "sessions": 243,
    "avg_dwell_sec": 33
   },
   {
@@ -634,9 +634,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 41,
+   "views": 42,
    "reads": 0,
-   "sessions": 41,
+   "sessions": 42,
    "avg_dwell_sec": null
   },
   {
