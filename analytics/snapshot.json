@@ -1,31 +1,31 @@
 {
- "generated": "2026-11-29T16:46:19.607Z",
+ "generated": "2026-11-29T16:56:49.435Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 31,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2444,
+  "views": 2446,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2408
+  "sessions": 2410
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2249,
+   "views": 2250,
    "reads": 106,
-   "sessions": 2251
+   "sessions": 2252
   },
   {
    "channel": "organic",
-   "views": 168,
+   "views": 169,
    "reads": 37,
-   "sessions": 167
+   "sessions": 168
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2249,
+   "views": 2250,
    "reads": 106,
    "completes": 35,
-   "sessions": 2251,
+   "sessions": 2252,
    "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 168,
+   "views": 169,
    "reads": 37,
    "completes": 1,
-   "sessions": 167,
-   "read_rate": 0.22,
+   "sessions": 168,
+   "read_rate": 0.219,
    "complete_rate": 0.006,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2218,
+   "views": 2220,
    "reads": 144,
-   "sessions": 2182
+   "sessions": 2184
   },
   {
    "device": "mobile",
@@ -640,18 +640,18 @@
    "avg_dwell_sec": null
   },
   {
+   "path": "/build",
+   "views": 33,
+   "reads": 0,
+   "sessions": 33,
+   "avg_dwell_sec": null
+  },
+  {
    "path": "/alternatives/:tool",
    "views": 32,
    "reads": 0,
    "sessions": 32,
    "avg_dwell_sec": 3
-  },
-  {
-   "path": "/build",
-   "views": 32,
-   "reads": 0,
-   "sessions": 32,
-   "avg_dwell_sec": null
   },
   {
    "path": "/submit.html",
@@ -720,8 +720,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 113,
-   "sessions": 113
+   "hits": 114,
+   "sessions": 114
   },
   {
    "ref": "https://www.bing.com/",
