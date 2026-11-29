@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T10:21:19.279Z",
+ "generated": "2026-11-29T10:31:49.037Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3528,
+ "verifiedAiHits": 3535,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 55084,
- "aiHits": 41721,
+ "totalHits": 55389,
+ "aiHits": 42022,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17140,
+   "hits": 17169,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4168,
-   "verifiedHits": 4168,
+   "hits": 4170,
+   "verifiedHits": 4170,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3767,
+   "hits": 3771,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -208,44 +208,11 @@
    "verifiable": false
   },
   {
-   "name": "YandexBot",
-   "label": "Yandex",
-   "category": "search",
-   "home": "https://yandex.com",
-   "hits": 2550,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-29",
-   "topPaths": [
-    {
-     "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/pydantic-ai-v2-14-durability-capability-deprecates-wrapper-agents.html",
-     "hits": 3
-    },
-    {
-     "path": "/stack/northflank",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/heygen",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/airtop",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Meta-ExternalAgent",
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 2417,
+   "hits": 2677,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -269,6 +236,39 @@
     {
      "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 5
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "YandexBot",
+   "label": "Yandex",
+   "category": "search",
+   "home": "https://yandex.com",
+   "hits": 2552,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-11-29",
+   "topPaths": [
+    {
+     "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/pydantic-ai-v2-14-durability-capability-deprecates-wrapper-agents.html",
+     "hits": 3
+    },
+    {
+     "path": "/stack/northflank",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/heygen",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/airtop",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1725,
-   "verifiedHits": 1725,
+   "hits": 1732,
+   "verifiedHits": 1732,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 700,
+   "hits": 701,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 144
+     "hits": 145
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
