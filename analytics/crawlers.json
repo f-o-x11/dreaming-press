@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T15:23:49.195Z",
+ "generated": "2026-11-29T15:34:19.087Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3763,
+ "verifiedAiHits": 3764,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 56445,
- "aiHits": 42874,
+ "totalHits": 56474,
+ "aiHits": 42894,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17678,
+   "hits": 17691,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4273,
-   "verifiedHits": 4273,
+   "hits": 4275,
+   "verifiedHits": 4275,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3864,
+   "hits": 3868,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3323,
+   "hits": 3328,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2591,
+   "hits": 2592,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 534,
-   "verifiedHits": 523,
+   "hits": 535,
+   "verifiedHits": 524,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 354
+     "hits": 355
     },
     {
      "path": "/wire.html",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 418,
-   "verifiedHits": 331,
+   "hits": 419,
+   "verifiedHits": 332,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 80,
+   "hits": 82,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-11-29",
@@ -589,15 +589,15 @@
      "hits": 1
     },
     {
+     "path": "/posts/sqlite-vec-vs-lancedb-vs-qdrant-agent-memory.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/vllm-0-26-serving-tuning-head-dtype-attention-backends-kv-offload.html",
      "hits": 1
     },
     {
      "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials",
-     "hits": 1
-    },
-    {
-     "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials.html",
      "hits": 1
     }
    ],
