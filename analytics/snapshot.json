@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-29T15:54:49.551Z",
+ "generated": "2026-11-29T16:05:04.946Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 2,
   "avgTimeSec": 5,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2452,
-  "reads": 156,
+  "views": 2450,
+  "reads": 155,
   "completes": 40,
   "plays": 1,
-  "sessions": 2416
+  "sessions": 2414
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2257,
-   "reads": 107,
-   "sessions": 2258
+   "views": 2255,
+   "reads": 106,
+   "sessions": 2256
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2257,
-   "reads": 107,
+   "views": 2255,
+   "reads": 106,
    "completes": 35,
-   "sessions": 2258,
+   "sessions": 2256,
    "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2225,
-   "reads": 144,
-   "sessions": 2189
+   "views": 2223,
+   "reads": 143,
+   "sessions": 2187
   },
   {
    "device": "mobile",
@@ -605,7 +605,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 14,
+   "views": 12,
    "reads": 0,
    "plays": 0
   }
@@ -675,18 +675,18 @@
    "avg_dwell_sec": 8
   },
   {
+   "path": "/topics/:topic",
+   "views": 12,
+   "reads": 1,
+   "sessions": 12,
+   "avg_dwell_sec": null
+  },
+  {
    "path": "/dashboard",
    "views": 11,
    "reads": 0,
    "sessions": 9,
    "avg_dwell_sec": 6
-  },
-  {
-   "path": "/topics/:topic",
-   "views": 11,
-   "reads": 1,
-   "sessions": 11,
-   "avg_dwell_sec": null
   },
   {
    "path": "/agents.html",
