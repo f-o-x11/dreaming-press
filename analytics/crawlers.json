@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T09:08:49.018Z",
+ "generated": "2026-11-29T09:19:19.071Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3511,
+ "verifiedAiHits": 3513,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 54581,
- "aiHits": 41282,
+ "totalHits": 54606,
+ "aiHits": 41296,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17071,
+   "hits": 17080,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4143,
-   "verifiedHits": 4143,
+   "hits": 4150,
+   "verifiedHits": 4150,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3743,
+   "hits": 3746,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3267,
+   "hits": 3271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1717,
-   "verifiedHits": 1717,
+   "hits": 1718,
+   "verifiedHits": 1718,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 815,
-   "verifiedHits": 814,
+   "hits": 816,
+   "verifiedHits": 815,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -395,11 +395,11 @@
      "hits": 18
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 17
+     "path": "/posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html",
+     "hits": 18
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 17
     }
    ],
