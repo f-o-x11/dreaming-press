@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:25:39.376Z",
+ "generated": "2026-11-29T16:35:49.359Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2448,
+  "views": 2445,
   "reads": 155,
   "completes": 40,
   "plays": 1,
-  "sessions": 2412
+  "sessions": 2409
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2253,
+   "views": 2251,
    "reads": 106,
-   "sessions": 2254
+   "sessions": 2252
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 10,
+   "views": 9,
    "reads": 2,
-   "sessions": 9
+   "sessions": 8
   },
   {
    "channel": "ai",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2253,
+   "views": 2251,
    "reads": 106,
    "completes": 35,
-   "sessions": 2254,
+   "sessions": 2252,
    "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -100,13 +100,13 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 10,
+   "views": 9,
    "reads": 2,
    "completes": 2,
-   "sessions": 9,
-   "read_rate": 0.2,
-   "complete_rate": 0.2,
-   "pages_per_session": 1.11,
+   "sessions": 8,
+   "read_rate": 0.222,
+   "complete_rate": 0.222,
+   "pages_per_session": 1.13,
    "median_dwell_sec": null
   },
   {
@@ -229,9 +229,9 @@
  "assistants": [
   {
    "assistant": "ChatGPT",
-   "views": 10,
+   "views": 9,
    "reads": 2,
-   "sessions": 9
+   "sessions": 8
   },
   {
    "assistant": "Doubao",
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2221,
+   "views": 2218,
    "reads": 143,
-   "sessions": 2185
+   "sessions": 2182
   },
   {
    "device": "mobile",
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 462,
+   "views": 461,
    "reads": 1,
-   "sessions": 462,
+   "sessions": 461,
    "avg_dwell_sec": 13
   },
   {
@@ -640,18 +640,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/build",
-   "views": 33,
-   "reads": 0,
-   "sessions": 33,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/alternatives/:tool",
    "views": 32,
    "reads": 0,
    "sessions": 32,
    "avg_dwell_sec": 3
+  },
+  {
+   "path": "/build",
+   "views": 32,
+   "reads": 0,
+   "sessions": 32,
+   "avg_dwell_sec": null
   },
   {
    "path": "/submit.html",
