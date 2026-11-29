@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T07:55:49.095Z",
+ "generated": "2026-11-29T08:06:18.920Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3496,
+ "verifiedAiHits": 3499,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 54357,
- "aiHits": 41109,
+ "totalHits": 54377,
+ "aiHits": 41122,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 16942,
+   "hits": 16948,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4116,
-   "verifiedHits": 4116,
+   "hits": 4120,
+   "verifiedHits": 4120,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3720,
+   "hits": 3724,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -164,11 +164,11 @@
      "hits": 9
     },
     {
-     "path": "/apps",
+     "path": "/posts/claude-code-background-agents-draft-pr-review-queue-founders.html",
      "hits": 4
     },
     {
-     "path": "/compare/cloudflare-agents-vs-dspy",
+     "path": "/apps",
      "hits": 4
     }
    ],
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3254,
+   "hits": 3255,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -212,7 +212,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2536,
+   "hits": 2538,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 808,
-   "verifiedHits": 807,
+   "hits": 809,
+   "verifiedHits": 808,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 516,
-   "verifiedHits": 505,
+   "hits": 518,
+   "verifiedHits": 507,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 340
+     "hits": 342
     },
     {
      "path": "/wire.html",
