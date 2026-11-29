@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-29T10:10:49.013Z",
+ "generated": "2026-11-29T10:21:19.279Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3527,
+ "verifiedAiHits": 3528,
  "logsScanned": 18,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-29",
- "totalHits": 54727,
- "aiHits": 41372,
- "aiEngines": 13,
+ "totalHits": 55084,
+ "aiHits": 41721,
+ "aiEngines": 14,
  "bots": [
   {
    "name": "Bytespider",
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 17116,
+   "hits": 17140,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4166,
-   "verifiedHits": 4166,
+   "hits": 4168,
+   "verifiedHits": 4168,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 3763,
+   "hits": 3767,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3286,
+   "hits": 3291,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -245,7 +245,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 2099,
+   "hits": 2417,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -255,19 +255,19 @@
      "hits": 9
     },
     {
+     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
+     "hits": 7
+    },
+    {
+     "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
+     "hits": 7
+    },
+    {
      "path": "/authors/wire-desk",
      "hits": 7
     },
     {
-     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
-     "hits": 5
-    },
-    {
-     "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
-     "hits": 5
-    },
-    {
-     "path": "/tags/howto",
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 5
     }
    ],
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 860,
+   "hits": 861,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
@@ -443,8 +443,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 522,
-   "verifiedHits": 511,
+   "hits": 523,
+   "verifiedHits": 512,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-29",
    "topPaths": [
@@ -632,6 +632,23 @@
     {
      "path": "/posts/open-source-llm-ranking-november-2026.html",
      "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "CCBot",
+   "label": "Common Crawl (feeds many LLMs)",
+   "category": "ai",
+   "home": "https://commoncrawl.org/ccbot",
+   "hits": 2,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-29",
+   "lastSeen": "2026-11-29",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 1
     }
    ],
    "verifiable": false
