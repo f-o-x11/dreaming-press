@@ -1,29 +1,29 @@
 {
- "generated": "2026-11-29T03:05:19.331Z",
+ "generated": "2026-11-29T03:15:49.166Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 3,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2527,
+  "views": 2525,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2492
+  "sessions": 2491
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2329,
+   "views": 2328,
    "reads": 107,
-   "sessions": 2332
+   "sessions": 2331
   },
   {
    "channel": "organic",
-   "views": 170,
+   "views": 169,
    "reads": 36,
    "sessions": 169
   },
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2329,
+   "views": 2328,
    "reads": 107,
    "completes": 35,
-   "sessions": 2332,
+   "sessions": 2331,
    "read_rate": 0.046,
    "complete_rate": 0.015,
    "pages_per_session": 1,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 170,
+   "views": 169,
    "reads": 36,
    "completes": 1,
    "sessions": 169,
-   "read_rate": 0.212,
+   "read_rate": 0.213,
    "complete_rate": 0.006,
-   "pages_per_session": 1.01,
+   "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2291,
+   "views": 2289,
    "reads": 144,
-   "sessions": 2256
+   "sessions": 2255
   },
   {
    "device": "mobile",
@@ -311,7 +311,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 5,
    "plays": 0
   },
@@ -473,7 +473,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 5,
    "plays": 0
   },
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 471,
+   "views": 469,
    "reads": 1,
-   "sessions": 471,
+   "sessions": 469,
    "avg_dwell_sec": 13
   },
   {
@@ -662,9 +662,9 @@
   },
   {
    "path": "/authors/dex",
-   "views": 13,
+   "views": 14,
    "reads": 0,
-   "sessions": 13,
+   "sessions": 14,
    "avg_dwell_sec": null
   },
   {
@@ -725,7 +725,7 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 36,
+   "hits": 35,
    "sessions": 21
   },
   {
