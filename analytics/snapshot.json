@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-29T12:25:49.463Z",
+ "generated": "2026-11-29T12:36:19.487Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 5,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2476,
+  "views": 2473,
   "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2441
+  "sessions": 2438
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2281,
+   "views": 2278,
    "reads": 107,
-   "sessions": 2283
+   "sessions": 2280
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2281,
+   "views": 2278,
    "reads": 107,
    "completes": 35,
-   "sessions": 2283,
+   "sessions": 2280,
    "read_rate": 0.047,
    "complete_rate": 0.015,
    "pages_per_session": 1,
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2243,
+   "views": 2242,
    "reads": 144,
-   "sessions": 2208
+   "sessions": 2207
   },
   {
    "device": "mobile",
-   "views": 233,
+   "views": 231,
    "reads": 12,
-   "sessions": 233
+   "sessions": 231
   }
  ],
  "topContent": [
@@ -590,16 +590,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week",
-   "title": "The Founder's Wire, November 15: New York's AI Law Gets a Compliance Clock, Adobe Puts an MCP Server on Photoshop, and Anthropic Prices the First Frontier IPO",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 17,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week",
    "title": "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week",
    "section": "wire",
@@ -608,21 +598,31 @@
    "views": 16,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week",
+   "title": "The Founder's Wire, November 15: New York's AI Law Gets a Compliance Clock, Adobe Puts an MCP Server on Photoshop, and Anthropic Prices the First Frontier IPO",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 14,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 462,
+   "views": 463,
    "reads": 1,
-   "sessions": 462,
+   "sessions": 463,
    "avg_dwell_sec": 13
   },
   {
    "path": "/compare/:pair",
-   "views": 252,
+   "views": 251,
    "reads": 0,
-   "sessions": 252,
+   "sessions": 251,
    "avg_dwell_sec": 33
   },
   {
