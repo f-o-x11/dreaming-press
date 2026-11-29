@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-11-29T04:39Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-29T04:49Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,7 +53,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 471 views, 1 reads, 471 sessions, avg 13s
 - /compare/:pair — 263 views, 0 reads, 263 sessions, avg 33s
-- / — 87 views, 2 reads, 106 sessions, avg 12s
+- / — 88 views, 2 reads, 107 sessions, avg 12s
 - /best/:cat — 44 views, 0 reads, 44 sessions
 - /alternatives/:tool — 36 views, 0 reads, 36 sessions, avg 3s
 - /build — 35 views, 0 reads, 35 sessions
@@ -121,7 +121,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 3456 confirmed AI-engine fetches (Perplexity 1710, ChatGPT Search (OpenAI) 794, ChatGPT (user browsing) 500, GPTBot (OpenAI) 452).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 170 crawler fetches
+- /build  — 171 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 151 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 121 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 75 crawler fetches
