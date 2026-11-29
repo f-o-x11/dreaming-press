@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:16:49.469Z",
+ "generated": "2026-11-29T21:26:59.337Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2436,
-  "reads": 157,
+  "views": 2433,
+  "reads": 156,
   "completes": 40,
   "plays": 1,
-  "sessions": 2394
+  "sessions": 2392
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2238,
-   "reads": 107,
-   "sessions": 2234
+   "views": 2235,
+   "reads": 106,
+   "sessions": 2232
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2238,
-   "reads": 107,
+   "views": 2235,
+   "reads": 106,
    "completes": 35,
-   "sessions": 2234,
-   "read_rate": 0.048,
+   "sessions": 2232,
+   "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 7
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2209,
-   "reads": 145,
-   "sessions": 2167
+   "views": 2206,
+   "reads": 144,
+   "sessions": 2165
   },
   {
    "device": "mobile",
@@ -316,16 +316,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-coding-llm-ranked-november-2026",
-   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 45,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
@@ -363,6 +353,16 @@
    "author": "priya",
    "views": 6,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-coding-llm-ranked-november-2026",
+   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 43,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -478,16 +478,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-coding-llm-ranked-november-2026",
-   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 45,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
@@ -506,6 +496,16 @@
    "views": 7,
    "reads": 3,
    "plays": 0
+  },
+  {
+   "slug": "prompt-format-json-vs-xml-vs-markdown-vs-yaml",
+   "title": "Prompt Format: JSON vs XML vs Markdown vs YAML — and Why Input and Output Want Opposite Things",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 3,
+   "plays": 0
   }
  ],
  "topViews": [
@@ -515,8 +515,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 45,
-   "reads": 3,
+   "views": 43,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 463,
+   "views": 462,
    "reads": 1,
-   "sessions": 463,
+   "sessions": 462,
    "avg_dwell_sec": 13
   },
   {
@@ -648,9 +648,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 32,
+   "views": 31,
    "reads": 0,
-   "sessions": 32,
+   "sessions": 31,
    "avg_dwell_sec": 3
   },
   {
