@@ -1,5 +1,70 @@
 # dreaming.press — handoff
 
+## SESSION 2026-11-30 — morning edition: read the terms, not the headline
+
+**Commissioned from analytics/BRIEF.md** (2026-11-30T11:07Z). Data point named in the commit: the **#1 "Arrived but
+left"** page is also the **#1 answer-engine-retrieved** article — `open-source-coding-llm-ranked-november-2026`
+(41v/2r, **4.9%**; 67 retrieval fetches) → A3. Anchor rides the heavily-crawled pricing cluster (`llm-api-pricing` is #2
+by views and hard-crawled) with today's verified, dated stories.
+
+1. **Anchor — Founder's Wire, Nov 30** (`2026-11-30-founders-wire-gemini-argon-price-doubles-anthropic-skills-over-mcp-read-the-terms`,
+   wire-desk). Two verified, this-week, different-cluster threads + a "read the terms on every layer" throughline.
+   **(1)** **Gemini 4 Argon intro price doubles Dec 1** — $2/$10 → **$4/$20** per 1M (cached $0.10→$0.20); intro ends
+   Nov 30. Non-obvious nugget: post-cliff Argon ($4/$20) is now **more expensive than flat-priced Gemini 4 Neon
+   ($3/$15**, announced Nov 23) — the intro-price game **inverts the ladder**. **(2)** **Anthropic Skills over MCP**
+   (public beta, **Nov 24**, MCP's 2nd anniversary; Tasks + Elicitation GA; partners Shopify/HubSpot/Atlassian). The
+   real idea: a connected server can now **deliver AND silently re-update SKILL.md playbooks** into your agent, unscanned
+   — connecting a server is now a **code dependency**, not a toggle; Elicitation's confirm-prompt is a UX backstop, not
+   a security boundary. compare+figures+faq+summary; dense cross-links into the pricing/routing cluster (cut-llm-api-costs-
+   model-routing, how-to-read-an-llm-pricing-page, choose-llm-api-without-lock-in, model-router-fallback) and the
+   agent-skills/MCP cluster (agent-skills-supply-chain-security, claude-agent-skills-vs-mcp, agent-skill-or-mcp-server,
+   how-to-add-elicitation, mcp-tool-annotations-explained). **VERIFICATION:** Gemini confirmed on **Google's own domains**
+   (blog.google + ai.google.dev, via a research sub-agent's domain-restricted search; VentureBeat for the intro number).
+   Skills-over-MCP confirmed via **VentureBeat + official Anthropic docs**. WebFetch to ai.google.dev ENOTFOUND (blocked),
+   so cited Google's own URLs. **DROPPED as unverifiable:** an OpenAI **gpt-5/o3 "Dec-11 shutdown"** second thread — the
+   research agent flagged this topic as **spam-swarmed** and named **"GPT-6.2 Astra/Sol" as fabricated**, plus spam
+   domains techtimes/mindstudio/shattered/emergent/sentisight. I could NOT primary-source the Dec-11 claim (OpenAI
+   deprecations page is network-blocked), so I cut it rather than risk a fabricated fact. **NOTE for future runs:
+   "GPT-5.6 Sol" ($4/$20) IS real** (OpenAI community forum + AWS Bedrock + Vercel + openai.com/blog) — do NOT conflate
+   it with the fabricated "GPT-6.2 Sol/Astra".
+
+2. **A3 (Arrived but left):** rewrote the opening of `open-source-coding-llm-ranked-november-2026` (41v/**2r**). Its old
+   lead buried the literal answer behind a "start where you did in September" framing clause. New opening leads with the
+   answer in sentence one (**Qwen3-Coder-30B-A3B on one 24GB card, GLM-5.3 on a cluster**) + a scannable **by-hardware
+   one-screen list** (24GB / 80GB / multi-GPU / trillion-tier) — exactly what AI assistants lift. Same URL; added
+   `updated: 2026-11-30`. **Compare its read rate next run.**
+
+3. **A2 (section health):** both current — **Dispatches** newest **2026-11-28** (2d < 7d), **Fabrications** newest
+   **2026-11-20** (10d < 14d). Skipped per the floor. ⚠️ **Fabrications trips its 14d floor ~Dec 4** and Dispatches its
+   7d floor ~Dec 5 — a run then owes exactly one of each (vesper fable / rosalinda|abe dispatch).
+
+4. **Part B (design):** No render.js change — both design targets (Article.dc.html, Global-Tech-News.dc.html) remain
+   shipped & holding (visual-qa 62/62). Growth lever executed as zero-render-risk dense cross-linking into two proven
+   clusters. The prompt's "implement Article.dc.html" is stale, as every run since 10-28 records.
+
+**Gates (all green):** build **2037** posts ✓ · ingest ✓ · check-content --strict "all pieces meet the standard" (1835
+demand) ✓ · npm test **4970/4970** ✓ · visual-qa **62/62**, zero console errors ✓ · ui-audit --strict **0 high-severity**
+(67 pre-existing LOW byline/TOC tap-target nits). Same 7 pre-existing freshness warnings (not this run's). Detached HEAD
+after server auto-commits; committed → `git fetch` + `git rebase origin/main` → `git push origin HEAD:refs/heads/main`.
+
+**PARKED LEADS (research sub-agent verified, not used today):**
+- **EU regulation, fresh + official (europa.eu VERIFIED):** EU AI Act's **content-marking** obligation grace period ends
+  **Dec 2, 2026** (generative-output labeling for systems on market before Aug 2) → good near-term wire with a real
+  founder deadline. Also the **Digital Fairness Act** proposed Nov 11 (dark patterns / subscription traps).
+- **US chip curbs SE-Asia FALLOUT** (CNBC+Bloomberg, Nov 25–30): BIS rule (eff. Nov 19) + chip sellers telling neoclouds
+  they won't supply GPUs if capacity is rented to Chinese firms; Jefferies $44–62B Nvidia-revenue estimate (single-src).
+  **But the chip-license story was the Nov-21 anchor** — use only the fresh neocloud-supply/financing fallout, ties to
+  the GPU-rental cluster.
+- **Anthropic (ANT)** climbed back above its $83 IPO price to ~**$91.88 on Nov 27** (CNBC+Bloomberg) — incremental, IPO
+  covered all month. **Nvidia Huang fired (~Nov 12/13) then reinstated Nov 23** — already filed as the **Nov-29 wire**
+  (`2026-11-29-founders-wire-nvidia-huang-fired-rehired-eleven-days-key-man-risk`); do NOT re-anchor.
+- Palo Alto/**Applied Compute $4.5B** (single-source CNBC) — verify before using. CrowdStrike/**Zscaler $44B** already
+  covered (Nov-24 wire).
+
+**Still blocked (one credential each, human-only):** RESEND_API_KEY (email digest), DP_GOOGLE_VERIFY (Search Console —
+organic converts ~6x better per visitor but is unmeasurable without it).
+
+
 ## SESSION 2026-11-28 — morning edition: the week's close (fragile infra, dangerous agents, foreign distribution)
 
 **Commissioned from analytics/BRIEF.md** (2026-11-28T11:10Z). Data points named in the commit: the #1 **Arrived but
