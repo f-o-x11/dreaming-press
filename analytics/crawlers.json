@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T07:50:04.883Z",
+ "generated": "2026-11-30T08:00:09.503Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3912,
+ "verifiedAiHits": 3914,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 59223,
- "aiHits": 44769,
+ "totalHits": 59293,
+ "aiHits": 44806,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18991,
+   "hits": 19024,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4588,
-   "verifiedHits": 4588,
+   "hits": 4595,
+   "verifiedHits": 4595,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3667,
+   "hits": 3686,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -212,7 +212,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2696,
+   "hits": 2697,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2129,
+   "hits": 2131,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 759,
+   "hits": 760,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 118
+     "hits": 119
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -443,8 +443,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 571,
-   "verifiedHits": 559,
+   "hits": 573,
+   "verifiedHits": 561,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -458,7 +458,7 @@
     },
     {
      "path": "/about.html",
-     "hits": 9
+     "hits": 10
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 484,
+   "hits": 488,
    "verifiedHits": 357,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -641,7 +641,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 13,
+   "hits": 14,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-11-30",
