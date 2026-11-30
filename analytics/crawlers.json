@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T17:21:19.379Z",
+ "generated": "2026-11-30T17:31:49.502Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 4010,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 61668,
- "aiHits": 46699,
+ "totalHits": 61772,
+ "aiHits": 46769,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19955,
+   "hits": 19969,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -80,7 +80,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 5623,
+   "hits": 5636,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4781,
-   "verifiedHits": 4781,
+   "hits": 4788,
+   "verifiedHits": 4782,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4369,
+   "hits": 4374,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3820,
+   "hits": 3831,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2761,
+   "hits": 2766,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2180,
+   "hits": 2183,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -311,7 +311,7 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1989,
+   "hits": 2000,
    "verifiedHits": 1989,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -334,7 +334,7 @@
     },
     {
      "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
-     "hits": 14
+     "hits": 15
     }
    ],
    "verifiable": true
@@ -344,7 +344,7 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 945,
+   "hits": 950,
    "verifiedHits": 944,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 902,
+   "hits": 903,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 814,
+   "hits": 815,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 169
+     "hits": 170
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 594,
+   "hits": 603,
    "verifiedHits": 582,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 402
+     "hits": 403
     },
     {
      "path": "/wire.html",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 524,
+   "hits": 531,
    "verifiedHits": 373,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -509,7 +509,7 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 496,
+   "hits": 503,
    "verifiedHits": 495,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -641,11 +641,15 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 25,
+   "hits": 30,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-11-30",
    "topPaths": [
+    {
+     "path": "/agents.html",
+     "hits": 2
+    },
     {
      "path": "/tools",
      "hits": 1
@@ -660,10 +664,6 @@
     },
     {
      "path": "/build",
-     "hits": 1
-    },
-    {
-     "path": "/agents.html",
      "hits": 1
     }
    ],
