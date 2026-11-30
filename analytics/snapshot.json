@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T09:12:49.860Z",
+ "generated": "2026-11-30T09:23:19.892Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 1,
   "todayReads": 5,
   "avgTimeSec": 34,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2362,
+  "views": 2347,
   "reads": 158,
   "completes": 39,
   "plays": 1,
-  "sessions": 2319
+  "sessions": 2304
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2168,
+   "views": 2153,
    "reads": 107,
-   "sessions": 2162
+   "sessions": 2147
   },
   {
    "channel": "organic",
@@ -67,14 +67,14 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2168,
+   "views": 2153,
    "reads": 107,
    "completes": 34,
-   "sessions": 2162,
-   "read_rate": 0.049,
+   "sessions": 2147,
+   "read_rate": 0.05,
    "complete_rate": 0.016,
    "pages_per_session": 1,
-   "median_dwell_sec": 7
+   "median_dwell_sec": 6
   },
   {
    "channel": "organic",
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2139,
+   "views": 2123,
    "reads": 146,
-   "sessions": 2096
+   "sessions": 2080
   },
   {
    "device": "mobile",
-   "views": 223,
+   "views": 224,
    "reads": 12,
-   "sessions": 223
+   "sessions": 224
   }
  ],
  "topContent": [
@@ -371,7 +371,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 42,
+   "views": 41,
    "reads": 2,
    "plays": 0
   },
@@ -515,7 +515,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 42,
+   "views": 41,
    "reads": 2,
    "plays": 0
   },
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 234,
+   "views": 219,
    "reads": 0,
-   "sessions": 234,
+   "sessions": 219,
    "avg_dwell_sec": 33
   },
   {
