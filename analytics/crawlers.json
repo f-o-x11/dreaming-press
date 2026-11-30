@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T14:45:09.325Z",
+ "generated": "2026-11-30T14:55:39.270Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 4001,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 61302,
- "aiHits": 46419,
+ "totalHits": 61316,
+ "aiHits": 46426,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19757,
+   "hits": 19762,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4742,
-   "verifiedHits": 4742,
+   "hits": 4743,
+   "verifiedHits": 4743,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3794,
+   "hits": 3795,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2747,
+   "hits": 2751,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -255,19 +255,19 @@
      "hits": 3
     },
     {
+     "path": "/posts/deepseek-v4-flash-0731-cheap-model-beats-flagship-agent-benchmarks.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/claude-skills-vs-mcp-tools-vs-subagents.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
      "hits": 3
     },
     {
      "path": "/posts/autojack-ai-agent-localhost-rce.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/pydantic-ai-v2-14-durability-capability-deprecates-wrapper-agents.html",
-     "hits": 3
-    },
-    {
-     "path": "/stack/northflank",
      "hits": 3
     }
    ],
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 898,
+   "hits": 899,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 800,
+   "hits": 802,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 124
+     "hits": 125
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
-     "hits": 40
+     "hits": 41
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
