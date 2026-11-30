@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T05:55:19.388Z",
+ "generated": "2026-11-30T06:05:49.194Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 3898,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 58795,
- "aiHits": 44513,
+ "totalHits": 58824,
+ "aiHits": 44535,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18821,
+   "hits": 18838,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4554,
-   "verifiedHits": 4554,
+   "hits": 4557,
+   "verifiedHits": 4557,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4136,
+   "hits": 4140,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3592,
+   "hits": 3594,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -509,7 +509,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 446,
+   "hits": 448,
    "verifiedHits": 355,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -641,7 +641,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 9,
+   "hits": 10,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-11-30",
@@ -663,7 +663,7 @@
      "hits": 1
     },
     {
-     "path": "/",
+     "path": "/agents.html",
      "hits": 1
     }
    ],
