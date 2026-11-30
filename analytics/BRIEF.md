@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-11-30T15:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-30T15:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2309 views → 150 engaged reads → 38 completes · 2272 sessions.
-- Channels: direct 101r/2118v · organic 35r/167v · referral 9r/11v · campaign:chatgpt.com 2r/8v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2306 views → 149 engaged reads → 38 completes · 2270 sessions.
+- Channels: direct 100r/2115v · organic 35r/167v · referral 9r/11v · campaign:chatgpt.com 2r/8v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 2r/8v · Doubao 2r/2v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, bytedance.larkoffice.com, doubao.com, teams.public.onecdn.static.microsoft, kagi.com, f-cols, yftech2012.feishu.cn.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2118 views · read 4.8% · complete 1.6% · 1 pages/session · median 6s
+- direct: 2115 views · read 4.7% · complete 1.6% · 1 pages/session · median 6s
 - organic: 167 views · read 21.0% · complete 0.6% · 1 pages/session · median ?s
 - referral: 11 views · read 81.8% · complete 18.2% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -38,9 +38,9 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own" — 6 reads, 12 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 6 reads, 9 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 5 reads, 7 views, 0 listens
-- [wire] "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?" — 4 reads, 9 views, 0 listens
 - [wire] "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee" — 4 reads, 8 views, 0 listens
 - [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 7 views, 0 listens
+- [wire] "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?" — 3 reads, 7 views, 0 listens
 - [wire] "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals" — 3 reads, 6 views, 0 listens
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 3 reads, 3 views, 0 listens
 
@@ -57,7 +57,7 @@ so what these earn from humans is the other half of the picture.
 - /build — 33 views, 0 reads, 33 sessions
 - /submit.html — 28 views, 2 reads, 24 sessions, avg 59s
 - /alternatives/:tool — 27 views, 0 reads, 27 sessions, avg 3s
-- /authors/dex — 12 views, 0 reads, 12 sessions
+- /topics/:topic — 12 views, 1 reads, 12 sessions
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
@@ -115,7 +115,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (171h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (172h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 4004 confirmed AI-engine fetches (Perplexity 1988, ChatGPT Search (OpenAI) 943, ChatGPT (user browsing) 578, GPTBot (OpenAI) 495).
@@ -123,7 +123,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 198 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 179 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 151 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 82 crawler fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 83 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 77 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 41 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 31 crawler fetches

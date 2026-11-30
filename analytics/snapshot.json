@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:05:49.722Z",
+ "generated": "2026-11-30T15:16:19.506Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2309,
-  "reads": 150,
+  "views": 2306,
+  "reads": 149,
   "completes": 38,
   "plays": 1,
-  "sessions": 2272
+  "sessions": 2270
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2118,
-   "reads": 101,
-   "sessions": 2116
+   "views": 2115,
+   "reads": 100,
+   "sessions": 2114
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2118,
-   "reads": 101,
+   "views": 2115,
+   "reads": 100,
    "completes": 33,
-   "sessions": 2116,
-   "read_rate": 0.048,
+   "sessions": 2114,
+   "read_rate": 0.047,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2085,
-   "reads": 138,
-   "sessions": 2048
+   "views": 2082,
+   "reads": 137,
+   "sessions": 2046
   },
   {
    "device": "mobile",
@@ -306,16 +306,6 @@
    "plays": 0
   },
   {
-   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
-   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
@@ -330,6 +320,16 @@
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
+   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -468,16 +468,6 @@
    "plays": 0
   },
   {
-   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
-   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
@@ -492,6 +482,16 @@
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
+   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -661,17 +661,17 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/authors/dex",
-   "views": 12,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/topics/:topic",
    "views": 12,
    "reads": 1,
    "sessions": 12,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/dex",
+   "views": 11,
+   "reads": 0,
+   "sessions": 11,
    "avg_dwell_sec": null
   },
   {
@@ -683,9 +683,9 @@
   },
   {
    "path": "/dashboard",
-   "views": 10,
+   "views": 9,
    "reads": 0,
-   "sessions": 8,
+   "sessions": 7,
    "avg_dwell_sec": 6
   },
   {
