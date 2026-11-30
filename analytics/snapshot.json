@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:36:49.705Z",
+ "generated": "2026-11-30T19:47:19.839Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2288,
-  "reads": 147,
+  "views": 2280,
+  "reads": 144,
   "completes": 40,
   "plays": 1,
-  "sessions": 2256
+  "sessions": 2250
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2100,
-   "reads": 97,
-   "sessions": 2102
+   "views": 2092,
+   "reads": 94,
+   "sessions": 2096
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2100,
-   "reads": 97,
+   "views": 2092,
+   "reads": 94,
    "completes": 34,
-   "sessions": 2102,
-   "read_rate": 0.046,
+   "sessions": 2096,
+   "read_rate": 0.045,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2064,
-   "reads": 137,
-   "sessions": 2031
+   "views": 2058,
+   "reads": 135,
+   "sessions": 2027
   },
   {
    "device": "mobile",
-   "views": 224,
-   "reads": 10,
-   "sessions": 225
+   "views": 222,
+   "reads": 9,
+   "sessions": 223
   }
  ],
  "topContent": [
@@ -299,16 +299,6 @@
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
@@ -404,6 +394,16 @@
    "views": 9,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "2026-06-23-best-open-source-rag-platforms",
+   "title": "The Best Open-Source RAG Platforms: RAGFlow vs R2R vs Kotaemon",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topListens": [
@@ -468,16 +468,6 @@
    "plays": 0
   },
   {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
@@ -505,6 +495,16 @@
    "author": "dex",
    "views": 3,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-coding-llm-ranked-november-2026",
+   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 41,
+   "reads": 2,
    "plays": 0
   }
  ],
@@ -676,17 +676,10 @@
   },
   {
    "path": "/authors/dex",
-   "views": 10,
+   "views": 9,
    "reads": 0,
-   "sessions": 10,
+   "sessions": 9,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/dashboard",
-   "views": 8,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 6
   },
   {
    "path": "/agents.html",
@@ -694,6 +687,13 @@
    "reads": 0,
    "sessions": 7,
    "avg_dwell_sec": 7
+  },
+  {
+   "path": "/dashboard",
+   "views": 7,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": 6
   },
   {
    "path": "/about.html",
