@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T04:32:49.232Z",
+ "generated": "2026-11-30T04:43:19.723Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 3891,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 58522,
- "aiHits": 44328,
+ "totalHits": 58546,
+ "aiHits": 44338,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18673,
+   "hits": 18681,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4523,
-   "verifiedHits": 4523,
+   "hits": 4529,
+   "verifiedHits": 4529,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3547,
+   "hits": 3555,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -608,14 +608,18 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 42,
+   "hits": 44,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 3
+    },
+    {
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 2
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -627,10 +631,6 @@
     },
     {
      "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/open-source-llm-ranking-november-2026.html",
      "hits": 2
     }
    ],
