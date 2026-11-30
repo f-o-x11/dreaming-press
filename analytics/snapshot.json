@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T01:35:49.687Z",
+ "generated": "2026-11-30T01:46:19.458Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2409,
+  "views": 2408,
   "reads": 158,
   "completes": 40,
   "plays": 1,
-  "sessions": 2367
+  "sessions": 2366
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2211,
+   "views": 2210,
    "reads": 107,
-   "sessions": 2206
+   "sessions": 2205
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2211,
+   "views": 2210,
    "reads": 107,
    "completes": 35,
-   "sessions": 2206,
+   "sessions": 2205,
    "read_rate": 0.048,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2187,
+   "views": 2186,
    "reads": 146,
-   "sessions": 2145
+   "sessions": 2144
   },
   {
    "device": "mobile",
@@ -613,16 +613,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 460,
+   "views": 459,
    "reads": 1,
-   "sessions": 460,
+   "sessions": 459,
    "avg_dwell_sec": 13
   },
   {
    "path": "/compare/:pair",
-   "views": 240,
+   "views": 241,
    "reads": 0,
-   "sessions": 240,
+   "sessions": 241,
    "avg_dwell_sec": 33
   },
   {
@@ -703,14 +703,14 @@
    "avg_dwell_sec": 54
   },
   {
-   "path": "/authors/wire-desk",
+   "path": "/stack.html",
    "views": 6,
    "reads": 0,
    "sessions": 6,
    "avg_dwell_sec": null
   },
   {
-   "path": "/stack.html",
+   "path": "/tags/reportive",
    "views": 6,
    "reads": 0,
    "sessions": 6,
