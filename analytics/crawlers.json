@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T18:02:59.622Z",
+ "generated": "2026-11-30T18:13:29.502Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 4484,
+ "verifiedAiHits": 5657,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 62306,
- "aiHits": 47276,
+ "totalHits": 63500,
+ "aiHits": 48460,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19981,
+   "hits": 19991,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8380,
+   "hits": 8381,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4798,
-   "verifiedHits": 4792,
+   "hits": 4804,
+   "verifiedHits": 4798,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2185,
+   "hits": 2189,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -307,12 +307,45 @@
    "verifiable": false
   },
   {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 2143,
+   "verifiedHits": 2135,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-11-30",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 7
+    },
+    {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/kv-cache-offloading-lmcache-vs-mooncake-vs-dynamo.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "PerplexityBot",
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2003,
-   "verifiedHits": 1992,
+   "hits": 2004,
+   "verifiedHits": 1993,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -340,45 +373,12 @@
    "verifiable": true
   },
   {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 972,
-   "verifiedHits": 964,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-30",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 3
-    },
-    {
-     "path": "/posts/agentic-loops-that-run-for-hours-checkpointing-vs-context-management.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/tool-highlight-workos-mcp-server-auth-authkit.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/agentic-loops-that-run-for-hours-checkpointing-vs-context-management.md",
-     "hits": 2
-    },
-    {
-     "path": "/posts/tool-highlight-workos-mcp-server-auth-authkit.md",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "OAI-SearchBot",
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 952,
-   "verifiedHits": 946,
+   "hits": 953,
+   "verifiedHits": 947,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
