@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T19:15:49.756Z",
+ "generated": "2026-11-30T19:26:19.536Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 10,
   "avgTimeSec": 21,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2292,
-  "reads": 149,
+  "views": 2290,
+  "reads": 148,
   "completes": 41,
   "plays": 1,
-  "sessions": 2259
+  "sessions": 2258
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2104,
-   "reads": 99,
-   "sessions": 2105
+   "views": 2102,
+   "reads": 98,
+   "sessions": 2104
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2104,
-   "reads": 99,
+   "views": 2102,
+   "reads": 98,
    "completes": 35,
-   "sessions": 2105,
+   "sessions": 2104,
    "read_rate": 0.047,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -243,14 +243,14 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2067,
+   "views": 2066,
    "reads": 138,
-   "sessions": 2034
+   "sessions": 2033
   },
   {
    "device": "mobile",
-   "views": 225,
-   "reads": 11,
+   "views": 224,
+   "reads": 10,
    "sessions": 225
   }
  ],
@@ -286,16 +286,6 @@
    "plays": 0
   },
   {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -309,6 +299,16 @@
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
+   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
@@ -448,16 +448,6 @@
    "plays": 0
   },
   {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -471,6 +461,16 @@
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
+   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
