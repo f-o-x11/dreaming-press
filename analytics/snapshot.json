@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T10:05:04.942Z",
+ "generated": "2026-11-30T10:15:29.637Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 5,
+  "readersNow": 4,
+  "todayReads": 6,
   "avgTimeSec": 34,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2344,
-  "reads": 156,
+  "views": 2346,
+  "reads": 157,
   "completes": 39,
   "plays": 1,
-  "sessions": 2302
+  "sessions": 2304
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2151,
+   "views": 2152,
    "reads": 106,
-   "sessions": 2145
+   "sessions": 2146
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 9,
-   "sessions": 12
+   "views": 13,
+   "reads": 10,
+   "sessions": 13
   },
   {
    "channel": "campaign:chatgpt.com",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2151,
+   "views": 2152,
    "reads": 106,
    "completes": 34,
-   "sessions": 2145,
+   "sessions": 2146,
    "read_rate": 0.049,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -89,12 +89,12 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 9,
+   "views": 13,
+   "reads": 10,
    "completes": 2,
-   "sessions": 12,
-   "read_rate": 0.75,
-   "complete_rate": 0.167,
+   "sessions": 13,
+   "read_rate": 0.769,
+   "complete_rate": 0.154,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2121,
-   "reads": 144,
-   "sessions": 2079
+   "views": 2122,
+   "reads": 145,
+   "sessions": 2080
   },
   {
    "device": "mobile",
-   "views": 223,
+   "views": 224,
    "reads": 12,
-   "sessions": 223
+   "sessions": 224
   }
  ],
  "topContent": [
@@ -396,12 +396,12 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 10,
+   "views": 13,
    "reads": 2,
    "plays": 0
   }
@@ -600,13 +600,13 @@
    "plays": 0
   },
   {
-   "slug": "vllm-vs-sglang-vs-lmdeploy",
-   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 0,
+   "views": 13,
+   "reads": 2,
    "plays": 0
   }
  ],
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 218,
+   "views": 217,
    "reads": 0,
-   "sessions": 218,
+   "sessions": 217,
    "avg_dwell_sec": 33
   },
   {
@@ -745,8 +745,8 @@
   },
   {
    "ref": "https://bytedance.larkoffice.com/",
-   "hits": 5,
-   "sessions": 2
+   "hits": 7,
+   "sessions": 3
   },
   {
    "ref": "https://www.doubao.com/",
