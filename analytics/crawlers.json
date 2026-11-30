@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T00:33:49.274Z",
+ "generated": "2026-11-30T00:44:19.199Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 3852,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 57740,
- "aiHits": 43757,
+ "totalHits": 57754,
+ "aiHits": 43767,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18234,
+   "hits": 18239,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4057,
+   "hits": 4060,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3454,
+   "hits": 3457,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -197,12 +197,12 @@
      "hits": 10
     },
     {
-     "path": "/authors/dex",
+     "path": "/newsroom",
      "hits": 9
     },
     {
-     "path": "/newsroom",
-     "hits": 8
+     "path": "/authors/dex",
+     "hits": 9
     }
    ],
    "verifiable": false
@@ -377,10 +377,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 879,
+   "hits": 880,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -641,11 +641,15 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 2,
+   "hits": 4,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "topPaths": [
+    {
+     "path": "/tools",
+     "hits": 1
+    },
     {
      "path": "/",
      "hits": 1
