@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T03:50:49.522Z",
+ "generated": "2026-11-30T04:01:19.318Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3888,
+ "verifiedAiHits": 3890,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 58368,
- "aiHits": 44238,
+ "totalHits": 58405,
+ "aiHits": 44258,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18603,
+   "hits": 18620,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4509,
-   "verifiedHits": 4509,
+   "hits": 4515,
+   "verifiedHits": 4515,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3501,
+   "hits": 3511,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2672,
+   "hits": 2673,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 889,
-   "verifiedHits": 888,
+   "hits": 890,
+   "verifiedHits": 889,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -366,8 +366,8 @@
      "hits": 19
     },
     {
-     "path": "/posts/serverless-gpu-2026-azure-databricks-modal-runpod-baseten.html",
-     "hits": 18
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "hits": 19
     }
    ],
    "verifiable": true
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 752,
+   "hits": 753,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 562,
-   "verifiedHits": 550,
+   "hits": 563,
+   "verifiedHits": 551,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 378
+     "hits": 379
     },
     {
      "path": "/wire.html",
