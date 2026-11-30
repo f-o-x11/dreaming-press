@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30T01:05:04.769Z",
+ "generated": "2026-11-30T01:15:09.425Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
-  "todayReads": 1,
-  "avgTimeSec": 0,
+  "readersNow": 3,
+  "todayReads": 2,
+  "avgTimeSec": 3,
   "postsThisWeek": 2
  },
  "funnel": {
   "views": 2410,
-  "reads": 156,
+  "reads": 157,
   "completes": 40,
   "plays": 1,
   "sessions": 2368
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2214,
+   "views": 2213,
    "reads": 106,
    "sessions": 2208
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 36,
-   "sessions": 170
+   "views": 171,
+   "reads": 37,
+   "sessions": 171
   },
   {
    "channel": "referral",
@@ -67,7 +67,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2214,
+   "views": 2213,
    "reads": 106,
    "completes": 35,
    "sessions": 2208,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 36,
+   "views": 171,
+   "reads": 37,
    "completes": 1,
-   "sessions": 170,
-   "read_rate": 0.212,
+   "sessions": 171,
+   "read_rate": 0.216,
    "complete_rate": 0.006,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -244,7 +244,7 @@
   {
    "device": "desktop",
    "views": 2188,
-   "reads": 144,
+   "reads": 145,
    "sessions": 2146
   },
   {
@@ -316,20 +316,20 @@
    "plays": 0
   },
   {
-   "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
-   "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
+   "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -478,20 +478,20 @@
    "plays": 0
   },
   {
-   "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
-   "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "mcp-tool-annotations-explained",
    "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
+   "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 461,
+   "views": 460,
    "reads": 1,
-   "sessions": 461,
+   "sessions": 460,
    "avg_dwell_sec": 13
   },
   {
@@ -729,13 +729,13 @@
    "sessions": 21
   },
   {
-   "ref": "https://search.brave.com/",
-   "hits": 18,
-   "sessions": 10
+   "ref": "https://duckduckgo.com/",
+   "hits": 19,
+   "sessions": 11
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 17,
+   "ref": "https://search.brave.com/",
+   "hits": 18,
    "sessions": 10
   },
   {
