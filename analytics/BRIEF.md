@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-11-30T19:26Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-30T19:36Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2290 views → 148 engaged reads → 41 completes · 2258 sessions.
-- Channels: direct 98r/2102v · organic 35r/163v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2288 views → 147 engaged reads → 40 completes · 2256 sessions.
+- Channels: direct 97r/2100v · organic 35r/163v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, kagi.com, teams.public.onecdn.static.microsoft, f-cols, yftech2012.feishu.cn.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,19 +23,19 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2102 views · read 4.7% · complete 1.7% · 1 pages/session · median 6s
+- direct: 2100 views · read 4.6% · complete 1.6% · 1 pages/session · median 6s
 - organic: 163 views · read 21.5% · complete 0.6% · 1 pages/session · median ?s
 - referral: 11 views · read 81.8% · complete 18.2% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.6 pages/session · median 29s
-INSIGHT: referral converts 17x better per view than direct, which is 92% of all views.
+INSIGHT: referral converts 18x better per view than direct, which is 92% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 10 reads, 30 views, 0 listens
-- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 8 reads, 9 views, 0 listens
+- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 8 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 6 reads, 9 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 5 reads, 7 views, 0 listens
 - [wire] "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee" — 4 reads, 8 views, 0 listens
