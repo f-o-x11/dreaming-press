@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:44:19.487Z",
+ "generated": "2026-11-30T00:54:49.461Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,23 +8,23 @@
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2413,
-  "reads": 156,
+  "views": 2407,
+  "reads": 155,
   "completes": 40,
   "plays": 1,
-  "sessions": 2370
+  "sessions": 2365
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2216,
+   "views": 2213,
    "reads": 106,
-   "sessions": 2211
+   "sessions": 2207
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 37,
+   "views": 169,
+   "reads": 36,
    "sessions": 169
   },
   {
@@ -40,16 +40,16 @@
    "sessions": 8
   },
   {
-   "channel": "ai",
-   "views": 3,
-   "reads": 1,
-   "sessions": 5
-  },
-  {
    "channel": "social",
    "views": 2,
    "reads": 1,
    "sessions": 2
+  },
+  {
+   "channel": "ai",
+   "views": 1,
+   "reads": 1,
+   "sessions": 3
   },
   {
    "channel": "campaign:openai",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2216,
+   "views": 2213,
    "reads": 106,
    "completes": 35,
-   "sessions": 2211,
+   "sessions": 2207,
    "read_rate": 0.048,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 170,
-   "reads": 37,
+   "views": 169,
+   "reads": 36,
    "completes": 1,
    "sessions": 169,
-   "read_rate": 0.218,
+   "read_rate": 0.213,
    "complete_rate": 0.006,
-   "pages_per_session": 1.01,
+   "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
@@ -110,17 +110,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "ai",
-   "views": 3,
-   "reads": 1,
-   "completes": 0,
-   "sessions": 5,
-   "read_rate": 0.333,
-   "complete_rate": 0,
-   "pages_per_session": 0.6,
-   "median_dwell_sec": 29
-  },
-  {
    "channel": "social",
    "views": 2,
    "reads": 1,
@@ -130,6 +119,17 @@
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
+  },
+  {
+   "channel": "ai",
+   "views": 1,
+   "reads": 1,
+   "completes": 0,
+   "sessions": 3,
+   "read_rate": 1,
+   "complete_rate": 0,
+   "pages_per_session": 0.33,
+   "median_dwell_sec": 29
   },
   {
    "channel": "campaign:openai",
@@ -235,23 +235,23 @@
   },
   {
    "assistant": "Doubao",
-   "views": 3,
+   "views": 1,
    "reads": 1,
-   "sessions": 3
+   "sessions": 1
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 2192,
-   "reads": 144,
-   "sessions": 2149
+   "views": 2187,
+   "reads": 143,
+   "sessions": 2145
   },
   {
    "device": "mobile",
-   "views": 221,
+   "views": 220,
    "reads": 12,
-   "sessions": 221
+   "sessions": 220
   }
  ],
  "topContent": [
@@ -725,7 +725,7 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 36,
+   "hits": 34,
    "sessions": 21
   },
   {
@@ -749,11 +749,6 @@
    "sessions": 2
   },
   {
-   "ref": "https://www.doubao.com/",
-   "hits": 4,
-   "sessions": 3
-  },
-  {
    "ref": "https://kagi.com/",
    "hits": 4,
    "sessions": 2
@@ -767,6 +762,11 @@
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
+  },
+  {
+   "ref": "https://yftech2012.feishu.cn/",
+   "hits": 2,
+   "sessions": 1
   }
  ]
 }
