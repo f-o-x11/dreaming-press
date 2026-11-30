@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T21:00:29.889Z",
+ "generated": "2026-11-30T21:10:49.435Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6292,
+ "verifiedAiHits": 6294,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 64547,
- "aiHits": 49373,
+ "totalHits": 64565,
+ "aiHits": 49384,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 20201,
+   "hits": 20208,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4861,
-   "verifiedHits": 4855,
+   "hits": 4863,
+   "verifiedHits": 4857,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3872,
+   "hits": 3873,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2787,
+   "hits": 2791,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
+     "path": "/posts/2026-07-23-founders-wire-measure-identify-account-agents-in-production.html",
      "hits": 3
     },
     {
-     "path": "/posts/autojack-ai-agent-localhost-rce.html",
+     "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
      "hits": 3
     }
    ],
@@ -344,14 +344,14 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2012,
-   "verifiedHits": 2001,
+   "hits": 2014,
+   "verifiedHits": 2003,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 823,
+   "hits": 825,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
