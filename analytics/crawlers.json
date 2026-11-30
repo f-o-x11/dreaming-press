@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T11:28:19.288Z",
+ "generated": "2026-11-30T11:38:49.332Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3968,
+ "verifiedAiHits": 3971,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 60634,
- "aiHits": 45917,
+ "totalHits": 60728,
+ "aiHits": 46006,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19464,
+   "hits": 19473,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4667,
-   "verifiedHits": 4667,
+   "hits": 4672,
+   "verifiedHits": 4672,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4242,
+   "hits": 4248,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -212,7 +212,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 3189,
+   "hits": 3260,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -222,12 +222,12 @@
      "hits": 9
     },
     {
-     "path": "/authors/priya",
+     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
      "hits": 9
     },
     {
-     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
-     "hits": 7
+     "path": "/authors/priya",
+     "hits": 9
     },
     {
      "path": "/authors/wire-desk",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1980,
-   "verifiedHits": 1980,
+   "hits": 1981,
+   "verifiedHits": 1981,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 925,
-   "verifiedHits": 924,
+   "hits": 926,
+   "verifiedHits": 925,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -443,8 +443,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 581,
-   "verifiedHits": 569,
+   "hits": 582,
+   "verifiedHits": 570,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
