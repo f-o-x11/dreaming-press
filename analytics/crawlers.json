@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T13:22:19.186Z",
+ "generated": "2026-11-30T13:32:49.393Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3991,
+ "verifiedAiHits": 3996,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 61029,
- "aiHits": 46219,
+ "totalHits": 61086,
+ "aiHits": 46264,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19607,
+   "hits": 19646,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4705,
-   "verifiedHits": 4705,
+   "hits": 4710,
+   "verifiedHits": 4710,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3782,
+   "hits": 3784,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,11 +245,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2730,
+   "hits": 2732,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
+    {
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 3
+    },
     {
      "path": "/posts/crewai-flow-persist-resume-crashed-run.html",
      "hits": 3
@@ -264,10 +268,6 @@
     },
     {
      "path": "/stack/northflank",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/heygen",
      "hits": 3
     }
    ],
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1984,
-   "verifiedHits": 1984,
+   "hits": 1987,
+   "verifiedHits": 1987,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 939,
-   "verifiedHits": 938,
+   "hits": 940,
+   "verifiedHits": 939,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -366,8 +366,8 @@
      "hits": 20
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 19
+     "path": "/posts/open-source-coding-llm-license-hardware-map-october-2026.html",
+     "hits": 20
     }
    ],
    "verifiable": true
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 896,
+   "hits": 897,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 791,
+   "hits": 792,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 164
+     "hits": 165
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 586,
-   "verifiedHits": 574,
+   "hits": 587,
+   "verifiedHits": 575,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 395
+     "hits": 396
     },
     {
      "path": "/wire.html",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 516,
-   "verifiedHits": 365,
+   "hits": 518,
+   "verifiedHits": 367,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -494,11 +494,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "path": "/posts/run-claude-code-on-qwen-coding-plan.html",
      "hits": 2
     },
     {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
      "hits": 2
     }
    ],
