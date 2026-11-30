@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30T10:15:29.637Z",
+ "generated": "2026-11-30T10:25:49.517Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 1,
   "todayReads": 6,
   "avgTimeSec": 34,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2346,
-  "reads": 157,
+  "views": 2345,
+  "reads": 156,
   "completes": 39,
   "plays": 1,
   "sessions": 2304
@@ -17,8 +17,8 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2152,
-   "reads": 106,
+   "views": 2151,
+   "reads": 105,
    "sessions": 2146
   },
   {
@@ -67,8 +67,8 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2152,
-   "reads": 106,
+   "views": 2151,
+   "reads": 105,
    "completes": 34,
    "sessions": 2146,
    "read_rate": 0.049,
@@ -243,8 +243,8 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2122,
-   "reads": 145,
+   "views": 2121,
+   "reads": 144,
    "sessions": 2080
   },
   {
@@ -336,16 +336,6 @@
    "plays": 0
   },
   {
-   "slug": "prompt-format-json-vs-xml-vs-markdown-vs-yaml",
-   "title": "Prompt Format: JSON vs XML vs Markdown vs YAML — and Why Input and Output Want Opposite Things",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
    "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
    "section": "wire",
@@ -402,6 +392,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 13,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
    "reads": 2,
    "plays": 0
   }
@@ -498,11 +498,11 @@
    "plays": 0
   },
   {
-   "slug": "prompt-format-json-vs-xml-vs-markdown-vs-yaml",
-   "title": "Prompt Format: JSON vs XML vs Markdown vs YAML — and Why Input and Output Want Opposite Things",
+   "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
+   "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
+   "author": "priya",
    "views": 6,
    "reads": 3,
    "plays": 0
@@ -655,9 +655,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 28,
+   "views": 27,
    "reads": 0,
-   "sessions": 28,
+   "sessions": 27,
    "avg_dwell_sec": 3
   },
   {
