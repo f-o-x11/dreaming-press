@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T21:10:49.435Z",
+ "generated": "2026-11-30T21:21:19.306Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6294,
+ "verifiedAiHits": 6307,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 64565,
- "aiHits": 49384,
+ "totalHits": 64589,
+ "aiHits": 49402,
  "aiEngines": 14,
  "bots": [
   {
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4863,
-   "verifiedHits": 4857,
+   "hits": 4869,
+   "verifiedHits": 4863,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4440,
+   "hits": 4445,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -278,14 +278,14 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2749,
-   "verifiedHits": 2741,
+   "hits": 2756,
+   "verifiedHits": 2748,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 56
+     "hits": 57
     },
     {
      "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2014,
-   "verifiedHits": 2003,
+   "hits": 2015,
+   "verifiedHits": 2004,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 970,
-   "verifiedHits": 964,
+   "hits": 973,
+   "verifiedHits": 967,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -388,7 +388,11 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 23
+     "hits": 24
+    },
+    {
+     "path": "/tools",
+     "hits": 21
     },
     {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
@@ -396,10 +400,6 @@
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 20
-    },
-    {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 20
     }
    ],
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 608,
-   "verifiedHits": 586,
+   "hits": 610,
+   "verifiedHits": 588,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 407
+     "hits": 409
     },
     {
      "path": "/wire.html",
