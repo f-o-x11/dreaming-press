@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T02:07:09.168Z",
+ "generated": "2026-11-30T02:17:39.260Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3862,
+ "verifiedAiHits": 3875,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 57968,
- "aiHits": 43926,
+ "totalHits": 58025,
+ "aiHits": 43977,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 18360,
+   "hits": 18397,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8352,
+   "hits": 8353,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4473,
-   "verifiedHits": 4473,
+   "hits": 4477,
+   "verifiedHits": 4477,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3469,
+   "hits": 3470,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2659,
+   "hits": 2660,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1954,
-   "verifiedHits": 1954,
+   "hits": 1966,
+   "verifiedHits": 1966,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -321,19 +321,19 @@
      "hits": 17
     },
     {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 17
+    },
+    {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 16
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 16
-    },
-    {
      "path": "/",
-     "hits": 14
+     "hits": 15
     },
     {
-     "path": "/posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html",
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 14
     }
    ],
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 560,
-   "verifiedHits": 548,
+   "hits": 561,
+   "verifiedHits": 549,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 376
+     "hits": 377
     },
     {
      "path": "/wire.html",
