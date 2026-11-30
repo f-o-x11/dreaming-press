@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T19:05:29.796Z",
+ "generated": "2026-11-30T19:15:49.756Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 9,
+  "readersNow": 3,
+  "todayReads": 10,
   "avgTimeSec": 21,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2299,
-  "reads": 150,
-  "completes": 40,
+  "views": 2292,
+  "reads": 149,
+  "completes": 41,
   "plays": 1,
-  "sessions": 2264
+  "sessions": 2259
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2110,
-   "reads": 100,
-   "sessions": 2110
+   "views": 2104,
+   "reads": 99,
+   "sessions": 2105
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 9,
-   "sessions": 12
+   "sessions": 11
   },
   {
    "channel": "ai",
@@ -67,12 +67,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2110,
-   "reads": 100,
-   "completes": 34,
-   "sessions": 2110,
+   "views": 2104,
+   "reads": 99,
+   "completes": 35,
+   "sessions": 2105,
    "read_rate": 0.047,
-   "complete_rate": 0.016,
+   "complete_rate": 0.017,
    "pages_per_session": 1,
    "median_dwell_sec": 6
   },
@@ -89,12 +89,12 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 9,
    "completes": 2,
-   "sessions": 12,
-   "read_rate": 0.75,
-   "complete_rate": 0.167,
+   "sessions": 11,
+   "read_rate": 0.818,
+   "complete_rate": 0.182,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2074,
-   "reads": 139,
-   "sessions": 2039
+   "views": 2067,
+   "reads": 138,
+   "sessions": 2034
   },
   {
    "device": "mobile",
@@ -271,18 +271,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
-   "reads": 7,
-   "plays": 0
-  },
-  {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 6,
+   "views": 9,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -293,6 +283,16 @@
    "author": "dex",
    "views": 9,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
+   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -320,16 +320,6 @@
    "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
-   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
    "reads": 3,
@@ -404,6 +394,16 @@
    "views": 11,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
+   "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "priya",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topListens": [
@@ -433,18 +433,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
-   "reads": 7,
-   "plays": 0
-  },
-  {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 6,
+   "views": 9,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -455,6 +445,16 @@
    "author": "dex",
    "views": 9,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
+   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -488,22 +488,22 @@
    "plays": 0
   },
   {
-   "slug": "responses-api-multi-vendor-deepseek-what-to-build-against",
-   "title": "The Responses API Just Went Multi-Vendor: DeepSeek Speaks It Too — So What Do You Build Your Agent Against?",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
    "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "priya",
    "views": 6,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-security-jobs",
+   "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 3,
    "reads": 3,
    "plays": 0
   }
@@ -600,13 +600,13 @@
    "plays": 0
   },
   {
-   "slug": "openai-responses-api-state-previous-response-id-vs-conversations-api",
-   "title": "Responses API State: previous_response_id vs the Conversations API vs Rolling Your Own",
-   "section": "stack",
+   "slug": "vllm-vs-sglang-vs-lmdeploy",
+   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 12,
-   "reads": 6,
+   "reads": 0,
    "plays": 0
   }
  ],
@@ -668,13 +668,6 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/dex",
-   "views": 11,
-   "reads": 0,
-   "sessions": 11,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/tools",
    "views": 11,
    "reads": 0,
@@ -682,10 +675,17 @@
    "avg_dwell_sec": 8
   },
   {
-   "path": "/dashboard",
-   "views": 9,
+   "path": "/authors/dex",
+   "views": 10,
    "reads": 0,
-   "sessions": 7,
+   "sessions": 10,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/dashboard",
+   "views": 8,
+   "reads": 0,
+   "sessions": 6,
    "avg_dwell_sec": 6
   },
   {
@@ -749,14 +749,14 @@
    "sessions": 3
   },
   {
-   "ref": "https://teams.public.onecdn.static.microsoft/",
+   "ref": "https://kagi.com/",
    "hits": 4,
    "sessions": 2
   },
   {
-   "ref": "https://kagi.com/",
-   "hits": 4,
-   "sessions": 2
+   "ref": "https://teams.public.onecdn.static.microsoft/",
+   "hits": 3,
+   "sessions": 1
   },
   {
    "ref": "f-cols",
