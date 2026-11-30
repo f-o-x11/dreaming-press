@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T18:13:29.502Z",
+ "generated": "2026-11-30T18:23:49.273Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5657,
+ "verifiedAiHits": 6258,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 63500,
- "aiHits": 48460,
+ "totalHits": 64123,
+ "aiHits": 49081,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19991,
+   "hits": 20008,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4804,
-   "verifiedHits": 4798,
+   "hits": 4806,
+   "verifiedHits": 4800,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4384,
+   "hits": 4387,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -274,6 +274,39 @@
    "verifiable": false
   },
   {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 2740,
+   "verifiedHits": 2732,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-11-30",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 54
+    },
+    {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/kv-cache-offloading-lmcache-vs-mooncake-vs-dynamo.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "Sogou",
    "label": "Sogou",
    "category": "search",
@@ -305,39 +338,6 @@
     }
    ],
    "verifiable": false
-  },
-  {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 2143,
-   "verifiedHits": 2135,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-30",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 7
-    },
-    {
-     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/kv-cache-offloading-lmcache-vs-mooncake-vs-dynamo.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": true
   },
   {
    "name": "PerplexityBot",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 953,
-   "verifiedHits": 947,
+   "hits": 957,
+   "verifiedHits": 951,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -395,11 +395,11 @@
      "hits": 20
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 20
     },
     {
-     "path": "/posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 20
     }
    ],
