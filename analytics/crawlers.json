@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T07:39:49.487Z",
+ "generated": "2026-11-30T07:50:04.883Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 3911,
+ "verifiedAiHits": 3912,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 59185,
- "aiHits": 44768,
+ "totalHits": 59223,
+ "aiHits": 44769,
  "aiEngines": 14,
  "bots": [
   {
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4583,
-   "verifiedHits": 4583,
+   "hits": 4588,
+   "verifiedHits": 4588,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3655,
+   "hits": 3667,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -212,7 +212,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2694,
+   "hits": 2696,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2119,
+   "hits": 2129,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -443,14 +443,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 570,
-   "verifiedHits": 558,
+   "hits": 571,
+   "verifiedHits": 559,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 385
+     "hits": 386
     },
     {
      "path": "/wire.html",
@@ -467,6 +467,39 @@
     {
      "path": "/dashboard",
      "hits": 7
+    }
+   ],
+   "verifiable": true
+  },
+  {
+   "name": "Googlebot",
+   "label": "Googlebot",
+   "category": "search",
+   "home": "https://developers.google.com/search",
+   "hits": 484,
+   "verifiedHits": 357,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-11-30",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 15
+    },
+    {
+     "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
+     "hits": 4
+    },
+    {
+     "path": "/about.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 2
     }
    ],
    "verifiable": true
@@ -499,39 +532,6 @@
     },
     {
      "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
-  },
-  {
-   "name": "Googlebot",
-   "label": "Googlebot",
-   "category": "search",
-   "home": "https://developers.google.com/search",
-   "hits": 476,
-   "verifiedHits": 357,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-30",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 15
-    },
-    {
-     "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
-     "hits": 4
-    },
-    {
-     "path": "/about.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 2
     }
    ],
