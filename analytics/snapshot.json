@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:44:19.406Z",
+ "generated": "2026-11-30T09:54:49.508Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,24 +8,24 @@
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2347,
-  "reads": 158,
+  "views": 2344,
+  "reads": 156,
   "completes": 39,
   "plays": 1,
-  "sessions": 2304
+  "sessions": 2302
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2153,
-   "reads": 107,
-   "sessions": 2147
+   "views": 2151,
+   "reads": 106,
+   "sessions": 2145
   },
   {
    "channel": "organic",
-   "views": 169,
-   "reads": 37,
-   "sessions": 169
+   "views": 168,
+   "reads": 36,
+   "sessions": 168
   },
   {
    "channel": "referral",
@@ -67,22 +67,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2153,
-   "reads": 107,
+   "views": 2151,
+   "reads": 106,
    "completes": 34,
-   "sessions": 2147,
-   "read_rate": 0.05,
+   "sessions": 2145,
+   "read_rate": 0.049,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 6
   },
   {
    "channel": "organic",
-   "views": 169,
-   "reads": 37,
+   "views": 168,
+   "reads": 36,
    "completes": 1,
-   "sessions": 169,
-   "read_rate": 0.219,
+   "sessions": 168,
+   "read_rate": 0.214,
    "complete_rate": 0.006,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2124,
-   "reads": 146,
-   "sessions": 2081
+   "views": 2121,
+   "reads": 144,
+   "sessions": 2079
   },
   {
    "device": "mobile",
@@ -759,14 +759,14 @@
    "sessions": 2
   },
   {
-   "ref": "https://cn.bing.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
+  },
+  {
+   "ref": "https://yftech2012.feishu.cn/",
+   "hits": 2,
+   "sessions": 1
   }
  ]
 }
