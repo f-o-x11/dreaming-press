@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-11-30T14:14Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-30T14:24Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2320 views → 151 engaged reads → 38 completes · 2282 sessions.
-- Channels: direct 102r/2128v · organic 35r/167v · referral 9r/12v · campaign:chatgpt.com 2r/8v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2317 views → 151 engaged reads → 38 completes · 2279 sessions.
+- Channels: direct 102r/2125v · organic 35r/167v · referral 9r/12v · campaign:chatgpt.com 2r/8v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 2r/8v · Doubao 2r/2v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, bytedance.larkoffice.com, teams.public.onecdn.static.microsoft, doubao.com, kagi.com, f-cols, yftech2012.feishu.cn.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2128 views · read 4.8% · complete 1.6% · 1 pages/session · median 6s
+- direct: 2125 views · read 4.8% · complete 1.6% · 1 pages/session · median 6s
 - organic: 167 views · read 21.0% · complete 0.6% · 1 pages/session · median ?s
 - referral: 12 views · read 75.0% · complete 16.7% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 456 views, 1 reads, 456 sessions, avg 13s
-- /compare/:pair — 214 views, 0 reads, 214 sessions, avg 33s
+- /compare/:pair — 213 views, 0 reads, 213 sessions, avg 33s
 - / — 85 views, 2 reads, 104 sessions, avg 13s
 - /best/:cat — 42 views, 0 reads, 42 sessions
 - /build — 34 views, 0 reads, 34 sessions
