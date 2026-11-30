@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:02:49.773Z",
+ "generated": "2026-11-30T22:13:19.863Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2265,
-  "reads": 143,
+  "views": 2261,
+  "reads": 142,
   "completes": 39,
   "plays": 1,
-  "sessions": 2234
+  "sessions": 2231
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2077,
-   "reads": 93,
-   "sessions": 2080
+   "views": 2073,
+   "reads": 92,
+   "sessions": 2077
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2077,
-   "reads": 93,
+   "views": 2073,
+   "reads": 92,
    "completes": 33,
-   "sessions": 2080,
-   "read_rate": 0.045,
+   "sessions": 2077,
+   "read_rate": 0.044,
    "complete_rate": 0.016,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2043,
-   "reads": 134,
-   "sessions": 2011
+   "views": 2039,
+   "reads": 133,
+   "sessions": 2008
   },
   {
    "device": "mobile",
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 200,
+   "views": 199,
    "reads": 0,
-   "sessions": 200,
+   "sessions": 199,
    "avg_dwell_sec": 33
   },
   {
