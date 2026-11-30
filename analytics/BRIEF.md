@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-11-30T01:25Z (last 14 days)
+# Analytics brief — auto-exported 2026-11-30T01:35Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2410 views → 158 engaged reads → 40 completes · 2368 sessions.
-- Channels: direct 107r/2212v · organic 37r/172v · referral 9r/12v · campaign:chatgpt.com 2r/9v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2409 views → 158 engaged reads → 40 completes · 2367 sessions.
+- Channels: direct 107r/2211v · organic 37r/172v · referral 9r/12v · campaign:chatgpt.com 2r/9v · ai 2r/2v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 2r/9v · Doubao 2r/2v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, teams.public.onecdn.static.microsoft, bytedance.larkoffice.com, doubao.com, kagi.com, cn.bing.com, f-cols.
 - Engaged-read winners by section: stack=9, wire=6.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2212 views · read 4.8% · complete 1.6% · 1 pages/session · median 7s
+- direct: 2211 views · read 4.8% · complete 1.6% · 1 pages/session · median 7s
 - organic: 172 views · read 21.5% · complete 0.6% · 1 pages/session · median ?s
 - referral: 12 views · read 75.0% · complete 16.7% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 9 views · read 22.2% · complete 22.2% · 1.13 pages/session · median ?s
@@ -123,8 +123,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 189 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 166 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 138 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 82 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 80 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 71 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 44 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 39 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 31 crawler fetches
