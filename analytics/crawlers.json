@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T16:50:09.718Z",
+ "generated": "2026-11-30T17:00:39.867Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 4008,
  "logsScanned": 20,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-11-30",
- "totalHits": 61584,
- "aiHits": 46638,
+ "totalHits": 61604,
+ "aiHits": 46649,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 19917,
+   "hits": 19922,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4770,
-   "verifiedHits": 4770,
+   "hits": 4772,
+   "verifiedHits": 4772,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4352,
+   "hits": 4356,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3812,
+   "hits": 3818,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 900,
+   "hits": 901,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
@@ -385,6 +385,10 @@
     {
      "path": "/authors/dex",
      "hits": 4
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 3
     },
     {
      "path": "/posts/2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week.md",
@@ -397,10 +401,6 @@
     {
      "path": "/authors/soren",
      "hits": 2
-    },
-    {
-     "path": "/posts/agentic-engineering-curriculum-five-modules-build-path.md",
-     "hits": 2
     }
    ],
    "verifiable": false
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 810,
+   "hits": 812,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-11-30",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 168
+     "hits": 169
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
