@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-30T15:47:49.517Z",
+ "generated": "2026-11-30T15:58:19.572Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 8,
+  "readersNow": 6,
+  "todayReads": 9,
   "avgTimeSec": 26,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2309,
-  "reads": 150,
-  "completes": 39,
+  "views": 2312,
+  "reads": 151,
+  "completes": 40,
   "plays": 1,
-  "sessions": 2273
+  "sessions": 2276
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2118,
+   "views": 2120,
    "reads": 101,
-   "sessions": 2117
+   "sessions": 2119
   },
   {
    "channel": "organic",
@@ -34,16 +34,16 @@
    "sessions": 11
   },
   {
+   "channel": "ai",
+   "views": 3,
+   "reads": 3,
+   "sessions": 5
+  },
+  {
    "channel": "campaign:chatgpt.com",
    "views": 8,
    "reads": 2,
    "sessions": 7
-  },
-  {
-   "channel": "ai",
-   "views": 2,
-   "reads": 2,
-   "sessions": 4
   },
   {
    "channel": "social",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2118,
+   "views": 2120,
    "reads": 101,
    "completes": 34,
-   "sessions": 2117,
+   "sessions": 2119,
    "read_rate": 0.048,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -111,13 +111,13 @@
   },
   {
    "channel": "ai",
-   "views": 2,
-   "reads": 2,
-   "completes": 0,
-   "sessions": 4,
+   "views": 3,
+   "reads": 3,
+   "completes": 1,
+   "sessions": 5,
    "read_rate": 1,
-   "complete_rate": 0,
-   "pages_per_session": 0.5,
+   "complete_rate": 0.333,
+   "pages_per_session": 0.6,
    "median_dwell_sec": 29
   },
   {
@@ -228,30 +228,30 @@
  ],
  "assistants": [
   {
+   "assistant": "Doubao",
+   "views": 3,
+   "reads": 3,
+   "sessions": 3
+  },
+  {
    "assistant": "ChatGPT",
    "views": 8,
    "reads": 2,
    "sessions": 7
-  },
-  {
-   "assistant": "Doubao",
-   "views": 2,
-   "reads": 2,
-   "sessions": 2
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 2084,
-   "reads": 138,
-   "sessions": 2048
+   "views": 2085,
+   "reads": 139,
+   "sessions": 2049
   },
   {
    "device": "mobile",
-   "views": 225,
+   "views": 227,
    "reads": 12,
-   "sessions": 225
+   "sessions": 227
   }
  ],
  "topContent": [
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 213,
+   "views": 212,
    "reads": 0,
-   "sessions": 213,
+   "sessions": 212,
    "avg_dwell_sec": 33
   },
   {
@@ -739,14 +739,14 @@
    "sessions": 10
   },
   {
-   "ref": "https://bytedance.larkoffice.com/",
+   "ref": "https://www.doubao.com/",
    "hits": 7,
    "sessions": 3
   },
   {
-   "ref": "https://www.doubao.com/",
-   "hits": 4,
-   "sessions": 2
+   "ref": "https://bytedance.larkoffice.com/",
+   "hits": 7,
+   "sessions": 3
   },
   {
    "ref": "https://teams.public.onecdn.static.microsoft/",
