@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T17:15:49.631Z",
+ "generated": "2026-12-01T17:26:19.462Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6471,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 68661,
- "aiHits": 52507,
+ "totalHits": 68668,
+ "aiHits": 52512,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22041,
+   "hits": 22042,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5202,
-   "verifiedHits": 5191,
+   "hits": 5204,
+   "verifiedHits": 5193,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -135,8 +135,8 @@
      "hits": 25
     },
     {
-     "path": "/posts/uv-0-12-init-packaged-project-default-breaking-changes.html",
-     "hits": 24
+     "path": "/tags/reportive",
+     "hits": 25
     }
    ],
    "verifiable": true
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 884,
+   "hits": 888,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -457,11 +457,11 @@
      "hits": 142
     },
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 43
+     "path": "/posts/best-open-source-vector-database-2026.html",
+     "hits": 44
     },
     {
-     "path": "/posts/best-open-source-vector-database-2026.html",
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 43
     },
     {
