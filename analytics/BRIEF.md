@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-01T22:48Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T22:58Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (2046 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
 - OAI-SearchBot (1058 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×71 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×26 · /tools ×23
-- ChatGPT-User (651 verified): / ×450 · /wire.html ×14 · /about.html ×12
+- ChatGPT-User (652 verified): / ×450 · /wire.html ×14 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -118,7 +118,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (203h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6535 confirmed AI-engine fetches (GPTBot (OpenAI) 2780, Perplexity 2046, ChatGPT Search (OpenAI) 1058, ChatGPT (user browsing) 651).
+The real answer engines are crawling us — IP-verified: 6536 confirmed AI-engine fetches (GPTBot (OpenAI) 2780, Perplexity 2046, ChatGPT Search (OpenAI) 1058, ChatGPT (user browsing) 652).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 265 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 198 crawler fetches
@@ -129,7 +129,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/gartner-ai-agent-spending-2026.html  — 35 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 32 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 31 crawler fetches
-- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 27 crawler fetches
+- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 28 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 26 crawler fetches
 - /tools  — 24 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
