@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-01T13:58:49.733Z",
+ "generated": "2026-12-01T14:09:19.695Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 11,
   "avgTimeSec": 40,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2173,
-  "reads": 143,
+  "views": 2172,
+  "reads": 142,
   "completes": 40,
   "plays": 1,
-  "sessions": 2136
+  "sessions": 2134
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1990,
-   "reads": 94,
-   "sessions": 1987
+   "views": 1988,
+   "reads": 93,
+   "sessions": 1984
   },
   {
    "channel": "organic",
-   "views": 159,
+   "views": 160,
    "reads": 35,
-   "sessions": 159
+   "sessions": 160
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1990,
-   "reads": 94,
+   "views": 1988,
+   "reads": 93,
    "completes": 35,
-   "sessions": 1987,
+   "sessions": 1984,
    "read_rate": 0.047,
    "complete_rate": 0.018,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 159,
+   "views": 160,
    "reads": 35,
    "completes": 1,
-   "sessions": 159,
-   "read_rate": 0.22,
+   "sessions": 160,
+   "read_rate": 0.219,
    "complete_rate": 0.006,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1961,
-   "reads": 134,
-   "sessions": 1925
+   "views": 1960,
+   "reads": 133,
+   "sessions": 1923
   },
   {
    "device": "mobile",
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 170,
+   "views": 169,
    "reads": 0,
-   "sessions": 170,
+   "sessions": 169,
    "avg_dwell_sec": 33
   },
   {
@@ -670,7 +670,7 @@
   {
    "path": "/topics/:topic",
    "views": 11,
-   "reads": 1,
+   "reads": 0,
    "sessions": 12,
    "avg_dwell_sec": 8
   },
@@ -720,8 +720,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 105,
-   "sessions": 105
+   "hits": 106,
+   "sessions": 106
   },
   {
    "ref": "https://www.bing.com/",
