@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:43:39.819Z",
+ "generated": "2026-12-01T11:53:49.697Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2178,
+  "views": 2179,
   "reads": 139,
   "completes": 39,
   "plays": 1,
-  "sessions": 2145
+  "sessions": 2146
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1993,
+   "views": 1994,
    "reads": 89,
-   "sessions": 1994
+   "sessions": 1995
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1993,
+   "views": 1994,
    "reads": 89,
    "completes": 34,
-   "sessions": 1994,
+   "sessions": 1995,
    "read_rate": 0.045,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -249,9 +249,9 @@
   },
   {
    "device": "mobile",
-   "views": 217,
+   "views": 218,
    "reads": 9,
-   "sessions": 216
+   "sessions": 217
   }
  ],
  "topContent": [
@@ -600,9 +600,9 @@
    "plays": 0
   },
   {
-   "slug": "vllm-vs-sglang-vs-lmdeploy",
-   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
-   "section": "wire",
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 12,
