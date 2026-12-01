@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T23:19:49.561Z",
+ "generated": "2026-12-01T23:29:59.518Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6537,
+ "verifiedAiHits": 6540,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 69512,
- "aiHits": 53102,
+ "totalHits": 69544,
+ "aiHits": 53112,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22425,
+   "hits": 22429,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8417,
+   "hits": 8418,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5297,
-   "verifiedHits": 5286,
+   "hits": 5298,
+   "verifiedHits": 5287,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4191,
+   "hits": 4208,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -197,12 +197,12 @@
      "hits": 12
     },
     {
-     "path": "/authors/dex",
+     "path": "/newsroom",
      "hits": 11
     },
     {
-     "path": "/newsroom",
-     "hits": 10
+     "path": "/authors/dex",
+     "hits": 11
     }
    ],
    "verifiable": false
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2414,
+   "hits": 2417,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1070,
-   "verifiedHits": 1058,
+   "hits": 1072,
+   "verifiedHits": 1060,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 948,
+   "hits": 949,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -443,18 +443,18 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 917,
+   "hits": 919,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 186
+     "hits": 187
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 146
+     "hits": 147
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 681,
-   "verifiedHits": 652,
+   "hits": 682,
+   "verifiedHits": 653,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 450
+     "hits": 451
     },
     {
      "path": "/wire.html",
