@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T00:28:49.362Z",
+ "generated": "2026-12-01T00:39:19.445Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6327,
+ "verifiedAiHits": 6334,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 65002,
- "aiHits": 49656,
+ "totalHits": 65017,
+ "aiHits": 49664,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 20363,
+   "hits": 20364,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4918,
-   "verifiedHits": 4912,
+   "hits": 4923,
+   "verifiedHits": 4917,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3951,
+   "hits": 3952,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -344,11 +344,15 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2022,
-   "verifiedHits": 2011,
+   "hits": 2026,
+   "verifiedHits": 2015,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "topPaths": [
+    {
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
+     "hits": 18
+    },
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
      "hits": 18
@@ -359,10 +363,6 @@
     },
     {
      "path": "/",
-     "hits": 16
-    },
-    {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 16
     },
     {
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 978,
-   "verifiedHits": 972,
+   "hits": 980,
+   "verifiedHits": 974,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -410,10 +410,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 917,
+   "hits": 918,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 617,
-   "verifiedHits": 595,
+   "hits": 618,
+   "verifiedHits": 596,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 413
+     "hits": 414
     },
     {
      "path": "/wire.html",
