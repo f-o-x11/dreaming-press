@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:25:05.563Z",
+ "generated": "2026-12-01T12:35:19.721Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2179,
-  "reads": 139,
+  "views": 2169,
+  "reads": 138,
   "completes": 39,
   "plays": 1,
-  "sessions": 2146
+  "sessions": 2138
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1994,
+   "views": 1987,
    "reads": 89,
-   "sessions": 1995
+   "sessions": 1989
   },
   {
    "channel": "organic",
-   "views": 161,
-   "reads": 36,
-   "sessions": 161
+   "views": 158,
+   "reads": 35,
+   "sessions": 158
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1994,
+   "views": 1987,
    "reads": 89,
    "completes": 34,
-   "sessions": 1995,
+   "sessions": 1989,
    "read_rate": 0.045,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 161,
-   "reads": 36,
+   "views": 158,
+   "reads": 35,
    "completes": 1,
-   "sessions": 161,
-   "read_rate": 0.224,
+   "sessions": 158,
+   "read_rate": 0.222,
    "complete_rate": 0.006,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -219,11 +219,6 @@
    "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
-  },
-  {
-   "surface": "article-body",
-   "clicks": 1,
-   "sessions": 1
   }
  ],
  "assistants": [
@@ -243,15 +238,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1963,
-   "reads": 130,
-   "sessions": 1931
+   "views": 1957,
+   "reads": 129,
+   "sessions": 1927
   },
   {
    "device": "mobile",
-   "views": 216,
+   "views": 212,
    "reads": 9,
-   "sessions": 215
+   "sessions": 211
   }
  ],
  "topContent": [
@@ -351,7 +346,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 15,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -550,16 +545,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
-   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 21,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
    "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
    "section": "wire",
@@ -570,12 +555,22 @@
    "plays": 0
   },
   {
+   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
+   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 17,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week",
    "title": "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 15,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -720,13 +715,13 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 106,
-   "sessions": 106
+   "hits": 104,
+   "sessions": 104
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 34,
-   "sessions": 21
+   "hits": 32,
+   "sessions": 20
   },
   {
    "ref": "https://duckduckgo.com/",
