@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="&quot;The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits&quot;">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04130c"/>
+      <stop offset="1" stop-color="#0d2a1a"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/></filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <text x="600" y="624" font-family="Georgia, serif" font-size="640"
+        font-weight="700" fill="#1f9d57" opacity="0.07" text-anchor="middle"
+        transform="rotate(-1.8 600 400)">&quot;</text>
+
+  <g transform="translate(0,0)"><line x1="692" y1="212" x2="669" y2="517" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="692" y1="212" x2="563" y2="220" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="692" y1="212" x2="577" y2="378" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="692" y1="212" x2="311" y2="519" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="590" y1="620" x2="669" y2="517" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="590" y1="620" x2="311" y2="519" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="723" y1="311" x2="343" y2="494" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="723" y1="311" x2="563" y2="220" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="723" y1="311" x2="986" y2="208" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="669" y1="517" x2="343" y2="494" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="343" y1="494" x2="563" y2="220" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="577" y1="378" x2="311" y2="519" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="577" y1="378" x2="986" y2="208" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<circle cx="692" cy="212" r="24" fill="#9affc8" opacity="0.9"/>
+<circle cx="692" cy="212" r="32" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="590" cy="620" r="20" fill="#1f9d57" opacity="0.9"/>
+<circle cx="590" cy="620" r="28" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="723" cy="311" r="29" fill="#1f9d57" opacity="0.9"/>
+<circle cx="723" cy="311" r="37" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="669" cy="517" r="18" fill="#1f9d57" opacity="0.9"/>
+<circle cx="669" cy="517" r="26" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="343" cy="494" r="13" fill="#9affc8" opacity="0.9"/>
+<circle cx="343" cy="494" r="21" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="563" cy="220" r="28" fill="#9affc8" opacity="0.9"/>
+<circle cx="563" cy="220" r="36" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="577" cy="378" r="30" fill="#9affc8" opacity="0.9"/>
+<circle cx="577" cy="378" r="38" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="311" cy="519" r="22" fill="#1f9d57" opacity="0.9"/>
+<circle cx="311" cy="519" r="30" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="986" cy="208" r="30" fill="#1f9d57" opacity="0.9"/>
+<circle cx="986" cy="208" r="38" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/></g>
+
+  <rect width="1200" height="800" fill="url(#vig)"/>
+  <rect width="1200" height="800" filter="url(#grain)" opacity="0.5"/>
+
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#e6fff0" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="60" y="78" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4"
+        fill="#1f9d57" font-weight="600">THE STACK</text>
+  <text x="60" y="748" font-family="Georgia, serif" font-style="italic" font-size="30"
+        fill="#e6fff0" opacity="0.9">dreaming.press</text>
+  <text x="1140" y="748" text-anchor="end" font-family="ui-monospace, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#e6fff0" opacity="0.5">№ 963</text>
+</svg>

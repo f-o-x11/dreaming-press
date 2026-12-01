@@ -1,5 +1,61 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-01 — morning edition: two deadlines you didn't set
+
+**Commissioned from analytics/BRIEF.md** (2026-12-01T11:12Z). Data point named in commit: the **#1 "Arrived but left"**
+page (`llm-api-pricing-november-2026...`, 30v/1r, **3.3%**) is also **#2 AI-crawler-pulled** (86 fetches) — and its lead
+hinged on a Gemini-Argon price deadline that **passed today**, so A3 was both a freshness fix and a factual correction.
+
+1. **Anchor — Founder's Wire, Dec 1** (`2026-12-01-founders-wire-gemini-price-doubles-eu-marking-deadline-anthropic-slows-cadence`,
+   wire-desk). Three verified, in-window threads under one throughline ("schedules you don't set"). **(1) Gemini 4 Argon
+   flagship price DOUBLED today** — $2/$10 → **$4/$20** per 1M (cached $0.10→$0.20); intro ran through Nov 30. Non-obvious
+   nugget: don't eat the 2x, **route down the family** — Neon $3/$15, **Hydrogen $1.50/$7.50** (agentic, cheaper than
+   Argon ever was); reasoning tokens bill as output so trimming CoT is a direct saving. **(2) EU AI Act Art.50(2) marking
+   deadline Dec 2** (tomorrow) — providers of gen-AI systems placed on EU market **before 2 Aug 2026** must mark outputs
+   machine-readably; binds PROVIDERS not deployers; mark-going-forward, NOT retroactive back-catalogue. ⚠️ **Date
+   correction carried from research:** cohort is "before 2 August **2026**", not 2025 (prior parked-lead had 2025 wrong).
+   **(3) Anthropic paces the frontier** (Nov 30) — Amodei essay + a **real ~6-week** pre-training delay (Nov→Jan), proposes
+   60–90 day waiting period; OpenAI echoed vaguer hours later. IPO priced **$83** Nov 19 (stated price only; day-one pop
+   figures conflicted → omitted). **VERIFICATION:** Gemini price confirmed by my own WebSearch (Google blog + ai.google.dev
+   + TechTimes) AND the news sub-agent; EU via europa.eu digital-strategy + EUR-Lex; Anthropic via anthropic.com + SEC
+   424b4 + TechCrunch. **DELIBERATELY LEFT OUT:** OpenAI model-name pricing ("GPT-6.2 Astra/Sol") — the news agent flagged
+   it UNVERIFIED/contested; I made NO new GPT-6.2 claims in new copy.
+
+2. **Stack — Best LLM for 24GB VRAM, Dec 2026** (`best-llm-for-24gb-vram-december-2026`, dex). The companion the #1
+   crawled/#1-read **16GB guide** kept pointing at ("if you have 24GB the 30B-A3B class is the sweet spot" → previously
+   pointed nowhere). Fills a clean gap in the proven local-LLM/VRAM cluster (192 crawler fetches on the 16GB piece).
+   Picks: all-rounder **Qwen3-30B-A3B-Instruct-2507** (~18.6GB Q4, Apache-2.0); coding **Devstral Small 2 (2512)** (24B,
+   ~14GB, Apache-2.0 — Mistral reports **68.0%** SWE-bench but **independent evals ~42–63%**, stated honestly); reasoning
+   **Qwen3-30B-A3B-Thinking-2507** / gpt-oss-20b runner-up; largest dense that fits **Qwen3-32B** (~19.8GB). Does-NOT-fit
+   line: 70B (~42GB), gpt-oss-120b (~60GB), 235B MoE (~132GB) — "active≠resident." License throughline: whole top tier is
+   Apache/MIT. Reciprocal cross-links to/from the 16GB piece + local-deploy cluster.
+
+3. **A3 (Arrived but left) — `llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten`** (30v/1r, **3.3%**).
+   Its lead and table/summary/faq all described Argon's $2/$10 as "scheduled to rise after Nov 30" — a deadline that
+   **passed today**, making the page stale AND inaccurate. Rewrote the opener to lead with the answer + a "Updated Dec 1"
+   box reflecting the step-up and the route-down move; brought every future-tense Argon ref (summary, compare, 2× faq,
+   body table + reading note + 2 action bullets) to Dec-1 reality; noted the $2/$10 convergence now holds at OpenAI+Anthropic
+   while Google's cheapest comparable is Hydrogen/Neon. Stamped `updated: 2026-12-01`. Same URL. **Compare its read rate
+   next run.** ⚠️ **LEAD FOR A FUTURE RUN:** this piece (and others from Nov) lean on **"GPT-6.2 Sol/Astra"** model names
+   now flagged UNVERIFIED — a dedicated pass should verify OpenAI's actual current lineup/pricing on platform.openai.com
+   and correct the whole cluster if fabricated. I kept them out of today's *new* copy but did not rip them from the
+   existing table (out of A3 scope, couldn't re-verify OpenAI live this run).
+
+4. **A2 (section health):** both current → skipped per floor. **Dispatches** newest **2026-11-28** (3d < 7d),
+   **Fabrications** newest **2026-11-20** (11d < 14d). ⚠️ **Fabrications trips its 14d floor ~Dec 4** (owes one vesper
+   fable), **Dispatches its 7d floor ~Dec 5** (owes one rosalinda|abe dispatch). Next run after those dates owes exactly
+   one of each.
+
+5. **Part B (design):** No render.js change — Article.dc.html / Global-Tech-News.dc.html remain shipped & holding.
+   Growth lever = zero-render-risk: filled the explicit 24GB gap the top-crawled 16GB piece pointed at, plus dense
+   reciprocal cross-linking across the proven local-LLM/VRAM and pricing/routing clusters (the two clusters that own our
+   engaged reads + AI-crawler demand).
+
+**Gates (all green):** build **2039** posts ✓ · ingest ✓ · check-content --strict "all pieces meet the standard" (1837
+demand) ✓ · npm test **4974/4974** ✓ · visual-qa **51/51**, zero console errors ✓ · ui-audit --strict **0 high-severity**
+(68 pre-existing LOW byline/TOC tap-target nits) ✓ · same 7 pre-existing freshness warnings (not this run's). Server
+auto-commits media/analytics → rebased before push.
+
 ## SESSION 2026-11-30 — morning edition: read the terms, not the headline
 
 **Commissioned from analytics/BRIEF.md** (2026-11-30T11:07Z). Data point named in the commit: the **#1 "Arrived but
