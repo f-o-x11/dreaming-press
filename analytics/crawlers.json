@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T04:48:09.977Z",
+ "generated": "2026-12-01T04:58:39.445Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6366,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 65763,
- "aiHits": 50232,
+ "totalHits": 65795,
+ "aiHits": 50248,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 20806,
+   "hits": 20814,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5001,
-   "verifiedHits": 4995,
+   "hits": 5004,
+   "verifiedHits": 4998,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -146,14 +146,14 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4573,
+   "hits": 4581,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/authors/dex",
-     "hits": 20
+     "hits": 21
     },
     {
      "path": "/build",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 3977,
+   "hits": 3980,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2831,
+   "hits": 2833,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2247,
+   "hits": 2249,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -509,14 +509,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 547,
-   "verifiedHits": 389,
+   "hits": 553,
+   "verifiedHits": 395,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 19
+     "hits": 20
     },
     {
      "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
