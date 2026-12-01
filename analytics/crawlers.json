@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T18:18:49.461Z",
+ "generated": "2026-12-01T18:29:19.437Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6473,
+ "verifiedAiHits": 6478,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 68821,
- "aiHits": 52638,
+ "totalHits": 68860,
+ "aiHits": 52672,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22148,
+   "hits": 22172,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4830,
+   "hits": 4834,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4118,
+   "hits": 4119,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2923,
+   "hits": 2927,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -259,15 +259,15 @@
      "hits": 3
     },
     {
+     "path": "/posts/tool-highlight-langfuse-llm-observability-and-evals.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 3
     },
     {
      "path": "/posts/deepseek-v4-flash-0731-cheap-model-beats-flagship-agent-benchmarks.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-skills-vs-mcp-tools-vs-subagents.html",
      "hits": 3
     }
    ],
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1043,
-   "verifiedHits": 1031,
+   "hits": 1048,
+   "verifiedHits": 1036,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 70
+     "hits": 71
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -395,11 +395,11 @@
      "hits": 22
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 22
     },
     {
-     "path": "/posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 22
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 889,
+   "hits": 890,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
