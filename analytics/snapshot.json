@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-01T16:55:05.545Z",
+ "generated": "2026-12-01T17:05:29.830Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 2,
   "todayReads": 11,
   "avgTimeSec": 40,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2180,
+  "views": 2178,
   "reads": 140,
   "completes": 39,
   "plays": 1,
-  "sessions": 2142
+  "sessions": 2140
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1998,
+   "views": 1996,
    "reads": 91,
-   "sessions": 1994
+   "sessions": 1992
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1998,
+   "views": 1996,
    "reads": 91,
    "completes": 34,
-   "sessions": 1994,
+   "sessions": 1992,
    "read_rate": 0.046,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1964,
+   "views": 1962,
    "reads": 131,
-   "sessions": 1927
+   "sessions": 1925
   },
   {
    "device": "mobile",
@@ -570,16 +570,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
-   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 14,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week",
    "title": "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week",
    "section": "wire",
@@ -597,6 +587,16 @@
    "author": "dex",
    "views": 13,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
+   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 12,
+   "reads": 1,
    "plays": 0
   },
   {
