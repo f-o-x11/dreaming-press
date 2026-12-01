@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-01T14:30:05.723Z",
+ "generated": "2026-12-01T14:40:10.044Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 11,
   "avgTimeSec": 40,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2172,
-  "reads": 141,
-  "completes": 40,
+  "views": 2170,
+  "reads": 140,
+  "completes": 39,
   "plays": 1,
-  "sessions": 2134
+  "sessions": 2132
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1988,
-   "reads": 92,
-   "sessions": 1984
+   "views": 1986,
+   "reads": 91,
+   "sessions": 1982
   },
   {
    "channel": "organic",
@@ -67,12 +67,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1988,
-   "reads": 92,
-   "completes": 35,
-   "sessions": 1984,
+   "views": 1986,
+   "reads": 91,
+   "completes": 34,
+   "sessions": 1982,
    "read_rate": 0.046,
-   "complete_rate": 0.018,
+   "complete_rate": 0.017,
    "pages_per_session": 1,
    "median_dwell_sec": 6
   },
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1959,
-   "reads": 132,
-   "sessions": 1922
+   "views": 1957,
+   "reads": 131,
+   "sessions": 1920
   },
   {
    "device": "mobile",
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
-   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 16,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -577,6 +567,16 @@
    "author": "dex",
    "views": 14,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
+   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 14,
+   "reads": 1,
    "plays": 0
   },
   {
