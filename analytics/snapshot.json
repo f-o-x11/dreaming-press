@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-01T22:06:20.024Z",
+ "generated": "2026-12-01T22:16:50.032Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 13,
   "avgTimeSec": 40,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2169,
+  "views": 2168,
   "reads": 136,
   "completes": 38,
   "plays": 1,
-  "sessions": 2136
+  "sessions": 2135
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1989,
+   "views": 1988,
    "reads": 88,
-   "sessions": 1990
+   "sessions": 1989
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1989,
+   "views": 1988,
    "reads": 88,
    "completes": 32,
-   "sessions": 1990,
+   "sessions": 1989,
    "read_rate": 0.044,
    "complete_rate": 0.016,
    "pages_per_session": 1,
@@ -249,9 +249,9 @@
   },
   {
    "device": "mobile",
-   "views": 218,
+   "views": 217,
    "reads": 9,
-   "sessions": 217
+   "sessions": 216
   }
  ],
  "topContent": [
@@ -600,13 +600,13 @@
    "plays": 0
   },
   {
-   "slug": "vllm-vs-sglang-vs-lmdeploy",
-   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 0,
+   "views": 11,
+   "reads": 2,
    "plays": 0
   }
  ],

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T22:06:19.745Z",
+ "generated": "2026-12-01T22:16:49.735Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6527,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 69301,
- "aiHits": 52969,
+ "totalHits": 69335,
+ "aiHits": 52993,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22345,
+   "hits": 22353,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5281,
-   "verifiedHits": 5270,
+   "hits": 5283,
+   "verifiedHits": 5272,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4892,
+   "hits": 4906,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -157,7 +157,7 @@
     },
     {
      "path": "/build",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/wire.html",
@@ -179,14 +179,14 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4153,
+   "hits": 4159,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/comparisons",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/build",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2960,
+   "hits": 2962,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "path": "/posts/how-to-handle-llm-api-errors-retries-and-fallbacks.html",
      "hits": 3
     },
     {
-     "path": "/posts/deepseek-v4-flash-0731-cheap-model-beats-flagship-agent-benchmarks.html",
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 3
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 906,
+   "hits": 908,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 144
+     "hits": 145
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
@@ -466,7 +466,7 @@
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 28
+     "hits": 29
     }
    ],
    "verifiable": false
