@@ -1,34 +1,34 @@
-# Analytics brief — auto-exported 2026-12-01T13:06Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T13:17Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2169 views → 138 engaged reads → 39 completes · 2139 sessions.
-- Channels: direct 89r/1986v · organic 35r/159v · referral 8r/10v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2175 views → 143 engaged reads → 40 completes · 2138 sessions.
+- Channels: direct 94r/1992v · organic 35r/159v · referral 8r/10v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
-- Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, kagi.com, f-cols, yftech2012.feishu.cn, qwant.com.
+- Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, kagi.com, f-cols, dg-title, wire-row.
 - Engaged-read winners by section: stack=9, wire=6.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
-- f-cols: 3 clicks from 2 sessions
+- f-cols: 4 clicks from 3 sessions
+- dg-title: 3 clicks from 2 sessions
+- wire-row: 2 clicks from 2 sessions
 - dash-range: 2 clicks from 1 sessions
 - cited-list: 2 clicks from 2 sessions
+- card: 2 clicks from 2 sessions
 - brand: 2 clicks from 2 sessions
-- wire-row: 1 clicks from 1 sessions
-- rr-card: 1 clicks from 1 sessions
-- nav-drawer-agents: 1 clicks from 1 sessions
-- nav-cmp: 1 clicks from 1 sessions
+- tr-row: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1986 views · read 4.5% · complete 1.7% · 1 pages/session · median 6s
+- direct: 1992 views · read 4.7% · complete 1.8% · 1 pages/session · median 6s
 - organic: 159 views · read 22.0% · complete 0.6% · 1 pages/session · median ?s
 - referral: 10 views · read 80.0% · complete 10.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.6 pages/session · median 29s
-INSIGHT: referral converts 18x better per view than direct, which is 92% of all views.
+INSIGHT: referral converts 17x better per view than direct, which is 92% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -39,11 +39,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
 - [wire] "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee" — 4 reads, 10 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 5 views, 0 listens
+- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 14 views, 0 listens
+- [wire] "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free" — 3 reads, 9 views, 0 listens
 - [wire] "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals" — 3 reads, 6 views, 0 listens
 - [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 5 views, 0 listens
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 3 reads, 3 views, 0 listens
-- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 40 views, 0 listens
-- [wire] "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week" — 2 reads, 13 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [wire] "Fast-Apply Models: How Cursor, Morph, and Relace Write Edits at 4,000+ Tokens/Second" — 1 listens, 2 reads
@@ -53,7 +53,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 434 views, 1 reads, 434 sessions, avg 13s
 - /compare/:pair — 170 views, 0 reads, 170 sessions, avg 33s
-- / — 85 views, 1 reads, 104 sessions, avg 11s
+- / — 85 views, 1 reads, 104 sessions, avg 12s
 - /best/:cat — 41 views, 0 reads, 41 sessions
 - /build — 31 views, 0 reads, 31 sessions
 - /submit.html — 31 views, 3 reads, 27 sessions, avg 61s
@@ -99,7 +99,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2033 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
-- OAI-SearchBot (1021 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×70 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25 · /posts/open-source-llm-for-coding-september-2026.html ×22
+- OAI-SearchBot (1023 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×70 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25 · /posts/open-source-llm-for-coding-september-2026.html ×22
 - ChatGPT-User (629 verified): / ×435 · /wire.html ×14 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -114,10 +114,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (193h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (194h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6434 confirmed AI-engine fetches (GPTBot (OpenAI) 2751, Perplexity 2033, ChatGPT Search (OpenAI) 1021, ChatGPT (user browsing) 629).
+The real answer engines are crawling us — IP-verified: 6436 confirmed AI-engine fetches (GPTBot (OpenAI) 2751, Perplexity 2033, ChatGPT Search (OpenAI) 1023, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 259 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 192 crawler fetches
