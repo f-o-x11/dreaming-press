@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T14:50:39.598Z",
+ "generated": "2026-12-01T15:00:49.806Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6445,
+ "verifiedAiHits": 6446,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 68265,
- "aiHits": 52185,
+ "totalHits": 68295,
+ "aiHits": 52202,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21796,
+   "hits": 21808,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4781,
+   "hits": 4784,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -179,14 +179,14 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4109,
+   "hits": 4110,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/comparisons",
-     "hits": 16
+     "hits": 17
     },
     {
      "path": "/build",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2900,
+   "hits": 2902,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2383,
+   "hits": 2391,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -329,12 +329,12 @@
      "hits": 8
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
      "hits": 6
     },
     {
-     "path": "/posts/mem0-vs-zep-vs-letta-self-host-august-2026.html",
-     "hits": 5
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "hits": 6
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 871,
+   "hits": 872,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 139
+     "hits": 140
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 661,
-   "verifiedHits": 632,
+   "hits": 662,
+   "verifiedHits": 633,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -491,7 +491,7 @@
     },
     {
      "path": "/about.html",
-     "hits": 11
+     "hits": 12
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 578,
-   "verifiedHits": 414,
+   "hits": 580,
+   "verifiedHits": 416,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
