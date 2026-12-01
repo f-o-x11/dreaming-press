@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:28:50.057Z",
+ "generated": "2026-12-01T09:39:19.764Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2172,
-  "reads": 141,
-  "completes": 39,
+  "views": 2167,
+  "reads": 139,
+  "completes": 38,
   "plays": 1,
-  "sessions": 2137
+  "sessions": 2133
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1986,
-   "reads": 90,
-   "sessions": 1985
+   "views": 1982,
+   "reads": 89,
+   "sessions": 1982
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 9,
-   "sessions": 11
+   "views": 10,
+   "reads": 8,
+   "sessions": 10
   },
   {
    "channel": "ai",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1986,
-   "reads": 90,
+   "views": 1982,
+   "reads": 89,
    "completes": 33,
-   "sessions": 1985,
+   "sessions": 1982,
    "read_rate": 0.045,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -89,12 +89,12 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 9,
-   "completes": 2,
-   "sessions": 11,
-   "read_rate": 0.818,
-   "complete_rate": 0.182,
+   "views": 10,
+   "reads": 8,
+   "completes": 1,
+   "sessions": 10,
+   "read_rate": 0.8,
+   "complete_rate": 0.1,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1956,
-   "reads": 132,
-   "sessions": 1922
+   "views": 1951,
+   "reads": 130,
+   "sessions": 1918
   },
   {
    "device": "mobile",
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 433,
+   "views": 431,
    "reads": 1,
-   "sessions": 433,
+   "sessions": 431,
    "avg_dwell_sec": 13
   },
   {
@@ -754,17 +754,17 @@
    "sessions": 2
   },
   {
-   "ref": "https://teams.public.onecdn.static.microsoft/",
-   "hits": 3,
-   "sessions": 1
-  },
-  {
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
   },
   {
    "ref": "https://yftech2012.feishu.cn/",
+   "hits": 2,
+   "sessions": 1
+  },
+  {
+   "ref": "https://www.qwant.com/",
    "hits": 2,
    "sessions": 1
   }
