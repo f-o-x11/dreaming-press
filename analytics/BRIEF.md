@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-01T19:41Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T19:51Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -98,7 +98,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (2039 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
+- PerplexityBot (2041 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
 - OAI-SearchBot (1047 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×71 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25 · /posts/local-llm-for-coding-on-your-own-machine.html ×22
 - ChatGPT-User (643 verified): / ×445 · /wire.html ×14 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -117,14 +117,14 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (200h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6507 confirmed AI-engine fetches (GPTBot (OpenAI) 2778, Perplexity 2039, ChatGPT Search (OpenAI) 1047, ChatGPT (user browsing) 643).
+The real answer engines are crawling us — IP-verified: 6509 confirmed AI-engine fetches (GPTBot (OpenAI) 2778, Perplexity 2041, ChatGPT Search (OpenAI) 1047, ChatGPT (user browsing) 643).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 264 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 195 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 168 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 169 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 86 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 86 crawler fetches
-- /posts/best-open-source-vector-database-2026.html  — 44 crawler fetches
+- /posts/best-open-source-vector-database-2026.html  — 45 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 33 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 32 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 28 crawler fetches
