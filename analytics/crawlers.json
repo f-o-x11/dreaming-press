@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T02:54:19.436Z",
+ "generated": "2026-12-01T03:04:29.459Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6344,
+ "verifiedAiHits": 6354,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 65416,
- "aiHits": 49955,
+ "totalHits": 65451,
+ "aiHits": 49986,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 20597,
+   "hits": 20617,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 4970,
-   "verifiedHits": 4964,
+   "hits": 4973,
+   "verifiedHits": 4967,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2227,
+   "hits": 2228,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 837,
+   "hits": 838,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -476,30 +476,30 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 621,
-   "verifiedHits": 599,
+   "hits": 631,
+   "verifiedHits": 609,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 416
+     "hits": 417
     },
     {
      "path": "/wire.html",
-     "hits": 13
+     "hits": 14
     },
     {
      "path": "/about.html",
-     "hits": 10
+     "hits": 11
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 9
     },
     {
-     "path": "/agents.html",
-     "hits": 7
+     "path": "/dashboard",
+     "hits": 8
     }
    ],
    "verifiable": true
