@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-01T08:15Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T08:25Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -100,8 +100,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2026 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
-- OAI-SearchBot (998 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×67 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×24 · /posts/open-source-llm-for-coding-september-2026.html ×22
-- ChatGPT-User (620 verified): / ×427 · /wire.html ×14 · /about.html ×11
+- OAI-SearchBot (999 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×67 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×24 · /posts/open-source-llm-for-coding-september-2026.html ×22
+- ChatGPT-User (621 verified): / ×427 · /wire.html ×14 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -118,7 +118,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (189h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6394 confirmed AI-engine fetches (GPTBot (OpenAI) 2750, Perplexity 2026, ChatGPT Search (OpenAI) 998, ChatGPT (user browsing) 620).
+The real answer engines are crawling us — IP-verified: 6396 confirmed AI-engine fetches (GPTBot (OpenAI) 2750, Perplexity 2026, ChatGPT Search (OpenAI) 999, ChatGPT (user browsing) 621).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 265 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 191 crawler fetches
