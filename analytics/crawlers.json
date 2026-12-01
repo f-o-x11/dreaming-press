@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T15:52:49.612Z",
+ "generated": "2026-12-01T16:03:19.746Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6451,
  "logsScanned": 22,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-01",
- "totalHits": 68457,
- "aiHits": 52332,
+ "totalHits": 68480,
+ "aiHits": 52354,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21919,
+   "hits": 21934,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5188,
-   "verifiedHits": 5177,
+   "hits": 5189,
+   "verifiedHits": 5178,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4792,
+   "hits": 4797,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 878,
+   "hits": 880,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 140
+     "hits": 142
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
