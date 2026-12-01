@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-01T23:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T23:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2165 views → 135 engaged reads → 37 completes · 2132 sessions.
-- Channels: direct 87r/1985v · organic 33r/155v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2165 views → 134 engaged reads → 36 completes · 2132 sessions.
+- Channels: direct 86r/1985v · organic 33r/155v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, kagi.com, f-cols, l.meta.ai, dg-title.
 - Engaged-read winners by section: stack=9, wire=6.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1985 views · read 4.4% · complete 1.6% · 1 pages/session · median 6s
+- direct: 1985 views · read 4.3% · complete 1.5% · 1 pages/session · median 6s
 - organic: 155 views · read 21.3% · complete 0.6% · 1 pages/session · median ?s
 - referral: 11 views · read 81.8% · complete 18.2% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -115,7 +115,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (203h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (204h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6537 confirmed AI-engine fetches (GPTBot (OpenAI) 2780, Perplexity 2047, ChatGPT Search (OpenAI) 1058, ChatGPT (user browsing) 652).
@@ -129,7 +129,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/gartner-ai-agent-spending-2026.html  — 35 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 32 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 31 crawler fetches
-- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 28 crawler fetches
+- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 29 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 26 crawler fetches
 - /tools  — 24 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
