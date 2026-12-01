@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-01T14:40Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-01T14:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -42,7 +42,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 14 views, 0 listens
 - [wire] "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free" — 3 reads, 9 views, 0 listens
 - [wire] "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals" — 3 reads, 6 views, 0 listens
-- [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 5 views, 0 listens
+- [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 4 views, 0 listens
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 3 reads, 3 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
@@ -86,7 +86,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 453 retrieval fetches
+- /  — 454 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 79 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 25 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 22 retrieval fetches
@@ -98,9 +98,9 @@ sample size dwarfs the engaged-read counts below.
 - /posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html  — 15 retrieval fetches
 
 Per engine:
-- PerplexityBot (2033 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
+- PerplexityBot (2035 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×18
 - OAI-SearchBot (1027 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×70 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25 · /posts/local-llm-for-coding-on-your-own-machine.html ×22
-- ChatGPT-User (631 verified): / ×437 · /wire.html ×14 · /about.html ×11
+- ChatGPT-User (632 verified): / ×438 · /wire.html ×14 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -117,9 +117,9 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (195h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6442 confirmed AI-engine fetches (GPTBot (OpenAI) 2751, Perplexity 2033, ChatGPT Search (OpenAI) 1027, ChatGPT (user browsing) 631).
+The real answer engines are crawling us — IP-verified: 6445 confirmed AI-engine fetches (GPTBot (OpenAI) 2751, Perplexity 2035, ChatGPT Search (OpenAI) 1027, ChatGPT (user browsing) 632).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 259 crawler fetches
+- /build  — 260 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 193 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 159 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 86 crawler fetches
