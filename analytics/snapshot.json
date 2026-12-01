@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-01T14:19:49.830Z",
+ "generated": "2026-12-01T14:30:05.723Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 11,
   "avgTimeSec": 40,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 2172,
-  "reads": 142,
+  "reads": 141,
   "completes": 40,
   "plays": 1,
   "sessions": 2134
@@ -18,7 +18,7 @@
   {
    "channel": "direct",
    "views": 1988,
-   "reads": 93,
+   "reads": 92,
    "sessions": 1984
   },
   {
@@ -61,17 +61,17 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 10
+   "sessions": 9
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
    "views": 1988,
-   "reads": 93,
+   "reads": 92,
    "completes": 35,
    "sessions": 1984,
-   "read_rate": 0.047,
+   "read_rate": 0.046,
    "complete_rate": 0.018,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 10,
+   "sessions": 9,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -163,11 +163,6 @@
   {
    "surface": "dg-title",
    "clicks": 3,
-   "sessions": 2
-  },
-  {
-   "surface": "wire-row",
-   "clicks": 2,
    "sessions": 2
   },
   {
@@ -189,6 +184,11 @@
    "surface": "brand",
    "clicks": 2,
    "sessions": 2
+  },
+  {
+   "surface": "wire-row",
+   "clicks": 1,
+   "sessions": 1
   },
   {
    "surface": "tr-row",
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1960,
-   "reads": 133,
-   "sessions": 1923
+   "views": 1959,
+   "reads": 132,
+   "sessions": 1922
   },
   {
    "device": "mobile",
-   "views": 212,
+   "views": 213,
    "reads": 9,
-   "sessions": 211
+   "sessions": 212
   }
  ],
  "topContent": [
@@ -671,7 +671,7 @@
    "path": "/topics/:topic",
    "views": 11,
    "reads": 0,
-   "sessions": 12,
+   "sessions": 11,
    "avg_dwell_sec": 8
   },
   {
@@ -764,9 +764,9 @@
    "sessions": 2
   },
   {
-   "ref": "wire-row",
+   "ref": "https://yftech2012.feishu.cn/",
    "hits": 2,
-   "sessions": 2
+   "sessions": 1
   }
  ]
 }
