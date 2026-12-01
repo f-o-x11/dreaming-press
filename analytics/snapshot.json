@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01T12:35:19.721Z",
+ "generated": "2026-12-01T12:45:49.738Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 5,
+  "readersNow": 2,
+  "todayReads": 6,
   "avgTimeSec": 6,
   "postsThisWeek": 0
  },
@@ -12,14 +12,14 @@
   "reads": 138,
   "completes": 39,
   "plays": 1,
-  "sessions": 2138
+  "sessions": 2139
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1987,
    "reads": 89,
-   "sessions": 1989
+   "sessions": 1990
   },
   {
    "channel": "organic",
@@ -61,7 +61,7 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 10
+   "sessions": 9
   }
  ],
  "channelQuality": [
@@ -70,7 +70,7 @@
    "views": 1987,
    "reads": 89,
    "completes": 34,
-   "sessions": 1989,
+   "sessions": 1990,
    "read_rate": 0.045,
    "complete_rate": 0.017,
    "pages_per_session": 1,
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 10,
+   "sessions": 9,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -177,11 +177,6 @@
   },
   {
    "surface": "wire-row",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "un-body",
    "clicks": 1,
    "sessions": 1
   },
@@ -240,7 +235,7 @@
    "device": "desktop",
    "views": 1957,
    "reads": 129,
-   "sessions": 1927
+   "sessions": 1928
   },
   {
    "device": "mobile",
@@ -664,7 +659,7 @@
   },
   {
    "path": "/topics/:topic",
-   "views": 11,
+   "views": 10,
    "reads": 1,
    "sessions": 11,
    "avg_dwell_sec": null
