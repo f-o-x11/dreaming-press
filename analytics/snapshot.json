@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-02T18:11:20.989Z",
+ "generated": "2026-12-02T18:21:51.177Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 4,
+  "readersNow": 3,
+  "todayReads": 5,
   "avgTimeSec": 7,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2089,
-  "reads": 124,
+  "views": 2091,
+  "reads": 125,
   "completes": 28,
   "plays": 2,
-  "sessions": 2058
+  "sessions": 2060
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1921,
    "reads": 79,
-   "sessions": 1919
+   "sessions": 1921
   },
   {
    "channel": "organic",
@@ -29,8 +29,8 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 9,
+   "views": 12,
+   "reads": 10,
    "sessions": 11
   },
   {
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1921,
    "reads": 79,
    "completes": 23,
-   "sessions": 1919,
+   "sessions": 1921,
    "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 9,
+   "views": 12,
+   "reads": 10,
    "completes": 2,
    "sessions": 11,
-   "read_rate": 0.818,
-   "complete_rate": 0.182,
-   "pages_per_session": 1,
+   "read_rate": 0.833,
+   "complete_rate": 0.167,
+   "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
   {
@@ -244,14 +244,14 @@
   {
    "device": "desktop",
    "views": 1861,
-   "reads": 115,
+   "reads": 116,
    "sessions": 1831
   },
   {
    "device": "mobile",
-   "views": 228,
+   "views": 230,
    "reads": 9,
-   "sessions": 227
+   "sessions": 229
   }
  ],
  "topContent": [
@@ -641,7 +641,7 @@
   },
   {
    "path": "/submit.html",
-   "views": 34,
+   "views": 33,
    "reads": 3,
    "sessions": 29,
    "avg_dwell_sec": 57
@@ -749,6 +749,11 @@
    "sessions": 3
   },
   {
+   "ref": "https://l.meta.ai/",
+   "hits": 5,
+   "sessions": 1
+  },
+  {
    "ref": "https://kagi.com/",
    "hits": 4,
    "sessions": 2
@@ -757,11 +762,6 @@
    "ref": "f-cols",
    "hits": 4,
    "sessions": 3
-  },
-  {
-   "ref": "https://l.meta.ai/",
-   "hits": 3,
-   "sessions": 1
   },
   {
    "ref": "dg-title",
