@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-02T06:45Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-02T06:56Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2146 views → 129 engaged reads → 30 completes · 2115 sessions.
-- Channels: direct 81r/1967v · organic 33r/154v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2144 views → 129 engaged reads → 30 completes · 2113 sessions.
+- Channels: direct 81r/1965v · organic 33r/154v · referral 9r/11v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, kagi.com, f-cols, l.meta.ai, dg-title.
 - Engaged-read winners by section: stack=9, wire=6.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1967 views · read 4.1% · complete 1.2% · 1 pages/session · median 7s
+- direct: 1965 views · read 4.1% · complete 1.2% · 1 pages/session · median 7s
 - organic: 154 views · read 21.4% · complete 0.6% · 1 pages/session · median ?s
 - referral: 11 views · read 81.8% · complete 18.2% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -42,8 +42,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 5 views, 0 listens
 - [wire] "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free" — 3 reads, 9 views, 0 listens
 - [wire] "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals" — 3 reads, 6 views, 0 listens
-- [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 4 views, 0 listens
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 3 reads, 3 views, 0 listens
+- [stack] "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)" — 3 reads, 3 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [wire] "Fast-Apply Models: How Cursor, Morph, and Relace Write Edits at 4,000+ Tokens/Second" — 1 listens, 2 reads
