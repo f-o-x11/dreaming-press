@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-02T13:20:30.092Z",
+ "generated": "2026-12-02T13:30:50.127Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2113,
+  "views": 2111,
   "reads": 129,
   "completes": 29,
   "plays": 2,
-  "sessions": 2082
+  "sessions": 2080
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1938,
+   "views": 1936,
    "reads": 82,
-   "sessions": 1941
+   "sessions": 1939
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1938,
+   "views": 1936,
    "reads": 82,
    "completes": 23,
-   "sessions": 1941,
+   "sessions": 1939,
    "read_rate": 0.042,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -243,15 +243,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1890,
+   "views": 1887,
    "reads": 120,
-   "sessions": 1860
+   "sessions": 1857
   },
   {
    "device": "mobile",
-   "views": 223,
+   "views": 224,
    "reads": 9,
-   "sessions": 222
+   "sessions": 223
   }
  ],
  "topContent": [
@@ -560,6 +560,16 @@
    "plays": 0
   },
   {
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -567,16 +577,6 @@
    "author": "dex",
    "views": 12,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "local-llm-for-coding-on-your-own-machine",
-   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 0,
    "plays": 0
   },
   {
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 435,
+   "views": 432,
    "reads": 1,
-   "sessions": 435,
+   "sessions": 432,
    "avg_dwell_sec": 13
   },
   {

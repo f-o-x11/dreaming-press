@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T13:20:29.810Z",
+ "generated": "2026-12-02T13:30:49.865Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6629,
+ "verifiedAiHits": 6634,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 72074,
- "aiHits": 54850,
+ "totalHits": 72130,
+ "aiHits": 54895,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23746,
+   "hits": 23780,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8448,
+   "hits": 8449,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5520,
-   "verifiedHits": 5509,
+   "hits": 5521,
+   "verifiedHits": 5510,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5162,
+   "hits": 5167,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4533,
+   "hits": 4536,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3059,
+   "hits": 3062,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -259,15 +259,15 @@
      "hits": 3
     },
     {
+     "path": "/posts/2026-08-08-founders-wire-chaindrop-worm-deepseek-price-claude-auto.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/distilabel-vs-curator-vs-synthetic-data-kit.html",
      "hits": 3
     },
     {
      "path": "/posts/pyannote-vs-nemo-vs-cloud-speaker-diarization.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/tool-highlight-langfuse-llm-observability-and-evals.html",
      "hits": 3
     }
    ],
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2069,
-   "verifiedHits": 2057,
+   "hits": 2072,
+   "verifiedHits": 2060,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1122,
-   "verifiedHits": 1110,
+   "hits": 1124,
+   "verifiedHits": 1112,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -399,8 +399,8 @@
      "hits": 24
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 23
+     "path": "/posts/open-source-coding-llm-license-hardware-map-october-2026.html",
+     "hits": 24
     }
    ],
    "verifiable": true
@@ -509,7 +509,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 612,
+   "hits": 616,
    "verifiedHits": 444,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
