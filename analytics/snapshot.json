@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T20:15:21.186Z",
+ "generated": "2026-12-02T20:25:39.865Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 4,
   "todayReads": 6,
   "avgTimeSec": 7,
   "postsThisWeek": 0
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1925,
    "reads": 78,
-   "sessions": 1925
+   "sessions": 1924
   },
   {
    "channel": "organic",
-   "views": 144,
+   "views": 145,
    "reads": 31,
-   "sessions": 144
+   "sessions": 145
   },
   {
    "channel": "referral",
@@ -67,22 +67,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1925,
    "reads": 78,
    "completes": 23,
-   "sessions": 1925,
-   "read_rate": 0.04,
+   "sessions": 1924,
+   "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
   },
   {
    "channel": "organic",
-   "views": 144,
+   "views": 145,
    "reads": 31,
    "completes": 0,
-   "sessions": 144,
-   "read_rate": 0.215,
+   "sessions": 145,
+   "read_rate": 0.214,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 129,
+   "views": 130,
    "reads": 0,
-   "sessions": 129,
+   "sessions": 130,
    "avg_dwell_sec": 33
   },
   {
@@ -703,14 +703,14 @@
    "avg_dwell_sec": 6
   },
   {
-   "path": "/tags/reportive",
-   "views": 6,
+   "path": "/authors/priya",
+   "views": 5,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 5,
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/priya",
+   "path": "/authors/rosalinda",
    "views": 5,
    "reads": 0,
    "sessions": 5,
@@ -725,8 +725,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 27,
-   "sessions": 16
+   "hits": 28,
+   "sessions": 17
   },
   {
    "ref": "https://duckduckgo.com/",
