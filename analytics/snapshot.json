@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-02T11:15:50.204Z",
+ "generated": "2026-12-02T11:26:20.179Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2115,
+  "views": 2113,
   "reads": 128,
   "completes": 29,
   "plays": 1,
-  "sessions": 2084
+  "sessions": 2082
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1938,
+   "views": 1937,
    "reads": 80,
-   "sessions": 1941
+   "sessions": 1940
   },
   {
    "channel": "organic",
-   "views": 152,
+   "views": 151,
    "reads": 33,
-   "sessions": 152
+   "sessions": 151
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1938,
+   "views": 1937,
    "reads": 80,
    "completes": 23,
-   "sessions": 1941,
+   "sessions": 1940,
    "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 152,
+   "views": 151,
    "reads": 33,
    "completes": 1,
-   "sessions": 152,
-   "read_rate": 0.217,
+   "sessions": 151,
+   "read_rate": 0.219,
    "complete_rate": 0.007,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1892,
+   "views": 1890,
    "reads": 119,
-   "sessions": 1862
+   "sessions": 1860
   },
   {
    "device": "mobile",
@@ -301,7 +301,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 4,
    "plays": 0
   },
@@ -463,7 +463,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 4,
    "plays": 0
   },
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 144,
+   "views": 143,
    "reads": 0,
-   "sessions": 144,
+   "sessions": 143,
    "avg_dwell_sec": 33
   },
   {
@@ -725,8 +725,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 30,
-   "sessions": 19
+   "hits": 29,
+   "sessions": 18
   },
   {
    "ref": "https://duckduckgo.com/",
