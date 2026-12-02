@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T14:01:49.846Z",
+ "generated": "2026-12-02T14:12:19.804Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6637,
+ "verifiedAiHits": 6639,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 72222,
- "aiHits": 54959,
+ "totalHits": 72258,
+ "aiHits": 54984,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23831,
+   "hits": 23849,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5538,
-   "verifiedHits": 5527,
+   "hits": 5539,
+   "verifiedHits": 5528,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5172,
+   "hits": 5176,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4537,
+   "hits": 4538,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -190,7 +190,7 @@
     },
     {
      "path": "/build",
-     "hits": 15
+     "hits": 16
     },
     {
      "path": "/wire.html",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2511,
+   "hits": 2520,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2072,
-   "verifiedHits": 2060,
+   "hits": 2074,
+   "verifiedHits": 2062,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 960,
+   "hits": 961,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
