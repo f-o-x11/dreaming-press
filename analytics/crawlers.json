@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T14:22:49.817Z",
+ "generated": "2026-12-02T14:33:19.783Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6641,
+ "verifiedAiHits": 6642,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 72279,
- "aiHits": 54997,
+ "totalHits": 72309,
+ "aiHits": 55017,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23854,
+   "hits": 23869,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5539,
-   "verifiedHits": 5528,
+   "hits": 5540,
+   "verifiedHits": 5529,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5180,
+   "hits": 5184,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4540,
+   "hits": 4545,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3065,
+   "hits": 3066,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/distilabel-vs-curator-vs-synthetic-data-kit.html",
+     "path": "/posts/langsmith-vs-langfuse-managed-saas-or-self-host-agent-observability.html",
      "hits": 3
     },
     {
-     "path": "/posts/pyannote-vs-nemo-vs-cloud-speaker-diarization.html",
+     "path": "/posts/distilabel-vs-curator-vs-synthetic-data-kit.html",
      "hits": 3
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2525,
+   "hits": 2528,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1126,
-   "verifiedHits": 1114,
+   "hits": 1127,
+   "verifiedHits": 1115,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -391,15 +391,15 @@
      "hits": 27
     },
     {
+     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
+     "hits": 24
+    },
+    {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 24
     },
     {
      "path": "/posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html",
-     "hits": 24
-    },
-    {
-     "path": "/posts/open-source-coding-llm-license-hardware-map-october-2026.html",
      "hits": 24
     }
    ],
