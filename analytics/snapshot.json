@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-02T21:06:30.228Z",
+ "generated": "2026-12-02T21:16:50.534Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 6,
+  "readersNow": 4,
+  "todayReads": 8,
   "avgTimeSec": 7,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2096,
-  "reads": 124,
+  "views": 2101,
+  "reads": 126,
   "completes": 28,
   "plays": 2,
-  "sessions": 2064
+  "sessions": 2067
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1925,
-   "reads": 77,
-   "sessions": 1924
+   "views": 1930,
+   "reads": 79,
+   "sessions": 1927
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1925,
-   "reads": 77,
+   "views": 1930,
+   "reads": 79,
    "completes": 23,
-   "sessions": 1924,
-   "read_rate": 0.04,
+   "sessions": 1927,
+   "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1862,
-   "reads": 115,
-   "sessions": 1831
+   "views": 1867,
+   "reads": 117,
+   "sessions": 1834
   },
   {
    "device": "mobile",
@@ -356,6 +356,16 @@
    "plays": 0
   },
   {
+   "slug": "open-source-coding-llm-ranked-november-2026",
+   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 40,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -392,16 +402,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "cheapest-gpu-16gb-vram-local-ai-august-2026",
-   "title": "Cheapest GPU With 16GB VRAM (August 2026): The Best Value Card for Local AI — and Why It Isn't the Obvious One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
    "reads": 2,
    "plays": 0
   }
@@ -515,8 +515,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 36,
-   "reads": 0,
+   "views": 40,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 432,
+   "views": 431,
    "reads": 1,
-   "sessions": 432,
+   "sessions": 431,
    "avg_dwell_sec": 13
   },
   {
