@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T01:23:49.792Z",
+ "generated": "2026-12-02T01:34:19.864Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6554,
+ "verifiedAiHits": 6555,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 69826,
- "aiHits": 53298,
+ "totalHits": 69862,
+ "aiHits": 53321,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22544,
+   "hits": 22558,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8425,
+   "hits": 8426,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5316,
-   "verifiedHits": 5305,
+   "hits": 5322,
+   "verifiedHits": 5311,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4963,
+   "hits": 4970,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4250,
+   "hits": 4257,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 686,
-   "verifiedHits": 657,
+   "hits": 687,
+   "verifiedHits": 658,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 454
+     "hits": 455
     },
     {
      "path": "/wire.html",
