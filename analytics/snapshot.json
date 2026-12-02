@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-02T06:24:49.951Z",
+ "generated": "2026-12-02T06:35:19.956Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2153,
+  "views": 2148,
   "reads": 129,
   "completes": 30,
   "plays": 1,
-  "sessions": 2121
+  "sessions": 2116
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1974,
+   "views": 1969,
    "reads": 81,
-   "sessions": 1976
+   "sessions": 1971
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1974,
+   "views": 1969,
    "reads": 81,
    "completes": 24,
-   "sessions": 1976,
+   "sessions": 1971,
    "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1932,
+   "views": 1927,
    "reads": 120,
-   "sessions": 1901
+   "sessions": 1896
   },
   {
    "device": "mobile",
@@ -361,7 +361,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 2,
    "plays": 0
   },
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -577,6 +567,16 @@
    "author": "dex",
    "views": 12,
    "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 12,
+   "reads": 2,
    "plays": 0
   },
   {
