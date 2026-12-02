@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-02T11:36:50.192Z",
+ "generated": "2026-12-02T11:47:19.961Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2113,
+  "views": 2110,
   "reads": 129,
   "completes": 29,
   "plays": 1,
-  "sessions": 2082
+  "sessions": 2079
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1937,
+   "views": 1934,
    "reads": 81,
-   "sessions": 1940
+   "sessions": 1937
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1937,
+   "views": 1934,
    "reads": 81,
    "completes": 23,
-   "sessions": 1940,
+   "sessions": 1937,
    "read_rate": 0.042,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1890,
+   "views": 1887,
    "reads": 120,
-   "sessions": 1860
+   "sessions": 1857
   },
   {
    "device": "mobile",
@@ -291,7 +291,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
+   "views": 10,
    "reads": 4,
    "plays": 0
   },
@@ -453,7 +453,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
+   "views": 10,
    "reads": 4,
    "plays": 0
   },
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -608,6 +598,16 @@
    "views": 11,
    "reads": 1,
    "plays": 0
+  },
+  {
+   "slug": "vllm-vs-sglang-vs-lmdeploy",
+   "title": "vLLM vs SGLang vs LMDeploy: Picking a Self-Hosted Inference Engine in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 143,
+   "views": 142,
    "reads": 0,
-   "sessions": 143,
+   "sessions": 142,
    "avg_dwell_sec": 33
   },
   {
