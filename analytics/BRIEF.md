@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-02T22:59Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-02T23:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,8 +52,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 431 views, 1 reads, 431 sessions, avg 13s
-- /compare/:pair — 128 views, 0 reads, 128 sessions, avg 33s
+- /stack/:tool — 432 views, 1 reads, 432 sessions, avg 13s
+- /compare/:pair — 126 views, 0 reads, 126 sessions, avg 33s
 - / — 79 views, 1 reads, 100 sessions, avg 11s
 - /best/:cat — 41 views, 0 reads, 41 sessions
 - /submit.html — 33 views, 2 reads, 28 sessions, avg 53s
