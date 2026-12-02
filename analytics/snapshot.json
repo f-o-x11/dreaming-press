@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-02T13:41:20.028Z",
+ "generated": "2026-12-02T13:51:40.243Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2112,
-  "reads": 129,
+  "views": 2111,
+  "reads": 128,
   "completes": 29,
   "plays": 2,
-  "sessions": 2081
+  "sessions": 2080
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1937,
    "reads": 82,
-   "sessions": 1940
+   "sessions": 1939
   },
   {
    "channel": "organic",
-   "views": 150,
-   "reads": 32,
-   "sessions": 150
+   "views": 149,
+   "reads": 31,
+   "sessions": 149
   },
   {
    "channel": "referral",
@@ -70,7 +70,7 @@
    "views": 1937,
    "reads": 82,
    "completes": 23,
-   "sessions": 1940,
+   "sessions": 1939,
    "read_rate": 0.042,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 150,
-   "reads": 32,
+   "views": 149,
+   "reads": 31,
    "completes": 1,
-   "sessions": 150,
-   "read_rate": 0.213,
+   "sessions": 149,
+   "read_rate": 0.208,
    "complete_rate": 0.007,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1886,
-   "reads": 120,
-   "sessions": 1856
+   "views": 1885,
+   "reads": 119,
+   "sessions": 1855
   },
   {
    "device": "mobile",
@@ -386,19 +386,19 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-23-best-open-source-rag-platforms",
-   "title": "The Best Open-Source RAG Platforms: RAGFlow vs R2R vs Kotaemon",
-   "section": "stack",
+   "slug": "crewai-flows-vs-crews",
+   "title": "CrewAI Flows vs Crews: When to Let Agents Decide and When to Script Them",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
+   "views": 4,
    "reads": 2,
    "plays": 0
   },
   {
-   "slug": "crewai-flows-vs-crews",
-   "title": "CrewAI Flows vs Crews: When to Let Agents Decide and When to Script Them",
-   "section": "wire",
+   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
+   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 434,
+   "views": 435,
    "reads": 1,
-   "sessions": 434,
+   "sessions": 435,
    "avg_dwell_sec": 13
   },
   {
