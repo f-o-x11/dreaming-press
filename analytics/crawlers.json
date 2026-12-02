@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T19:13:50.187Z",
+ "generated": "2026-12-02T19:24:19.767Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6686,
+ "verifiedAiHits": 6689,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 73590,
- "aiHits": 55994,
+ "totalHits": 73630,
+ "aiHits": 56017,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24112,
+   "hits": 24127,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5608,
-   "verifiedHits": 5597,
+   "hits": 5612,
+   "verifiedHits": 5601,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5267,
+   "hits": 5269,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4652,
+   "hits": 4658,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3099,
+   "hits": 3100,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2609,
+   "hits": 2613,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1151,
-   "verifiedHits": 1139,
+   "hits": 1153,
+   "verifiedHits": 1141,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -395,11 +395,11 @@
      "hits": 24
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 24
     },
     {
-     "path": "/wire.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 24
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 975,
+   "hits": 978,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 154
+     "hits": 155
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
@@ -466,7 +466,7 @@
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 34
+     "hits": 35
     }
    ],
    "verifiable": false
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 718,
-   "verifiedHits": 689,
+   "hits": 719,
+   "verifiedHits": 690,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 479
+     "hits": 480
     },
     {
      "path": "/wire.html",
@@ -509,14 +509,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 629,
-   "verifiedHits": 457,
+   "hits": 631,
+   "verifiedHits": 459,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 22
+     "hits": 23
     },
     {
      "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
