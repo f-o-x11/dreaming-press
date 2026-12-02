@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T03:38:49.720Z",
+ "generated": "2026-12-02T03:49:19.752Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6564,
+ "verifiedAiHits": 6566,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 70243,
- "aiHits": 53566,
+ "totalHits": 70311,
+ "aiHits": 53620,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,18 +14,18 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22769,
+   "hits": 22817,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
-     "path": "/build",
-     "hits": 31
+     "path": "/",
+     "hits": 32
     },
     {
-     "path": "/",
-     "hits": 30
+     "path": "/build",
+     "hits": 31
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5357,
-   "verifiedHits": 5346,
+   "hits": 5364,
+   "verifiedHits": 5353,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 4985,
+   "hits": 4989,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4319,
+   "hits": 4326,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1082,
-   "verifiedHits": 1070,
+   "hits": 1084,
+   "verifiedHits": 1072,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 72
+     "hits": 73
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
