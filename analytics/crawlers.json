@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T23:50:29.613Z",
+ "generated": "2026-12-02T00:00:49.649Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6544,
- "logsScanned": 22,
+ "verifiedAiHits": 6546,
+ "logsScanned": 24,
  "windowStart": "2026-11-21",
- "windowEnd": "2026-12-01",
- "totalHits": 69599,
- "aiHits": 53154,
+ "windowEnd": "2026-12-02",
+ "totalHits": 69631,
+ "aiHits": 53178,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22453,
+   "hits": 22475,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/build",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5299,
-   "verifiedHits": 5288,
+   "hits": 5300,
+   "verifiedHits": 5289,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -179,10 +179,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4216,
+   "hits": 4217,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/comparisons",
@@ -218,15 +218,15 @@
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
+     "path": "/authors/priya",
+     "hits": 9
+    },
+    {
      "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
      "hits": 9
     },
     {
      "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
-     "hits": 9
-    },
-    {
-     "path": "/authors/priya",
      "hits": 9
     },
     {
@@ -245,10 +245,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2969,
+   "hits": 2972,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/posts/distilabel-vs-curator-vs-synthetic-data-kit.html",
@@ -311,10 +311,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2421,
+   "hits": 2424,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2062,
-   "verifiedHits": 2050,
+   "hits": 2063,
+   "verifiedHits": 2051,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1072,
-   "verifiedHits": 1060,
+   "hits": 1073,
+   "verifiedHits": 1061,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 71
+     "hits": 72
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -420,19 +420,19 @@
      "hits": 4
     },
     {
-     "path": "/authors/priya",
-     "hits": 3
-    },
-    {
-     "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
      "path": "/posts/2026-11-13-founders-wire-nvidia-loses-jensen-huang-the-industry-finances-around-him.md",
      "hits": 3
     },
     {
      "path": "/posts/2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week.md",
+     "hits": 3
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 3
+    },
+    {
+     "path": "/authors/rosalinda",
      "hits": 3
     }
    ],
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
+     "hits": 2
+    },
+    {
      "path": "/about.html",
      "hits": 2
     },
     {
      "path": "/posts/run-claude-code-on-qwen-coding-plan.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
      "hits": 2
     }
    ],
@@ -560,7 +560,7 @@
      "hits": 4
     },
     {
-     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
+     "path": "/posts/2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b.html",
      "hits": 2
     },
     {
@@ -618,7 +618,7 @@
      "hits": 3
     },
     {
-     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "path": "/posts/open-source-llm-ranking-november-2026.html",
      "hits": 2
     },
     {
@@ -626,11 +626,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
      "hits": 2
     },
     {
-     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 2
     }
    ],
