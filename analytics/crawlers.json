@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T10:23:49.823Z",
+ "generated": "2026-12-02T10:34:19.776Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6606,
+ "verifiedAiHits": 6607,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 71488,
- "aiHits": 54378,
+ "totalHits": 71526,
+ "aiHits": 54404,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23394,
+   "hits": 23416,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5479,
-   "verifiedHits": 5468,
+   "hits": 5488,
+   "verifiedHits": 5477,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4504,
+   "hits": 4506,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -189,11 +189,11 @@
      "hits": 19
     },
     {
-     "path": "/wire.html",
-     "hits": 14
+     "path": "/build",
+     "hits": 15
     },
     {
-     "path": "/build",
+     "path": "/wire.html",
      "hits": 14
     },
     {
@@ -212,7 +212,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 3864,
+   "hits": 3867,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2498,
+   "hits": 2499,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 700,
-   "verifiedHits": 671,
+   "hits": 701,
+   "verifiedHits": 672,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 464
+     "hits": 465
     },
     {
      "path": "/wire.html",
