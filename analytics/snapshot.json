@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-02T12:39:20.170Z",
+ "generated": "2026-12-02T12:49:49.931Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 2,
+  "readersNow": 2,
+  "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 0
  },
@@ -11,21 +11,21 @@
   "views": 2111,
   "reads": 129,
   "completes": 29,
-  "plays": 1,
+  "plays": 2,
   "sessions": 2080
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1935,
-   "reads": 81,
-   "sessions": 1938
+   "views": 1936,
+   "reads": 82,
+   "sessions": 1939
   },
   {
    "channel": "organic",
-   "views": 151,
-   "reads": 33,
-   "sessions": 151
+   "views": 150,
+   "reads": 32,
+   "sessions": 150
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1935,
-   "reads": 81,
+   "views": 1936,
+   "reads": 82,
    "completes": 23,
-   "sessions": 1938,
+   "sessions": 1939,
    "read_rate": 0.042,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 151,
-   "reads": 33,
+   "views": 150,
+   "reads": 32,
    "completes": 1,
-   "sessions": 151,
-   "read_rate": 0.219,
+   "sessions": 150,
+   "read_rate": 0.213,
    "complete_rate": 0.007,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -261,9 +261,9 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 31,
-   "reads": 10,
-   "plays": 0
+   "views": 32,
+   "reads": 11,
+   "plays": 1
   },
   {
    "slug": "gpu-rental-price-october-2026",
@@ -408,6 +408,16 @@
  ],
  "topListens": [
   {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 32,
+   "reads": 11,
+   "plays": 1
+  },
+  {
    "slug": "fast-apply-models-morph-vs-relace-vs-cursor",
    "title": "Fast-Apply Models: How Cursor, Morph, and Relace Write Edits at 4,000+ Tokens/Second",
    "section": "wire",
@@ -416,16 +426,6 @@
    "views": 2,
    "reads": 2,
    "plays": 1
-  },
-  {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 31,
-   "reads": 10,
-   "plays": 0
   },
   {
    "slug": "gpu-rental-price-october-2026",
@@ -525,9 +525,9 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 31,
-   "reads": 10,
-   "plays": 0
+   "views": 32,
+   "reads": 11,
+   "plays": 1
   },
   {
    "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
@@ -725,8 +725,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 29,
-   "sessions": 18
+   "hits": 27,
+   "sessions": 17
   },
   {
    "ref": "https://duckduckgo.com/",
