@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T12:49:49.653Z",
+ "generated": "2026-12-02T13:00:04.991Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6625,
+ "verifiedAiHits": 6626,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 72003,
- "aiHits": 54790,
+ "totalHits": 72026,
+ "aiHits": 54810,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23703,
+   "hits": 23716,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5154,
+   "hits": 5158,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4531,
+   "hits": 4532,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -245,13 +245,17 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3055,
+   "hits": 3057,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
     {
      "path": "/posts/is-the-google-1-hour-agentic-engineering-course-real.html",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/honeyhive",
      "hits": 3
     },
     {
@@ -265,10 +269,6 @@
     {
      "path": "/posts/tool-highlight-langfuse-llm-observability-and-evals.html",
      "hits": 3
-    },
-    {
-     "path": "/posts/how-to-handle-llm-api-errors-retries-and-fallbacks.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -278,8 +278,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2798,
-   "verifiedHits": 2784,
+   "hits": 2799,
+   "verifiedHits": 2785,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 52,
+   "hits": 54,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
