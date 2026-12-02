@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:52:50.305Z",
+ "generated": "2026-12-02T01:03:20.190Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2164,
-  "reads": 132,
-  "completes": 34,
+  "views": 2159,
+  "reads": 131,
+  "completes": 33,
   "plays": 1,
-  "sessions": 2132
+  "sessions": 2127
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1984,
-   "reads": 84,
-   "sessions": 1986
+   "views": 1979,
+   "reads": 83,
+   "sessions": 1981
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1984,
-   "reads": 84,
-   "completes": 28,
-   "sessions": 1986,
+   "views": 1979,
+   "reads": 83,
+   "completes": 27,
+   "sessions": 1981,
    "read_rate": 0.042,
    "complete_rate": 0.014,
    "pages_per_session": 1,
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1945,
-   "reads": 123,
-   "sessions": 1914
+   "views": 1940,
+   "reads": 122,
+   "sessions": 1909
   },
   {
    "device": "mobile",
@@ -291,7 +291,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 12,
    "reads": 4,
    "plays": 0
   },
@@ -453,7 +453,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 12,
    "reads": 4,
    "plays": 0
   },
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -580,13 +570,13 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-17-founders-wire-california-sues-openai-cursor-backdoored-extension-bay-vets-agent-actions",
-   "title": "The Founder's Wire, November 17: California Sues OpenAI Over Agents That Lost Control, a Backdoored Claude Code Extension Reaches Cursor Users, and a Startup Raises $50M to Vet Every Agent Action",
-   "section": "wire",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
+   "author": "dex",
    "views": 12,
-   "reads": 1,
+   "reads": 4,
    "plays": 0
   },
   {
@@ -608,14 +598,24 @@
    "views": 11,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "run-671b-moe-single-gpu-ktransformers-vs-llama-cpp",
+   "title": "Run a 671B Model on One 24GB GPU: The MoE Offload Trick, KTransformers vs llama.cpp",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\",\"cynical\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 1,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 432,
+   "views": 433,
    "reads": 1,
-   "sessions": 432,
+   "sessions": 433,
    "avg_dwell_sec": 13
   },
   {
@@ -627,9 +627,9 @@
   },
   {
    "path": "/",
-   "views": 80,
+   "views": 79,
    "reads": 1,
-   "sessions": 100,
+   "sessions": 99,
    "avg_dwell_sec": 11
   },
   {
