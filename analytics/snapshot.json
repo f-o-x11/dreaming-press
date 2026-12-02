@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-02T15:35:10.337Z",
+ "generated": "2026-12-02T15:45:40.179Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 0,
   "todayReads": 3,
   "avgTimeSec": 5,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2106,
-  "reads": 127,
-  "completes": 29,
+  "views": 2103,
+  "reads": 124,
+  "completes": 28,
   "plays": 2,
-  "sessions": 2076
+  "sessions": 2074
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1933,
-   "reads": 81,
-   "sessions": 1936
+   "views": 1931,
+   "reads": 79,
+   "sessions": 1934
   },
   {
    "channel": "organic",
-   "views": 148,
-   "reads": 31,
-   "sessions": 148
+   "views": 147,
+   "reads": 30,
+   "sessions": 147
   },
   {
    "channel": "referral",
@@ -67,23 +67,23 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1933,
-   "reads": 81,
+   "views": 1931,
+   "reads": 79,
    "completes": 23,
-   "sessions": 1936,
-   "read_rate": 0.042,
+   "sessions": 1934,
+   "read_rate": 0.041,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
   },
   {
    "channel": "organic",
-   "views": 148,
-   "reads": 31,
-   "completes": 1,
-   "sessions": 148,
-   "read_rate": 0.209,
-   "complete_rate": 0.007,
+   "views": 147,
+   "reads": 30,
+   "completes": 0,
+   "sessions": 147,
+   "read_rate": 0.204,
+   "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -176,11 +176,6 @@
    "sessions": 2
   },
   {
-   "surface": "card",
-   "clicks": 2,
-   "sessions": 2
-  },
-  {
    "surface": "brand",
    "clicks": 2,
    "sessions": 2
@@ -216,6 +211,11 @@
    "sessions": 1
   },
   {
+   "surface": "card",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1878,
-   "reads": 118,
-   "sessions": 1849
+   "views": 1875,
+   "reads": 115,
+   "sessions": 1847
   },
   {
    "device": "mobile",
@@ -346,16 +346,6 @@
    "plays": 0
   },
   {
-   "slug": "gemini-4-hydrogen-vs-claude-haiku-sonnet-fast-agent-model-november-2026",
-   "title": "Gemini 4 Hydrogen vs Claude Haiku 5.5 vs Sonnet 5.5: The Cheap, Fast Model for Agent Loops (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -402,6 +392,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "cheapest-gpu-16gb-vram-local-ai-august-2026",
+   "title": "Cheapest GPU With 16GB VRAM (August 2026): The Best Value Card for Local AI — and Why It Isn't the Obvious One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
    "reads": 2,
    "plays": 0
   }
@@ -620,9 +620,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 137,
+   "views": 136,
    "reads": 0,
-   "sessions": 137,
+   "sessions": 136,
    "avg_dwell_sec": 33
   },
   {
@@ -735,8 +735,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 18,
-   "sessions": 10
+   "hits": 15,
+   "sessions": 9
   },
   {
    "ref": "https://www.doubao.com/",
