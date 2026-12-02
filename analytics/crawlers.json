@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T01:55:05.326Z",
+ "generated": "2026-12-02T02:05:09.759Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6555,
+ "verifiedAiHits": 6556,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 69926,
- "aiHits": 53364,
+ "totalHits": 69965,
+ "aiHits": 53395,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22598,
+   "hits": 22627,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8428,
+   "hits": 8429,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5334,
-   "verifiedHits": 5323,
+   "hits": 5336,
+   "verifiedHits": 5325,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4261,
+   "hits": 4267,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1077,
-   "verifiedHits": 1065,
+   "hits": 1078,
+   "verifiedHits": 1066,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -395,12 +395,12 @@
      "hits": 23
     },
     {
-     "path": "/tools",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 23
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 22
+     "path": "/tools",
+     "hits": 23
     }
    ],
    "verifiable": true
