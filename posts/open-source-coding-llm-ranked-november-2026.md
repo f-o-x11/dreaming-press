@@ -22,13 +22,14 @@ sources:
 
 > "Short answer: your pick barely moved — own Qwen3-Coder-30B-A3B on one 24GB card, serve GLM-5.3 on a cluster. What moved is the scoreboard (SWE-bench Verified is a solved test now) and two licenses we had wrong."
 
-**The best open-source coding LLM you can actually run in November 2026 hasn't changed since September: [Qwen3-Coder-30B-A3B](https://github.com/QwenLM/Qwen3-Coder) on a single 24GB card, [GLM-5.3](https://github.com/zai-org/GLM-5) on a cluster.** DeepSeek V4-Pro is still the name people quote for topping SWE-bench Verified — but that board is a solved test now, which is the real story this month. The one-screen answer, by hardware:
+**The best open-source coding LLM you can actually run hasn't changed since September: [Qwen3-Coder-30B-A3B](https://github.com/QwenLM/Qwen3-Coder) on a single 24GB card, [GLM-5.3](https://github.com/zai-org/GLM-5) on a cluster.** That's the whole answer for most builders. Here it is by hardware, in one screen:
 - **One 24GB GPU:** **Qwen3-Coder-30B-A3B** (~19–22GB at Q4_K_M, Apache-2.0) — unchanged, still the best coder that fits.
 - **One 80GB card:** **gpt-oss-120b** (Apache-2.0).
 - **Multi-GPU node or rented cluster:** **GLM-5.3** — the strongest open coder by the boards labs now actually report (Terminal-Bench, SWE-bench Pro).
 - **Trillion-parameter tier (hosted API or big metal):** DeepSeek V4-Pro, Kimi K3, or the new Mistral Large 4 "Le Chonk."
 
-That top-line pick barely moved in two months — which is itself the story. What moved underneath it did not: the scoreboard (SWE-bench Verified saturated near 80%), the frontier (two new October releases), and two licenses we got wrong.
+That pick barely moved in two months — which is itself the story. **DeepSeek V4-Pro** is still the name quoted for topping SWE-bench Verified, but that board is a solved test now, which is the real news. What else moved underneath the ranking: the scoreboard (SWE-bench Verified saturated near 80%), the frontier (two new October releases), and two licenses we got wrong.
+**Updated for December:** Amazon shipped its own 1.1-trillion-parameter open-weight coder, **Ergo**, at re:Invent — strong, but not self-hostable for a normal team, so it doesn't displace the picks above. [Where Ergo actually fits against this field](/posts/ergo-vs-glm-5-3-vs-kimi-k3-open-weight-coding-december-2026.html).
 This is the November cut of our [September open-weight coding ranking](/posts/open-source-llm-for-coding-september-2026.html) and the [October license-and-hardware map](/posts/open-source-coding-llm-license-hardware-map-october-2026.html) — read those for the full field. Here is what actually changed.
 
 ## 1. The benchmark you were ranking on is a solved test
