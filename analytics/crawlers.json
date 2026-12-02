@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T10:02:49.946Z",
+ "generated": "2026-12-02T10:13:19.797Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6601,
+ "verifiedAiHits": 6605,
  "logsScanned": 24,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-02",
- "totalHits": 71417,
- "aiHits": 54325,
+ "totalHits": 71453,
+ "aiHits": 54351,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23363,
+   "hits": 23383,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5475,
-   "verifiedHits": 5464,
+   "hits": 5477,
+   "verifiedHits": 5466,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5090,
+   "hits": 5092,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4496,
+   "hits": 4499,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3035,
+   "hits": 3038,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2065,
-   "verifiedHits": 2053,
+   "hits": 2068,
+   "verifiedHits": 2056,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1106,
-   "verifiedHits": 1094,
+   "hits": 1107,
+   "verifiedHits": 1095,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 600,
-   "verifiedHits": 436,
+   "hits": 602,
+   "verifiedHits": 438,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
    "topPaths": [
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
      "hits": 2
     },
     {
      "path": "/about.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/run-claude-code-on-qwen-coding-plan.html",
      "hits": 2
     }
    ],
