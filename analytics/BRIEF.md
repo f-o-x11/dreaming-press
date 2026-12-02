@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-02T20:56Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-02T21:06Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2097 views → 124 engaged reads → 28 completes · 2065 sessions.
-- Channels: direct 77r/1926v · organic 31r/145v · referral 10r/12v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2096 views → 124 engaged reads → 28 completes · 2064 sessions.
+- Channels: direct 77r/1925v · organic 31r/145v · referral 10r/12v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, bytedance.larkoffice.com, l.meta.ai, kagi.com, f-cols, dg-title.
 - Engaged-read winners by section: stack=9, wire=6.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1926 views · read 4.0% · complete 1.2% · 1 pages/session · median 6s
+- direct: 1925 views · read 4.0% · complete 1.2% · 1 pages/session · median 6s
 - organic: 145 views · read 21.4% · complete 0.0% · 1 pages/session · median ?s
 - referral: 12 views · read 83.3% · complete 16.7% · 1.09 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -69,7 +69,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 30 views, 1 reads
 - [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 23 views, 1 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views, 0 reads
-- [stack] "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)" — 13 views, 0 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 12 views, 3 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:56:01.222Z",
+ "generated": "2026-12-02T21:06:30.228Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2097,
+  "views": 2096,
   "reads": 124,
   "completes": 28,
   "plays": 2,
-  "sessions": 2065
+  "sessions": 2064
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1925,
    "reads": 77,
-   "sessions": 1925
+   "sessions": 1924
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1925,
    "reads": 77,
    "completes": 23,
-   "sessions": 1925,
+   "sessions": 1924,
    "read_rate": 0.04,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -249,9 +249,9 @@
   },
   {
    "device": "mobile",
-   "views": 235,
+   "views": 234,
    "reads": 9,
-   "sessions": 234
+   "sessions": 233
   }
  ],
  "topContent": [
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "local-llm-for-coding-on-your-own-machine",
-   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -587,6 +577,16 @@
    "author": "dex",
    "views": 12,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 12,
+   "reads": 0,
    "plays": 0
   },
   {
