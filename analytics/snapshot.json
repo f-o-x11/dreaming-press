@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-03T18:45:30.010Z",
+ "generated": "2026-12-03T18:55:50.084Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 10,
+  "readersNow": 2,
+  "todayReads": 11,
   "avgTimeSec": 63,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2076,
-  "reads": 129,
+  "views": 2075,
+  "reads": 130,
   "completes": 28,
   "plays": 2,
-  "sessions": 2038
+  "sessions": 2037
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1917,
-   "reads": 87,
-   "sessions": 1910
+   "views": 1916,
+   "reads": 88,
+   "sessions": 1909
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1917,
-   "reads": 87,
+   "views": 1916,
+   "reads": 88,
    "completes": 23,
-   "sessions": 1910,
-   "read_rate": 0.045,
+   "sessions": 1909,
+   "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1826,
-   "reads": 120,
-   "sessions": 1790
+   "views": 1825,
+   "reads": 121,
+   "sessions": 1789
   },
   {
    "device": "mobile",
@@ -291,6 +291,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -328,16 +338,6 @@
    "author": "dex",
    "views": 4,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 3,
    "plays": 0
   },
   {
@@ -453,6 +453,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -490,16 +500,6 @@
    "author": "dex",
    "views": 4,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 3,
    "plays": 0
   },
   {
@@ -570,8 +570,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 3,
+   "views": 13,
+   "reads": 4,
    "plays": 0
   },
   {
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 416,
+   "views": 414,
    "reads": 1,
-   "sessions": 416,
+   "sessions": 414,
    "avg_dwell_sec": 13
   },
   {
