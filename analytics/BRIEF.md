@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-03T23:15Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-03T23:25Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -100,7 +100,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2389 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×23 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×20
-- OAI-SearchBot (1238 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×91 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×30 · /tools ×27
+- OAI-SearchBot (1239 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×91 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×30 · /tools ×27
 - ChatGPT-User (747 verified): / ×517 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -118,7 +118,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (252h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7175 confirmed AI-engine fetches (GPTBot (OpenAI) 2801, Perplexity 2389, ChatGPT Search (OpenAI) 1238, ChatGPT (user browsing) 747).
+The real answer engines are crawling us — IP-verified: 7176 confirmed AI-engine fetches (GPTBot (OpenAI) 2801, Perplexity 2389, ChatGPT Search (OpenAI) 1239, ChatGPT (user browsing) 747).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 294 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 211 crawler fetches
