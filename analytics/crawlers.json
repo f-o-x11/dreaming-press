@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T12:10:49.839Z",
+ "generated": "2026-12-03T12:21:19.802Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7090,
+ "verifiedAiHits": 7091,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 76654,
- "aiHits": 58079,
+ "totalHits": 76679,
+ "aiHits": 58100,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25430,
+   "hits": 25447,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8485,
+   "hits": 8486,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5904,
-   "verifiedHits": 5893,
+   "hits": 5907,
+   "verifiedHits": 5896,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5026,
+   "hits": 5027,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -189,12 +189,12 @@
      "hits": 22
     },
     {
-     "path": "/build",
+     "path": "/authors/dex",
      "hits": 19
     },
     {
-     "path": "/authors/dex",
-     "hits": 18
+     "path": "/build",
+     "hits": 19
     },
     {
      "path": "/wire.html",
@@ -212,7 +212,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 4473,
+   "hits": 4475,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1213,
-   "verifiedHits": 1201,
+   "hits": 1214,
+   "verifiedHits": 1202,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -388,7 +388,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 28
+     "hits": 29
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
