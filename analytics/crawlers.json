@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T01:04:59.697Z",
+ "generated": "2026-12-03T01:15:04.935Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6917,
+ "verifiedAiHits": 6921,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 74559,
- "aiHits": 56599,
+ "totalHits": 74596,
+ "aiHits": 56623,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24375,
+   "hits": 24395,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5724,
-   "verifiedHits": 5713,
+   "hits": 5729,
+   "verifiedHits": 5718,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4807,
+   "hits": 4812,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3146,
+   "hits": 3147,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2277,
-   "verifiedHits": 2265,
+   "hits": 2280,
+   "verifiedHits": 2268,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -358,11 +358,11 @@
      "hits": 20
     },
     {
-     "path": "/",
-     "hits": 19
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 20
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "path": "/",
      "hits": 19
     },
     {
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1167,
-   "verifiedHits": 1155,
+   "hits": 1168,
+   "verifiedHits": 1156,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 82
+     "hits": 83
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -509,10 +509,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 635,
-   "verifiedHits": 463,
+   "hits": 637,
+   "verifiedHits": 465,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
