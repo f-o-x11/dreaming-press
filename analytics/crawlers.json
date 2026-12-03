@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T12:00:39.856Z",
+ "generated": "2026-12-03T12:10:49.839Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7090,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 76630,
- "aiHits": 58065,
+ "totalHits": 76654,
+ "aiHits": 58079,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25425,
+   "hits": 25430,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5903,
-   "verifiedHits": 5892,
+   "hits": 5904,
+   "verifiedHits": 5893,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5522,
+   "hits": 5525,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5019,
+   "hits": 5026,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -212,7 +212,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 4469,
+   "hits": 4473,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -245,11 +245,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3236,
+   "hits": 3238,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
+    {
+     "path": "/alternatives/airtop",
+     "hits": 4
+    },
     {
      "path": "/comparisons/agent-frameworks",
      "hits": 3
@@ -264,10 +268,6 @@
     },
     {
      "path": "/alternatives/honeyhive",
-     "hits": 3
-    },
-    {
-     "path": "/posts/2026-08-08-founders-wire-chaindrop-worm-deepseek-price-claude-auto.html",
      "hits": 3
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1036,
+   "hits": 1038,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
