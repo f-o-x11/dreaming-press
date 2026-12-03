@@ -18,6 +18,8 @@ art:
   motif: "wide charcoal field, green news-identity accent; three vertical price columns labelled in IBM Plex Mono 'OpenAI', 'Anthropic', 'Google', each a stack of small tiles; the FLAGSHIP tiles at the top sit at different heights to show a spread, but the three MID-TIER tiles align exactly on one bright horizontal rule stamped '$2/$10', the visual punchline; a short row of very small tiles along the bottom marked 'floor $0.10–$0.28'; a faint dotted line above Google's mid tile marked '→ $4/$20 after Nov 30'; all numerals in IBM Plex Mono, no logos, no faces"
 ---
 
+**Short answer, late 2026:** the workhorse (mid) tier has converged to a flat **$2 input / $10 output per million tokens** at OpenAI and Anthropic; the flagship tier runs **$4/$20 (Claude Opus 5.5) up to $8/$40**; and the floor is roughly **$0.10–$0.28** (Claude Haiku 5.5, DeepSeek). Match the tier to the task, then shop on price. The full map:
+
 **What you actually pay per million tokens, at a glance — three numbers tell the whole story:**
 
 - **Mid-tier (the workhorse): $2 in / $10 out.** The same price, to the cent, at OpenAI's workhorse model and Anthropic's **Claude Sonnet 5.5**. This tier is a commodity.
