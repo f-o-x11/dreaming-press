@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-03T18:14Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-03T18:24Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2083 views → 129 engaged reads → 28 completes · 2044 sessions.
-- Channels: direct 87r/1924v · organic 26r/132v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2082 views → 129 engaged reads → 28 completes · 2043 sessions.
+- Channels: direct 87r/1923v · organic 26r/132v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, bytedance.larkoffice.com, l.meta.ai, kagi.com, f-cols, article-body.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1924 views · read 4.5% · complete 1.2% · 1 pages/session · median 6s
+- direct: 1923 views · read 4.5% · complete 1.2% · 1 pages/session · median 6s
 - organic: 132 views · read 19.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 76.9% · complete 15.4% · 1.08 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 424 views, 1 reads, 424 sessions, avg 13s
+- /stack/:tool — 422 views, 1 reads, 422 sessions, avg 13s
 - /compare/:pair — 90 views, 0 reads, 90 sessions, avg 33s
 - / — 78 views, 1 reads, 98 sessions, avg 10s
 - /best/:cat — 42 views, 0 reads, 42 sessions
@@ -88,7 +88,7 @@ human just asked a question. Not index crawlers, which enumerate everything and 
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
 - /  — 528 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 96 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 98 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 29 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 26 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 26 retrieval fetches
@@ -99,8 +99,8 @@ sample size dwarfs the engaged-read counts below.
 - /posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (2385 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×23 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×20
-- OAI-SearchBot (1209 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×87 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /posts/local-llm-for-coding-on-your-own-machine.html ×26
+- PerplexityBot (2386 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×23 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×20
+- OAI-SearchBot (1211 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×89 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /posts/local-llm-for-coding-on-your-own-machine.html ×26
 - ChatGPT-User (732 verified): / ×509 · /wire.html ×14 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -115,15 +115,15 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (246h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (247h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7123 confirmed AI-engine fetches (GPTBot (OpenAI) 2797, Perplexity 2385, ChatGPT Search (OpenAI) 1209, ChatGPT (user browsing) 732).
+The real answer engines are crawling us — IP-verified: 7126 confirmed AI-engine fetches (GPTBot (OpenAI) 2797, Perplexity 2386, ChatGPT Search (OpenAI) 1211, ChatGPT (user browsing) 732).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 292 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 208 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 194 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 100 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 102 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 97 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 46 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 38 crawler fetches
