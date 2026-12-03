@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T00:23:19.714Z",
+ "generated": "2026-12-03T00:33:49.706Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6911,
+ "verifiedAiHits": 6913,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 74417,
- "aiHits": 56504,
+ "totalHits": 74458,
+ "aiHits": 56536,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24307,
+   "hits": 24328,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5713,
-   "verifiedHits": 5702,
+   "hits": 5714,
+   "verifiedHits": 5703,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5337,
+   "hits": 5345,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -168,7 +168,7 @@
      "hits": 6
     },
     {
-     "path": "/posts/how-to-cache-embeddings-stop-re-embedding-same-text.html",
+     "path": "/posts/gpt-5-6-sol-terra-luna-which-tier-for-founders-2026.html",
      "hits": 4
     }
    ],
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4777,
+   "hits": 4784,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1165,
-   "verifiedHits": 1153,
+   "hits": 1167,
+   "verifiedHits": 1155,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 81
+     "hits": 82
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1010,
+   "hits": 1011,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 990,
+   "hits": 991,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 162
+     "hits": 163
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
