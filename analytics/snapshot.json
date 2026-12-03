@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-03T19:06:20.012Z",
+ "generated": "2026-12-03T19:16:50.041Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 11,
+  "readersNow": 3,
+  "todayReads": 12,
   "avgTimeSec": 63,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2077,
-  "reads": 130,
+  "views": 2079,
+  "reads": 131,
   "completes": 28,
   "plays": 2,
-  "sessions": 2039
+  "sessions": 2040
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1918,
+   "views": 1919,
    "reads": 88,
-   "sessions": 1911
+   "sessions": 1912
   },
   {
    "channel": "organic",
@@ -29,8 +29,8 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 10,
+   "views": 14,
+   "reads": 11,
    "sessions": 12
   },
   {
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1918,
+   "views": 1919,
    "reads": 88,
    "completes": 23,
-   "sessions": 1911,
+   "sessions": 1912,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 10,
+   "views": 14,
+   "reads": 11,
    "completes": 2,
    "sessions": 12,
-   "read_rate": 0.769,
-   "complete_rate": 0.154,
-   "pages_per_session": 1.08,
+   "read_rate": 0.786,
+   "complete_rate": 0.143,
+   "pages_per_session": 1.17,
    "median_dwell_sec": null
   },
   {
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1827,
-   "reads": 121,
-   "sessions": 1791
+   "views": 1829,
+   "reads": 122,
+   "sessions": 1792
   },
   {
    "device": "mobile",
@@ -361,6 +361,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
+   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
+   "section": "stack",
+   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-security-jobs",
    "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
    "section": "stack",
@@ -397,16 +407,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "priya",
    "views": 9,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -625,9 +625,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 90,
+   "views": 89,
    "reads": 0,
-   "sessions": 90,
+   "sessions": 89,
    "avg_dwell_sec": 33
   },
   {
@@ -749,14 +749,14 @@
    "sessions": 3
   },
   {
+   "ref": "https://l.meta.ai/",
+   "hits": 7,
+   "sessions": 1
+  },
+  {
    "ref": "https://bytedance.larkoffice.com/",
    "hits": 7,
    "sessions": 3
-  },
-  {
-   "ref": "https://l.meta.ai/",
-   "hits": 5,
-   "sessions": 1
   },
   {
    "ref": "https://kagi.com/",
