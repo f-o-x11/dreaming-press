@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-03T03:40Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-03T03:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 510 retrieval fetches
+- /  — 511 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 92 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 28 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 25 retrieval fetches
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (2361 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×20
 - OAI-SearchBot (1162 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×83 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×28 · /posts/local-llm-for-coding-on-your-own-machine.html ×25
-- ChatGPT-User (707 verified): / ×491 · /wire.html ×14 · /about.html ×12
+- ChatGPT-User (708 verified): / ×492 · /wire.html ×14 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -118,10 +118,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (232h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7025 confirmed AI-engine fetches (GPTBot (OpenAI) 2795, Perplexity 2361, ChatGPT Search (OpenAI) 1162, ChatGPT (user browsing) 707).
+The real answer engines are crawling us — IP-verified: 7026 confirmed AI-engine fetches (GPTBot (OpenAI) 2795, Perplexity 2361, ChatGPT Search (OpenAI) 1162, ChatGPT (user browsing) 708).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 286 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 205 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 206 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 185 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 96 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 89 crawler fetches
