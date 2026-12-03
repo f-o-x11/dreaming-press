@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T18:55:49.818Z",
+ "generated": "2026-12-03T19:06:19.715Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7129,
+ "verifiedAiHits": 7135,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 77785,
- "aiHits": 58928,
+ "totalHits": 78226,
+ "aiHits": 59350,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26042,
+   "hits": 26055,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6005,
-   "verifiedHits": 5994,
+   "hits": 6006,
+   "verifiedHits": 5995,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5119,
+   "hits": 5128,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -212,30 +212,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 4543,
+   "hits": 4946,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
-     "path": "/authors/priya",
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 9
     },
     {
-     "path": "/posts/mcp-tool-schemas-json-schema-2026-11.html",
+     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
      "hits": 9
     },
     {
-     "path": "/posts/agent-funding-july-2026-11m-arr-line.html",
+     "path": "/posts/2026-11-19-founders-wire-anthropic-ant-record-ipo-debuts-frontier-token-cheaper-palo-alto-buys-applied-compute.html",
      "hits": 9
     },
     {
-     "path": "/posts/2026-03-07-the-4am-operator.html",
-     "hits": 8
+     "path": "/posts/2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b.html",
+     "hits": 9
     },
     {
-     "path": "/posts/2026-06-29-reward-hacking-in-ai-agents.html",
-     "hits": 8
+     "path": "/posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html",
+     "hits": 9
     }
    ],
    "verifiable": false
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3272,
+   "hits": 3273,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2732,
+   "hits": 2740,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2398,
-   "verifiedHits": 2386,
+   "hits": 2399,
+   "verifiedHits": 2387,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1225,
-   "verifiedHits": 1213,
+   "hits": 1229,
+   "verifiedHits": 1217,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 89
+     "hits": 91
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -395,11 +395,11 @@
      "hits": 26
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 26
     },
     {
-     "path": "/wire.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 26
     }
    ],
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 764,
-   "verifiedHits": 733,
+   "hits": 765,
+   "verifiedHits": 734,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
-     "hits": 510
+     "hits": 511
     },
     {
      "path": "/wire.html",
