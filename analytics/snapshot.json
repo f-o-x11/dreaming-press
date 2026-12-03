@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-03T11:29:50.167Z",
+ "generated": "2026-12-03T11:40:05.515Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 3,
+  "readersNow": 2,
+  "todayReads": 4,
   "avgTimeSec": 75,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 2072,
-  "reads": 123,
-  "completes": 27,
+  "reads": 124,
+  "completes": 28,
   "plays": 2,
   "sessions": 2038
  },
@@ -18,7 +18,7 @@
   {
    "channel": "direct",
    "views": 1912,
-   "reads": 81,
+   "reads": 82,
    "sessions": 1907
   },
   {
@@ -68,10 +68,10 @@
   {
    "channel": "direct",
    "views": 1912,
-   "reads": 81,
-   "completes": 22,
+   "reads": 82,
+   "completes": 23,
    "sessions": 1907,
-   "read_rate": 0.042,
+   "read_rate": 0.043,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -244,7 +244,7 @@
   {
    "device": "desktop",
    "views": 1826,
-   "reads": 114,
+   "reads": 115,
    "sessions": 1794
   },
   {
@@ -356,6 +356,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
    "section": "stack",
@@ -389,16 +399,6 @@
    "slug": "crewai-flows-vs-crews",
    "title": "CrewAI Flows vs Crews: When to Let Agents Decide and When to Script Them",
    "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
-   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
