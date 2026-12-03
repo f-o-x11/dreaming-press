@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-03T16:40:39.996Z",
+ "generated": "2026-12-03T16:50:50.154Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 8,
-  "avgTimeSec": 69,
+  "readersNow": 3,
+  "todayReads": 10,
+  "avgTimeSec": 81,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2079,
-  "reads": 127,
+  "views": 2083,
+  "reads": 129,
   "completes": 28,
   "plays": 2,
-  "sessions": 2042
+  "sessions": 2044
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1920,
-   "reads": 85,
-   "sessions": 1914
+   "views": 1924,
+   "reads": 87,
+   "sessions": 1916
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1920,
-   "reads": 85,
+   "views": 1924,
+   "reads": 87,
    "completes": 23,
-   "sessions": 1914,
-   "read_rate": 0.044,
+   "sessions": 1916,
+   "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -161,6 +161,11 @@
    "sessions": 3
   },
   {
+   "surface": "article-body",
+   "clicks": 3,
+   "sessions": 1
+  },
+  {
    "surface": "dg-title",
    "clicks": 2,
    "sessions": 1
@@ -221,12 +226,7 @@
    "sessions": 1
   },
   {
-   "surface": "article-byline",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "article-body",
+   "surface": "auto-link",
    "clicks": 1,
    "sessions": 1
   }
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1829,
-   "reads": 118,
+   "views": 1831,
+   "reads": 120,
    "sessions": 1794
   },
   {
    "device": "mobile",
-   "views": 250,
+   "views": 252,
    "reads": 9,
-   "sessions": 248
+   "sessions": 250
   }
  ],
  "topContent": [
@@ -769,8 +769,8 @@
    "sessions": 3
   },
   {
-   "ref": "https://yftech2012.feishu.cn/",
-   "hits": 2,
+   "ref": "article-body",
+   "hits": 3,
    "sessions": 1
   }
  ]
