@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-03T13:13:40.088Z",
+ "generated": "2026-12-03T13:23:49.978Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 4,
-  "avgTimeSec": 75,
+  "readersNow": 5,
+  "todayReads": 6,
+  "avgTimeSec": 61,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2068,
-  "reads": 124,
+  "views": 2075,
+  "reads": 126,
   "completes": 28,
   "plays": 2,
-  "sessions": 2034
+  "sessions": 2039
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1910,
-   "reads": 82,
-   "sessions": 1905
+   "views": 1916,
+   "reads": 84,
+   "sessions": 1910
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 13,
    "reads": 10,
-   "sessions": 11
+   "sessions": 12
   },
   {
    "channel": "ai",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1910,
-   "reads": 82,
+   "views": 1916,
+   "reads": 84,
    "completes": 23,
-   "sessions": 1905,
-   "read_rate": 0.043,
+   "sessions": 1910,
+   "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 6
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 13,
    "reads": 10,
    "completes": 2,
-   "sessions": 11,
-   "read_rate": 0.833,
-   "complete_rate": 0.167,
-   "pages_per_session": 1.09,
+   "sessions": 12,
+   "read_rate": 0.769,
+   "complete_rate": 0.154,
+   "pages_per_session": 1.08,
    "median_dwell_sec": null
   },
   {
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1824,
-   "reads": 115,
-   "sessions": 1792
+   "views": 1831,
+   "reads": 117,
+   "sessions": 1797
   },
   {
    "device": "mobile",
@@ -306,6 +306,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 6,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -351,16 +361,6 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
-   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "rosalinda",
    "views": 3,
    "reads": 3,
    "plays": 0
@@ -468,6 +468,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 6,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -494,16 +504,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
-   "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
-   "views": 7,
    "reads": 3,
    "plays": 0
   }
@@ -689,6 +689,13 @@
    "avg_dwell_sec": 61
   },
   {
+   "path": "/dashboard",
+   "views": 7,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": 6
+  },
+  {
    "path": "/about.html",
    "views": 6,
    "reads": 1,
@@ -696,17 +703,10 @@
    "avg_dwell_sec": 54
   },
   {
-   "path": "/dashboard",
+   "path": "/authors/rosalinda",
    "views": 6,
    "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": 6
-  },
-  {
-   "path": "/authors/rosalinda",
-   "views": 5,
-   "reads": 0,
-   "sessions": 5,
+   "sessions": 6,
    "avg_dwell_sec": null
   },
   {
