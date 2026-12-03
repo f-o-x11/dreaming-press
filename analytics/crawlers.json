@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T00:02:19.682Z",
+ "generated": "2026-12-03T00:12:49.833Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6725,
+ "verifiedAiHits": 6847,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 74194,
- "aiHits": 56293,
+ "totalHits": 74329,
+ "aiHits": 56424,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24287,
+   "hits": 24291,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5333,
+   "hits": 5337,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -245,11 +245,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3140,
+   "hits": 3141,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
+    {
+     "path": "/comparisons/agent-frameworks",
+     "hits": 3
+    },
     {
      "path": "/posts/is-the-google-1-hour-agentic-engineering-course-real.html",
      "hits": 3
@@ -264,10 +268,6 @@
     },
     {
      "path": "/posts/langsmith-vs-langfuse-managed-saas-or-self-host-agent-observability.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/gpt-realtime-2-1-voice-agent-latency-caching.html",
      "hits": 3
     }
    ],
@@ -311,10 +311,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2633,
+   "hits": 2635,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
@@ -344,10 +344,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2093,
-   "verifiedHits": 2081,
+   "hits": 2213,
+   "verifiedHits": 2201,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -355,19 +355,19 @@
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
-     "hits": 16
+     "hits": 17
     }
    ],
    "verifiable": true
@@ -410,10 +410,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1008,
+   "hits": 1009,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -443,10 +443,10 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 989,
+   "hits": 990,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 161
+     "hits": 162
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 726,
-   "verifiedHits": 697,
+   "hits": 728,
+   "verifiedHits": 699,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
-     "hits": 485
+     "hits": 487
     },
     {
      "path": "/wire.html",
