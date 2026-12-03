@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-03T15:17:50.089Z",
+ "generated": "2026-12-03T15:28:20.076Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 6,
   "avgTimeSec": 61,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2079,
-  "reads": 126,
+  "views": 2080,
+  "reads": 125,
   "completes": 28,
   "plays": 2,
-  "sessions": 2043
+  "sessions": 2044
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1922,
    "reads": 84,
-   "sessions": 1914
+   "sessions": 1916
   },
   {
    "channel": "organic",
-   "views": 132,
-   "reads": 26,
-   "sessions": 132
+   "views": 131,
+   "reads": 25,
+   "sessions": 131
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1922,
    "reads": 84,
    "completes": 23,
-   "sessions": 1914,
+   "sessions": 1916,
    "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 132,
-   "reads": 26,
+   "views": 131,
+   "reads": 25,
    "completes": 0,
-   "sessions": 132,
-   "read_rate": 0.197,
+   "sessions": 131,
+   "read_rate": 0.191,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1830,
-   "reads": 117,
-   "sessions": 1796
+   "views": 1831,
+   "reads": 116,
+   "sessions": 1797
   },
   {
    "device": "mobile",
@@ -296,16 +296,6 @@
    "plays": 0
   },
   {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -342,6 +332,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 3,
    "plays": 0
   },
@@ -458,16 +458,6 @@
    "plays": 0
   },
   {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -504,6 +494,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 3,
    "plays": 0
   }
@@ -683,9 +683,9 @@
   },
   {
    "path": "/agents.html",
-   "views": 8,
+   "views": 10,
    "reads": 1,
-   "sessions": 8,
+   "sessions": 10,
    "avg_dwell_sec": 61
   },
   {
@@ -735,8 +735,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 14,
-   "sessions": 8
+   "hits": 12,
+   "sessions": 7
   },
   {
    "ref": "https://www.doubao.com/",

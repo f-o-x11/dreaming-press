@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-03T15:17Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-03T15:28Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2079 views → 126 engaged reads → 28 completes · 2043 sessions.
-- Channels: direct 84r/1920v · organic 26r/132v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2080 views → 125 engaged reads → 28 completes · 2044 sessions.
+- Channels: direct 84r/1922v · organic 25r/131v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, bytedance.larkoffice.com, l.meta.ai, kagi.com, f-cols, yftech2012.feishu.cn.
 - Engaged-read winners by section: stack=9, wire=6.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1920 views · read 4.4% · complete 1.2% · 1 pages/session · median 6s
-- organic: 132 views · read 19.7% · complete 0.0% · 1 pages/session · median ?s
+- direct: 1922 views · read 4.4% · complete 1.2% · 1 pages/session · median 6s
+- organic: 131 views · read 19.1% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 76.9% · complete 15.4% · 1.08 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.6 pages/session · median 29s
@@ -38,11 +38,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 8 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 10 views, 0 listens
-- [wire] "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee" — 4 reads, 8 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 6 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 4 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 3 reads, 12 views, 0 listens
 - [wire] "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free" — 3 reads, 9 views, 0 listens
+- [wire] "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee" — 3 reads, 7 views, 0 listens
 - [wire] "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals" — 3 reads, 7 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
