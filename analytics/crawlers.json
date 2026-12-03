@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T09:03:49.662Z",
+ "generated": "2026-12-03T09:14:19.657Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7064,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 76084,
- "aiHits": 57696,
+ "totalHits": 76121,
+ "aiHits": 57713,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25152,
+   "hits": 25164,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5860,
-   "verifiedHits": 5849,
+   "hits": 5861,
+   "verifiedHits": 5850,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5479,
+   "hits": 5483,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4931,
+   "hits": 4950,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -198,7 +198,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 14
+     "hits": 15
     },
     {
      "path": "/newsroom",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1023,
+   "hits": 1024,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -458,7 +458,7 @@
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 48
+     "hits": 49
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
