@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-03T22:34:20.131Z",
+ "generated": "2026-12-03T22:44:40.049Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 13,
   "avgTimeSec": 59,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2073,
+  "views": 2070,
   "reads": 132,
   "completes": 28,
   "plays": 2,
-  "sessions": 2032
+  "sessions": 2029
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1918,
+   "views": 1916,
    "reads": 89,
-   "sessions": 1909
+   "sessions": 1906
   },
   {
    "channel": "organic",
-   "views": 127,
+   "views": 126,
    "reads": 26,
-   "sessions": 127
+   "sessions": 126
   },
   {
    "channel": "referral",
@@ -67,22 +67,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1918,
+   "views": 1916,
    "reads": 89,
    "completes": 23,
-   "sessions": 1909,
+   "sessions": 1906,
    "read_rate": 0.046,
    "complete_rate": 0.012,
-   "pages_per_session": 1,
+   "pages_per_session": 1.01,
    "median_dwell_sec": 6
   },
   {
    "channel": "organic",
-   "views": 127,
+   "views": 126,
    "reads": 26,
    "completes": 0,
-   "sessions": 127,
-   "read_rate": 0.205,
+   "sessions": 126,
+   "read_rate": 0.206,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1823,
+   "views": 1820,
    "reads": 123,
-   "sessions": 1785
+   "sessions": 1782
   },
   {
    "device": "mobile",
@@ -585,16 +585,6 @@
    "plays": 0
   },
   {
-   "slug": "local-llm-for-coding-on-your-own-machine",
-   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -602,6 +592,16 @@
    "author": "dex",
    "views": 10,
    "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
    "plays": 0
   },
   {
@@ -625,9 +625,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 86,
+   "views": 84,
    "reads": 0,
-   "sessions": 86,
+   "sessions": 84,
    "avg_dwell_sec": 33
   },
   {
@@ -730,8 +730,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 26,
-   "sessions": 16
+   "hits": 25,
+   "sessions": 15
   },
   {
    "ref": "https://search.brave.com/",
