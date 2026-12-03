@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T23:51:49.964Z",
+ "generated": "2026-12-03T00:02:19.682Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6725,
- "logsScanned": 24,
+ "logsScanned": 26,
  "windowStart": "2026-11-21",
- "windowEnd": "2026-12-02",
- "totalHits": 74144,
- "aiHits": 56277,
+ "windowEnd": "2026-12-03",
+ "totalHits": 74194,
+ "aiHits": 56293,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24275,
+   "hits": 24287,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/build",
@@ -80,10 +80,10 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5703,
-   "verifiedHits": 5692,
+   "hits": 5713,
+   "verifiedHits": 5702,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/build",
@@ -146,10 +146,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5329,
+   "hits": 5333,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -179,10 +179,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 4750,
+   "hits": 4771,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/comparisons",
@@ -245,10 +245,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3138,
+   "hits": 3140,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/posts/is-the-google-1-hour-agentic-engineering-course-real.html",
@@ -267,7 +267,7 @@
      "hits": 3
     },
     {
-     "path": "/posts/distilabel-vs-curator-vs-synthetic-data-kit.html",
+     "path": "/posts/gpt-realtime-2-1-voice-agent-latency-caching.html",
      "hits": 3
     }
    ],
@@ -288,19 +288,19 @@
      "hits": 59
     },
     {
-     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
-     "hits": 3
-    },
-    {
      "path": "/posts/kv-cache-offloading-lmcache-vs-mooncake-vs-dynamo.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/2026-06-22-speculative-decoding-eagle-vs-medusa.html",
+     "hits": 3
+    },
+    {
+     "path": "/",
      "hits": 3
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2632,
+   "hits": 2633,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-02",
@@ -333,7 +333,7 @@
      "hits": 6
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 6
     }
    ],
@@ -552,11 +552,11 @@
      "hits": 8
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 4
     },
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 4
     },
     {
@@ -618,19 +618,19 @@
      "hits": 3
     },
     {
-     "path": "/posts/open-source-llm-ranking-november-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 2
-    },
-    {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
      "hits": 2
     },
     {
+     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/open-source-llm-ranking-november-2026.html",
      "hits": 2
     }
    ],
