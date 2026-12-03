@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-03T10:16:49.864Z",
+ "generated": "2026-12-03T10:27:19.960Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 0,
   "todayReads": 2,
   "avgTimeSec": 2,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2083,
-  "reads": 125,
+  "views": 2080,
+  "reads": 124,
   "completes": 27,
   "plays": 2,
-  "sessions": 2047
+  "sessions": 2044
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1918,
    "reads": 80,
-   "sessions": 1914
+   "sessions": 1912
   },
   {
    "channel": "organic",
-   "views": 137,
-   "reads": 29,
-   "sessions": 137
+   "views": 136,
+   "reads": 28,
+   "sessions": 136
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1920,
+   "views": 1918,
    "reads": 80,
    "completes": 22,
-   "sessions": 1914,
+   "sessions": 1912,
    "read_rate": 0.042,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 137,
-   "reads": 29,
+   "views": 136,
+   "reads": 28,
    "completes": 0,
-   "sessions": 137,
-   "read_rate": 0.212,
+   "sessions": 136,
+   "read_rate": 0.206,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -243,9 +243,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1837,
-   "reads": 116,
-   "sessions": 1803
+   "views": 1834,
+   "reads": 115,
+   "sessions": 1800
   },
   {
    "device": "mobile",
@@ -286,16 +286,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -312,6 +302,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 4,
    "plays": 0
   },
@@ -448,16 +448,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -474,6 +464,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 4,
    "plays": 0
   },
@@ -613,9 +613,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 428,
+   "views": 427,
    "reads": 1,
-   "sessions": 428,
+   "sessions": 427,
    "avg_dwell_sec": 13
   },
   {
@@ -725,8 +725,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 28,
-   "sessions": 17
+   "hits": 26,
+   "sessions": 16
   },
   {
    "ref": "https://duckduckgo.com/",
