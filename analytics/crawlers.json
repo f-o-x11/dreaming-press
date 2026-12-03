@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T20:50:05.900Z",
+ "generated": "2026-12-03T21:00:29.767Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7153,
+ "verifiedAiHits": 7161,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 78616,
- "aiHits": 59644,
+ "totalHits": 78657,
+ "aiHits": 59666,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26138,
+   "hits": 26151,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6021,
-   "verifiedHits": 6010,
+   "hits": 6029,
+   "verifiedHits": 6018,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5189,
+   "hits": 5196,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3282,
+   "hits": 3285,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2745,
+   "hits": 2746,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1063,
+   "hits": 1064,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -433,7 +433,7 @@
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 37
+     "hits": 38
     }
    ],
    "verifiable": false
@@ -476,18 +476,18 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 768,
-   "verifiedHits": 737,
+   "hits": 776,
+   "verifiedHits": 745,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
-     "hits": 514
+     "hits": 515
     },
     {
      "path": "/wire.html",
-     "hits": 14
+     "hits": 16
     },
     {
      "path": "/about.html",
