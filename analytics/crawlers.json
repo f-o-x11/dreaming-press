@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T17:11:49.752Z",
+ "generated": "2026-12-03T17:22:19.682Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7119,
+ "verifiedAiHits": 7120,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 77478,
- "aiHits": 58700,
+ "totalHits": 77514,
+ "aiHits": 58727,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25909,
+   "hits": 25927,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -32,11 +32,11 @@
      "hits": 19
     },
     {
-     "path": "/posts/best-llm-for-writing-2026.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "hits": 16
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "path": "/posts/best-llm-for-writing-2026.html",
      "hits": 15
     }
    ],
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5975,
-   "verifiedHits": 5964,
+   "hits": 5979,
+   "verifiedHits": 5968,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5589,
+   "hits": 5597,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5091,
+   "hits": 5095,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -189,11 +189,11 @@
      "hits": 22
     },
     {
-     "path": "/authors/dex",
-     "hits": 19
+     "path": "/build",
+     "hits": 20
     },
     {
-     "path": "/build",
+     "path": "/authors/dex",
      "hits": 19
     },
     {
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2727,
+   "hits": 2728,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 761,
-   "verifiedHits": 730,
+   "hits": 762,
+   "verifiedHits": 731,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
      "path": "/",
-     "hits": 507
+     "hits": 508
     },
     {
      "path": "/wire.html",
