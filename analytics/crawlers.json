@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T20:40:04.666Z",
+ "generated": "2026-12-03T20:50:05.900Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7153,
  "logsScanned": 26,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-03",
- "totalHits": 78595,
- "aiHits": 59632,
+ "totalHits": 78616,
+ "aiHits": 59644,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26126,
+   "hits": 26138,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6020,
-   "verifiedHits": 6009,
+   "hits": 6021,
+   "verifiedHits": 6010,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,18 +179,18 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5183,
+   "hits": 5189,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
     {
-     "path": "/comparisons",
+     "path": "/build",
      "hits": 22
     },
     {
-     "path": "/build",
-     "hits": 21
+     "path": "/comparisons",
+     "hits": 22
     },
     {
      "path": "/authors/dex",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3281,
+   "hits": 3282,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1058,
+   "hits": 1059,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
