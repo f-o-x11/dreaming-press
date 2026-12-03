@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-03T16:30:10.287Z",
+ "generated": "2026-12-03T16:40:39.996Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 7,
-  "avgTimeSec": 54,
+  "readersNow": 1,
+  "todayReads": 8,
+  "avgTimeSec": 69,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2080,
-  "reads": 126,
+  "views": 2079,
+  "reads": 127,
   "completes": 28,
   "plays": 2,
-  "sessions": 2044
+  "sessions": 2042
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1922,
+   "views": 1920,
    "reads": 85,
-   "sessions": 1916
+   "sessions": 1914
   },
   {
    "channel": "organic",
-   "views": 131,
-   "reads": 25,
-   "sessions": 131
+   "views": 132,
+   "reads": 26,
+   "sessions": 132
   },
   {
    "channel": "referral",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 7
+   "sessions": 8
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1922,
+   "views": 1920,
    "reads": 85,
    "completes": 23,
-   "sessions": 1916,
+   "sessions": 1914,
    "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 131,
-   "reads": 25,
+   "views": 132,
+   "reads": 26,
    "completes": 0,
-   "sessions": 131,
-   "read_rate": 0.191,
+   "sessions": 132,
+   "read_rate": 0.197,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 7,
+   "sessions": 8,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -224,6 +224,11 @@
    "surface": "article-byline",
    "clicks": 1,
    "sessions": 1
+  },
+  {
+   "surface": "article-body",
+   "clicks": 1,
+   "sessions": 1
   }
  ],
  "assistants": [
@@ -243,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1830,
-   "reads": 117,
-   "sessions": 1796
+   "views": 1829,
+   "reads": 118,
+   "sessions": 1794
   },
   {
    "device": "mobile",
@@ -296,6 +301,16 @@
    "plays": 0
   },
   {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -332,16 +347,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
    "reads": 3,
    "plays": 0
   },
@@ -458,6 +463,16 @@
    "plays": 0
   },
   {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -494,16 +509,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
    "reads": 3,
    "plays": 0
   }
