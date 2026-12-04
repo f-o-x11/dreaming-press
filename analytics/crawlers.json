@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T01:09:49.969Z",
+ "generated": "2026-12-04T01:20:05.892Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7188,
+ "verifiedAiHits": 7190,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 79191,
- "aiHits": 59998,
+ "totalHits": 79231,
+ "aiHits": 60032,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26377,
+   "hits": 26398,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6086,
-   "verifiedHits": 6075,
+   "hits": 6087,
+   "verifiedHits": 6076,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5715,
+   "hits": 5723,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5293,
+   "hits": 5298,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1255,
-   "verifiedHits": 1243,
+   "hits": 1257,
+   "verifiedHits": 1245,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 92
+     "hits": 93
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -575,7 +575,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 91,
+   "hits": 94,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-04",
@@ -585,19 +585,19 @@
      "hits": 1
     },
     {
+     "path": "/posts/how-to-keep-your-code-out-of-model-training",
+     "hits": 1
+    },
+    {
+     "path": "/posts/how-to-keep-your-code-out-of-model-training.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/how-to-build-an-mcp-server.html",
      "hits": 1
     },
     {
      "path": "/stack/openai-codex",
-     "hits": 1
-    },
-    {
-     "path": "/posts/prefix-caching-vs-prompt-caching.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/sqlite-vec-vs-lancedb-vs-qdrant-agent-memory.html",
      "hits": 1
     }
    ],
