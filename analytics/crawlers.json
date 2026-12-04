@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T00:59:19.858Z",
+ "generated": "2026-12-04T01:09:49.969Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7186,
+ "verifiedAiHits": 7188,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 79156,
- "aiHits": 59970,
+ "totalHits": 79191,
+ "aiHits": 59998,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26353,
+   "hits": 26377,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6085,
-   "verifiedHits": 6074,
+   "hits": 6086,
+   "verifiedHits": 6075,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5291,
+   "hits": 5293,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3316,
+   "hits": 3318,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -344,10 +344,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2401,
-   "verifiedHits": 2389,
+   "hits": 2402,
+   "verifiedHits": 2390,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 783,
-   "verifiedHits": 752,
+   "hits": 784,
+   "verifiedHits": 753,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/",
-     "hits": 520
+     "hits": 521
     },
     {
      "path": "/wire.html",
@@ -509,10 +509,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 677,
-   "verifiedHits": 486,
+   "hits": 679,
+   "verifiedHits": 488,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/",
@@ -575,11 +575,15 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 89,
+   "hits": 91,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
+    {
+     "path": "/posts/e2b-vs-modal-vs-daytona-agent-sandboxes.html",
+     "hits": 1
+    },
     {
      "path": "/posts/how-to-build-an-mcp-server.html",
      "hits": 1
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/sqlite-vec-vs-lancedb-vs-qdrant-agent-memory.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/expose-agent-as-mcp-server",
      "hits": 1
     }
    ],
