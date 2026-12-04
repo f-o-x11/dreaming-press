@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T08:55:05.639Z",
+ "generated": "2026-12-04T09:05:29.891Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7262,
+ "verifiedAiHits": 7263,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 80828,
- "aiHits": 61131,
+ "totalHits": 80859,
+ "aiHits": 61158,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27267,
+   "hits": 27289,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -36,7 +36,7 @@
      "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "path": "/dashboard",
      "hits": 16
     }
    ],
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6202,
-   "verifiedHits": 6191,
+   "hits": 6204,
+   "verifiedHits": 6193,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5833,
+   "hits": 5837,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5557,
+   "hits": 5558,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3382,
+   "hits": 3383,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1281,
-   "verifiedHits": 1269,
+   "hits": 1282,
+   "verifiedHits": 1270,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
