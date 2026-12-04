@@ -1,12 +1,12 @@
-# Analytics brief — auto-exported 2026-12-04T08:24Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T08:35Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2089 views → 129 engaged reads → 27 completes · 2050 sessions.
-- Channels: direct 88r/1940v · organic 25r/122v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2090 views → 129 engaged reads → 27 completes · 2050 sessions.
+- Channels: direct 88r/1940v · organic 25r/123v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
-- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
+- Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
 - Engaged-read winners by section: stack=10, wire=5.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
@@ -24,7 +24,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
 - direct: 1940 views · read 4.5% · complete 1.1% · 1.01 pages/session · median 6s
-- organic: 122 views · read 20.5% · complete 0.0% · 1 pages/session · median ?s
+- organic: 123 views · read 20.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 76.9% · complete 15.4% · 1.18 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.6 pages/session · median 29s
@@ -54,7 +54,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 421 views, 1 reads, 421 sessions, avg 16s
 - /compare/:pair — 86 views, 0 reads, 86 sessions, avg 33s
-- / — 74 views, 1 reads, 95 sessions, avg 10s
+- / — 74 views, 1 reads, 94 sessions, avg 10s
 - /best/:cat — 41 views, 0 reads, 41 sessions
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
 - /build — 31 views, 0 reads, 31 sessions
