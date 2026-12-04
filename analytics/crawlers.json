@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T13:55:50.104Z",
+ "generated": "2026-12-04T14:06:20.103Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7303,
+ "verifiedAiHits": 7315,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 81671,
- "aiHits": 61781,
+ "totalHits": 81689,
+ "aiHits": 61797,
  "aiEngines": 14,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8538,
+   "hits": 8540,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6284,
-   "verifiedHits": 6273,
+   "hits": 6286,
+   "verifiedHits": 6275,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2417,
-   "verifiedHits": 2405,
+   "hits": 2428,
+   "verifiedHits": 2416,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -354,20 +354,20 @@
      "hits": 24
     },
     {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 21
+    },
+    {
+     "path": "/",
+     "hits": 21
+    },
+    {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 20
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 20
-    },
-    {
-     "path": "/",
-     "hits": 19
-    },
-    {
      "path": "/posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html",
-     "hits": 17
+     "hits": 19
     }
    ],
    "verifiable": true
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1303,
-   "verifiedHits": 1291,
+   "hits": 1304,
+   "verifiedHits": 1292,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1110,
+   "hits": 1112,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
