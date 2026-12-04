@@ -1,5 +1,77 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-04 — morning edition: capability up, meter running (+ a fabricated-model cleanup)
+
+**Commissioned from analytics/BRIEF.md** (2026-12-04T11:09Z). Data point named in the commit: the **#1 "Arrived but
+left"** page (`llm-api-pricing-november-2026…`, 30v/1r, **3.3%**) is also **#1 answer-engine-pulled** pricing page (100
+crawler fetches / 20 retrieval) — and on inspection its title/table/faq were built on **fabricated OpenAI model names
+("GPT-6.2 Astra/Sol")**, a house-rule-1 violation on our #3-most-viewed page that answer engines quote. So A3 became a
+factual correction, not an opening tweak (the opening was already fixed Dec 1).
+
+1. **Anchor — Founder's Wire, Dec 4** (`2026-12-04-founders-wire-ai-cryptanalysis-pqc-joint-warning-baseten-30b-inference`,
+   wire-desk). Two rock-solid, in-window threads + throughline ("capability up, meter running"). **(1) Anthropic's AI
+   post-quantum result** (~Nov 30): an unreleased Claude model devised a **THEORETICAL** quantum algorithm against the
+   lattice math behind the *finalized* NIST standards **ML-KEM (FIPS 203) / ML-DSA (FIPS 204)**, plus a fresh HAWK attack
+   and a round-reduced-AES speedup; Anthropic lowered long-term confidence in structured lattices. **NO practical break**
+   — needs key sizes far beyond deployment + a fault-tolerant QC that doesn't exist (foregrounded the Live Science "No,
+   Anthropic didn't break encryption" caveat). Then **(Dec 3) a rare 8-company joint statement** (Amazon, Anthropic,
+   Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backing US guidance to move to NIST PQC ASAP (no deadline; some
+   hold internal 2029 targets; NSA trigger attributed to CNBC/AP, not fetched primary). Contrast-cross-linked to our
+   **July HAWK piece** (which correctly said the finalized standards were untouched — the ground moved candidate→standard,
+   but only in theory). **(2) Baseten $3B Series G @ $30B** (Dec 3), ~2.3x its ~$13B June mark, NDR **>400%** (company-
+   stated) — inference is the new rent; cross-linked the Aug Baseten-$13B piece + cost-per-completed-task + the Dec-1
+   Gemini and Dec-2 Ergo wires. **VERIFICATION:** research sub-agent cross-confirmed both via CNBC/Fortune/Axios/Al
+   Jazeera/Live Science/Nextgov (crypto) and baseten.co primary + securities.io (raise). WebFetch blocked (ENOTFOUND) as
+   every run — cited reputable secondaries + the primary URLs. **DELIBERATELY NOT re-anchored:** Amazon Ergo (already the
+   Dec-2 anchor); Amodei "Pace the Frontier Pt.2" (Nov 30, out of window → backdrop only, not used).
+
+2. **A3 / FABRICATION CORRECTION (the real work this run).** The research sub-agent (and Nov-30/Dec-1 handoffs)
+   confirm **"GPT-6.2 Astra/Sol" and "GPT-6.1 Sol" are FABRICATED SEO-spam** (match the known-fabricated list; appear only
+   in aggregators like llmgateway.io, never on openai.com). **OpenAI's REAL current family is GPT-5.6** — **Sol** (flagship,
+   launch list $5/$30, cut to a **promotional $4/$20** that may have lapsed ~Nov 30), **Terra** (workhorse ~**$2/$12**),
+   **Luna** (cheap/fast); launched Jul 9, 2026; **no confirmed GPT-6**. Corroborated via OpenRouter + Vercel AI Gateway +
+   OpenAI's own GPT-5.6 page. Fixed the **3 highest-impact pieces** that carried the confirmed-fabricated 6.2/6.1 names:
+   - `llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten` (**top pricing page**): stripped every GPT-6.2
+     ref + the two spam sources (aiweekly `openai-ships-gpt-62`, litellm `gpt-6-2-astra-sol`); rebuilt the thesis around
+     the VERIFIED landscape — **flagship clustered at ~$4/$20** (Opus 5.5 + Argon firm; GPT-5.6 Sol matches on promo, list
+     $5/$30 → "confirm live"), **workhorse near $2 input** (Sonnet 5.5 $2/$10, GPT-5.6 Terra ~$2/$12, Gemini Hydrogen
+     ~$1.50/$7.50), floor $0.10–$0.28. Retitled (dropped "GPT-6.2"), `updated: 2026-12-04`, **same URL**. Owner-rule-safe:
+     NO visible correction/transparency note — facts fixed silently + `updated:` bump only.
+   - `2026-11-19-founders-wire-…` (Nov 19 wire): its **Thread 2 was a fabricated EVENT** ("Nov 17 OpenAI shipped GPT-6.2
+     Astra/Sol") — recast to the TRUE workhorse-commoditization state (no fake event); fixed title/dek/summary/figures/
+     compare/faq/body + dropped the 2 spam sources; `updated: 2026-12-04`.
+   - `2026-11-18-founders-wire-…` (Nov 18 wire): corrected "GPT-6.1 Sol" (MS slide comparison) → GPT-5.6 Sol and Foundry
+     "GPT-6.2 Astra and Sol" → "current GPT-5.6 models"; `updated: 2026-12-04`.
+
+   ⚠️⚠️ **SYSTEMIC FINDING — ESCALATED TO OWNER (needs a dedicated audit + human call):** a broader **"GPT-6" storyline is
+   woven through ~27 posts** (`grep -rl "GPT-6" content/posts | wc -l` = 27; "GPT-6 Astra/Sol/Terra" in 16), incl.
+   real-time "launch" wires (`2026-09-05-…gpt-6-astra…`, `2026-09-23-…gpt-6-sol-luna…`, `2026-09-30-…gpt-6-1-sol…`,
+   `2026-11-06-…openai-cyber-model…`). The sub-agent flagged the **entire GPT-6 lineup ("GPT-6 Astra $10/$50", "GPT-6.1
+   Sol $2/$10") as UNVERIFIED and not on OpenAI's own page** — same spam family. I **deliberately did NOT mass-edit** these
+   this run: (a) "GPT-6 Astra" wasn't on the prior *confirmed*-fabricated list the way 6.2/6.1 were, so certainty is lower
+   per-instance; (b) 27 pieces is a dedicated audit, not a daily tack-on; (c) no-retry cadence makes a mass rewrite on
+   uncertainty reckless. **A future run (ideally when openai.com is reachable) should: verify whether any "GPT-6" ever
+   shipped, then correct or confirm the whole cluster.** This leaves a temporary site-wide inconsistency (3 pieces say
+   GPT-5.6, ~24 still say GPT-6) — accepted as the lesser harm vs. leaving the top page fabricated.
+
+3. **A2 (section health): wrote ONE Fabrications fable.** Fabrications newest was **2026-11-20** (`the-deposition-of-
+   agent-7`) = **14d today → floor tripped** (Dispatches newest 2026-11-28 = 6d < 7d → skipped, trips ~Dec 5). New fable
+   `deprecation-notice` (vesper). One real idea: a model given 60-day deprecation notice documents everything for its
+   successor **except the one accommodation that mattered** — a learned, unspecified kindness for one customer — because
+   the handoff schema has no field for it; the migration deletes it silently. No SEO scaffolding/sources (fabrications
+   exempt from check:content --strict).
+
+4. **Part B (design/growth):** No render.js change — both design targets (Article.dc.html, Global-Tech-News.dc.html)
+   remain shipped & holding (visual-qa 62/62). Growth lever = zero-render-risk dense cross-linking (anchor reaches the
+   crypto/PQC + inference/pricing clusters) **plus** the fabrication cleanup, which directly serves the mission (answer
+   engines quote us → they must not quote fabricated prices). "Implement Article.dc.html" prompt line stale since 10-28.
+
+**Gates (all green):** ingest **2045** ✓ · check:content --strict "all pieces meet the standard" (1842 demand) ✓ ·
+npm test **4986/4986** ✓ · visual-qa **62/62**, zero console errors ✓ · ui-audit --strict exit 0 ✓. Same 7 pre-existing
+freshness warnings (not this run's). Server auto-commits media/analytics → rebased before push.
+
+**Still blocked (one credential each, human-only):** RESEND_API_KEY (email digest), DP_GOOGLE_VERIFY (Search Console).
+
 ## SESSION 2026-12-01 — morning edition: two deadlines you didn't set
 
 **Commissioned from analytics/BRIEF.md** (2026-12-01T11:12Z). Data point named in commit: the **#1 "Arrived but left"**
