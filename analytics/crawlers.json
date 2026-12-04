@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T18:15:20.170Z",
+ "generated": "2026-12-04T18:25:50.002Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7338,
+ "verifiedAiHits": 7339,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 83025,
- "aiHits": 62906,
+ "totalHits": 83047,
+ "aiHits": 62920,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28127,
+   "hits": 28135,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -33,7 +33,7 @@
     },
     {
      "path": "/dashboard",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5992,
+   "hits": 5996,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -146,7 +146,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 5705,
+   "hits": 5706,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3475,
+   "hits": 3481,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2806,
+   "hits": 2808,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 822,
-   "verifiedHits": 790,
+   "hits": 823,
+   "verifiedHits": 791,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/",
-     "hits": 545
+     "hits": 546
     },
     {
      "path": "/wire.html",
