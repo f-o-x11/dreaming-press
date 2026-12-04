@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-04T14:37Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T14:47Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2116 views → 126 engaged reads → 27 completes · 2076 sessions.
-- Channels: direct 87r/1973v · organic 23r/116v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2117 views → 126 engaged reads → 27 completes · 2077 sessions.
+- Channels: direct 87r/1974v · organic 23r/116v · referral 10r/13v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1973 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
+- direct: 1974 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
 - organic: 116 views · read 19.8% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 76.9% · complete 15.4% · 1.18 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 417 views, 1 reads, 417 sessions, avg 16s
+- /stack/:tool — 418 views, 1 reads, 418 sessions, avg 16s
 - /compare/:pair — 85 views, 0 reads, 85 sessions, avg 18s
 - / — 73 views, 1 reads, 93 sessions, avg 10s
 - /best/:cat — 40 views, 0 reads, 40 sessions
