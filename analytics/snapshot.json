@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:58:20.372Z",
+ "generated": "2026-12-04T15:08:50.709Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2119,
-  "reads": 126,
+  "views": 2113,
+  "reads": 125,
   "completes": 27,
   "plays": 2,
-  "sessions": 2079
+  "sessions": 2073
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1976,
+   "views": 1971,
    "reads": 87,
-   "sessions": 1964
+   "sessions": 1959
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 10,
-   "sessions": 11
+   "views": 12,
+   "reads": 9,
+   "sessions": 10
   },
   {
    "channel": "ai",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1976,
+   "views": 1971,
    "reads": 87,
    "completes": 22,
-   "sessions": 1964,
+   "sessions": 1959,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 10,
+   "views": 12,
+   "reads": 9,
    "completes": 2,
-   "sessions": 11,
-   "read_rate": 0.769,
-   "complete_rate": 0.154,
-   "pages_per_session": 1.18,
+   "sessions": 10,
+   "read_rate": 0.75,
+   "complete_rate": 0.167,
+   "pages_per_session": 1.2,
    "median_dwell_sec": null
   },
   {
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1852,
-   "reads": 118,
-   "sessions": 1816
+   "views": 1846,
+   "reads": 117,
+   "sessions": 1810
   },
   {
    "device": "mobile",
@@ -351,20 +351,20 @@
    "plays": 0
   },
   {
-   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
-   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
-   "section": "stack",
-   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-security-jobs",
    "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
+   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
+   "section": "stack",
+   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
    "author": "dex",
    "views": 3,
    "reads": 3,
