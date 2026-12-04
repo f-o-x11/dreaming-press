@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T23:56:49.925Z",
+ "generated": "2026-12-04T00:07:08.802Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7180,
- "logsScanned": 26,
+ "logsScanned": 28,
  "windowStart": "2026-11-21",
- "windowEnd": "2026-12-03",
- "totalHits": 78988,
- "aiHits": 59852,
+ "windowEnd": "2026-12-04",
+ "totalHits": 79008,
+ "aiHits": 59868,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26252,
+   "hits": 26268,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6064,
-   "verifiedHits": 6053,
+   "hits": 6065,
+   "verifiedHits": 6054,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-03",
    "topPaths": [
@@ -179,14 +179,14 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5270,
+   "hits": 5271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 23
+     "hits": 24
     },
     {
      "path": "/comparisons",
@@ -245,10 +245,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3309,
+   "hits": 3311,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/alternatives/airtop",
@@ -267,7 +267,7 @@
      "hits": 3
     },
     {
-     "path": "/posts/is-the-google-1-hour-agentic-engineering-course-real.html",
+     "path": "/posts/langsmith-vs-langfuse-managed-saas-or-self-host-agent-observability.html",
      "hits": 3
     }
    ],
@@ -461,11 +461,11 @@
      "hits": 4
     },
     {
-     "path": "/posts/2026-11-13-founders-wire-nvidia-loses-jensen-huang-the-industry-finances-around-him.md",
+     "path": "/posts/2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week.md",
      "hits": 3
     },
     {
-     "path": "/posts/2026-11-15-founders-wire-new-york-raise-act-final-adobe-mcp-anthropic-ipo-week.md",
+     "path": "/posts/2026-11-13-founders-wire-nvidia-loses-jensen-huang-the-industry-finances-around-him.md",
      "hits": 3
     }
    ],
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/reports/state-of-ai-agents",
+     "hits": 2
+    },
+    {
+     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
-     "hits": 2
-    },
-    {
-     "path": "/alternatives/novita-ai",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ollama-vs-lm-studio-vs-llama-cpp-local-agent-backend.html",
      "hits": 2
     }
    ],
