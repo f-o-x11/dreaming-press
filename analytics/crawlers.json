@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T18:25:50.002Z",
+ "generated": "2026-12-04T18:36:20.064Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7339,
+ "verifiedAiHits": 7341,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 83047,
- "aiHits": 62920,
+ "totalHits": 83089,
+ "aiHits": 62949,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28135,
+   "hits": 28155,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6374,
-   "verifiedHits": 6363,
+   "hits": 6380,
+   "verifiedHits": 6369,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5996,
+   "hits": 6000,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -146,7 +146,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 5706,
+   "hits": 5707,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -170,6 +170,39 @@
     {
      "path": "/posts/2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b.html",
      "hits": 10
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 5655,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-04",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 26
+    },
+    {
+     "path": "/comparisons",
+     "hits": 24
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 20
+    },
+    {
+     "path": "/wire.html",
+     "hits": 16
+    },
+    {
+     "path": "/newsroom",
+     "hits": 14
     }
    ],
    "verifiable": false
@@ -203,39 +236,6 @@
     {
      "path": "/tags/howto",
      "hits": 12
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 5649,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-04",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 26
-    },
-    {
-     "path": "/comparisons",
-     "hits": 24
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 20
-    },
-    {
-     "path": "/wire.html",
-     "hits": 16
-    },
-    {
-     "path": "/newsroom",
-     "hits": 14
     }
    ],
    "verifiable": false
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1306,
-   "verifiedHits": 1294,
+   "hits": 1308,
+   "verifiedHits": 1296,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 97
+     "hits": 99
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1127,
+   "hits": 1129,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 192
+     "hits": 193
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 712,
-   "verifiedHits": 514,
+   "hits": 713,
+   "verifiedHits": 515,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
