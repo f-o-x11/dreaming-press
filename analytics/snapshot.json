@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:01:50.517Z",
+ "generated": "2026-12-04T02:12:20.314Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2079,
-  "reads": 132,
+  "views": 2076,
+  "reads": 131,
   "completes": 28,
   "plays": 2,
-  "sessions": 2038
+  "sessions": 2036
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1927,
+   "views": 1925,
    "reads": 89,
-   "sessions": 1916
+   "sessions": 1914
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 14,
-   "reads": 11,
-   "sessions": 12
+   "views": 13,
+   "reads": 10,
+   "sessions": 11
   },
   {
    "channel": "ai",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1927,
+   "views": 1925,
    "reads": 89,
    "completes": 23,
-   "sessions": 1916,
+   "sessions": 1914,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1.01,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 14,
-   "reads": 11,
+   "views": 13,
+   "reads": 10,
    "completes": 2,
-   "sessions": 12,
-   "read_rate": 0.786,
-   "complete_rate": 0.143,
-   "pages_per_session": 1.17,
+   "sessions": 11,
+   "read_rate": 0.769,
+   "complete_rate": 0.154,
+   "pages_per_session": 1.18,
    "median_dwell_sec": null
   },
   {
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1825,
-   "reads": 123,
-   "sessions": 1787
+   "views": 1822,
+   "reads": 122,
+   "sessions": 1785
   },
   {
    "device": "mobile",
@@ -391,22 +391,22 @@
    "plays": 0
   },
   {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
    "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "priya",
    "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -580,8 +580,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 2,
+   "views": 11,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 411,
+   "views": 410,
    "reads": 1,
-   "sessions": 411,
+   "sessions": 410,
    "avg_dwell_sec": 16
   },
   {
