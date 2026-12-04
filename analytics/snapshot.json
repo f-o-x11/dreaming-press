@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-04T20:20:05.953Z",
+ "generated": "2026-12-04T20:30:30.398Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 5,
   "todayReads": 2,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2136,
+  "views": 2137,
   "reads": 126,
   "completes": 27,
-  "plays": 2,
-  "sessions": 2097
+  "plays": 3,
+  "sessions": 2098
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1998,
+   "views": 1999,
    "reads": 88,
-   "sessions": 1987
+   "sessions": 1988
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1998,
+   "views": 1999,
    "reads": 88,
    "completes": 22,
-   "sessions": 1987,
+   "sessions": 1988,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1858,
+   "views": 1857,
    "reads": 118,
-   "sessions": 1824
+   "sessions": 1823
   },
   {
    "device": "mobile",
-   "views": 278,
+   "views": 280,
    "reads": 8,
-   "sessions": 273
+   "sessions": 275
   }
  ],
  "topContent": [
@@ -433,6 +433,16 @@
    "plays": 1
   },
   {
+   "slug": "how-to-trigger-an-ai-agent-cron-vs-webhook-vs-queue",
+   "title": "How to Trigger an AI Agent: Cron vs Webhook vs Queue",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "priya",
+   "views": 1,
+   "reads": 1,
+   "plays": 1
+  },
+  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -500,16 +510,6 @@
    "author": "dex",
    "views": 4,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
-   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 9,
-   "reads": 3,
    "plays": 0
   }
  ],
