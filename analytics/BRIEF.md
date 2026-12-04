@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-04T17:23Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T17:34Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (2421 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×21 · / ×21
 - OAI-SearchBot (1294 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×97 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×31 · /posts/local-llm-for-coding-on-your-own-machine.html ×28
-- ChatGPT-User (788 verified): / ×544 · /wire.html ×16 · /about.html ×12
+- ChatGPT-User (789 verified): / ×544 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -118,7 +118,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (270h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7331 confirmed AI-engine fetches (GPTBot (OpenAI) 2828, Perplexity 2421, ChatGPT Search (OpenAI) 1294, ChatGPT (user browsing) 788).
+The real answer engines are crawling us — IP-verified: 7332 confirmed AI-engine fetches (GPTBot (OpenAI) 2828, Perplexity 2421, ChatGPT Search (OpenAI) 1294, ChatGPT (user browsing) 789).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 302 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 213 crawler fetches
