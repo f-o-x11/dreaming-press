@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T06:10:40.028Z",
+ "generated": "2026-12-04T06:20:49.841Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7222,
+ "verifiedAiHits": 7224,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 80291,
- "aiHits": 60732,
+ "totalHits": 80314,
+ "aiHits": 60745,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26967,
+   "hits": 26977,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8511,
+   "hits": 8512,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6161,
-   "verifiedHits": 6150,
+   "hits": 6166,
+   "verifiedHits": 6155,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -103,7 +103,7 @@
     },
     {
      "path": "/tags/reportive",
-     "hits": 27
+     "hits": 28
     }
    ],
    "verifiable": true
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3364,
+   "hits": 3366,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1270,
-   "verifiedHits": 1258,
+   "hits": 1272,
+   "verifiedHits": 1260,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -391,15 +391,15 @@
      "hits": 30
     },
     {
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "hits": 28
+    },
+    {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 27
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 27
-    },
-    {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 27
     }
    ],
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 688,
-   "verifiedHits": 495,
+   "hits": 691,
+   "verifiedHits": 498,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/prompt-format-json-vs-xml-vs-markdown-vs-yaml.html",
+     "hits": 2
+    },
+    {
      "path": "/reports/state-of-ai-agents",
      "hits": 2
     },
     {
      "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
      "hits": 2
     }
    ],
