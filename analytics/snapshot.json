@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-04T12:32:30.190Z",
+ "generated": "2026-12-04T12:42:50.670Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2107,
-  "reads": 127,
+  "views": 2105,
+  "reads": 126,
   "completes": 27,
   "plays": 2,
-  "sessions": 2067
+  "sessions": 2066
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1961,
+   "views": 1960,
    "reads": 87,
-   "sessions": 1950
+   "sessions": 1949
   },
   {
    "channel": "organic",
-   "views": 119,
-   "reads": 24,
-   "sessions": 119
+   "views": 118,
+   "reads": 23,
+   "sessions": 118
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1961,
+   "views": 1960,
    "reads": 87,
    "completes": 22,
-   "sessions": 1950,
+   "sessions": 1949,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 119,
-   "reads": 24,
+   "views": 118,
+   "reads": 23,
    "completes": 0,
-   "sessions": 119,
-   "read_rate": 0.202,
+   "sessions": 118,
+   "read_rate": 0.195,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1844,
-   "reads": 119,
-   "sessions": 1808
+   "views": 1842,
+   "reads": 118,
+   "sessions": 1807
   },
   {
    "device": "mobile",
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 418,
+   "views": 417,
    "reads": 1,
-   "sessions": 418,
+   "sessions": 417,
    "avg_dwell_sec": 16
   },
   {
@@ -734,13 +734,13 @@
    "sessions": 15
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 13,
-   "sessions": 8
-  },
-  {
    "ref": "https://search.brave.com/",
    "hits": 12,
+   "sessions": 7
+  },
+  {
+   "ref": "https://duckduckgo.com/",
+   "hits": 11,
    "sessions": 7
   },
   {
