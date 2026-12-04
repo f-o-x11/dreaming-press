@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T03:14:49.752Z",
+ "generated": "2026-12-04T03:25:05.801Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7201,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 79688,
- "aiHits": 60299,
+ "totalHits": 79732,
+ "aiHits": 60330,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26638,
+   "hits": 26660,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8501,
+   "hits": 8502,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6111,
-   "verifiedHits": 6100,
+   "hits": 6112,
+   "verifiedHits": 6101,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5735,
+   "hits": 5743,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5429,
+   "hits": 5438,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3335,
+   "hits": 3336,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -253,6 +253,10 @@
     {
      "path": "/alternatives/airtop",
      "hits": 4
+    },
+    {
+     "path": "/posts/claude-code-vs-code-setup-guide-september-2026.html",
+     "hits": 3
     },
     {
      "path": "/comparisons/agent-frameworks",
@@ -264,10 +268,6 @@
     },
     {
      "path": "/posts/pinecone-full-text-search-bm25-one-index-not-one-query.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/langsmith-vs-langfuse-managed-saas-or-self-host-agent-observability.html",
      "hits": 3
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2763,
+   "hits": 2765,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
