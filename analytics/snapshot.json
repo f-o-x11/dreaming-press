@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-04T07:53:50.264Z",
+ "generated": "2026-12-04T08:04:10.349Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 8,
   "todayReads": 1,
   "avgTimeSec": 5,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2085,
-  "reads": 131,
+  "views": 2088,
+  "reads": 130,
   "completes": 27,
   "plays": 2,
-  "sessions": 2046
+  "sessions": 2049
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1935,
+   "views": 1939,
    "reads": 89,
-   "sessions": 1925
+   "sessions": 1929
   },
   {
    "channel": "organic",
-   "views": 123,
-   "reads": 26,
-   "sessions": 123
+   "views": 122,
+   "reads": 25,
+   "sessions": 122
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1935,
+   "views": 1939,
    "reads": 89,
    "completes": 22,
-   "sessions": 1925,
+   "sessions": 1929,
    "read_rate": 0.046,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 123,
-   "reads": 26,
+   "views": 122,
+   "reads": 25,
    "completes": 0,
-   "sessions": 123,
-   "read_rate": 0.211,
+   "sessions": 122,
+   "read_rate": 0.205,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1831,
+   "views": 1833,
    "reads": 122,
-   "sessions": 1795
+   "sessions": 1797
   },
   {
    "device": "mobile",
-   "views": 254,
-   "reads": 9,
-   "sessions": 251
+   "views": 255,
+   "reads": 8,
+   "sessions": 252
   }
  ],
  "topContent": [
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 414,
+   "views": 418,
    "reads": 1,
-   "sessions": 414,
+   "sessions": 418,
    "avg_dwell_sec": 16
   },
   {
@@ -735,8 +735,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 14,
-   "sessions": 8
+   "hits": 12,
+   "sessions": 7
   },
   {
    "ref": "https://duckduckgo.com/",
