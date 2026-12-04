@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-04T17:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T17:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2114 views → 125 engaged reads → 27 completes · 2074 sessions.
+- Funnel: 2114 views → 125 engaged reads → 27 completes · 2075 sessions.
 - Channels: direct 87r/1973v · organic 23r/115v · referral 9r/12v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
@@ -54,7 +54,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 415 views, 1 reads, 415 sessions, avg 16s
 - /compare/:pair — 83 views, 0 reads, 83 sessions, avg 18s
-- / — 73 views, 1 reads, 93 sessions, avg 10s
+- / — 73 views, 1 reads, 94 sessions, avg 10s
 - /best/:cat — 39 views, 0 reads, 39 sessions
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
 - /build — 32 views, 0 reads, 32 sessions
@@ -121,7 +121,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 7330 confirmed AI-engine fetches (GPTBot (OpenAI) 2828, Perplexity 2421, ChatGPT Search (OpenAI) 1294, ChatGPT (user browsing) 787).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 302 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 212 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 213 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 211 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 110 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 102 crawler fetches
