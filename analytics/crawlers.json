@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T13:45:30.397Z",
+ "generated": "2026-12-04T13:55:50.104Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7297,
+ "verifiedAiHits": 7303,
  "logsScanned": 28,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-04",
- "totalHits": 81639,
- "aiHits": 61761,
+ "totalHits": 81671,
+ "aiHits": 61781,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27723,
+   "hits": 27732,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8537,
+   "hits": 8538,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6278,
-   "verifiedHits": 6267,
+   "hits": 6284,
+   "verifiedHits": 6273,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5918,
+   "hits": 5922,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3422,
+   "hits": 3427,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/comparisons/agent-frameworks",
+     "path": "/posts/how-to-mark-ai-generated-images-c2pa-eu-ai-act.html",
      "hits": 3
     },
     {
-     "path": "/posts/tool-highlight-payman-let-an-agent-pay-with-guardrails.html",
+     "path": "/comparisons/agent-frameworks",
      "hits": 3
     }
    ],
@@ -278,8 +278,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2838,
-   "verifiedHits": 2824,
+   "hits": 2842,
+   "verifiedHits": 2828,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1301,
-   "verifiedHits": 1289,
+   "hits": 1303,
+   "verifiedHits": 1291,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 700,
+   "hits": 701,
    "verifiedHits": 504,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -523,15 +523,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/prompt-format-json-vs-xml-vs-markdown-vs-yaml.html",
      "hits": 2
     },
     {
      "path": "/reports/state-of-ai-agents",
-     "hits": 2
-    },
-    {
-     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
      "hits": 2
     }
    ],
