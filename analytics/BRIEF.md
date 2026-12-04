@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-04T18:46Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T18:56Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2125 views → 125 engaged reads → 27 completes · 2086 sessions.
-- Channels: direct 87r/1986v · organic 23r/113v · referral 9r/12v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2130 views → 125 engaged reads → 27 completes · 2091 sessions.
+- Channels: direct 87r/1991v · organic 23r/113v · referral 9r/12v · ai 3r/3v · campaign:chatgpt.com 2r/8v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/8v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1986 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
+- direct: 1991 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
 - organic: 113 views · read 20.4% · complete 0.0% · 1 pages/session · median ?s
 - referral: 12 views · read 75.0% · complete 16.7% · 1.2 pages/session · median ?s
 - campaign:chatgpt.com: 8 views · read 25.0% · complete 25.0% · 1.14 pages/session · median ?s
@@ -99,7 +99,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (2426 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×22 · / ×21
+- PerplexityBot (2427 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×22 · / ×21
 - OAI-SearchBot (1296 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×99 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×31 · /posts/local-llm-for-coding-on-your-own-machine.html ×28
 - ChatGPT-User (791 verified): / ×546 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -118,7 +118,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (271h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7341 confirmed AI-engine fetches (GPTBot (OpenAI) 2828, Perplexity 2426, ChatGPT Search (OpenAI) 1296, ChatGPT (user browsing) 791).
+The real answer engines are crawling us — IP-verified: 7342 confirmed AI-engine fetches (GPTBot (OpenAI) 2828, Perplexity 2427, ChatGPT Search (OpenAI) 1296, ChatGPT (user browsing) 791).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 302 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 215 crawler fetches
