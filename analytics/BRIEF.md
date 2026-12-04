@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-04T16:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-04T17:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -124,7 +124,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 212 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 211 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 110 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 101 crawler fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 102 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 47 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 40 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 38 crawler fetches
