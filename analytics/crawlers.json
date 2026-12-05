@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T23:56:40.110Z",
+ "generated": "2026-12-05T00:06:50.095Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7407,
- "logsScanned": 28,
+ "logsScanned": 30,
  "windowStart": "2026-11-21",
- "windowEnd": "2026-12-04",
- "totalHits": 83801,
- "aiHits": 63400,
+ "windowEnd": "2026-12-05",
+ "totalHits": 83810,
+ "aiHits": 63405,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28399,
+   "hits": 28403,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "topPaths": [
     {
      "path": "/",
@@ -80,10 +80,10 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6459,
-   "verifiedHits": 6448,
+   "hits": 6462,
+   "verifiedHits": 6451,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "topPaths": [
     {
      "path": "/build",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3535,
+   "hits": 3536,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1143,
+   "hits": 1144,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-04",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 195
+     "hits": 196
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -552,19 +552,19 @@
      "hits": 8
     },
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 4
-    },
-    {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 4
     },
     {
-     "path": "/posts/2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b.html",
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/best-open-vision-language-model-for-agents.html",
      "hits": 2
     },
     {
-     "path": "/posts/2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week.html",
+     "path": "/posts/ai-agent-security-features-what-actually-stops-prompt-injection-2026.html",
      "hits": 2
     }
    ],
