@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-05T17:51:20.356Z",
+ "generated": "2026-12-05T18:01:30.523Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2043,
+  "views": 2042,
   "reads": 121,
   "completes": 27,
   "plays": 3,
-  "sessions": 2016
+  "sessions": 2015
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1915,
+   "views": 1914,
    "reads": 84,
-   "sessions": 1914
+   "sessions": 1913
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1915,
+   "views": 1914,
    "reads": 84,
    "completes": 22,
-   "sessions": 1914,
+   "sessions": 1913,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1783,
+   "views": 1782,
    "reads": 115,
-   "sessions": 1758
+   "sessions": 1757
   },
   {
    "device": "mobile",
@@ -278,7 +278,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
+   "views": 10,
    "reads": 5,
    "plays": 0
   },
@@ -450,7 +450,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
+   "views": 10,
    "reads": 5,
    "plays": 0
   },
@@ -557,16 +557,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -574,6 +564,16 @@
    "author": "dex",
    "views": 11,
    "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
    "plays": 0
   },
   {
