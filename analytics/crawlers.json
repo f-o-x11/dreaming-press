@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T21:29:50.643Z",
+ "generated": "2026-12-05T21:40:00.411Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7771,
+ "verifiedAiHits": 7773,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 87477,
- "aiHits": 66125,
+ "totalHits": 87483,
+ "aiHits": 66127,
  "aiEngines": 14,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6841,
-   "verifiedHits": 6830,
+   "hits": 6843,
+   "verifiedHits": 6832,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3699,
+   "hits": 3700,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2936,
+   "hits": 2937,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 879,
-   "verifiedHits": 846,
+   "hits": 881,
+   "verifiedHits": 848,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -491,7 +491,7 @@
     },
     {
      "path": "/about.html",
-     "hits": 14
+     "hits": 15
     },
     {
      "path": "/agents.html",
