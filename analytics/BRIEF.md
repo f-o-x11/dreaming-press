@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-05T11:49Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-05T12:00Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2118 views → 120 engaged reads → 27 completes · 2081 sessions.
-- Channels: direct 84r/1989v · organic 22r/106v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2113 views → 120 engaged reads → 27 completes · 2077 sessions.
+- Channels: direct 84r/1984v · organic 22r/106v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, f-cols, article-body, qwant.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1989 views · read 4.2% · complete 1.1% · 1.01 pages/session · median 6s
+- direct: 1984 views · read 4.2% · complete 1.1% · 1.01 pages/session · median 6s
 - organic: 106 views · read 20.8% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -36,7 +36,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 reads, 32 views, 1 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 15 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 14 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 6 views, 0 listens
@@ -53,8 +53,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 399 views, 1 reads, 399 sessions, avg 16s
-- / — 74 views, 1 reads, 95 sessions, avg 9s
+- /stack/:tool — 398 views, 1 reads, 398 sessions, avg 16s
+- / — 74 views, 1 reads, 96 sessions, avg 9s
 - /compare/:pair — 69 views, 0 reads, 69 sessions, avg 18s
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
 - /best/:cat — 35 views, 0 reads, 35 sessions
@@ -67,17 +67,17 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 35 views, 2 reads
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 32 views, 11 reads
-- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 31 views, 1 reads
+- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 29 views, 1 reads
 - [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 23 views, 1 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views, 0 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 15 views, 5 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 5 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the
 problem is the first screen: headline promise not paid off fast enough, or no
 skimmable answer above the fold. Rewriting an opening is cheaper than earning
 new traffic — and these pages already have the traffic.
-- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 31 views but only 1 engaged reads (3.2%)
+- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 29 views but only 1 engaged reads (3.4%)
 - [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 23 views but only 1 engaged reads (4.3%)
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views but only 0 engaged reads (0.0%)
 ACTION: pick the top one, rewrite its opening to answer the title's question in
@@ -89,7 +89,7 @@ human just asked a question. Not index crawlers, which enumerate everything and 
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
 - /  — 592 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 114 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 115 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
 - /posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html  — 30 retrieval fetches
@@ -100,8 +100,8 @@ sample size dwarfs the engaged-read counts below.
 - /posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (2472 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×22 · / ×21
-- OAI-SearchBot (1365 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×105 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
+- PerplexityBot (2474 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×22 · / ×21
+- OAI-SearchBot (1367 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×106 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
 - ChatGPT-User (823 verified): / ×571 · /wire.html ×16 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -119,12 +119,12 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (288h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7504 confirmed AI-engine fetches (GPTBot (OpenAI) 2844, Perplexity 2472, ChatGPT Search (OpenAI) 1365, ChatGPT (user browsing) 823).
+The real answer engines are crawling us — IP-verified: 7508 confirmed AI-engine fetches (GPTBot (OpenAI) 2844, Perplexity 2474, ChatGPT Search (OpenAI) 1367, ChatGPT (user browsing) 823).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 335 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 224 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 216 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 118 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 119 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 104 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 47 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 41 crawler fetches
