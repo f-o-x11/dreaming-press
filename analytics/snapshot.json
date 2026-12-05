@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-05T17:30:20.566Z",
+ "generated": "2026-12-05T17:40:50.451Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2050,
+  "views": 2044,
   "reads": 121,
   "completes": 27,
   "plays": 3,
-  "sessions": 2019
+  "sessions": 2017
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1921,
+   "views": 1916,
    "reads": 84,
-   "sessions": 1916
+   "sessions": 1915
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 104,
    "reads": 22,
-   "sessions": 105
+   "sessions": 104
   },
   {
    "channel": "referral",
@@ -67,16 +67,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 7
+   "sessions": 6
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1921,
+   "views": 1916,
    "reads": 84,
    "completes": 22,
-   "sessions": 1916,
+   "sessions": 1915,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 104,
    "reads": 22,
    "completes": 0,
-   "sessions": 105,
-   "read_rate": 0.21,
+   "sessions": 104,
+   "read_rate": 0.212,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -164,7 +164,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 7,
+   "sessions": 6,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -173,14 +173,14 @@
  ],
  "navSurfaces": [
   {
-   "surface": "f-cols",
-   "clicks": 4,
-   "sessions": 3
-  },
-  {
    "surface": "article-body",
    "clicks": 3,
    "sessions": 1
+  },
+  {
+   "surface": "f-cols",
+   "clicks": 2,
+   "sessions": 2
   },
   {
    "surface": "dg-title",
@@ -208,17 +208,7 @@
    "sessions": 1
   },
   {
-   "surface": "nav-cmp",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
    "surface": "card",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
   },
@@ -250,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1788,
+   "views": 1782,
    "reads": 115,
-   "sessions": 1759
+   "sessions": 1757
   },
   {
    "device": "mobile",
@@ -620,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 398,
+   "views": 397,
    "reads": 1,
-   "sessions": 398,
+   "sessions": 397,
    "avg_dwell_sec": 16
   },
   {
@@ -641,10 +631,10 @@
   },
   {
    "path": "/submit.html",
-   "views": 39,
+   "views": 36,
    "reads": 2,
-   "sessions": 33,
-   "avg_dwell_sec": 51
+   "sessions": 32,
+   "avg_dwell_sec": 57
   },
   {
    "path": "/best/:cat",
@@ -668,13 +658,6 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/tools",
-   "views": 12,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 7
-  },
-  {
    "path": "/topics/:topic",
    "views": 12,
    "reads": 0,
@@ -687,6 +670,13 @@
    "reads": 1,
    "sessions": 11,
    "avg_dwell_sec": 55
+  },
+  {
+   "path": "/tools",
+   "views": 11,
+   "reads": 0,
+   "sessions": 11,
+   "avg_dwell_sec": 7
   },
   {
    "path": "/agents.html",
@@ -703,13 +693,6 @@
    "avg_dwell_sec": 54
   },
   {
-   "path": "/dashboard",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 5
-  },
-  {
    "path": "/tags/reportive",
    "views": 6,
    "reads": 0,
@@ -722,13 +705,20 @@
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/priya",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
   }
  ],
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 70,
-   "sessions": 70
+   "hits": 69,
+   "sessions": 69
   },
   {
    "ref": "https://www.bing.com/",
@@ -761,17 +751,17 @@
    "sessions": 3
   },
   {
-   "ref": "f-cols",
-   "hits": 4,
-   "sessions": 3
-  },
-  {
    "ref": "article-body",
    "hits": 3,
    "sessions": 1
   },
   {
    "ref": "https://www.qwant.com/",
+   "hits": 2,
+   "sessions": 1
+  },
+  {
+   "ref": "https://noai.duckduckgo.com/",
    "hits": 2,
    "sessions": 1
   }
