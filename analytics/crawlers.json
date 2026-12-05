@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T08:33:30.168Z",
+ "generated": "2026-12-05T08:43:50.220Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7473,
+ "verifiedAiHits": 7474,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 85245,
- "aiHits": 64530,
+ "totalHits": 85314,
+ "aiHits": 64583,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29181,
+   "hits": 29189,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6585,
-   "verifiedHits": 6574,
+   "hits": 6589,
+   "verifiedHits": 6578,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6245,
+   "hits": 6251,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5810,
+   "hits": 5813,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -170,6 +170,39 @@
     {
      "path": "/newsroom",
      "hits": 14
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "ClaudeBot",
+   "label": "ClaudeBot (Anthropic)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 5754,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-05",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 56
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 45
+    },
+    {
+     "path": "/stack.html",
+     "hits": 13
+    },
+    {
+     "path": "/wire.html",
+     "hits": 13
+    },
+    {
+     "path": "/tags/howto",
+     "hits": 12
     }
    ],
    "verifiable": false
@@ -203,39 +236,6 @@
     {
      "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 10
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "ClaudeBot",
-   "label": "ClaudeBot (Anthropic)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 5716,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-05",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 53
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 45
-    },
-    {
-     "path": "/stack.html",
-     "hits": 13
-    },
-    {
-     "path": "/wire.html",
-     "hits": 13
-    },
-    {
-     "path": "/tags/howto",
-     "hits": 12
     }
    ],
    "verifiable": false
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2861,
+   "hits": 2869,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1363,
-   "verifiedHits": 1351,
+   "hits": 1364,
+   "verifiedHits": 1352,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1129,
+   "hits": 1130,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
