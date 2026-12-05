@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T15:06:20.109Z",
+ "generated": "2026-12-05T15:16:30.212Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7718,
+ "verifiedAiHits": 7721,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 86521,
- "aiHits": 65519,
+ "totalHits": 86543,
+ "aiHits": 65527,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29634,
+   "hits": 29635,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6705,
-   "verifiedHits": 6694,
+   "hits": 6710,
+   "verifiedHits": 6699,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6383,
+   "hits": 6387,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5871,
+   "hits": 5878,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3650,
+   "hits": 3652,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 867,
-   "verifiedHits": 834,
+   "hits": 870,
+   "verifiedHits": 837,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -491,11 +491,11 @@
     },
     {
      "path": "/about.html",
-     "hits": 13
+     "hits": 14
     },
     {
      "path": "/agents.html",
-     "hits": 10
+     "hits": 11
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
