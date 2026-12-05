@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T00:59:10.000Z",
+ "generated": "2026-12-05T01:09:40.218Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7413,
+ "verifiedAiHits": 7415,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 83906,
- "aiHits": 63470,
+ "totalHits": 83946,
+ "aiHits": 63502,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28446,
+   "hits": 28464,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8549,
+   "hits": 8550,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6474,
-   "verifiedHits": 6463,
+   "hits": 6476,
+   "verifiedHits": 6465,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6098,
+   "hits": 6105,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5768,
+   "hits": 5774,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1341,
-   "verifiedHits": 1329,
+   "hits": 1343,
+   "verifiedHits": 1331,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 102
+     "hits": 103
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1145,
+   "hits": 1146,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -575,11 +575,19 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 116,
+   "hits": 119,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "topPaths": [
+    {
+     "path": "/posts/how-to-handle-tool-errors-in-an-ai-agent",
+     "hits": 1
+    },
+    {
+     "path": "/posts/how-to-handle-tool-errors-in-an-ai-agent.html",
+     "hits": 1
+    },
     {
      "path": "/posts/e2b-vs-modal-vs-daytona-agent-sandboxes.html",
      "hits": 1
@@ -590,14 +598,6 @@
     },
     {
      "path": "/posts/how-to-keep-your-code-out-of-model-training.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/2026-06-21-deepgram-vs-assemblyai-vs-whisper-voice-agents",
-     "hits": 1
-    },
-    {
-     "path": "/posts/2026-06-21-deepgram-vs-assemblyai-vs-whisper-voice-agents.html",
      "hits": 1
     }
    ],
