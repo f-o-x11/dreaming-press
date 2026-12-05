@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T06:08:39.993Z",
+ "generated": "2026-12-05T06:18:50.142Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7460,
+ "verifiedAiHits": 7461,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 84806,
- "aiHits": 64185,
+ "totalHits": 84831,
+ "aiHits": 64206,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28984,
+   "hits": 28993,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6192,
+   "hits": 6200,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3579,
+   "hits": 3581,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1353,
-   "verifiedHits": 1341,
+   "hits": 1354,
+   "verifiedHits": 1342,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1159,
+   "hits": 1160,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 726,
-   "verifiedHits": 528,
+   "hits": 728,
+   "verifiedHits": 530,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 119,
+   "hits": 121,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-05",
@@ -589,15 +589,15 @@
      "hits": 1
     },
     {
+     "path": "/series/opus-5-upgrade",
+     "hits": 1
+    },
+    {
      "path": "/posts/e2b-vs-modal-vs-daytona-agent-sandboxes.html",
      "hits": 1
     },
     {
      "path": "/posts/how-to-keep-your-code-out-of-model-training",
-     "hits": 1
-    },
-    {
-     "path": "/posts/how-to-keep-your-code-out-of-model-training.html",
      "hits": 1
     }
    ],
