@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-05T16:07Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-05T16:17Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 398 views, 1 reads, 398 sessions, avg 16s
+- /stack/:tool — 397 views, 1 reads, 397 sessions, avg 16s
 - / — 74 views, 1 reads, 96 sessions, avg 9s
 - /compare/:pair — 40 views, 0 reads, 40 sessions, avg 18s
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
@@ -115,7 +115,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (292h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (293h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 7724 confirmed AI-engine fetches (GPTBot (OpenAI) 2844, Perplexity 2665, ChatGPT Search (OpenAI) 1377, ChatGPT (user browsing) 838).
@@ -126,7 +126,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 121 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 105 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 51 crawler fetches
-- /posts/best-llm-for-creative-writing-october-2026.html  — 42 crawler fetches
+- /posts/best-llm-for-creative-writing-october-2026.html  — 43 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 40 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 36 crawler fetches
 - /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 33 crawler fetches
