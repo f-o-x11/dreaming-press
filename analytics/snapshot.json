@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:27:20.705Z",
+ "generated": "2026-12-05T10:37:30.520Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2121,
-  "reads": 121,
+  "views": 2120,
+  "reads": 120,
   "completes": 27,
   "plays": 3,
-  "sessions": 2084
+  "sessions": 2083
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1991,
    "reads": 84,
-   "sessions": 1981
+   "sessions": 1980
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 9,
-   "sessions": 10
+   "views": 11,
+   "reads": 8,
+   "sessions": 9
   },
   {
    "channel": "ai",
@@ -70,7 +70,7 @@
    "views": 1991,
    "reads": 84,
    "completes": 22,
-   "sessions": 1981,
+   "sessions": 1980,
    "read_rate": 0.042,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 9,
+   "views": 11,
+   "reads": 8,
    "completes": 2,
-   "sessions": 10,
-   "read_rate": 0.75,
-   "complete_rate": 0.167,
-   "pages_per_session": 1.2,
+   "sessions": 9,
+   "read_rate": 0.727,
+   "complete_rate": 0.182,
+   "pages_per_session": 1.22,
    "median_dwell_sec": null
   },
   {
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1834,
-   "reads": 114,
-   "sessions": 1803
+   "views": 1833,
+   "reads": 113,
+   "sessions": 1802
   },
   {
    "device": "mobile",
@@ -759,11 +759,6 @@
    "sessions": 3
   },
   {
-   "ref": "https://kagi.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "f-cols",
    "hits": 4,
    "sessions": 3
@@ -771,6 +766,11 @@
   {
    "ref": "article-body",
    "hits": 3,
+   "sessions": 1
+  },
+  {
+   "ref": "https://www.qwant.com/",
+   "hits": 2,
    "sessions": 1
   }
  ]
