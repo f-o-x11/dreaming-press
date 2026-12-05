@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T09:25:05.314Z",
+ "generated": "2026-12-05T09:35:30.298Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7478,
+ "verifiedAiHits": 7479,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 85448,
- "aiHits": 64685,
+ "totalHits": 85485,
+ "aiHits": 64721,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29226,
+   "hits": 29246,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8577,
+   "hits": 8578,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6262,
+   "hits": 6273,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -132,7 +132,7 @@
     },
     {
      "path": "/stack.html",
-     "hits": 8
+     "hits": 9
     },
     {
      "path": "/apps",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3600,
+   "hits": 3601,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1167,
+   "hits": 1170,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 201
+     "hits": 202
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 848,
-   "verifiedHits": 815,
+   "hits": 849,
+   "verifiedHits": 816,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
     {
      "path": "/",
-     "hits": 567
+     "hits": 568
     },
     {
      "path": "/wire.html",
