@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-05T16:49:10.520Z",
+ "generated": "2026-12-05T16:59:40.628Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 2,
+  "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 2055,
-  "reads": 120,
+  "reads": 121,
   "completes": 27,
   "plays": 3,
   "sessions": 2019
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1927,
+   "views": 1926,
    "reads": 84,
-   "sessions": 1917
+   "sessions": 1916
   },
   {
    "channel": "organic",
@@ -52,6 +52,12 @@
    "sessions": 2
   },
   {
+   "channel": "campaign:openbot",
+   "views": 1,
+   "reads": 1,
+   "sessions": 1
+  },
+  {
    "channel": "campaign:openai",
    "views": 1,
    "reads": 0,
@@ -67,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1927,
+   "views": 1926,
    "reads": 84,
    "completes": 22,
-   "sessions": 1917,
+   "sessions": 1916,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -138,6 +144,17 @@
    "completes": 0,
    "sessions": 1,
    "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "campaign:openbot",
+   "views": 1,
+   "reads": 1,
+   "completes": 0,
+   "sessions": 1,
+   "read_rate": 1,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -249,7 +266,7 @@
   {
    "device": "desktop",
    "views": 1788,
-   "reads": 114,
+   "reads": 115,
    "sessions": 1758
   },
   {
