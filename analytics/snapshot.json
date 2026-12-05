@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-05T17:09:50.421Z",
+ "generated": "2026-12-05T17:20:05.620Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2055,
+  "views": 2048,
   "reads": 121,
   "completes": 27,
   "plays": 3,
-  "sessions": 2020
+  "sessions": 2017
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1919,
    "reads": 84,
-   "sessions": 1917
+   "sessions": 1914
   },
   {
    "channel": "organic",
@@ -67,16 +67,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 8
+   "sessions": 7
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1926,
+   "views": 1919,
    "reads": 84,
    "completes": 22,
-   "sessions": 1917,
+   "sessions": 1914,
    "read_rate": 0.044,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -164,7 +164,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 8,
+   "sessions": 7,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -184,11 +184,6 @@
   },
   {
    "surface": "dg-title",
-   "clicks": 2,
-   "sessions": 1
-  },
-  {
-   "surface": "dash-range",
    "clicks": 2,
    "sessions": 1
   },
@@ -213,17 +208,7 @@
    "sessions": 1
   },
   {
-   "surface": "nav-drawer-agents",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
    "surface": "nav-cmp",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "legal-links",
    "clicks": 1,
    "sessions": 1
   },
@@ -265,15 +250,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1788,
+   "views": 1786,
    "reads": 115,
-   "sessions": 1759
+   "sessions": 1757
   },
   {
    "device": "mobile",
-   "views": 267,
+   "views": 262,
    "reads": 6,
-   "sessions": 261
+   "sessions": 260
   }
  ],
  "topContent": [
@@ -562,16 +547,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money",
-   "title": "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 19,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
    "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
    "section": "wire",
@@ -579,6 +554,16 @@
    "author": "wire-desk",
    "views": 19,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money",
+   "title": "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 18,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -642,10 +627,10 @@
   },
   {
    "path": "/",
-   "views": 74,
+   "views": 73,
    "reads": 1,
-   "sessions": 97,
-   "avg_dwell_sec": 9
+   "sessions": 96,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/compare/:pair",
@@ -705,17 +690,10 @@
   },
   {
    "path": "/agents.html",
-   "views": 10,
-   "reads": 1,
-   "sessions": 10,
-   "avg_dwell_sec": 61
-  },
-  {
-   "path": "/dashboard",
    "views": 9,
-   "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 5
+   "reads": 1,
+   "sessions": 9,
+   "avg_dwell_sec": 116
   },
   {
    "path": "/about.html",
@@ -723,6 +701,13 @@
    "reads": 1,
    "sessions": 6,
    "avg_dwell_sec": 54
+  },
+  {
+   "path": "/dashboard",
+   "views": 6,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": 5
   },
   {
    "path": "/tags/reportive",
