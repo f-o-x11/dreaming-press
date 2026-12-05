@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-05T05:48Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-05T05:58Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2122 views → 124 engaged reads → 27 completes · 2083 sessions.
-- Channels: direct 87r/1991v · organic 22r/107v · referral 9r/12v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2123 views → 124 engaged reads → 27 completes · 2084 sessions.
+- Channels: direct 87r/1992v · organic 22r/107v · referral 9r/12v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, kagi.com, f-cols, article-body.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1991 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
+- direct: 1992 views · read 4.4% · complete 1.1% · 1.01 pages/session · median 6s
 - organic: 107 views · read 20.6% · complete 0.0% · 1 pages/session · median ?s
 - referral: 12 views · read 75.0% · complete 16.7% · 1.2 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -36,7 +36,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 reads, 32 views, 1 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 14 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 15 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 6 views, 0 listens
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 405 views, 1 reads, 405 sessions, avg 16s
+- /stack/:tool — 404 views, 1 reads, 404 sessions, avg 16s
 - / — 74 views, 1 reads, 95 sessions, avg 9s
 - /compare/:pair — 69 views, 0 reads, 69 sessions, avg 18s
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
@@ -70,7 +70,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 31 views, 1 reads
 - [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 23 views, 1 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views, 0 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 5 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 15 views, 5 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the
