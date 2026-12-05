@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T02:32:10.204Z",
+ "generated": "2026-12-05T02:42:40.012Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7420,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 84246,
- "aiHits": 63723,
+ "totalHits": 84261,
+ "aiHits": 63729,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28652,
+   "hits": 28658,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6502,
-   "verifiedHits": 6491,
+   "hits": 6508,
+   "verifiedHits": 6497,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3552,
+   "hits": 3554,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -259,15 +259,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/mcp-stateless-load-balancer-deploy-guide.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/claude-code-vs-code-setup-guide-september-2026.html",
      "hits": 3
     },
     {
      "path": "/posts/the-tidd-cycle.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/how-to-mark-ai-generated-images-c2pa-eu-ai-act.html",
      "hits": 3
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1113,
+   "hits": 1114,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
