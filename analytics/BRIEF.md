@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-05T15:16Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-05T15:26Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2080 views → 120 engaged reads → 27 completes · 2044 sessions.
-- Channels: direct 84r/1951v · organic 22r/106v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2076 views → 120 engaged reads → 27 completes · 2040 sessions.
+- Channels: direct 84r/1948v · organic 22r/105v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/2v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, f-cols, article-body, qwant.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1951 views · read 4.3% · complete 1.1% · 1.01 pages/session · median 5s
-- organic: 106 views · read 20.8% · complete 0.0% · 1 pages/session · median ?s
+- direct: 1948 views · read 4.3% · complete 1.1% · 1.01 pages/session · median 5s
+- organic: 105 views · read 21.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.75 pages/session · median 64s
@@ -36,7 +36,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 reads, 32 views, 1 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 13 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 12 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 6 views, 0 listens
@@ -58,8 +58,8 @@ so what these earn from humans is the other half of the picture.
 - /compare/:pair — 55 views, 0 reads, 55 sessions, avg 18s
 - /submit.html — 39 views, 2 reads, 33 sessions, avg 51s
 - /best/:cat — 35 views, 0 reads, 35 sessions
-- /build — 29 views, 0 reads, 29 sessions
-- /alternatives/:tool — 14 views, 0 reads, 14 sessions, avg 3s
+- /build — 30 views, 0 reads, 30 sessions
+- /alternatives/:tool — 13 views, 0 reads, 13 sessions, avg 3s
 - /topics/:topic — 12 views, 0 reads, 12 sessions, avg 12s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -70,7 +70,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 28 views, 1 reads
 - [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 19 views, 1 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views, 0 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 13 views, 5 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 12 views, 5 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the

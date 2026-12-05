@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-05T15:16:30.494Z",
+ "generated": "2026-12-05T15:26:40.275Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2080,
+  "views": 2076,
   "reads": 120,
   "completes": 27,
   "plays": 3,
-  "sessions": 2044
+  "sessions": 2040
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1951,
+   "views": 1948,
    "reads": 84,
-   "sessions": 1941
+   "sessions": 1938
   },
   {
    "channel": "organic",
-   "views": 106,
+   "views": 105,
    "reads": 22,
-   "sessions": 106
+   "sessions": 105
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1951,
+   "views": 1948,
    "reads": 84,
    "completes": 22,
-   "sessions": 1941,
+   "sessions": 1938,
    "read_rate": 0.043,
    "complete_rate": 0.011,
    "pages_per_session": 1.01,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 106,
+   "views": 105,
    "reads": 22,
    "completes": 0,
-   "sessions": 106,
-   "read_rate": 0.208,
+   "sessions": 105,
+   "read_rate": 0.21,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1813,
+   "views": 1809,
    "reads": 113,
-   "sessions": 1783
+   "sessions": 1779
   },
   {
    "device": "mobile",
@@ -286,7 +286,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 5,
    "plays": 0
   },
@@ -458,7 +458,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 5,
    "plays": 0
   },
@@ -570,7 +570,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 5,
    "plays": 0
   },
@@ -653,16 +653,16 @@
   },
   {
    "path": "/build",
-   "views": 29,
+   "views": 30,
    "reads": 0,
-   "sessions": 29,
+   "sessions": 30,
    "avg_dwell_sec": null
   },
   {
    "path": "/alternatives/:tool",
-   "views": 14,
+   "views": 13,
    "reads": 0,
-   "sessions": 14,
+   "sessions": 13,
    "avg_dwell_sec": 3
   },
   {
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 71,
-   "sessions": 71
+   "hits": 70,
+   "sessions": 70
   },
   {
    "ref": "https://www.bing.com/",
