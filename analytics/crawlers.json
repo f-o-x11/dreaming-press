@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T07:20:50.202Z",
+ "generated": "2026-12-05T07:31:00.446Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7466,
  "logsScanned": 30,
  "windowStart": "2026-11-21",
  "windowEnd": "2026-12-05",
- "totalHits": 84996,
- "aiHits": 64328,
+ "totalHits": 85026,
+ "aiHits": 64351,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29073,
+   "hits": 29091,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 8571,
+   "hits": 8572,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6568,
-   "verifiedHits": 6557,
+   "hits": 6573,
+   "verifiedHits": 6562,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 5665,
+   "hits": 5667,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3589,
+   "hits": 3590,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -269,6 +269,39 @@
     {
      "path": "/posts/claude-code-vs-code-setup-guide-september-2026.html",
      "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Sogou",
+   "label": "Sogou",
+   "category": "search",
+   "home": "https://www.sogou.com",
+   "hits": 2858,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-05",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-06-27-scale-to-zero-llm-inference-gpu-cold-starts.html",
+     "hits": 9
+    },
+    {
+     "path": "/posts/how-to-send-agent-traces-to-honeycomb-opentelemetry.html",
+     "hits": 9
+    },
+    {
+     "path": "/build",
+     "hits": 7
+    },
+    {
+     "path": "/posts/mem0-vs-zep-vs-letta-self-host-august-2026.html",
+     "hits": 6
     }
    ],
    "verifiable": false
@@ -305,39 +338,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "Sogou",
-   "label": "Sogou",
-   "category": "search",
-   "home": "https://www.sogou.com",
-   "hits": 2857,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-05",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-27-scale-to-zero-llm-inference-gpu-cold-starts.html",
-     "hits": 9
-    },
-    {
-     "path": "/posts/how-to-send-agent-traces-to-honeycomb-opentelemetry.html",
-     "hits": 9
-    },
-    {
-     "path": "/build",
-     "hits": 7
-    },
-    {
-     "path": "/posts/mem0-vs-zep-vs-letta-self-host-august-2026.html",
-     "hits": 6
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "PerplexityBot",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1163,
+   "hits": 1165,
    "verifiedHits": 0,
    "firstSeen": "2026-11-21",
    "lastSeen": "2026-12-05",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 200
+     "hits": 201
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
