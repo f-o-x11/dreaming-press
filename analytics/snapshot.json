@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-05T18:32:30.408Z",
+ "generated": "2026-12-05T18:42:50.458Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 4,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2042,
+  "views": 2043,
   "reads": 121,
   "completes": 27,
   "plays": 3,
-  "sessions": 2015
+  "sessions": 2016
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1913,
+   "views": 1915,
    "reads": 84,
-   "sessions": 1912
+   "sessions": 1913
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 104,
    "reads": 22,
-   "sessions": 105
+   "sessions": 104
   },
   {
    "channel": "referral",
@@ -73,22 +73,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1913,
+   "views": 1915,
    "reads": 84,
    "completes": 22,
-   "sessions": 1912,
+   "sessions": 1913,
    "read_rate": 0.044,
-   "complete_rate": 0.012,
+   "complete_rate": 0.011,
    "pages_per_session": 1,
    "median_dwell_sec": 5
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 104,
    "reads": 22,
    "completes": 0,
-   "sessions": 105,
-   "read_rate": 0.21,
+   "sessions": 104,
+   "read_rate": 0.212,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1782,
+   "views": 1783,
    "reads": 115,
-   "sessions": 1757
+   "sessions": 1758
   },
   {
    "device": "mobile",
@@ -308,7 +308,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
-   "views": 6,
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -480,7 +480,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
-   "views": 6,
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -651,18 +651,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/alternatives/:tool",
-   "views": 12,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 3
-  },
-  {
    "path": "/topics/:topic",
    "views": 12,
    "reads": 0,
    "sessions": 12,
    "avg_dwell_sec": 12
+  },
+  {
+   "path": "/alternatives/:tool",
+   "views": 11,
+   "reads": 0,
+   "sessions": 11,
+   "avg_dwell_sec": 3
   },
   {
    "path": "/authors/dex",
