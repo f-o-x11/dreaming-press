@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T00:15:20.131Z",
+ "generated": "2026-12-06T00:25:50.011Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7154,
+ "verifiedAiHits": 7156,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 81553,
- "aiHits": 61429,
+ "totalHits": 81595,
+ "aiHits": 61457,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28131,
+   "hits": 28152,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6373,
-   "verifiedHits": 6362,
+   "hits": 6375,
+   "verifiedHits": 6364,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6166,
+   "hits": 6170,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -179,10 +179,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5525,
+   "hits": 5529,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/build",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3648,
+   "hits": 3651,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -259,15 +259,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/langfuse-vs-opik-vs-phoenix-open-source-self-host-observability.html",
+     "hits": 3
+    },
+    {
      "path": "/posts/mcp-stateless-load-balancer-deploy-guide.html",
      "hits": 3
     },
     {
      "path": "/posts/context-offloading-for-ai-agents.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/laminar-vs-langfuse-agent-native-observability.html",
      "hits": 3
     }
    ],
@@ -311,10 +311,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2751,
+   "hits": 2756,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
@@ -330,7 +330,7 @@
     },
     {
      "path": "/build",
-     "hits": 6
+     "hits": 7
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -410,10 +410,10 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1161,
+   "hits": 1162,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 823,
-   "verifiedHits": 790,
+   "hits": 825,
+   "verifiedHits": 792,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
-     "hits": 547
+     "hits": 548
     },
     {
      "path": "/wire.html",
