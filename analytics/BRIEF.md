@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-06T00:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T00:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 391 views, 1 reads, 391 sessions, avg 20s
+- /stack/:tool — 392 views, 1 reads, 392 sessions, avg 20s
 - / — 70 views, 1 reads, 93 sessions, avg 8s
 - /compare/:pair — 37 views, 0 reads, 37 sessions, avg 18s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
@@ -69,7 +69,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 32 views, 11 reads
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 28 views, 1 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 19 views, 0 reads
-- [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 16 views, 1 reads
+- [wire] "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model" — 15 views, 1 reads
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 11 views, 1 reads
 
 ## Arrived but left (fix these openings first)
@@ -99,7 +99,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (2310 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×20 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×19
+- PerplexityBot (2312 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×20 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×19
 - OAI-SearchBot (1272 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×108 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /tools ×29
 - ChatGPT-User (790 verified): / ×547 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -115,10 +115,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (300h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (301h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7151 confirmed AI-engine fetches (GPTBot (OpenAI) 2779, Perplexity 2310, ChatGPT Search (OpenAI) 1272, ChatGPT (user browsing) 790).
+The real answer engines are crawling us — IP-verified: 7154 confirmed AI-engine fetches (GPTBot (OpenAI) 2780, Perplexity 2312, ChatGPT Search (OpenAI) 1272, ChatGPT (user browsing) 790).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 310 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 234 crawler fetches
