@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-06T16:31:00.455Z",
+ "generated": "2026-12-06T16:41:30.814Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 4,
   "todayReads": 3,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1996,
+  "views": 1998,
   "reads": 121,
   "completes": 27,
   "plays": 4,
-  "sessions": 1978
+  "sessions": 1980
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1875,
+   "views": 1877,
    "reads": 84,
-   "sessions": 1882
+   "sessions": 1884
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1875,
+   "views": 1877,
    "reads": 84,
    "completes": 22,
-   "sessions": 1882,
+   "sessions": 1884,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1725,
+   "views": 1724,
    "reads": 115,
-   "sessions": 1709
+   "sessions": 1708
   },
   {
    "device": "mobile",
-   "views": 271,
+   "views": 274,
    "reads": 6,
-   "sessions": 269
+   "sessions": 272
   }
  ],
  "topContent": [
@@ -537,16 +537,6 @@
    "plays": 1
   },
   {
-   "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
-   "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 11,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -554,6 +544,16 @@
    "author": "dex",
    "views": 10,
    "reads": 5,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
+   "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 10,
+   "reads": 0,
    "plays": 0
   },
   {
@@ -631,16 +631,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 30,
+   "views": 31,
    "reads": 0,
-   "sessions": 30,
-   "avg_dwell_sec": null
-  },
-  {
-   "path": "/build",
-   "views": 30,
-   "reads": 0,
-   "sessions": 30,
+   "sessions": 31,
    "avg_dwell_sec": null
   },
   {
@@ -649,6 +642,13 @@
    "reads": 0,
    "sessions": 30,
    "avg_dwell_sec": 18
+  },
+  {
+   "path": "/build",
+   "views": 29,
+   "reads": 0,
+   "sessions": 29,
+   "avg_dwell_sec": null
   },
   {
    "path": "/authors/dex",
