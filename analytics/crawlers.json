@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T09:25:50.301Z",
+ "generated": "2026-12-06T09:36:20.431Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7197,
+ "verifiedAiHits": 7202,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 82968,
- "aiHits": 62287,
+ "totalHits": 83005,
+ "aiHits": 62318,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28773,
+   "hits": 28784,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6521,
-   "verifiedHits": 6510,
+   "hits": 6523,
+   "verifiedHits": 6512,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6288,
+   "hits": 6293,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -344,18 +344,18 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2327,
-   "verifiedHits": 2315,
+   "hits": 2331,
+   "verifiedHits": 2319,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
-     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
+     "path": "/",
      "hits": 22
     },
     {
-     "path": "/",
-     "hits": 20
+     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
+     "hits": 22
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 835,
-   "verifiedHits": 802,
+   "hits": 836,
+   "verifiedHits": 803,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
-     "hits": 557
+     "hits": 558
     },
     {
      "path": "/wire.html",
@@ -509,7 +509,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 774,
+   "hits": 778,
    "verifiedHits": 539,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -641,7 +641,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 44,
+   "hits": 54,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-06",
@@ -663,7 +663,7 @@
      "hits": 1
     },
     {
-     "path": "/application.yml",
+     "path": "/compare/fireworks-ai-vs-fal",
      "hits": 1
     }
    ],
