@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T22:12:49.973Z",
+ "generated": "2026-12-06T22:23:10.432Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7298,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 85502,
- "aiHits": 64280,
+ "totalHits": 85527,
+ "aiHits": 64294,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29931,
+   "hits": 29935,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6756,
-   "verifiedHits": 6745,
+   "hits": 6761,
+   "verifiedHits": 6750,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6537,
+   "hits": 6545,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -137,6 +137,39 @@
     {
      "path": "/authors/wire-desk",
      "hits": 8
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 5781,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-22",
+   "lastSeen": "2026-12-06",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 27
+    },
+    {
+     "path": "/comparisons",
+     "hits": 24
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 19
+    },
+    {
+     "path": "/wire.html",
+     "hits": 15
+    },
+    {
+     "path": "/newsroom",
+     "hits": 13
     }
    ],
    "verifiable": false
@@ -170,39 +203,6 @@
     {
      "path": "/posts/2026-07-19-founders-wire-model-and-runtime-wave.html",
      "hits": 9
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 5776,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-06",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 27
-    },
-    {
-     "path": "/comparisons",
-     "hits": 24
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 19
-    },
-    {
-     "path": "/wire.html",
-     "hits": 15
-    },
-    {
-     "path": "/newsroom",
-     "hits": 13
     }
    ],
    "verifiable": false
@@ -278,18 +278,18 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3046,
+   "hits": 3047,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
-     "path": "/",
+     "path": "/build",
      "hits": 16
     },
     {
-     "path": "/build",
-     "hits": 15
+     "path": "/",
+     "hits": 16
     },
     {
      "path": "/posts/2026-06-27-scale-to-zero-llm-inference-gpu-cold-starts.html",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1212,
+   "hits": 1214,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
