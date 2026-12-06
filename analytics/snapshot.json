@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:04:20.457Z",
+ "generated": "2026-12-06T04:14:50.278Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2039,
-  "reads": 121,
-  "completes": 27,
+  "views": 2037,
+  "reads": 120,
+  "completes": 26,
   "plays": 3,
-  "sessions": 2019
+  "sessions": 2017
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1910,
-   "reads": 84,
+   "reads": 83,
    "sessions": 1915
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 103,
    "reads": 22,
-   "sessions": 105
+   "sessions": 103
   },
   {
    "channel": "referral",
@@ -74,21 +74,21 @@
   {
    "channel": "direct",
    "views": 1910,
-   "reads": 84,
-   "completes": 22,
+   "reads": 83,
+   "completes": 21,
    "sessions": 1915,
-   "read_rate": 0.044,
-   "complete_rate": 0.012,
+   "read_rate": 0.043,
+   "complete_rate": 0.011,
    "pages_per_session": 1,
    "median_dwell_sec": 5
   },
   {
    "channel": "organic",
-   "views": 105,
+   "views": 103,
    "reads": 22,
    "completes": 0,
-   "sessions": 105,
-   "read_rate": 0.21,
+   "sessions": 103,
+   "read_rate": 0.214,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1771,
-   "reads": 115,
-   "sessions": 1753
+   "views": 1768,
+   "reads": 114,
+   "sessions": 1750
   },
   {
    "device": "mobile",
-   "views": 268,
+   "views": 269,
    "reads": 6,
-   "sessions": 266
+   "sessions": 267
   }
  ],
  "topContent": [
@@ -567,16 +567,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money",
-   "title": "The Founder's Wire, November 21: Washington Puts a License on the Chips Inside Overseas Data Centers, Meta's Agent Moves Into a $300 Pocket Charm, and the Money Keeps Funding the Layer Above the Model",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 10,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "local-llm-for-coding-on-your-own-machine",
    "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
    "section": "stack",
@@ -604,6 +594,16 @@
    "author": "dex",
    "views": 9,
    "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
+   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 9,
+   "reads": 3,
    "plays": 0
   }
  ],
@@ -717,8 +717,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 71,
-   "sessions": 71
+   "hits": 69,
+   "sessions": 69
   },
   {
    "ref": "https://www.bing.com/",
