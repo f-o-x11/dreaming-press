@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T10:28Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T10:38Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2043 views → 121 engaged reads → 27 completes · 2024 sessions.
-- Channels: direct 84r/1918v · organic 22r/100v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2040 views → 121 engaged reads → 27 completes · 2021 sessions.
+- Channels: direct 84r/1916v · organic 22r/99v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1918 views · read 4.4% · complete 1.1% · 1 pages/session · median 5s
-- organic: 100 views · read 22.0% · complete 0.0% · 1 pages/session · median ?s
+- direct: 1916 views · read 4.4% · complete 1.1% · 1 pages/session · median 5s
+- organic: 99 views · read 22.2% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
 - social: 3 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -60,7 +60,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
 - /compare/:pair — 32 views, 0 reads, 32 sessions, avg 18s
-- /best/:cat — 31 views, 0 reads, 31 sessions
+- /best/:cat — 30 views, 0 reads, 30 sessions
 - /alternatives/:tool — 11 views, 0 reads, 11 sessions, avg 3s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -122,7 +122,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 7211 confirmed AI-engine fetches (GPTBot (OpenAI) 2785, Perplexity 2319, ChatGPT Search (OpenAI) 1302, ChatGPT (user browsing) 805).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 323 crawler fetches
+- /build  — 324 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 235 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 228 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 125 crawler fetches
