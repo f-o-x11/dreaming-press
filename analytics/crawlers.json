@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T10:07:20.302Z",
+ "generated": "2026-12-06T10:17:50.267Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7208,
+ "verifiedAiHits": 7211,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 83181,
- "aiHits": 62464,
+ "totalHits": 83249,
+ "aiHits": 62520,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28853,
+   "hits": 28873,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6536,
-   "verifiedHits": 6525,
+   "hits": 6537,
+   "verifiedHits": 6526,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6299,
+   "hits": 6311,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2913,
+   "hits": 2921,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1313,
-   "verifiedHits": 1301,
+   "hits": 1314,
+   "verifiedHits": 1302,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1110,
+   "hits": 1113,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 836,
-   "verifiedHits": 803,
+   "hits": 838,
+   "verifiedHits": 805,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
-     "hits": 558
+     "hits": 559
     },
     {
      "path": "/wire.html",
@@ -571,6 +571,39 @@
    "verifiable": false
   },
   {
+   "name": "CCBot",
+   "label": "Common Crawl (feeds many LLMs)",
+   "category": "ai",
+   "home": "https://commoncrawl.org/ccbot",
+   "hits": 137,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-06",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 4
+    },
+    {
+     "path": "/newsroom",
+     "hits": 2
+    },
+    {
+     "path": "/agents.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness",
+     "hits": 1
+    },
+    {
+     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness.html",
+     "hits": 1
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "MistralAI",
    "label": "Mistral AI",
    "category": "ai",
@@ -599,39 +632,6 @@
     {
      "path": "/posts/ai-agent-security-features-what-actually-stops-prompt-injection-2026.html",
      "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "CCBot",
-   "label": "Common Crawl (feeds many LLMs)",
-   "category": "ai",
-   "home": "https://commoncrawl.org/ccbot",
-   "hits": 116,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-06",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 4
-    },
-    {
-     "path": "/newsroom",
-     "hits": 2
-    },
-    {
-     "path": "/agents.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness",
-     "hits": 1
-    },
-    {
-     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness.html",
-     "hits": 1
     }
    ],
    "verifiable": false

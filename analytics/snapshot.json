@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-06T10:07:20.612Z",
+ "generated": "2026-12-06T10:17:50.590Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 2,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2043,
-  "reads": 122,
+  "views": 2042,
+  "reads": 121,
   "completes": 27,
   "plays": 4,
-  "sessions": 2024
+  "sessions": 2023
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 101,
-   "reads": 23,
-   "sessions": 101
+   "views": 100,
+   "reads": 22,
+   "sessions": 100
   },
   {
    "channel": "referral",
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 101,
-   "reads": 23,
+   "views": 100,
+   "reads": 22,
    "completes": 0,
-   "sessions": 101,
-   "read_rate": 0.228,
+   "sessions": 100,
+   "read_rate": 0.22,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1765,
-   "reads": 116,
-   "sessions": 1748
+   "views": 1764,
+   "reads": 115,
+   "sessions": 1747
   },
   {
    "device": "mobile",
@@ -532,8 +532,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 27,
-   "reads": 1,
+   "views": 26,
+   "reads": 0,
    "plays": 0
   },
   {
@@ -658,6 +658,13 @@
    "avg_dwell_sec": 3
   },
   {
+   "path": "/authors/dex",
+   "views": 11,
+   "reads": 1,
+   "sessions": 11,
+   "avg_dwell_sec": 55
+  },
+  {
    "path": "/tools",
    "views": 11,
    "reads": 0,
@@ -677,13 +684,6 @@
    "reads": 1,
    "sessions": 10,
    "avg_dwell_sec": 71
-  },
-  {
-   "path": "/authors/dex",
-   "views": 10,
-   "reads": 1,
-   "sessions": 10,
-   "avg_dwell_sec": 55
   },
   {
    "path": "/about.html",
