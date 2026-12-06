@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T16:10:30.108Z",
+ "generated": "2026-12-06T16:20:50.089Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7253,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 84462,
- "aiHits": 63483,
+ "totalHits": 84511,
+ "aiHits": 63530,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29486,
+   "hits": 29510,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 7578,
+   "hits": 7579,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6644,
-   "verifiedHits": 6633,
+   "hits": 6646,
+   "verifiedHits": 6635,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 281,
+   "hits": 303,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-06",
@@ -556,16 +556,16 @@
      "hits": 2
     },
     {
+     "path": "/topics/agent-memory",
+     "hits": 2
+    },
+    {
      "path": "/newsroom",
      "hits": 2
     },
     {
      "path": "/agents.html",
      "hits": 2
-    },
-    {
-     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness",
-     "hits": 1
     }
    ],
    "verifiable": false
