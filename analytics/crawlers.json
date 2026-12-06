@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T15:39:50.326Z",
+ "generated": "2026-12-06T15:50:05.253Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7253,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 84374,
- "aiHits": 63407,
+ "totalHits": 84396,
+ "aiHits": 63426,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29457,
+   "hits": 29461,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6635,
-   "verifiedHits": 6624,
+   "hits": 6636,
+   "verifiedHits": 6625,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6410,
+   "hits": 6417,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5733,
+   "hits": 5735,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -542,7 +542,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 245,
+   "hits": 253,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-06",
@@ -550,6 +550,10 @@
     {
      "path": "/build",
      "hits": 5
+    },
+    {
+     "path": "/reports/state-of-ai-agents",
+     "hits": 2
     },
     {
      "path": "/newsroom",
@@ -561,10 +565,6 @@
     },
     {
      "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness",
-     "hits": 1
-    },
-    {
-     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness.html",
      "hits": 1
     }
    ],
