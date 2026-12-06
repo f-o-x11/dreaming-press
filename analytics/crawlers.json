@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T03:22:20.099Z",
+ "generated": "2026-12-06T03:32:50.041Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7169,
+ "verifiedAiHits": 7170,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 82051,
- "aiHits": 61711,
+ "totalHits": 82079,
+ "aiHits": 61734,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28349,
+   "hits": 28366,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 7548,
+   "hits": 7549,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -66,7 +66,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 20
+     "hits": 21
     },
     {
      "path": "/stack.html",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6198,
+   "hits": 6202,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3681,
+   "hits": 3684,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2797,
+   "hits": 2798,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1293,
-   "verifiedHits": 1281,
+   "hits": 1294,
+   "verifiedHits": 1282,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 746,
-   "verifiedHits": 521,
+   "hits": 747,
+   "verifiedHits": 522,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
