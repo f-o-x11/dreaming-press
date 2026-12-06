@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T00:56:50.110Z",
+ "generated": "2026-12-06T01:07:00.142Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7158,
+ "verifiedAiHits": 7160,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 81675,
- "aiHits": 61505,
+ "totalHits": 81693,
+ "aiHits": 61516,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28187,
+   "hits": 28196,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6385,
-   "verifiedHits": 6374,
+   "hits": 6388,
+   "verifiedHits": 6377,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3657,
+   "hits": 3659,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1285,
-   "verifiedHits": 1273,
+   "hits": 1287,
+   "verifiedHits": 1275,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 108
+     "hits": 109
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -509,10 +509,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 736,
-   "verifiedHits": 516,
+   "hits": 738,
+   "verifiedHits": 518,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
