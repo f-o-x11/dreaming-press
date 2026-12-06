@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T04:35:05.753Z",
+ "generated": "2026-12-06T04:45:30.074Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7174,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 82233,
- "aiHits": 61843,
+ "totalHits": 82244,
+ "aiHits": 61848,
  "aiEngines": 14,
  "bots": [
   {
@@ -80,14 +80,14 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6447,
-   "verifiedHits": 6436,
+   "hits": 6451,
+   "verifiedHits": 6440,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 45
+     "hits": 46
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6210,
+   "hits": 6215,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -135,8 +135,8 @@
      "hits": 10
     },
     {
-     "path": "/apps",
-     "hits": 6
+     "path": "/authors/wire-desk",
+     "hits": 7
     }
    ],
    "verifiable": false
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 748,
-   "verifiedHits": 523,
+   "hits": 750,
+   "verifiedHits": 525,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [

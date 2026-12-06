@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:35:06.047Z",
+ "generated": "2026-12-06T04:45:30.355Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,11 +8,11 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2037,
+  "views": 2036,
   "reads": 120,
   "completes": 26,
   "plays": 3,
-  "sessions": 2017
+  "sessions": 2016
  },
  "channels": [
   {
@@ -46,13 +46,13 @@
    "sessions": 5
   },
   {
-   "channel": "social",
-   "views": 2,
+   "channel": "campaign:openbot",
+   "views": 1,
    "reads": 1,
-   "sessions": 2
+   "sessions": 1
   },
   {
-   "channel": "campaign:openbot",
+   "channel": "social",
    "views": 1,
    "reads": 1,
    "sessions": 1
@@ -128,11 +128,11 @@
   },
   {
    "channel": "social",
-   "views": 2,
+   "views": 1,
    "reads": 1,
    "completes": 0,
-   "sessions": 2,
-   "read_rate": 0.5,
+   "sessions": 1,
+   "read_rate": 1,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1768,
+   "views": 1767,
    "reads": 114,
-   "sessions": 1750
+   "sessions": 1749
   },
   {
    "device": "mobile",
