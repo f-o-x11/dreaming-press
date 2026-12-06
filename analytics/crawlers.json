@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T09:15:30.088Z",
+ "generated": "2026-12-06T09:25:50.301Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7194,
+ "verifiedAiHits": 7197,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 82939,
- "aiHits": 62261,
+ "totalHits": 82968,
+ "aiHits": 62287,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28757,
+   "hits": 28773,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6519,
-   "verifiedHits": 6508,
+   "hits": 6521,
+   "verifiedHits": 6510,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6284,
+   "hits": 6288,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5681,
+   "hits": 5682,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1309,
-   "verifiedHits": 1297,
+   "hits": 1311,
+   "verifiedHits": 1299,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -395,11 +395,11 @@
      "hits": 30
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 29
+     "path": "/posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html",
+     "hits": 30
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 29
     }
    ],
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 834,
-   "verifiedHits": 801,
+   "hits": 835,
+   "verifiedHits": 802,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -641,10 +641,10 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 41,
+   "hits": 44,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/newsroom",
@@ -655,15 +655,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness",
+     "hits": 1
+    },
+    {
+     "path": "/posts/langchain-vs-langgraph-vs-deepagents-harness.html",
+     "hits": 1
+    },
+    {
      "path": "/application.yml",
-     "hits": 1
-    },
-    {
-     "path": "/terraform.tfvars",
-     "hits": 1
-    },
-    {
-     "path": "/tools",
      "hits": 1
     }
    ],
