@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T21:10Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T21:20Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1990 views → 123 engaged reads → 27 completes · 1973 sessions.
-- Channels: direct 84r/1867v · organic 23r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1991 views → 123 engaged reads → 27 completes · 1974 sessions.
+- Channels: direct 84r/1868v · organic 23r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, article-body, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1867 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1868 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 97 views · read 23.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -58,7 +58,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 373 views, 1 reads, 373 sessions, avg 20s
 - / — 69 views, 1 reads, 96 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
-- /best/:cat — 31 views, 0 reads, 31 sessions
+- /best/:cat — 30 views, 0 reads, 30 sessions
 - /build — 29 views, 0 reads, 29 sessions
 - /compare/:pair — 26 views, 0 reads, 26 sessions, avg 3s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
@@ -91,9 +91,9 @@ sample size dwarfs the engaged-read counts below.
 - /  — 593 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 128 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 retrieval fetches
+- /tools  — 31 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 retrieval fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 22 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 20 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 18 retrieval fetches
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2345 verified): / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20
-- OAI-SearchBot (1340 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×119 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
+- OAI-SearchBot (1343 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×119 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /tools ×31
 - ChatGPT-User (820 verified): / ×571 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -116,10 +116,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (321h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (322h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7292 confirmed AI-engine fetches (GPTBot (OpenAI) 2787, Perplexity 2345, ChatGPT Search (OpenAI) 1340, ChatGPT (user browsing) 820).
+The real answer engines are crawling us — IP-verified: 7295 confirmed AI-engine fetches (GPTBot (OpenAI) 2787, Perplexity 2345, ChatGPT Search (OpenAI) 1343, ChatGPT (user browsing) 820).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 333 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 230 crawler fetches
@@ -131,8 +131,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 36 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
+- /tools  — 31 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
