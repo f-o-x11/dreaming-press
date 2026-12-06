@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T10:59Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T11:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2037 views → 121 engaged reads → 27 completes · 2018 sessions.
-- Channels: direct 84r/1913v · organic 22r/99v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2037 views → 122 engaged reads → 27 completes · 2018 sessions.
+- Channels: direct 85r/1913v · organic 22r/99v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 385 views, 1 reads, 385 sessions, avg 20s
+- /stack/:tool — 384 views, 1 reads, 384 sessions, avg 20s
 - / — 71 views, 1 reads, 97 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
@@ -124,7 +124,7 @@ The real answer engines are crawling us — IP-verified: 7215 confirmed AI-engin
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 324 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 235 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 231 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 232 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 125 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 97 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 44 crawler fetches
