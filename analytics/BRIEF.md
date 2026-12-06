@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T14:37Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T14:47Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2014 views → 122 engaged reads → 27 completes · 1995 sessions.
-- Channels: direct 85r/1892v · organic 22r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2010 views → 122 engaged reads → 27 completes · 1991 sessions.
+- Channels: direct 85r/1888v · organic 22r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1892 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1888 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 97 views · read 22.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 381 views, 1 reads, 381 sessions, avg 20s
+- /stack/:tool — 380 views, 1 reads, 380 sessions, avg 20s
 - / — 71 views, 1 reads, 97 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
@@ -126,7 +126,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 226 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 219 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 127 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 98 crawler fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 99 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 44 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 43 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
