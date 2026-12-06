@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-06T06:29:40.564Z",
+ "generated": "2026-12-06T06:39:50.654Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2035,
+  "views": 2031,
   "reads": 121,
   "completes": 27,
   "plays": 3,
-  "sessions": 2015
+  "sessions": 2011
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1910,
+   "views": 1907,
    "reads": 84,
-   "sessions": 1915
+   "sessions": 1912
   },
   {
    "channel": "organic",
-   "views": 102,
+   "views": 101,
    "reads": 22,
-   "sessions": 102
+   "sessions": 101
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1910,
+   "views": 1907,
    "reads": 84,
    "completes": 22,
-   "sessions": 1915,
+   "sessions": 1912,
    "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 102,
+   "views": 101,
    "reads": 22,
    "completes": 0,
-   "sessions": 102,
-   "read_rate": 0.216,
+   "sessions": 101,
+   "read_rate": 0.218,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1766,
+   "views": 1762,
    "reads": 115,
-   "sessions": 1748
+   "sessions": 1744
   },
   {
    "device": "mobile",
@@ -358,7 +358,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 35,
+   "views": 33,
    "reads": 2,
    "plays": 0
   },
@@ -512,7 +512,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 35,
+   "views": 33,
    "reads": 2,
    "plays": 0
   },
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 390,
+   "views": 389,
    "reads": 1,
-   "sessions": 390,
+   "sessions": 389,
    "avg_dwell_sec": 20
   },
   {
@@ -717,8 +717,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 68,
-   "sessions": 68
+   "hits": 67,
+   "sessions": 67
   },
   {
    "ref": "https://www.bing.com/",
