@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T07:31:30.690Z",
+ "generated": "2026-12-06T07:41:50.379Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 3,
   "todayReads": 1,
   "avgTimeSec": 3,
   "postsThisWeek": 0
@@ -651,13 +651,6 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/topics/:topic",
-   "views": 12,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 12
-  },
-  {
    "path": "/alternatives/:tool",
    "views": 11,
    "reads": 0,
@@ -670,6 +663,13 @@
    "reads": 0,
    "sessions": 11,
    "avg_dwell_sec": 7
+  },
+  {
+   "path": "/topics/:topic",
+   "views": 11,
+   "reads": 0,
+   "sessions": 11,
+   "avg_dwell_sec": 12
   },
   {
    "path": "/agents.html",

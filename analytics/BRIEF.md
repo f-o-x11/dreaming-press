@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-06T07:31Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T07:41Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -59,8 +59,8 @@ so what these earn from humans is the other half of the picture.
 - /compare/:pair — 33 views, 0 reads, 33 sessions, avg 18s
 - /build — 32 views, 0 reads, 32 sessions
 - /best/:cat — 31 views, 0 reads, 31 sessions
-- /topics/:topic — 12 views, 0 reads, 12 sessions, avg 12s
 - /alternatives/:tool — 11 views, 0 reads, 11 sessions, avg 3s
+- /tools — 11 views, 0 reads, 11 sessions, avg 7s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
@@ -121,7 +121,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 7187 confirmed AI-engine fetches (GPTBot (OpenAI) 2781, Perplexity 2315, ChatGPT Search (OpenAI) 1290, ChatGPT (user browsing) 801).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 316 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 234 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 235 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 227 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 124 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 97 crawler fetches
