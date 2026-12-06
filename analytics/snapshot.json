@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-06T16:41:30.814Z",
+ "generated": "2026-12-06T16:51:50.477Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
-  "todayReads": 3,
+  "readersNow": 2,
+  "todayReads": 4,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1998,
-  "reads": 121,
+  "views": 1996,
+  "reads": 122,
   "completes": 27,
   "plays": 4,
-  "sessions": 1980
+  "sessions": 1978
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1874,
    "reads": 84,
-   "sessions": 1884
+   "sessions": 1881
   },
   {
    "channel": "organic",
@@ -47,9 +47,9 @@
   },
   {
    "channel": "social",
-   "views": 3,
-   "reads": 1,
-   "sessions": 3
+   "views": 4,
+   "reads": 2,
+   "sessions": 4
   },
   {
    "channel": "campaign:openbot",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1874,
    "reads": 84,
    "completes": 22,
-   "sessions": 1884,
+   "sessions": 1881,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -117,11 +117,11 @@
   },
   {
    "channel": "social",
-   "views": 3,
-   "reads": 1,
+   "views": 4,
+   "reads": 2,
    "completes": 0,
-   "sessions": 3,
-   "read_rate": 0.333,
+   "sessions": 4,
+   "read_rate": 0.5,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1724,
-   "reads": 115,
-   "sessions": 1708
+   "views": 1722,
+   "reads": 116,
+   "sessions": 1706
   },
   {
    "device": "mobile",
@@ -273,6 +273,16 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -289,16 +299,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 8,
-   "reads": 5,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 5,
    "plays": 0
   },
@@ -455,6 +455,16 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -471,16 +481,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 8,
-   "reads": 5,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 5,
    "plays": 0
   },
@@ -637,18 +637,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/compare/:pair",
-   "views": 30,
-   "reads": 0,
-   "sessions": 30,
-   "avg_dwell_sec": 18
-  },
-  {
    "path": "/build",
    "views": 29,
    "reads": 0,
    "sessions": 29,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/compare/:pair",
+   "views": 29,
+   "reads": 0,
+   "sessions": 29,
+   "avg_dwell_sec": 18
   },
   {
    "path": "/authors/dex",
@@ -751,13 +751,13 @@
    "sessions": 3
   },
   {
-   "ref": "article-body",
-   "hits": 3,
-   "sessions": 1
+   "ref": "https://www.qwant.com/",
+   "hits": 4,
+   "sessions": 2
   },
   {
-   "ref": "https://www.qwant.com/",
-   "hits": 2,
+   "ref": "article-body",
+   "hits": 3,
    "sessions": 1
   },
   {

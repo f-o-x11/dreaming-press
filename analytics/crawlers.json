@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T16:41:30.501Z",
+ "generated": "2026-12-06T16:51:50.164Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7255,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 84612,
- "aiHits": 63612,
+ "totalHits": 84651,
+ "aiHits": 63648,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29535,
+   "hits": 29547,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 7580,
+   "hits": 7581,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6659,
-   "verifiedHits": 6648,
+   "hits": 6661,
+   "verifiedHits": 6650,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1195,
+   "hits": 1196,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 812,
-   "verifiedHits": 547,
+   "hits": 813,
+   "verifiedHits": 548,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 336,
+   "hits": 358,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-06",
@@ -550,6 +550,10 @@
     {
      "path": "/build",
      "hits": 5
+    },
+    {
+     "path": "/agents.html",
+     "hits": 3
     },
     {
      "path": "/reports/state-of-ai-agents",
@@ -560,11 +564,7 @@
      "hits": 2
     },
     {
-     "path": "/newsroom",
-     "hits": 2
-    },
-    {
-     "path": "/agents.html",
+     "path": "/topics/rag-retrieval",
      "hits": 2
     }
    ],
