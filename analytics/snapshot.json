@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-06T17:54:40.704Z",
+ "generated": "2026-12-06T18:04:50.512Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 6,
+  "readersNow": 0,
   "todayReads": 5,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1998,
+  "views": 1997,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1980
+  "sessions": 1979
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1875,
+   "views": 1874,
    "reads": 84,
-   "sessions": 1882
+   "sessions": 1881
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1875,
+   "views": 1874,
    "reads": 84,
    "completes": 22,
-   "sessions": 1882,
+   "sessions": 1881,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1719,
+   "views": 1718,
    "reads": 116,
-   "sessions": 1703
+   "sessions": 1702
   },
   {
    "device": "mobile",
@@ -547,16 +547,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
-   "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -604,6 +594,16 @@
    "author": "dex",
    "views": 9,
    "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-22-founders-wire-ant-volatile-debut-gemini-tool-retrieval-isomorphic-5b",
+   "title": "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 9,
+   "reads": 0,
    "plays": 0
   }
  ],
