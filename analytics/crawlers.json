@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T20:39:30.056Z",
+ "generated": "2026-12-06T20:49:50.228Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7290,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 85260,
- "aiHits": 64108,
+ "totalHits": 85288,
+ "aiHits": 64129,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29798,
+   "hits": 29818,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6723,
-   "verifiedHits": 6712,
+   "hits": 6725,
+   "verifiedHits": 6714,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5765,
+   "hits": 5767,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1206,
+   "hits": 1207,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1124,
+   "hits": 1126,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 826,
-   "verifiedHits": 559,
+   "hits": 827,
+   "verifiedHits": 560,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -519,15 +519,15 @@
      "hits": 25
     },
     {
+     "path": "/alternatives/novita-ai",
+     "hits": 4
+    },
+    {
      "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
      "hits": 4
     },
     {
      "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/novita-ai",
      "hits": 3
     },
     {
