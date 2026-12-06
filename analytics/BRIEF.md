@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T21:30Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T21:41Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1991 views → 123 engaged reads → 27 completes · 1974 sessions.
-- Channels: direct 84r/1868v · organic 23r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1990 views → 123 engaged reads → 27 completes · 1973 sessions.
+- Channels: direct 84r/1867v · organic 23r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, article-body, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1868 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1867 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 97 views · read 23.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -60,7 +60,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /best/:cat — 30 views, 0 reads, 30 sessions
 - /build — 29 views, 0 reads, 29 sessions
-- /compare/:pair — 26 views, 0 reads, 26 sessions, avg 3s
+- /compare/:pair — 25 views, 0 reads, 25 sessions, avg 3s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
 - /topics/:topic — 11 views, 0 reads, 11 sessions, avg 12s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
