@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T01:48:49.958Z",
+ "generated": "2026-12-06T01:59:20.140Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7162,
+ "verifiedAiHits": 7163,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 81810,
- "aiHits": 61564,
+ "totalHits": 81830,
+ "aiHits": 61572,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28231,
+   "hits": 28235,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 7543,
+   "hits": 7544,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6398,
-   "verifiedHits": 6387,
+   "hits": 6405,
+   "verifiedHits": 6394,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3669,
+   "hits": 3670,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2773,
+   "hits": 2777,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1289,
-   "verifiedHits": 1277,
+   "hits": 1290,
+   "verifiedHits": 1278,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -395,12 +395,12 @@
      "hits": 29
     },
     {
-     "path": "/tools",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 29
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 28
+     "path": "/tools",
+     "hits": 29
     }
    ],
    "verifiable": true
@@ -542,7 +542,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 143,
+   "hits": 145,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-06",
@@ -556,15 +556,15 @@
      "hits": 1
     },
     {
+     "path": "/posts/mid-conversation-system-messages-without-breaking-prompt-cache.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/how-to-handle-tool-errors-in-an-ai-agent",
      "hits": 1
     },
     {
      "path": "/posts/how-to-handle-tool-errors-in-an-ai-agent.html",
-     "hits": 1
-    },
-    {
-     "path": "/series/opus-5-upgrade",
      "hits": 1
     }
    ],
