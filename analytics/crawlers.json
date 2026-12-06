@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T00:36:19.867Z",
+ "generated": "2026-12-06T00:46:30.220Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7157,
+ "verifiedAiHits": 7158,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 81615,
- "aiHits": 61471,
+ "totalHits": 81645,
+ "aiHits": 61486,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28161,
+   "hits": 28175,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6379,
-   "verifiedHits": 6368,
+   "hits": 6381,
+   "verifiedHits": 6370,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5529,
+   "hits": 5535,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3651,
+   "hits": 3657,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/mcp-stateless-load-balancer-deploy-guide.html",
+     "path": "/posts/openai-agents-sdk-run-error-handlers-refusal-invalid-output.html",
      "hits": 3
     },
     {
-     "path": "/posts/context-offloading-for-ai-agents.html",
+     "path": "/posts/mcp-stateless-load-balancer-deploy-guide.html",
      "hits": 3
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1092,
+   "hits": 1093,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 825,
-   "verifiedHits": 792,
+   "hits": 826,
+   "verifiedHits": 793,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/",
-     "hits": 548
+     "hits": 549
     },
     {
      "path": "/wire.html",
