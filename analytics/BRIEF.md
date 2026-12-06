@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-06T21:20Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T21:30Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -88,9 +88,9 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 593 retrieval fetches
+- /  — 594 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 128 retrieval fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 retrieval fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 34 retrieval fetches
 - /tools  — 31 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 retrieval fetches
@@ -101,8 +101,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2345 verified): / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×20
-- OAI-SearchBot (1343 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×119 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /tools ×31
-- ChatGPT-User (820 verified): / ×571 · /wire.html ×16 · /about.html ×12
+- OAI-SearchBot (1344 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×119 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×34 · /tools ×31
+- ChatGPT-User (821 verified): / ×572 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -119,7 +119,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (322h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7295 confirmed AI-engine fetches (GPTBot (OpenAI) 2787, Perplexity 2345, ChatGPT Search (OpenAI) 1343, ChatGPT (user browsing) 820).
+The real answer engines are crawling us — IP-verified: 7297 confirmed AI-engine fetches (GPTBot (OpenAI) 2787, Perplexity 2345, ChatGPT Search (OpenAI) 1344, ChatGPT (user browsing) 821).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 333 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 230 crawler fetches
@@ -128,9 +128,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 99 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 47 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 43 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 36 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 34 crawler fetches
 - /tools  — 31 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
