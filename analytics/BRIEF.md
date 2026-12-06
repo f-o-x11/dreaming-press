@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T07:21Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T07:31Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2035 views → 121 engaged reads → 27 completes · 2015 sessions.
-- Channels: direct 84r/1911v · organic 22r/101v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · campaign:openbot 1r/1v · social 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2037 views → 121 engaged reads → 27 completes · 2018 sessions.
+- Channels: direct 84r/1913v · organic 22r/101v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · campaign:openbot 1r/1v · social 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1911 views · read 4.4% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1913 views · read 4.4% · complete 1.2% · 1 pages/session · median 5s
 - organic: 101 views · read 21.8% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 388 views, 1 reads, 388 sessions, avg 20s
-- / — 69 views, 1 reads, 94 sessions, avg 8s
+- / — 69 views, 1 reads, 95 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /compare/:pair — 33 views, 0 reads, 33 sessions, avg 18s
 - /build — 32 views, 0 reads, 32 sessions
