@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T14:16Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T14:26Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2019 views → 122 engaged reads → 27 completes · 2000 sessions.
-- Channels: direct 85r/1897v · organic 22r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2016 views → 122 engaged reads → 27 completes · 1997 sessions.
+- Channels: direct 85r/1894v · organic 22r/97v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1897 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1894 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 97 views · read 22.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -35,7 +35,7 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 reads, 26 views, 1 listens
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 reads, 25 views, 1 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 5 reads, 10 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 8 views, 0 listens
@@ -59,7 +59,7 @@ so what these earn from humans is the other half of the picture.
 - / — 71 views, 1 reads, 97 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
-- /compare/:pair — 32 views, 0 reads, 32 sessions, avg 18s
+- /compare/:pair — 31 views, 0 reads, 31 sessions, avg 18s
 - /best/:cat — 30 views, 0 reads, 30 sessions
 - /alternatives/:tool — 11 views, 0 reads, 11 sessions, avg 3s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
@@ -69,7 +69,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 33 views, 2 reads
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 27 views, 0 reads
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 26 views, 11 reads
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 25 views, 11 reads
 - [wire] "The Founder's Wire, November 22: Anthropic's Stock Swings on Day One, Google Ships a Token-Saver for Tool-Heavy Agents, and $5B Goes to AI That Designs Drugs" — 16 views, 0 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 views, 5 reads
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 9 views, 7 reads
