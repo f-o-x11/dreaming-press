@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-05T23:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T00:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,21 +87,21 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 608 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 123 retrieval fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 34 retrieval fetches
-- /tools  — 31 retrieval fetches
-- /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 retrieval fetches
-- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 24 retrieval fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 22 retrieval fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 22 retrieval fetches
-- /posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html  — 19 retrieval fetches
+- /  — 567 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 117 retrieval fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 retrieval fetches
+- /tools  — 29 retrieval fetches
+- /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
+- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 28 retrieval fetches
+- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 22 retrieval fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 19 retrieval fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 18 retrieval fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (2673 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×22 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×22
-- OAI-SearchBot (1407 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×114 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×34 · /tools ×31
-- ChatGPT-User (851 verified): / ×587 · /wire.html ×16 · /about.html ×15
+- PerplexityBot (2310 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×20 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×19
+- OAI-SearchBot (1272 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×108 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /tools ×29
+- ChatGPT-User (790 verified): / ×547 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -118,20 +118,20 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (300h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7779 confirmed AI-engine fetches (GPTBot (OpenAI) 2848, Perplexity 2673, ChatGPT Search (OpenAI) 1407, ChatGPT (user browsing) 851).
+The real answer engines are crawling us — IP-verified: 7151 confirmed AI-engine fetches (GPTBot (OpenAI) 2779, Perplexity 2310, ChatGPT Search (OpenAI) 1272, ChatGPT (user browsing) 790).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 344 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 229 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 218 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 127 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 105 crawler fetches
-- /posts/best-open-source-vector-database-2026.html  — 51 crawler fetches
-- /posts/best-llm-for-creative-writing-october-2026.html  — 44 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 40 crawler fetches
-- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 36 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 34 crawler fetches
-- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 33 crawler fetches
-- /tools  — 32 crawler fetches
+- /build  — 310 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 234 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 227 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 121 crawler fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 95 crawler fetches
+- /posts/best-open-source-vector-database-2026.html  — 44 crawler fetches
+- /posts/best-llm-for-creative-writing-october-2026.html  — 41 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 35 crawler fetches
+- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 35 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 crawler fetches
+- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 30 crawler fetches
+- /tools  — 30 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
