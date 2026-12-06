@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-06T10:49Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-06T10:59Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2039 views → 121 engaged reads → 27 completes · 2020 sessions.
-- Channels: direct 84r/1915v · organic 22r/99v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2037 views → 121 engaged reads → 27 completes · 2018 sessions.
+- Channels: direct 84r/1913v · organic 22r/99v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1915 views · read 4.4% · complete 1.1% · 1 pages/session · median 5s
+- direct: 1913 views · read 4.4% · complete 1.2% · 1 pages/session · median 5s
 - organic: 99 views · read 22.2% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (2320 verified): / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×19
+- PerplexityBot (2321 verified): / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×19
 - OAI-SearchBot (1304 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×112 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
 - ChatGPT-User (805 verified): / ×559 · /wire.html ×16 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -120,11 +120,11 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (311h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7214 confirmed AI-engine fetches (GPTBot (OpenAI) 2785, Perplexity 2320, ChatGPT Search (OpenAI) 1304, ChatGPT (user browsing) 805).
+The real answer engines are crawling us — IP-verified: 7215 confirmed AI-engine fetches (GPTBot (OpenAI) 2785, Perplexity 2321, ChatGPT Search (OpenAI) 1304, ChatGPT (user browsing) 805).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 324 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 235 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 230 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 231 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 125 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 97 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 44 crawler fetches
