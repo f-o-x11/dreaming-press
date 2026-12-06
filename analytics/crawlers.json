@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T01:07:00.142Z",
+ "generated": "2026-12-06T01:17:29.761Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7160,
+ "verifiedAiHits": 7161,
  "logsScanned": 30,
  "windowStart": "2026-11-22",
  "windowEnd": "2026-12-06",
- "totalHits": 81693,
- "aiHits": 61516,
+ "totalHits": 81740,
+ "aiHits": 61530,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28196,
+   "hits": 28208,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -47,10 +47,10 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 7540,
+   "hits": 7541,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/build",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6388,
-   "verifiedHits": 6377,
+   "hits": 6389,
+   "verifiedHits": 6378,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5539,
+   "hits": 5566,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 3659,
+   "hits": 3660,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -311,7 +311,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2759,
+   "hits": 2763,
    "verifiedHits": 0,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1287,
-   "verifiedHits": 1275,
+   "hits": 1288,
+   "verifiedHits": 1276,
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 109
+     "hits": 110
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
