@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T21:19:30.544Z",
+ "generated": "2026-12-07T21:29:40.629Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 6,
   "avgTimeSec": 22,
   "postsThisWeek": 0
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1681,
+   "views": 1680,
    "reads": 113,
-   "sessions": 1666
+   "sessions": 1665
   },
   {
    "device": "mobile",
-   "views": 274,
+   "views": 275,
    "reads": 8,
-   "sessions": 273
+   "sessions": 274
   }
  ],
  "topContent": [
@@ -328,7 +328,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 6,
+   "views": 5,
    "reads": 3,
    "plays": 0
   },
@@ -378,7 +378,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 5,
+   "views": 6,
    "reads": 2,
    "plays": 0
   },
@@ -672,18 +672,18 @@
    "avg_dwell_sec": 71
   },
   {
+   "path": "/alternatives/:tool",
+   "views": 10,
+   "reads": 0,
+   "sessions": 10,
+   "avg_dwell_sec": 3
+  },
+  {
    "path": "/tools",
    "views": 10,
    "reads": 0,
    "sessions": 10,
    "avg_dwell_sec": 7
-  },
-  {
-   "path": "/alternatives/:tool",
-   "views": 9,
-   "reads": 0,
-   "sessions": 9,
-   "avg_dwell_sec": 3
   },
   {
    "path": "/about.html",
