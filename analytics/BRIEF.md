@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-07T02:20Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T02:30Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1989 views → 124 engaged reads → 27 completes · 1972 sessions.
-- Channels: direct 84r/1868v · organic 24r/95v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1992 views → 124 engaged reads → 27 completes · 1975 sessions.
+- Channels: direct 84r/1871v · organic 24r/95v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, article-body, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1868 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1871 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 95 views · read 25.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -55,11 +55,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 374 views, 1 reads, 374 sessions, avg 20s
+- /stack/:tool — 377 views, 1 reads, 377 sessions, avg 20s
 - / — 68 views, 1 reads, 95 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
-- /best/:cat — 30 views, 0 reads, 30 sessions
+- /best/:cat — 31 views, 0 reads, 31 sessions
 - /compare/:pair — 24 views, 0 reads, 24 sessions, avg 3s
 - /topics/:topic — 12 views, 0 reads, 12 sessions, avg 12s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
@@ -69,7 +69,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 32 views, 2 reads
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 24 views, 10 reads
-- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 23 views, 0 reads
+- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 22 views, 0 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 views, 5 reads
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 9 views, 7 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 9 views, 4 reads
@@ -79,7 +79,7 @@ These pulled real traffic and then lost it. The click already worked, so the
 problem is the first screen: headline promise not paid off fast enough, or no
 skimmable answer above the fold. Rewriting an opening is cheaper than earning
 new traffic — and these pages already have the traffic.
-- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 23 views but only 0 engaged reads (0.0%)
+- [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 22 views but only 0 engaged reads (0.0%)
 ACTION: pick the top one, rewrite its opening to answer the title's question in
 the first two sentences, and keep the URL. Compare its read rate next run.
 

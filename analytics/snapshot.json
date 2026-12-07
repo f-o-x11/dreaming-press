@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T02:20:05.799Z",
+ "generated": "2026-12-07T02:30:20.426Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 4,
   "todayReads": 1,
   "avgTimeSec": 61,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1989,
+  "views": 1992,
   "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1972
+  "sessions": 1975
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1868,
+   "views": 1871,
    "reads": 84,
-   "sessions": 1877
+   "sessions": 1880
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1868,
+   "views": 1871,
    "reads": 84,
    "completes": 22,
-   "sessions": 1877,
+   "sessions": 1880,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1714,
+   "views": 1717,
    "reads": 116,
-   "sessions": 1699
+   "sessions": 1702
   },
   {
    "device": "mobile",
@@ -532,7 +532,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 23,
+   "views": 22,
    "reads": 0,
    "plays": 0
   },
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 374,
+   "views": 377,
    "reads": 1,
-   "sessions": 374,
+   "sessions": 377,
    "avg_dwell_sec": 20
   },
   {
@@ -638,9 +638,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 30,
+   "views": 31,
    "reads": 0,
-   "sessions": 30,
+   "sessions": 31,
    "avg_dwell_sec": null
   },
   {
