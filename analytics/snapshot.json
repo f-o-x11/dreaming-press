@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:37:20.258Z",
+ "generated": "2026-12-07T05:47:50.259Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1979,
+  "views": 1972,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1962
+  "sessions": 1955
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1857,
+   "views": 1850,
    "reads": 82,
-   "sessions": 1866
+   "sessions": 1859
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1857,
+   "views": 1850,
    "reads": 82,
    "completes": 22,
-   "sessions": 1866,
+   "sessions": 1859,
    "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1703,
+   "views": 1696,
    "reads": 114,
-   "sessions": 1688
+   "sessions": 1681
   },
   {
    "device": "mobile",
@@ -597,22 +597,22 @@
    "plays": 0
   },
   {
-   "slug": "local-llm-for-coding-on-your-own-machine",
-   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
-   "section": "stack",
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
-   "reads": 0,
+   "views": 7,
+   "reads": 7,
    "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 369,
+   "views": 367,
    "reads": 1,
-   "sessions": 369,
+   "sessions": 367,
    "avg_dwell_sec": 20
   },
   {
@@ -638,9 +638,9 @@
   },
   {
    "path": "/build",
-   "views": 30,
+   "views": 29,
    "reads": 0,
-   "sessions": 30,
+   "sessions": 29,
    "avg_dwell_sec": null
   },
   {

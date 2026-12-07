@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T05:37:19.955Z",
+ "generated": "2026-12-07T05:47:49.990Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6970,
+ "verifiedAiHits": 6975,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 81434,
- "aiHits": 60951,
+ "totalHits": 81454,
+ "aiHits": 60964,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28788,
+   "hits": 28796,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6367,
-   "verifiedHits": 6356,
+   "hits": 6368,
+   "verifiedHits": 6357,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5666,
+   "hits": 5667,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -311,8 +311,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2735,
-   "verifiedHits": 2721,
+   "hits": 2736,
+   "verifiedHits": 2722,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1264,
-   "verifiedHits": 1252,
+   "hits": 1268,
+   "verifiedHits": 1256,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 115
+     "hits": 116
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -472,6 +472,39 @@
    "verifiable": false
   },
   {
+   "name": "Googlebot",
+   "label": "Googlebot",
+   "category": "search",
+   "home": "https://developers.google.com/search",
+   "hits": 804,
+   "verifiedHits": 527,
+   "firstSeen": "2026-11-23",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 28
+    },
+    {
+     "path": "/alternatives/novita-ai",
+     "hits": 4
+    },
+    {
+     "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/claude-code-vs-cowork.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-pick-parallel-coding-agent-runner-terminal-desktop-web-2026.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "ChatGPT-User",
    "label": "ChatGPT (user browsing)",
    "category": "ai",
@@ -500,39 +533,6 @@
     {
      "path": "/agents.html",
      "hits": 8
-    }
-   ],
-   "verifiable": true
-  },
-  {
-   "name": "Googlebot",
-   "label": "Googlebot",
-   "category": "search",
-   "home": "https://developers.google.com/search",
-   "hits": 799,
-   "verifiedHits": 522,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 27
-    },
-    {
-     "path": "/alternatives/novita-ai",
-     "hits": 4
-    },
-    {
-     "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/claude-code-vs-cowork.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-pick-parallel-coding-agent-runner-terminal-desktop-web-2026.html",
-     "hits": 2
     }
    ],
    "verifiable": true
