@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-07T14:15:10.825Z",
+ "generated": "2026-12-07T14:25:40.547Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 8,
+  "readersNow": 7,
   "todayReads": 4,
-  "avgTimeSec": 29,
+  "avgTimeSec": 28,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1916,
-  "reads": 123,
+  "views": 1920,
+  "reads": 122,
   "completes": 27,
   "plays": 4,
-  "sessions": 1902
+  "sessions": 1906
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1798,
+   "views": 1803,
    "reads": 83,
-   "sessions": 1810
+   "sessions": 1815
   },
   {
    "channel": "organic",
-   "views": 94,
-   "reads": 26,
-   "sessions": 94
+   "views": 93,
+   "reads": 25,
+   "sessions": 93
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1798,
+   "views": 1803,
    "reads": 83,
    "completes": 22,
-   "sessions": 1810,
+   "sessions": 1815,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 94,
-   "reads": 26,
+   "views": 93,
+   "reads": 25,
    "completes": 0,
-   "sessions": 94,
-   "read_rate": 0.277,
+   "sessions": 93,
+   "read_rate": 0.269,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -245,15 +245,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1641,
-   "reads": 115,
-   "sessions": 1628
+   "views": 1644,
+   "reads": 114,
+   "sessions": 1631
   },
   {
    "device": "mobile",
-   "views": 275,
+   "views": 276,
    "reads": 8,
-   "sessions": 274
+   "sessions": 275
   }
  ],
  "topContent": [
@@ -338,16 +338,6 @@
    "plays": 0
   },
   {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-security-jobs",
    "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
    "section": "stack",
@@ -401,6 +391,16 @@
    "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
    "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
    "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
@@ -615,9 +615,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 348,
+   "views": 350,
    "reads": 1,
-   "sessions": 348,
+   "sessions": 350,
    "avg_dwell_sec": 20
   },
   {
@@ -636,9 +636,9 @@
   },
   {
    "path": "/build",
-   "views": 29,
+   "views": 30,
    "reads": 0,
-   "sessions": 29,
+   "sessions": 30,
    "avg_dwell_sec": null
   },
   {
@@ -737,8 +737,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 15,
-   "sessions": 8
+   "hits": 13,
+   "sessions": 7
   },
   {
    "ref": "https://www.doubao.com/",
