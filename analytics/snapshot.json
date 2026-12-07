@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T15:06:50.660Z",
+ "generated": "2026-12-07T15:17:20.494Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 10,
+  "readersNow": 7,
   "todayReads": 5,
   "avgTimeSec": 28,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1932,
+  "views": 1933,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1918
+  "sessions": 1919
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1815,
+   "views": 1816,
    "reads": 84,
-   "sessions": 1827
+   "sessions": 1828
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1815,
+   "views": 1816,
    "reads": 84,
    "completes": 22,
-   "sessions": 1827,
+   "sessions": 1828,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -245,9 +245,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1656,
+   "views": 1657,
    "reads": 115,
-   "sessions": 1643
+   "sessions": 1644
   },
   {
    "device": "mobile",
@@ -293,7 +293,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -475,7 +475,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -542,16 +542,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -559,6 +549,16 @@
    "author": "dex",
    "views": 9,
    "reads": 7,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 6,
    "plays": 0
   },
   {
@@ -615,9 +615,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 357,
+   "views": 359,
    "reads": 1,
-   "sessions": 357,
+   "sessions": 359,
    "avg_dwell_sec": 20
   },
   {
