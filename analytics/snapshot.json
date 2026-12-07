@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T08:12:50.361Z",
+ "generated": "2026-12-07T08:23:20.541Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 4,
   "avgTimeSec": 62,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1914,
+  "views": 1909,
   "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1897
+  "sessions": 1892
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1795,
+   "views": 1790,
    "reads": 83,
-   "sessions": 1803
+   "sessions": 1798
   },
   {
    "channel": "organic",
@@ -67,16 +67,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 7
+   "sessions": 6
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1795,
+   "views": 1790,
    "reads": 83,
    "completes": 22,
-   "sessions": 1803,
+   "sessions": 1798,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -164,7 +164,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 7,
+   "sessions": 6,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -172,11 +172,6 @@
   }
  ],
  "navSurfaces": [
-  {
-   "surface": "brand",
-   "clicks": 3,
-   "sessions": 3
-  },
   {
    "surface": "article-body",
    "clicks": 3,
@@ -191,6 +186,11 @@
    "surface": "dg-title",
    "clicks": 2,
    "sessions": 1
+  },
+  {
+   "surface": "brand",
+   "clicks": 2,
+   "sessions": 2
   },
   {
    "surface": "wire-row",
@@ -245,15 +245,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1640,
+   "views": 1636,
    "reads": 116,
-   "sessions": 1624
+   "sessions": 1620
   },
   {
    "device": "mobile",
-   "views": 274,
+   "views": 273,
    "reads": 8,
-   "sessions": 273
+   "sessions": 272
   }
  ],
  "topContent": [
@@ -615,16 +615,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 338,
+   "views": 337,
    "reads": 1,
-   "sessions": 338,
+   "sessions": 337,
    "avg_dwell_sec": 20
   },
   {
    "path": "/",
-   "views": 68,
+   "views": 67,
    "reads": 1,
-   "sessions": 96,
+   "sessions": 95,
    "avg_dwell_sec": 8
   },
   {
@@ -643,9 +643,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 24,
+   "views": 23,
    "reads": 0,
-   "sessions": 24,
+   "sessions": 23,
    "avg_dwell_sec": null
   },
   {
@@ -705,14 +705,14 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/tags/reportive",
-   "views": 6,
+   "path": "/apps",
+   "views": 5,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 5,
    "avg_dwell_sec": null
   },
   {
-   "path": "/apps",
+   "path": "/authors/priya",
    "views": 5,
    "reads": 0,
    "sessions": 5,
@@ -761,13 +761,13 @@
    "sessions": 2
   },
   {
-   "ref": "brand",
-   "hits": 3,
-   "sessions": 3
-  },
-  {
    "ref": "article-body",
    "hits": 3,
+   "sessions": 1
+  },
+  {
+   "ref": "https://noai.duckduckgo.com/",
+   "hits": 2,
    "sessions": 1
   }
  ]
