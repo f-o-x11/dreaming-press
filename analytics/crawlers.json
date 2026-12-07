@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T12:32:29.969Z",
+ "generated": "2026-12-07T12:42:50.338Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7024,
+ "verifiedAiHits": 7027,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 82943,
- "aiHits": 62138,
+ "totalHits": 82993,
+ "aiHits": 62179,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29516,
+   "hits": 29550,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6491,
-   "verifiedHits": 6480,
+   "hits": 6494,
+   "verifiedHits": 6483,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6327,
+   "hits": 6331,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3027,
+   "hits": 3030,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -289,7 +289,7 @@
     },
     {
      "path": "/",
-     "hits": 15
+     "hits": 16
     },
     {
      "path": "/posts/how-to-send-agent-traces-to-honeycomb-opentelemetry.html",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2244,
-   "verifiedHits": 2232,
+   "hits": 2246,
+   "verifiedHits": 2234,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1293,
-   "verifiedHits": 1281,
+   "hits": 1294,
+   "verifiedHits": 1282,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1084,
+   "hits": 1085,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 825,
-   "verifiedHits": 537,
+   "hits": 827,
+   "verifiedHits": 539,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
