@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T04:14:20.458Z",
+ "generated": "2026-12-07T04:24:50.257Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 1,
   "todayReads": 2,
   "avgTimeSec": 61,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1993,
-  "reads": 125,
+  "views": 1990,
+  "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1976
+  "sessions": 1973
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1871,
-   "reads": 84,
-   "sessions": 1880
+   "views": 1868,
+   "reads": 82,
+   "sessions": 1877
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1871,
-   "reads": 84,
+   "views": 1868,
+   "reads": 82,
    "completes": 22,
-   "sessions": 1880,
-   "read_rate": 0.045,
+   "sessions": 1877,
+   "read_rate": 0.044,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1719,
-   "reads": 116,
-   "sessions": 1704
+   "views": 1716,
+   "reads": 114,
+   "sessions": 1701
   },
   {
    "device": "mobile",
@@ -383,22 +383,22 @@
    "plays": 0
   },
   {
-   "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
-   "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
-   "views": 8,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
+   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -597,13 +597,13 @@
    "plays": 0
   },
   {
-   "slug": "vertical-ai-agents-legal-health-finance-where-2026-funding-is-going",
-   "title": "Where 2026's Vertical-AI Money Actually Went: Legal Took the Cash, Healthcare Took the Deals",
-   "section": "wire",
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
+   "author": "dex",
    "views": 8,
-   "reads": 2,
+   "reads": 0,
    "plays": 0
   }
  ],
@@ -645,9 +645,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 24,
+   "views": 23,
    "reads": 0,
-   "sessions": 24,
+   "sessions": 23,
    "avg_dwell_sec": 3
   },
   {
