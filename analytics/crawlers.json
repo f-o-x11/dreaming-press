@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T13:44:50.204Z",
+ "generated": "2026-12-07T13:55:00.126Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7032,
+ "verifiedAiHits": 7036,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 83151,
- "aiHits": 62277,
+ "totalHits": 83183,
+ "aiHits": 62294,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29616,
+   "hits": 29625,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6506,
-   "verifiedHits": 6495,
+   "hits": 6512,
+   "verifiedHits": 6501,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -94,12 +94,12 @@
      "hits": 35
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
      "hits": 32
     },
     {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 31
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 32
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6350,
+   "hits": 6354,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5757,
+   "hits": 5758,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3069,
+   "hits": 3075,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1296,
-   "verifiedHits": 1284,
+   "hits": 1298,
+   "verifiedHits": 1286,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 118
+     "hits": 119
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 827,
-   "verifiedHits": 539,
+   "hits": 829,
+   "verifiedHits": 541,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 819,
-   "verifiedHits": 787,
+   "hits": 821,
+   "verifiedHits": 789,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 548
+     "hits": 550
     },
     {
      "path": "/wire.html",
