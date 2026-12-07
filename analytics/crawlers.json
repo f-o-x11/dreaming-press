@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T21:39:50.175Z",
+ "generated": "2026-12-07T21:50:05.765Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7088,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 84431,
- "aiHits": 63108,
+ "totalHits": 84454,
+ "aiHits": 63118,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 30159,
+   "hits": 30164,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6629,
-   "verifiedHits": 6618,
+   "hits": 6630,
+   "verifiedHits": 6619,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -62,7 +62,7 @@
     },
     {
      "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 33
+     "hits": 34
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -74,6 +74,39 @@
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Amazonbot",
+   "label": "Amazon (Alexa / Rufus)",
+   "category": "ai",
+   "home": "https://developer.amazon.com/amazonbot",
+   "hits": 6548,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-23",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/authors/dex",
+     "hits": 30
+    },
+    {
+     "path": "/build",
+     "hits": 29
+    },
+    {
+     "path": "/wire.html",
+     "hits": 17
+    },
+    {
+     "path": "/stack.html",
+     "hits": 14
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 10
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "PetalBot",
@@ -109,44 +142,11 @@
    "verifiable": false
   },
   {
-   "name": "Amazonbot",
-   "label": "Amazon (Alexa / Rufus)",
-   "category": "ai",
-   "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6544,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/authors/dex",
-     "hits": 30
-    },
-    {
-     "path": "/build",
-     "hits": 29
-    },
-    {
-     "path": "/wire.html",
-     "hits": 17
-    },
-    {
-     "path": "/stack.html",
-     "hits": 14
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 10
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5921,
+   "hits": 5925,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3211,
+   "hits": 3219,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1162,
+   "hits": 1163,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
