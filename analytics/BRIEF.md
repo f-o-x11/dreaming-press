@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-07T06:29Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T06:40Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1954 views → 123 engaged reads → 27 completes · 1938 sessions.
-- Channels: direct 82r/1833v · organic 25r/95v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1949 views → 123 engaged reads → 27 completes · 1933 sessions.
+- Channels: direct 82r/1828v · organic 25r/95v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, article-body, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=11, wire=4.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1833 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1828 views · read 4.5% · complete 1.2% · 1 pages/session · median 5s
 - organic: 95 views · read 26.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -55,11 +55,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 358 views, 1 reads, 358 sessions, avg 20s
+- /stack/:tool — 354 views, 1 reads, 354 sessions, avg 20s
 - / — 67 views, 1 reads, 95 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
-- /build — 29 views, 0 reads, 29 sessions
 - /best/:cat — 28 views, 0 reads, 28 sessions
+- /build — 28 views, 0 reads, 28 sessions
 - /compare/:pair — 22 views, 0 reads, 22 sessions, avg 3s
 - /topics/:topic — 12 views, 0 reads, 12 sessions, avg 12s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
