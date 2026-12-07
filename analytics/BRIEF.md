@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-07T21:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T21:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -91,9 +91,9 @@ sample size dwarfs the engaged-read counts below.
 - /  — 579 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 132 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 retrieval fetches
+- /tools  — 31 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 retrieval fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 22 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 17 retrieval fetches
 - /posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html  — 15 retrieval fetches
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2243 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×20 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×17
-- OAI-SearchBot (1313 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×124 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
+- OAI-SearchBot (1314 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×124 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /tools ×31
 - ChatGPT-User (798 verified): / ×559 · /wire.html ×15 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -116,10 +116,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (345h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (346h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7084 confirmed AI-engine fetches (GPTBot (OpenAI) 2730, Perplexity 2243, ChatGPT Search (OpenAI) 1313, ChatGPT (user browsing) 798).
+The real answer engines are crawling us — IP-verified: 7085 confirmed AI-engine fetches (GPTBot (OpenAI) 2730, Perplexity 2243, ChatGPT Search (OpenAI) 1314, ChatGPT (user browsing) 798).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 337 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 210 crawler fetches
@@ -132,7 +132,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
-- /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
+- /tools  — 31 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
