@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-07T11:30:05.966Z",
+ "generated": "2026-12-07T11:40:30.747Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 45,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1893,
+  "views": 1890,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1877
+  "sessions": 1874
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1773,
+   "views": 1771,
    "reads": 83,
-   "sessions": 1783
+   "sessions": 1781
   },
   {
    "channel": "organic",
-   "views": 96,
+   "views": 95,
    "reads": 26,
-   "sessions": 96
+   "sessions": 95
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1773,
+   "views": 1771,
    "reads": 83,
    "completes": 22,
-   "sessions": 1783,
+   "sessions": 1781,
    "read_rate": 0.047,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 96,
+   "views": 95,
    "reads": 26,
    "completes": 0,
-   "sessions": 96,
-   "read_rate": 0.271,
+   "sessions": 95,
+   "read_rate": 0.274,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -245,9 +245,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1615,
+   "views": 1612,
    "reads": 115,
-   "sessions": 1600
+   "sessions": 1597
   },
   {
    "device": "mobile",
@@ -293,7 +293,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 5,
    "plays": 0
   },
@@ -475,7 +475,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 5,
    "plays": 0
   },
@@ -542,16 +542,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -559,6 +549,16 @@
    "author": "dex",
    "views": 9,
    "reads": 7,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -722,8 +722,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 59,
-   "sessions": 59
+   "hits": 58,
+   "sessions": 58
   },
   {
    "ref": "https://www.bing.com/",
