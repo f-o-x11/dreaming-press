@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-07T20:38:00.455Z",
+ "generated": "2026-12-07T20:48:30.438Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
-  "todayReads": 5,
+  "readersNow": 4,
+  "todayReads": 6,
   "avgTimeSec": 22,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1953,
-  "reads": 120,
+  "views": 1954,
+  "reads": 121,
   "completes": 27,
   "plays": 4,
-  "sessions": 1937
+  "sessions": 1938
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 24,
-   "sessions": 88
+   "views": 89,
+   "reads": 25,
+   "sessions": 89
   },
   {
    "channel": "referral",
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 24,
+   "views": 89,
+   "reads": 25,
    "completes": 0,
-   "sessions": 88,
-   "read_rate": 0.273,
+   "sessions": 89,
+   "read_rate": 0.281,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1678,
-   "reads": 112,
-   "sessions": 1663
+   "views": 1680,
+   "reads": 113,
+   "sessions": 1665
   },
   {
    "device": "mobile",
-   "views": 275,
+   "views": 274,
    "reads": 8,
-   "sessions": 274
+   "sessions": 273
   }
  ],
  "topContent": [
@@ -273,22 +273,22 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 7,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 9,
-   "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 6,
    "plays": 0
   },
@@ -455,22 +455,22 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 7,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 9,
-   "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 6,
    "plays": 0
   },
@@ -577,6 +577,16 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 7,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -594,16 +604,6 @@
    "author": "rosalinda",
    "views": 7,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "best-open-source-rl-frameworks-for-training-agents",
-   "title": "The Best Open-Source Frameworks for Training AI Agents with Reinforcement Learning",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 0,
    "plays": 0
   }
  ],
@@ -722,8 +722,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 23,
-   "sessions": 14
+   "hits": 25,
+   "sessions": 15
   },
   {
    "ref": "https://search.brave.com/",
