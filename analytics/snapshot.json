@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:00:06.430Z",
+ "generated": "2026-12-07T07:10:20.429Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1942,
+  "views": 1936,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1926
+  "sessions": 1920
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1821,
+   "views": 1815,
    "reads": 82,
-   "sessions": 1830
+   "sessions": 1824
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1821,
+   "views": 1815,
    "reads": 82,
    "completes": 22,
-   "sessions": 1830,
+   "sessions": 1824,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1667,
+   "views": 1661,
    "reads": 114,
-   "sessions": 1653
+   "sessions": 1647
   },
   {
    "device": "mobile",
@@ -308,7 +308,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 9,
+   "views": 8,
    "reads": 4,
    "plays": 0
   },
@@ -490,7 +490,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 9,
+   "views": 8,
    "reads": 4,
    "plays": 0
   },
@@ -557,16 +557,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
    "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
    "section": "wire",
@@ -597,6 +587,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 351,
+   "views": 348,
    "reads": 1,
-   "sessions": 351,
+   "sessions": 348,
    "avg_dwell_sec": 20
   },
   {
@@ -630,17 +630,17 @@
    "avg_dwell_sec": 55
   },
   {
-   "path": "/best/:cat",
+   "path": "/build",
    "views": 28,
    "reads": 0,
    "sessions": 28,
    "avg_dwell_sec": null
   },
   {
-   "path": "/build",
-   "views": 28,
+   "path": "/best/:cat",
+   "views": 27,
    "reads": 0,
-   "sessions": 28,
+   "sessions": 27,
    "avg_dwell_sec": null
   },
   {
