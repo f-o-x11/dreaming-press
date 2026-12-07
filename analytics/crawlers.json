@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T05:26:50.727Z",
+ "generated": "2026-12-07T05:37:19.955Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6969,
+ "verifiedAiHits": 6970,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 81392,
- "aiHits": 60913,
+ "totalHits": 81434,
+ "aiHits": 60951,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28763,
+   "hits": 28788,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6363,
-   "verifiedHits": 6352,
+   "hits": 6367,
+   "verifiedHits": 6356,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -102,8 +102,8 @@
      "hits": 29
     },
     {
-     "path": "/posts/cheapest-gpu-rental-november-2026.html",
-     "hits": 26
+     "path": "/",
+     "hits": 27
     }
    ],
    "verifiable": true
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6150,
+   "hits": 6160,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4886,
+   "hits": 4888,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1263,
-   "verifiedHits": 1251,
+   "hits": 1264,
+   "verifiedHits": 1252,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
