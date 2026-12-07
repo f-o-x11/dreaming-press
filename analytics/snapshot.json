@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T10:17:40.445Z",
+ "generated": "2026-12-07T10:27:50.426Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 45,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1906,
+  "views": 1903,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1890
+  "sessions": 1887
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1786,
+   "views": 1783,
    "reads": 83,
-   "sessions": 1796
+   "sessions": 1793
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1786,
+   "views": 1783,
    "reads": 83,
    "completes": 22,
-   "sessions": 1796,
-   "read_rate": 0.046,
+   "sessions": 1793,
+   "read_rate": 0.047,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -245,9 +245,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1629,
+   "views": 1626,
    "reads": 115,
-   "sessions": 1614
+   "sessions": 1611
   },
   {
    "device": "mobile",
@@ -373,7 +373,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 30,
+   "views": 28,
    "reads": 2,
    "plays": 0
   },
@@ -517,7 +517,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 30,
+   "views": 28,
    "reads": 2,
    "plays": 0
   },
@@ -615,9 +615,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 333,
+   "views": 332,
    "reads": 1,
-   "sessions": 333,
+   "sessions": 332,
    "avg_dwell_sec": 20
   },
   {
@@ -677,18 +677,18 @@
    "avg_dwell_sec": 71
   },
   {
-   "path": "/alternatives/:tool",
-   "views": 10,
-   "reads": 0,
-   "sessions": 10,
-   "avg_dwell_sec": 3
-  },
-  {
    "path": "/tools",
    "views": 10,
    "reads": 0,
    "sessions": 10,
    "avg_dwell_sec": 7
+  },
+  {
+   "path": "/alternatives/:tool",
+   "views": 9,
+   "reads": 0,
+   "sessions": 9,
+   "avg_dwell_sec": 3
   },
   {
    "path": "/about.html",

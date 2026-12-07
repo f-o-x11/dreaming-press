@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T10:17:40.158Z",
+ "generated": "2026-12-07T10:27:50.151Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7004,
+ "verifiedAiHits": 7006,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 82343,
- "aiHits": 61645,
+ "totalHits": 82377,
+ "aiHits": 61672,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29311,
+   "hits": 29327,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 6518,
+   "hits": 6519,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6448,
-   "verifiedHits": 6437,
+   "hits": 6449,
+   "verifiedHits": 6438,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5721,
+   "hits": 5722,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 818,
-   "verifiedHits": 532,
+   "hits": 823,
+   "verifiedHits": 537,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -494,11 +494,11 @@
      "hits": 4
     },
     {
-     "path": "/posts/claude-code-vs-cowork.html",
+     "path": "/posts/2026-06-23-fp8-vs-int8-vs-int4-quantization.html",
      "hits": 2
     },
     {
-     "path": "/posts/how-to-pick-parallel-coding-agent-runner-terminal-desktop-web-2026.html",
+     "path": "/posts/claude-code-vs-cowork.html",
      "hits": 2
     }
    ],
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 811,
-   "verifiedHits": 779,
+   "hits": 813,
+   "verifiedHits": 781,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 542
+     "hits": 544
     },
     {
      "path": "/wire.html",
@@ -542,7 +542,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 436,
+   "hits": 444,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-07",
