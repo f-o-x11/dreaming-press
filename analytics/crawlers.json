@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T00:16:00.169Z",
+ "generated": "2026-12-07T00:26:30.120Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6948,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 80465,
- "aiHits": 60220,
+ "totalHits": 80490,
+ "aiHits": 60239,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28282,
+   "hits": 28290,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6267,
-   "verifiedHits": 6256,
+   "hits": 6268,
+   "verifiedHits": 6257,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6074,
+   "hits": 6075,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5617,
+   "hits": 5618,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4787,
+   "hits": 4794,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2877,
+   "hits": 2881,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1115,
+   "hits": 1118,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 198
+     "hits": 200
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -425,7 +425,7 @@
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
-     "hits": 47
+     "hits": 48
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
