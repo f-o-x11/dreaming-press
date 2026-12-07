@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T18:34:20.192Z",
+ "generated": "2026-12-07T18:44:50.397Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7052,
+ "verifiedAiHits": 7054,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 84024,
- "aiHits": 62852,
+ "totalHits": 84032,
+ "aiHits": 62857,
  "aiEngines": 14,
  "bots": [
   {
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6585,
-   "verifiedHits": 6574,
+   "hits": 6587,
+   "verifiedHits": 6576,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5855,
+   "hits": 5856,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -179,7 +179,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 5690,
+   "hits": 5693,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1302,
-   "verifiedHits": 1290,
+   "hits": 1304,
+   "verifiedHits": 1292,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 120
+     "hits": 122
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
