@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-07T02:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T02:20Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -60,7 +60,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 32 views, 0 reads, 32 sessions
 - /best/:cat — 30 views, 0 reads, 30 sessions
-- /compare/:pair — 23 views, 0 reads, 23 sessions, avg 3s
+- /compare/:pair — 24 views, 0 reads, 24 sessions, avg 3s
 - /topics/:topic — 12 views, 0 reads, 12 sessions, avg 12s
 - /authors/dex — 11 views, 1 reads, 11 sessions, avg 55s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -116,7 +116,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (326h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (327h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6956 confirmed AI-engine fetches (GPTBot (OpenAI) 2721, Perplexity 2223, ChatGPT Search (OpenAI) 1244, ChatGPT (user browsing) 768).
