@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T20:48:30.134Z",
+ "generated": "2026-12-07T20:58:50.099Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7083,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 84336,
- "aiHits": 63047,
+ "totalHits": 84350,
+ "aiHits": 63057,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 30125,
+   "hits": 30134,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5912,
+   "hits": 5916,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1160,
+   "hits": 1161,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 209
+     "hits": 210
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
