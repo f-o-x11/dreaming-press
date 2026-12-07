@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T12:22:00.718Z",
+ "generated": "2026-12-07T12:32:30.236Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 38,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1890,
+  "views": 1888,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1874
+  "sessions": 1872
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1771,
+   "views": 1769,
    "reads": 83,
-   "sessions": 1781
+   "sessions": 1779
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1771,
+   "views": 1769,
    "reads": 83,
    "completes": 22,
-   "sessions": 1781,
+   "sessions": 1779,
    "read_rate": 0.047,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -251,9 +251,9 @@
   },
   {
    "device": "mobile",
-   "views": 278,
+   "views": 276,
    "reads": 8,
-   "sessions": 277
+   "sessions": 275
   }
  ],
  "topContent": [
@@ -333,7 +333,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 9,
+   "views": 7,
    "reads": 3,
    "plays": 0
   },
@@ -562,16 +562,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
-   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 9,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
    "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
    "section": "wire",
@@ -610,6 +600,16 @@
    "views": 7,
    "reads": 7,
    "plays": 0
+  },
+  {
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 7,
+   "reads": 4,
+   "plays": 0
   }
  ],
  "topPages": [
@@ -636,9 +636,9 @@
   },
   {
    "path": "/build",
-   "views": 26,
+   "views": 27,
    "reads": 0,
-   "sessions": 26,
+   "sessions": 27,
    "avg_dwell_sec": null
   },
   {
@@ -650,9 +650,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 22,
+   "views": 21,
    "reads": 0,
-   "sessions": 22,
+   "sessions": 21,
    "avg_dwell_sec": 3
   },
   {
