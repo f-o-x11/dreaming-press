@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T07:41:50.305Z",
+ "generated": "2026-12-07T07:52:20.684Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 2,
-  "avgTimeSec": 33,
+  "avgTimeSec": 32,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1918,
+  "views": 1915,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1902
+  "sessions": 1899
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1799,
+   "views": 1796,
    "reads": 82,
-   "sessions": 1808
+   "sessions": 1805
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1799,
+   "views": 1796,
    "reads": 82,
    "completes": 22,
-   "sessions": 1808,
+   "sessions": 1805,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1643,
+   "views": 1640,
    "reads": 114,
-   "sessions": 1629
+   "sessions": 1626
   },
   {
    "device": "mobile",
@@ -288,7 +288,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 11,
    "reads": 5,
    "plays": 0
   },
@@ -470,7 +470,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 11,
    "reads": 5,
    "plays": 0
   },
@@ -542,7 +542,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 11,
    "reads": 5,
    "plays": 0
   },
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 343,
+   "views": 340,
    "reads": 1,
-   "sessions": 343,
+   "sessions": 340,
    "avg_dwell_sec": 20
   },
   {
