@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-07T09:46:30.428Z",
+ "generated": "2026-12-07T09:56:50.273Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 3,
   "todayReads": 4,
   "avgTimeSec": 45,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 1910,
-  "reads": 124,
+  "reads": 123,
   "completes": 27,
   "plays": 4,
   "sessions": 1894
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1789,
+   "views": 1790,
    "reads": 83,
-   "sessions": 1799
+   "sessions": 1800
   },
   {
    "channel": "organic",
@@ -47,9 +47,9 @@
   },
   {
    "channel": "social",
-   "views": 4,
-   "reads": 2,
-   "sessions": 4
+   "views": 3,
+   "reads": 1,
+   "sessions": 3
   },
   {
    "channel": "campaign:openbot",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1789,
+   "views": 1790,
    "reads": 83,
    "completes": 22,
-   "sessions": 1799,
+   "sessions": 1800,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -116,17 +116,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "social",
-   "views": 4,
-   "reads": 2,
-   "completes": 0,
-   "sessions": 4,
-   "read_rate": 0.5,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
    "channel": "ai",
    "views": 3,
    "reads": 3,
@@ -136,6 +125,17 @@
    "complete_rate": 0.333,
    "pages_per_session": 0.75,
    "median_dwell_sec": 64
+  },
+  {
+   "channel": "social",
+   "views": 3,
+   "reads": 1,
+   "completes": 0,
+   "sessions": 3,
+   "read_rate": 0.333,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
   },
   {
    "channel": "campaign:openai",
@@ -246,7 +246,7 @@
   {
    "device": "desktop",
    "views": 1633,
-   "reads": 116,
+   "reads": 115,
    "sessions": 1618
   },
   {
@@ -328,22 +328,22 @@
    "plays": 0
   },
   {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
    "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 9,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 3,
    "plays": 0
   },
@@ -756,13 +756,13 @@
    "sessions": 3
   },
   {
-   "ref": "https://www.qwant.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "article-body",
    "hits": 3,
+   "sessions": 1
+  },
+  {
+   "ref": "https://www.qwant.com/",
+   "hits": 2,
    "sessions": 1
   },
   {
