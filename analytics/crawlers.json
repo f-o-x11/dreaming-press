@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T09:56:49.976Z",
+ "generated": "2026-12-07T10:07:20.167Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7002,
+ "verifiedAiHits": 7003,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 82267,
- "aiHits": 61580,
+ "totalHits": 82307,
+ "aiHits": 61617,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29257,
+   "hits": 29290,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 6517,
+   "hits": 6518,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6445,
-   "verifiedHits": 6434,
+   "hits": 6448,
+   "verifiedHits": 6437,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -344,17 +344,17 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2241,
-   "verifiedHits": 2229,
+   "hits": 2242,
+   "verifiedHits": 2230,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
-     "path": "/",
-     "hits": 20
+     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
+     "hits": 21
     },
     {
-     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
+     "path": "/",
      "hits": 20
     },
     {
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1142,
+   "hits": 1144,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
