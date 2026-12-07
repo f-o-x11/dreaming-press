@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T14:56:40.311Z",
+ "generated": "2026-12-07T15:06:50.304Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7039,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 83410,
- "aiHits": 62458,
+ "totalHits": 83457,
+ "aiHits": 62488,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29762,
+   "hits": 29787,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -43,11 +43,44 @@
    "verifiable": false
   },
   {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6537,
+   "verifiedHits": 6526,
+   "firstSeen": "2026-11-23",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 50
+    },
+    {
+     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
+     "hits": 35
+    },
+    {
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
+     "hits": 32
+    },
+    {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 32
+    },
+    {
+     "path": "/posts/cheapest-gpu-rental-november-2026.html",
+     "hits": 27
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "PetalBot",
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 6536,
+   "hits": 6537,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -76,44 +109,11 @@
    "verifiable": false
   },
   {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6530,
-   "verifiedHits": 6519,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 50
-    },
-    {
-     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
-     "hits": 35
-    },
-    {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 32
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 32
-    },
-    {
-     "path": "/posts/cheapest-gpu-rental-november-2026.html",
-     "hits": 27
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "Amazonbot",
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6373,
+   "hits": 6376,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5767,
+   "hits": 5769,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3109,
+   "hits": 3117,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1151,
+   "hits": 1152,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
