@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T11:19:53.823Z",
+ "generated": "2026-12-07T11:30:05.648Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7011,
+ "verifiedAiHits": 7014,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 82603,
- "aiHits": 61852,
+ "totalHits": 82668,
+ "aiHits": 61912,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29377,
+   "hits": 29398,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -47,7 +47,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 6523,
+   "hits": 6524,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6469,
-   "verifiedHits": 6458,
+   "hits": 6471,
+   "verifiedHits": 6460,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -113,17 +113,17 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6291,
+   "hits": 6303,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
-     "path": "/build",
-     "hits": 28
+     "path": "/authors/dex",
+     "hits": 29
     },
     {
-     "path": "/authors/dex",
+     "path": "/build",
      "hits": 28
     },
     {
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5739,
+   "hits": 5742,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2242,
-   "verifiedHits": 2230,
+   "hits": 2243,
+   "verifiedHits": 2231,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1285,
-   "verifiedHits": 1273,
+   "hits": 1286,
+   "verifiedHits": 1274,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 816,
-   "verifiedHits": 784,
+   "hits": 817,
+   "verifiedHits": 785,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 545
+     "hits": 546
     },
     {
      "path": "/wire.html",
@@ -542,7 +542,7 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 537,
+   "hits": 560,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-07",
