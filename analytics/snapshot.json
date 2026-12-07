@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-07T07:52:20.684Z",
+ "generated": "2026-12-07T08:02:40.937Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 2,
+  "readersNow": 3,
+  "todayReads": 3,
   "avgTimeSec": 32,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1915,
-  "reads": 123,
+  "views": 1914,
+  "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1899
+  "sessions": 1898
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1796,
+   "views": 1794,
    "reads": 82,
-   "sessions": 1805
+   "sessions": 1803
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 25,
-   "sessions": 93
+   "views": 94,
+   "reads": 26,
+   "sessions": 94
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1796,
+   "views": 1794,
    "reads": 82,
    "completes": 22,
-   "sessions": 1805,
+   "sessions": 1803,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 25,
+   "views": 94,
+   "reads": 26,
    "completes": 0,
-   "sessions": 93,
-   "read_rate": 0.269,
+   "sessions": 94,
+   "read_rate": 0.277,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1640,
-   "reads": 114,
-   "sessions": 1626
+   "views": 1639,
+   "reads": 115,
+   "sessions": 1625
   },
   {
    "device": "mobile",
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 340,
+   "views": 339,
    "reads": 1,
-   "sessions": 340,
+   "sessions": 339,
    "avg_dwell_sec": 20
   },
   {
@@ -630,17 +630,17 @@
    "avg_dwell_sec": 55
   },
   {
-   "path": "/best/:cat",
+   "path": "/build",
    "views": 26,
    "reads": 0,
    "sessions": 26,
    "avg_dwell_sec": null
   },
   {
-   "path": "/build",
-   "views": 26,
+   "path": "/best/:cat",
+   "views": 24,
    "reads": 0,
-   "sessions": 26,
+   "sessions": 24,
    "avg_dwell_sec": null
   },
   {
@@ -732,8 +732,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 13,
-   "sessions": 7
+   "hits": 15,
+   "sessions": 8
   },
   {
    "ref": "https://www.doubao.com/",
