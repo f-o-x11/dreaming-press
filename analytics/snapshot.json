@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-07T18:55:00.408Z",
+ "generated": "2026-12-07T19:05:05.615Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 5,
   "avgTimeSec": 24,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 1938,
-  "reads": 122,
+  "reads": 121,
   "completes": 27,
   "plays": 4,
-  "sessions": 1925
+  "sessions": 1926
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1826,
-   "reads": 84,
-   "sessions": 1839
+   "reads": 83,
+   "sessions": 1840
   },
   {
    "channel": "organic",
@@ -74,10 +74,10 @@
   {
    "channel": "direct",
    "views": 1826,
-   "reads": 84,
+   "reads": 83,
    "completes": 22,
-   "sessions": 1839,
-   "read_rate": 0.046,
+   "sessions": 1840,
+   "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -246,8 +246,8 @@
   {
    "device": "desktop",
    "views": 1664,
-   "reads": 114,
-   "sessions": 1652
+   "reads": 113,
+   "sessions": 1653
   },
   {
    "device": "mobile",
@@ -263,8 +263,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
-   "reads": 10,
+   "views": 21,
+   "reads": 9,
    "plays": 1
   },
   {
@@ -415,8 +415,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
-   "reads": 10,
+   "views": 21,
+   "reads": 9,
    "plays": 1
   },
   {
@@ -527,8 +527,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
-   "reads": 10,
+   "views": 21,
+   "reads": 9,
    "plays": 1
   },
   {
@@ -615,9 +615,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 357,
+   "views": 358,
    "reads": 1,
-   "sessions": 357,
+   "sessions": 358,
    "avg_dwell_sec": 20
   },
   {

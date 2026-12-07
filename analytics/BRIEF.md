@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-07T18:55Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T19:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1938 views → 122 engaged reads → 27 completes · 1925 sessions.
-- Channels: direct 84r/1826v · organic 24r/88v · referral 7r/10v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1938 views → 121 engaged reads → 27 completes · 1926 sessions.
+- Channels: direct 83r/1826v · organic 24r/88v · referral 7r/10v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=11, wire=4.
@@ -23,19 +23,19 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1826 views · read 4.6% · complete 1.2% · 0.99 pages/session · median 5s
+- direct: 1826 views · read 4.5% · complete 1.2% · 0.99 pages/session · median 5s
 - organic: 88 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 10 views · read 70.0% · complete 20.0% · 1.25 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.75 pages/session · median 64s
 - social: 3 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: referral converts 15x better per view than direct, which is 94% of all views.
+INSIGHT: referral converts 16x better per view than direct, which is 94% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 10 reads, 22 views, 1 listens
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 9 reads, 21 views, 1 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 6 reads, 9 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 6 reads, 6 views, 0 listens
@@ -47,7 +47,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial" — 3 reads, 3 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 1 listens, 10 reads
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 1 listens, 9 reads
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 1 listens, 3 reads
 - [wire] "Fast-Apply Models: How Cursor, Morph, and Relace Write Edits at 4,000+ Tokens/Second" — 1 listens, 2 reads
 - [wire] "How to Trigger an AI Agent: Cron vs Webhook vs Queue" — 1 listens, 1 reads
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 357 views, 1 reads, 357 sessions, avg 20s
+- /stack/:tool — 358 views, 1 reads, 358 sessions, avg 20s
 - / — 67 views, 1 reads, 98 sessions, avg 7s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 34 views, 0 reads, 34 sessions
@@ -68,7 +68,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 28 views, 2 reads
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 22 views, 10 reads
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 21 views, 9 reads
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 17 views, 0 reads
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 9 views, 7 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 9 views, 6 reads
@@ -108,8 +108,8 @@ adjacent comparison, a deeper version. A page pulled hundreds of times by the bo
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
 
 ## WRITE MORE LIKE THESE — SUPPRESSED (not enough support yet)
-1 piece(s) clear 10 engaged reads; this block needs 5 before a "winning
-format" distribution means anything (best in-window: 10 reads). Inferring a pattern from
+0 piece(s) clear 10 engaged reads; this block needs 5 before a "winning
+format" distribution means anything (best in-window: 9 reads). Inferring a pattern from
 single-digit samples is curve-fitting, and a confident wrong steer costs more than none.
 ACTION: commission from "WHAT ANSWER ENGINES ARE PULLING" above — its sample size is in the
 hundreds — and from uncovered search demand below. This block returns on its own.
