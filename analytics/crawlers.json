@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T17:42:40.280Z",
+ "generated": "2026-12-07T17:52:50.138Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7049,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 83898,
- "aiHits": 62782,
+ "totalHits": 83942,
+ "aiHits": 62809,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29990,
+   "hits": 30008,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6574,
-   "verifiedHits": 6563,
+   "hits": 6577,
+   "verifiedHits": 6566,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -62,7 +62,7 @@
     },
     {
      "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 32
+     "hits": 33
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6442,
+   "hits": 6450,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5821,
+   "hits": 5827,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,7 +278,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3165,
+   "hits": 3173,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1154,
+   "hits": 1155,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
