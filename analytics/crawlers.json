@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T00:05:50.126Z",
+ "generated": "2026-12-07T00:16:00.169Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6945,
+ "verifiedAiHits": 6948,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 80445,
- "aiHits": 60201,
+ "totalHits": 80465,
+ "aiHits": 60220,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28272,
+   "hits": 28282,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -113,10 +113,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6071,
+   "hits": 6074,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4784,
+   "hits": 4787,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -278,10 +278,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2876,
+   "hits": 2877,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/build",
@@ -311,10 +311,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2734,
-   "verifiedHits": 2720,
+   "hits": 2735,
+   "verifiedHits": 2721,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/build",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1250,
-   "verifiedHits": 1238,
+   "hits": 1251,
+   "verifiedHits": 1239,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 113
+     "hits": 114
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 797,
-   "verifiedHits": 765,
+   "hits": 798,
+   "verifiedHits": 766,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 534
+     "hits": 535
     },
     {
      "path": "/wire.html",
