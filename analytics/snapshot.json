@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-07T08:02:40.937Z",
+ "generated": "2026-12-07T08:12:50.361Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 3,
-  "avgTimeSec": 32,
+  "readersNow": 1,
+  "todayReads": 4,
+  "avgTimeSec": 62,
   "postsThisWeek": 0
  },
  "funnel": {
@@ -12,13 +12,13 @@
   "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1898
+  "sessions": 1897
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1794,
-   "reads": 82,
+   "views": 1795,
+   "reads": 83,
    "sessions": 1803
   },
   {
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 8,
-   "sessions": 9
+   "views": 10,
+   "reads": 7,
+   "sessions": 8
   },
   {
    "channel": "ai",
@@ -67,14 +67,14 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 6
+   "sessions": 7
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1794,
-   "reads": 82,
+   "views": 1795,
+   "reads": 83,
    "completes": 22,
    "sessions": 1803,
    "read_rate": 0.046,
@@ -95,13 +95,13 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 8,
+   "views": 10,
+   "reads": 7,
    "completes": 2,
-   "sessions": 9,
-   "read_rate": 0.727,
-   "complete_rate": 0.182,
-   "pages_per_session": 1.22,
+   "sessions": 8,
+   "read_rate": 0.7,
+   "complete_rate": 0.2,
+   "pages_per_session": 1.25,
    "median_dwell_sec": null
   },
   {
@@ -164,7 +164,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 6,
+   "sessions": 7,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -172,6 +172,11 @@
   }
  ],
  "navSurfaces": [
+  {
+   "surface": "brand",
+   "clicks": 3,
+   "sessions": 3
+  },
   {
    "surface": "article-body",
    "clicks": 3,
@@ -188,11 +193,6 @@
    "sessions": 1
   },
   {
-   "surface": "brand",
-   "clicks": 2,
-   "sessions": 2
-  },
-  {
    "surface": "wire-row",
    "clicks": 1,
    "sessions": 1
@@ -204,6 +204,11 @@
   },
   {
    "surface": "rr-card",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "cited-list",
    "clicks": 1,
    "sessions": 1
   },
@@ -240,14 +245,14 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1639,
-   "reads": 115,
-   "sessions": 1625
+   "views": 1640,
+   "reads": 116,
+   "sessions": 1624
   },
   {
    "device": "mobile",
-   "views": 275,
-   "reads": 9,
+   "views": 274,
+   "reads": 8,
    "sessions": 273
   }
  ],
@@ -610,16 +615,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 339,
+   "views": 338,
    "reads": 1,
-   "sessions": 339,
+   "sessions": 338,
    "avg_dwell_sec": 20
   },
   {
    "path": "/",
-   "views": 67,
+   "views": 68,
    "reads": 1,
-   "sessions": 95,
+   "sessions": 96,
    "avg_dwell_sec": 8
   },
   {
@@ -756,13 +761,13 @@
    "sessions": 2
   },
   {
-   "ref": "article-body",
+   "ref": "brand",
    "hits": 3,
-   "sessions": 1
+   "sessions": 3
   },
   {
-   "ref": "https://noai.duckduckgo.com/",
-   "hits": 2,
+   "ref": "article-body",
+   "hits": 3,
    "sessions": 1
   }
  ]

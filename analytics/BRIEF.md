@@ -1,35 +1,35 @@
-# Analytics brief — auto-exported 2026-12-07T08:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-07T08:12Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1914 views → 124 engaged reads → 27 completes · 1898 sessions.
-- Channels: direct 82r/1794v · organic 26r/94v · referral 8r/11v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1914 views → 124 engaged reads → 27 completes · 1897 sessions.
+- Channels: direct 83r/1795v · organic 26r/94v · referral 7r/10v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 2r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
-- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, article-body, noai.duckduckgo.com.
+- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, qwant.com, brand, article-body.
 - Engaged-read winners by section: stack=11, wire=4.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
+- brand: 3 clicks from 3 sessions
 - article-body: 3 clicks from 1 sessions
 - f-cols: 2 clicks from 2 sessions
 - dg-title: 2 clicks from 1 sessions
-- brand: 2 clicks from 2 sessions
 - wire-row: 1 clicks from 1 sessions
 - tr-row: 1 clicks from 1 sessions
 - rr-card: 1 clicks from 1 sessions
-- card: 1 clicks from 1 sessions
+- cited-list: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1794 views · read 4.6% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1795 views · read 4.6% · complete 1.2% · 1 pages/session · median 5s
 - organic: 94 views · read 27.7% · complete 0.0% · 1 pages/session · median ?s
-- referral: 11 views · read 72.7% · complete 18.2% · 1.22 pages/session · median ?s
+- referral: 10 views · read 70.0% · complete 20.0% · 1.25 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
 - social: 4 views · read 50.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.75 pages/session · median 64s
-INSIGHT: referral converts 16x better per view than direct, which is 94% of all views.
+INSIGHT: referral converts 15x better per view than direct, which is 94% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -55,8 +55,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 339 views, 1 reads, 339 sessions, avg 20s
-- / — 67 views, 1 reads, 95 sessions, avg 8s
+- /stack/:tool — 338 views, 1 reads, 338 sessions, avg 20s
+- / — 68 views, 1 reads, 96 sessions, avg 8s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /build — 26 views, 0 reads, 26 sessions
 - /best/:cat — 24 views, 0 reads, 24 sessions
