@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:50:40.376Z",
+ "generated": "2026-12-07T17:00:50.631Z",
  "windowDays": 14,
  "site": {
   "readersNow": 9,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1951,
-  "reads": 123,
+  "views": 1953,
+  "reads": 122,
   "completes": 27,
   "plays": 4,
-  "sessions": 1938
+  "sessions": 1940
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1836,
+   "views": 1839,
    "reads": 84,
-   "sessions": 1849
+   "sessions": 1852
   },
   {
    "channel": "organic",
-   "views": 91,
-   "reads": 25,
-   "sessions": 91
+   "views": 90,
+   "reads": 24,
+   "sessions": 90
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1836,
+   "views": 1839,
    "reads": 84,
    "completes": 22,
-   "sessions": 1849,
+   "sessions": 1852,
    "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 91,
-   "reads": 25,
+   "views": 90,
+   "reads": 24,
    "completes": 0,
-   "sessions": 91,
-   "read_rate": 0.275,
+   "sessions": 90,
+   "read_rate": 0.267,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -245,15 +245,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1677,
-   "reads": 115,
-   "sessions": 1665
+   "views": 1681,
+   "reads": 114,
+   "sessions": 1669
   },
   {
    "device": "mobile",
-   "views": 274,
+   "views": 272,
    "reads": 8,
-   "sessions": 273
+   "sessions": 271
   }
  ],
  "topContent": [
@@ -278,22 +278,22 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 7,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 9,
+   "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 6,
    "plays": 0
   },
@@ -313,7 +313,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -460,22 +460,22 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 7,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 9,
+   "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 6,
    "plays": 0
   },
@@ -495,7 +495,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -587,18 +587,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
    "views": 7,
-   "reads": 7,
+   "reads": 4,
    "plays": 0
   },
   {
@@ -610,14 +600,24 @@
    "views": 7,
    "reads": 4,
    "plays": 0
+  },
+  {
+   "slug": "best-open-source-rl-frameworks-for-training-agents",
+   "title": "The Best Open-Source Frameworks for Training AI Agents with Reinforcement Learning",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 369,
+   "views": 368,
    "reads": 1,
-   "sessions": 369,
+   "sessions": 368,
    "avg_dwell_sec": 20
   },
   {
@@ -636,16 +636,16 @@
   },
   {
    "path": "/build",
-   "views": 34,
+   "views": 35,
    "reads": 0,
-   "sessions": 34,
+   "sessions": 35,
    "avg_dwell_sec": null
   },
   {
    "path": "/best/:cat",
-   "views": 30,
+   "views": 31,
    "reads": 0,
-   "sessions": 30,
+   "sessions": 31,
    "avg_dwell_sec": null
   },
   {
@@ -727,8 +727,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 25,
-   "sessions": 15
+   "hits": 23,
+   "sessions": 14
   },
   {
    "ref": "https://search.brave.com/",
