@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T07:20:50.052Z",
+ "generated": "2026-12-07T07:31:20.272Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6981,
+ "verifiedAiHits": 6983,
  "logsScanned": 30,
  "windowStart": "2026-11-23",
  "windowEnd": "2026-12-07",
- "totalHits": 81727,
- "aiHits": 61185,
+ "totalHits": 81759,
+ "aiHits": 61207,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28970,
+   "hits": 28982,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6391,
-   "verifiedHits": 6380,
+   "hits": 6395,
+   "verifiedHits": 6384,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6197,
+   "hits": 6205,
    "verifiedHits": 0,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
@@ -137,6 +137,39 @@
     {
      "path": "/authors/wire-desk",
      "hits": 9
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 5683,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-23",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 26
+    },
+    {
+     "path": "/comparisons",
+     "hits": 24
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 18
+    },
+    {
+     "path": "/wire.html",
+     "hits": 14
+    },
+    {
+     "path": "/newsroom",
+     "hits": 13
     }
    ],
    "verifiable": false
@@ -170,39 +203,6 @@
     {
      "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
      "hits": 9
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 5677,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 26
-    },
-    {
-     "path": "/comparisons",
-     "hits": 24
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 18
-    },
-    {
-     "path": "/wire.html",
-     "hits": 13
-    },
-    {
-     "path": "/newsroom",
-     "hits": 13
     }
    ],
    "verifiable": false
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2238,
-   "verifiedHits": 2226,
+   "hits": 2239,
+   "verifiedHits": 2227,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1271,
-   "verifiedHits": 1259,
+   "hits": 1272,
+   "verifiedHits": 1260,
    "firstSeen": "2026-11-23",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 116
+     "hits": 117
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
