@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-08T10:18:30.294Z",
+ "generated": "2026-12-08T10:28:50.429Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 4,
   "todayReads": 3,
   "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1969,
+  "views": 1972,
   "reads": 121,
   "completes": 26,
   "plays": 4,
-  "sessions": 1952
+  "sessions": 1955
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1860,
+   "views": 1862,
    "reads": 83,
-   "sessions": 1868
+   "sessions": 1870
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 85,
    "reads": 25,
-   "sessions": 84
+   "sessions": 85
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1860,
+   "views": 1862,
    "reads": 83,
    "completes": 22,
-   "sessions": 1868,
+   "sessions": 1870,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 85,
    "reads": 25,
    "completes": 0,
-   "sessions": 84,
-   "read_rate": 0.298,
+   "sessions": 85,
+   "read_rate": 0.294,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1691,
+   "views": 1694,
    "reads": 113,
-   "sessions": 1675
+   "sessions": 1678
   },
   {
    "device": "mobile",
@@ -623,6 +623,13 @@
    "avg_dwell_sec": 7
   },
   {
+   "path": "/build",
+   "views": 37,
+   "reads": 0,
+   "sessions": 37,
+   "avg_dwell_sec": null
+  },
+  {
    "path": "/submit.html",
    "views": 37,
    "reads": 2,
@@ -635,13 +642,6 @@
    "reads": 0,
    "sessions": 33,
    "avg_dwell_sec": 13
-  },
-  {
-   "path": "/build",
-   "views": 36,
-   "reads": 0,
-   "sessions": 36,
-   "avg_dwell_sec": null
   },
   {
    "path": "/compare/:pair",
@@ -717,8 +717,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 48,
-   "sessions": 48
+   "hits": 49,
+   "sessions": 49
   },
   {
    "ref": "https://www.bing.com/",
