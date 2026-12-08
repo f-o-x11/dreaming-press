@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-08T12:00:50.727Z",
+ "generated": "2026-12-08T12:11:20.215Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 3,
+  "readersNow": 1,
+  "todayReads": 4,
   "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1969,
-  "reads": 120,
+  "views": 1967,
+  "reads": 121,
   "completes": 26,
   "plays": 4,
-  "sessions": 1952
+  "sessions": 1950
  },
  "channels": [
   {
@@ -23,15 +23,15 @@
   },
   {
    "channel": "organic",
-   "views": 85,
+   "views": 82,
    "reads": 25,
-   "sessions": 85
+   "sessions": 82
   },
   {
    "channel": "referral",
-   "views": 10,
-   "reads": 5,
-   "sessions": 8
+   "views": 11,
+   "reads": 6,
+   "sessions": 9
   },
   {
    "channel": "ai",
@@ -84,24 +84,24 @@
   },
   {
    "channel": "organic",
-   "views": 85,
+   "views": 82,
    "reads": 25,
    "completes": 0,
-   "sessions": 85,
-   "read_rate": 0.294,
+   "sessions": 82,
+   "read_rate": 0.305,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
    "channel": "referral",
-   "views": 10,
-   "reads": 5,
+   "views": 11,
+   "reads": 6,
    "completes": 1,
-   "sessions": 8,
-   "read_rate": 0.5,
-   "complete_rate": 0.1,
-   "pages_per_session": 1.25,
+   "sessions": 9,
+   "read_rate": 0.545,
+   "complete_rate": 0.091,
+   "pages_per_session": 1.22,
    "median_dwell_sec": null
   },
   {
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1692,
+   "views": 1689,
    "reads": 112,
-   "sessions": 1676
+   "sessions": 1673
   },
   {
    "device": "mobile",
-   "views": 277,
-   "reads": 8,
-   "sessions": 276
+   "views": 278,
+   "reads": 9,
+   "sessions": 277
   }
  ],
  "topContent": [
@@ -261,6 +261,16 @@
    "views": 17,
    "reads": 9,
    "plays": 1
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 8,
+   "plays": 0
   },
   {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
@@ -279,16 +289,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 9,
-   "reads": 7,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
    "reads": 7,
    "plays": 0
   },
@@ -445,6 +445,16 @@
    "plays": 1
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 8,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -461,16 +471,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 9,
-   "reads": 7,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
    "reads": 7,
    "plays": 0
   },
@@ -572,8 +572,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
-   "reads": 7,
+   "views": 8,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -717,8 +717,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 49,
-   "sessions": 49
+   "hits": 46,
+   "sessions": 46
   },
   {
    "ref": "https://www.bing.com/",
@@ -756,12 +756,12 @@
    "sessions": 1
   },
   {
-   "ref": "https://gilallouche.com/",
+   "ref": "https://kagi.com/",
    "hits": 2,
    "sessions": 1
   },
   {
-   "ref": "https://cn.bing.com/",
+   "ref": "https://gilallouche.com/",
    "hits": 2,
    "sessions": 1
   }
