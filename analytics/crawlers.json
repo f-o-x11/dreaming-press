@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T07:41:49.998Z",
+ "generated": "2026-12-08T07:52:19.945Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6431,
+ "verifiedAiHits": 6432,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 78877,
- "aiHits": 59453,
+ "totalHits": 78910,
+ "aiHits": 59468,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28786,
+   "hits": 28800,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6232,
-   "verifiedHits": 6221,
+   "hits": 6235,
+   "verifiedHits": 6224,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5937,
+   "hits": 5944,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1258,
-   "verifiedHits": 1247,
+   "hits": 1259,
+   "verifiedHits": 1248,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 121
+     "hits": 122
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -674,13 +674,17 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 6,
+   "hits": 14,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-add-elicitation-remote-mcp-server-stateless.html",
      "hits": 1
     }
    ],

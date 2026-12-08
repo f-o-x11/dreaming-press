@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T07:41:50.285Z",
+ "generated": "2026-12-08T07:52:20.217Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 30,
   "postsThisWeek": 0
@@ -623,6 +623,13 @@
    "avg_dwell_sec": 7
   },
   {
+   "path": "/submit.html",
+   "views": 37,
+   "reads": 2,
+   "sessions": 33,
+   "avg_dwell_sec": 55
+  },
+  {
    "path": "/best/:cat",
    "views": 36,
    "reads": 0,
@@ -635,13 +642,6 @@
    "reads": 0,
    "sessions": 36,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/submit.html",
-   "views": 36,
-   "reads": 2,
-   "sessions": 32,
-   "avg_dwell_sec": 55
   },
   {
    "path": "/compare/:pair",
