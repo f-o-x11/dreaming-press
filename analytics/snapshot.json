@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-08T20:57:50.202Z",
+ "generated": "2026-12-08T21:08:20.464Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 19,
   "avgTimeSec": 108,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1973,
+  "views": 1974,
   "reads": 129,
   "completes": 22,
   "plays": 4,
-  "sessions": 1953
+  "sessions": 1955
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1867,
+   "views": 1869,
    "reads": 91,
-   "sessions": 1869
+   "sessions": 1871
   },
   {
    "channel": "organic",
-   "views": 83,
+   "views": 82,
    "reads": 27,
    "sessions": 83
   },
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1867,
+   "views": 1869,
    "reads": 91,
    "completes": 20,
-   "sessions": 1869,
+   "sessions": 1871,
    "read_rate": 0.049,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -84,13 +84,13 @@
   },
   {
    "channel": "organic",
-   "views": 83,
+   "views": 82,
    "reads": 27,
    "completes": 0,
    "sessions": 83,
-   "read_rate": 0.325,
+   "read_rate": 0.329,
    "complete_rate": 0,
-   "pages_per_session": 1,
+   "pages_per_session": 0.99,
    "median_dwell_sec": null
   },
   {
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1690,
+   "views": 1691,
    "reads": 119,
-   "sessions": 1671
+   "sessions": 1673
   },
   {
    "device": "mobile",
@@ -273,7 +273,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 9,
    "plays": 1
   },
@@ -425,7 +425,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 9,
    "plays": 1
   },
@@ -547,7 +547,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 9,
    "plays": 1
   },
@@ -741,13 +741,13 @@
    "sessions": 16
   },
   {
-   "ref": "https://search.brave.com/",
+   "ref": "https://duckduckgo.com/",
    "hits": 15,
    "sessions": 8
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 15,
+   "ref": "https://search.brave.com/",
+   "hits": 14,
    "sessions": 8
   },
   {
