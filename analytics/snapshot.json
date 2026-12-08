@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-08T00:25:30.161Z",
+ "generated": "2026-12-08T00:35:50.265Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 0,
+  "readersNow": 1,
+  "todayReads": 1,
   "avgTimeSec": 0,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 1954,
-  "reads": 122,
+  "reads": 123,
   "completes": 27,
   "plays": 4,
   "sessions": 1939
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1842,
+   "views": 1841,
    "reads": 83,
-   "sessions": 1853
+   "sessions": 1852
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 25,
-   "sessions": 88
+   "views": 89,
+   "reads": 26,
+   "sessions": 89
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1842,
+   "views": 1841,
    "reads": 83,
    "completes": 22,
-   "sessions": 1853,
+   "sessions": 1852,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 25,
+   "views": 89,
+   "reads": 26,
    "completes": 0,
-   "sessions": 88,
-   "read_rate": 0.284,
+   "sessions": 89,
+   "read_rate": 0.292,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1679,
+   "views": 1678,
    "reads": 114,
-   "sessions": 1665
+   "sessions": 1664
   },
   {
    "device": "mobile",
-   "views": 275,
-   "reads": 8,
-   "sessions": 274
+   "views": 276,
+   "reads": 9,
+   "sessions": 275
   }
  ],
  "topContent": [
@@ -333,6 +333,16 @@
    "plays": 0
   },
   {
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-security-jobs",
    "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
    "section": "stack",
@@ -386,16 +396,6 @@
    "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
    "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 359,
+   "views": 358,
    "reads": 1,
-   "sessions": 359,
+   "sessions": 358,
    "avg_dwell_sec": 20
   },
   {
@@ -722,8 +722,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 25,
-   "sessions": 15
+   "hits": 27,
+   "sessions": 16
   },
   {
    "ref": "https://search.brave.com/",
