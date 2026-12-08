@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-08T01:38Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T01:49Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1940 views → 123 engaged reads → 27 completes · 1925 sessions.
-- Channels: direct 83r/1832v · organic 26r/84v · referral 7r/10v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1944 views → 123 engaged reads → 27 completes · 1928 sessions.
+- Channels: direct 83r/1836v · organic 26r/84v · referral 7r/10v · ai 3r/3v · campaign:chatgpt.com 2r/6v · social 1r/3v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/6v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, bytedance.larkoffice.com, article-body, qwant.com, noai.duckduckgo.com.
 - Engaged-read winners by section: stack=11, wire=4.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1832 views · read 4.5% · complete 1.2% · 0.99 pages/session · median 5s
+- direct: 1836 views · read 4.5% · complete 1.2% · 0.99 pages/session · median 5s
 - organic: 84 views · read 31.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 10 views · read 70.0% · complete 20.0% · 1.25 pages/session · median ?s
 - campaign:chatgpt.com: 6 views · read 33.3% · complete 33.3% · 1.2 pages/session · median ?s
@@ -55,10 +55,10 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 353 views, 1 reads, 353 sessions, avg 20s
+- /stack/:tool — 354 views, 1 reads, 354 sessions, avg 20s
 - / — 69 views, 1 reads, 101 sessions, avg 7s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
-- /best/:cat — 35 views, 0 reads, 33 sessions, avg 13s
+- /best/:cat — 36 views, 0 reads, 33 sessions, avg 13s
 - /build — 34 views, 0 reads, 34 sessions
 - /compare/:pair — 22 views, 0 reads, 22 sessions, avg 3s
 - /topics/:topic — 13 views, 0 reads, 13 sessions, avg 12s
@@ -122,13 +122,13 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 6399 confirmed AI-engine fetches (GPTBot (OpenAI) 2485, Perplexity 1963, ChatGPT Search (OpenAI) 1234, ChatGPT (user browsing) 717).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 328 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 215 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 216 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 180 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 131 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 59 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 43 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 42 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 34 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 35 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 crawler fetches
