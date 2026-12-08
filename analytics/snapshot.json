@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T22:31:00.539Z",
+ "generated": "2026-12-08T22:41:30.435Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 5,
   "todayReads": 19,
   "avgTimeSec": 108,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1983,
+  "views": 1982,
   "reads": 128,
   "completes": 22,
   "plays": 4,
-  "sessions": 1963
+  "sessions": 1962
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1878,
+   "views": 1877,
    "reads": 91,
-   "sessions": 1880
+   "sessions": 1879
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1878,
+   "views": 1877,
    "reads": 91,
    "completes": 20,
-   "sessions": 1880,
+   "sessions": 1879,
    "read_rate": 0.048,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1694,
+   "views": 1693,
    "reads": 118,
-   "sessions": 1675
+   "sessions": 1674
   },
   {
    "device": "mobile",
@@ -308,22 +308,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 4,
    "plays": 0
   },
@@ -490,22 +490,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 4,
    "plays": 0
   },
@@ -592,16 +592,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -620,14 +610,24 @@
    "views": 7,
    "reads": 0,
    "plays": 0
+  },
+  {
+   "slug": "haystack-vs-langchain-vs-llamaindex",
+   "title": "Haystack vs LangChain vs LlamaIndex: Picking a RAG Framework in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 371,
+   "views": 372,
    "reads": 1,
-   "sessions": 371,
+   "sessions": 372,
    "avg_dwell_sec": 20
   },
   {
