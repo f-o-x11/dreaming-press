@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T23:54:42.934Z",
+ "generated": "2026-12-08T00:04:49.963Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7102,
+ "verifiedAiHits": 6391,
  "logsScanned": 30,
- "windowStart": "2026-11-23",
- "windowEnd": "2026-12-07",
- "totalHits": 84750,
- "aiHits": 63310,
+ "windowStart": "2026-11-24",
+ "windowEnd": "2026-12-08",
+ "totalHits": 77624,
+ "aiHits": 58538,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,29 +14,29 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 30296,
+   "hits": 28193,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/",
-     "hits": 37
+     "hits": 32
     },
     {
      "path": "/build",
-     "hits": 26
-    },
-    {
-     "path": "/dashboard",
      "hits": 22
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "path": "/dashboard",
      "hits": 20
     },
     {
-     "path": "/posts/open-source-deep-research-agents.html",
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "hits": 18
+    },
+    {
+     "path": "/posts/best-llm-for-writing-2026.html",
      "hits": 17
     }
    ],
@@ -47,30 +47,30 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6659,
-   "verifiedHits": 6648,
-   "firstSeen": "2026-11-23",
+   "hits": 6115,
+   "verifiedHits": 6104,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 50
-    },
-    {
-     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
-     "hits": 35
+     "hits": 49
     },
     {
      "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
      "hits": 34
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
      "hits": 32
     },
     {
      "path": "/",
-     "hits": 30
+     "hits": 29
+    },
+    {
+     "path": "/posts/cheapest-gpu-rental-november-2026.html",
+     "hits": 27
     }
    ],
    "verifiable": true
@@ -80,22 +80,22 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6590,
+   "hits": 6099,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/authors/dex",
-     "hits": 30
+     "hits": 28
     },
     {
      "path": "/build",
-     "hits": 29
+     "hits": 27
     },
     {
      "path": "/wire.html",
-     "hits": 17
+     "hits": 16
     },
     {
      "path": "/stack.html",
@@ -109,47 +109,14 @@
    "verifiable": false
   },
   {
-   "name": "PetalBot",
-   "label": "Petal / Huawei",
-   "category": "ai",
-   "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 6545,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 52
-    },
-    {
-     "path": "/wire.html",
-     "hits": 30
-    },
-    {
-     "path": "/tags/reportive",
-     "hits": 22
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 17
-    },
-    {
-     "path": "/stack.html",
-     "hits": 14
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5969,
+   "hits": 5863,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/build",
@@ -161,15 +128,15 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 22
+     "hits": 21
     },
     {
      "path": "/wire.html",
-     "hits": 15
+     "hits": 16
     },
     {
      "path": "/newsroom",
-     "hits": 14
+     "hits": 13
     }
    ],
    "verifiable": false
@@ -179,9 +146,9 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 5694,
+   "hits": 5576,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
@@ -189,11 +156,11 @@
      "hits": 22
     },
     {
-     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
-     "hits": 10
+     "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
+     "hits": 9
     },
     {
-     "path": "/posts/2026-03-06-ai-operators-will-replace-virtual-assistants.html",
+     "path": "/posts/2026-03-07-agenthost-vercel-for-ai-agents.html",
      "hits": 9
     },
     {
@@ -201,8 +168,41 @@
      "hits": 9
     },
     {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
+     "path": "/posts/2026-07-07-agent-tool-approval-becomes-a-framework-default.html",
      "hits": 9
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "PetalBot",
+   "label": "Petal / Huawei",
+   "category": "ai",
+   "home": "https://webmaster.petalsearch.com/site/petalbot",
+   "hits": 5463,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 52
+    },
+    {
+     "path": "/wire.html",
+     "hits": 26
+    },
+    {
+     "path": "/tags/reportive",
+     "hits": 18
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 13
+    },
+    {
+     "path": "/stack.html",
+     "hits": 11
     }
    ],
    "verifiable": false
@@ -212,14 +212,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4889,
+   "hits": 4732,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 45
+     "hits": 43
     },
     {
      "path": "/compare/google-custom-search-vs-parallel",
@@ -241,46 +241,13 @@
    "verifiable": false
   },
   {
-   "name": "YandexBot",
-   "label": "Yandex",
-   "category": "search",
-   "home": "https://yandex.com",
-   "hits": 3631,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-07",
-   "topPaths": [
-    {
-     "path": "/alternatives/airtop",
-     "hits": 4
-    },
-    {
-     "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/langfuse-vs-opik-vs-phoenix-open-source-self-host-observability.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/openai-agents-sdk-run-error-handlers-refusal-invalid-output.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/fine-grained-authorization-for-ai-agents.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Sogou",
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3243,
+   "hits": 2832,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
@@ -289,7 +256,7 @@
     },
     {
      "path": "/",
-     "hits": 16
+     "hits": 15
     },
     {
      "path": "/posts/how-to-send-agent-traces-to-honeycomb-opentelemetry.html",
@@ -311,9 +278,9 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2744,
-   "verifiedHits": 2730,
-   "firstSeen": "2026-11-23",
+   "hits": 2497,
+   "verifiedHits": 2484,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
@@ -321,53 +288,86 @@
      "hits": 59
     },
     {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
+     "hits": 3
+    },
+    {
      "path": "/",
-     "hits": 3
-    },
-    {
-     "path": "/posts/kv-cache-offloading-lmcache-vs-mooncake-vs-dynamo.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/2026-06-22-speculative-decoding-eagle-vs-medusa.html",
-     "hits": 3
+     "hits": 2
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "YandexBot",
+   "label": "Yandex",
+   "category": "search",
+   "home": "https://yandex.com",
+   "hits": 2429,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-07",
+   "topPaths": [
+    {
+     "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
+     "hits": 4
+    },
+    {
+     "path": "/alternatives/airtop",
+     "hits": 3
+    },
+    {
+     "path": "/posts/how-to-mark-ai-generated-images-c2pa-eu-ai-act.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/openai-agents-sdk-run-error-handlers-refusal-invalid-output.html",
+     "hits": 3
+    },
+    {
+     "path": "/stack/letta-cloud",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "PerplexityBot",
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2263,
-   "verifiedHits": 2251,
-   "firstSeen": "2026-11-23",
+   "hits": 1974,
+   "verifiedHits": 1962,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
-     "hits": 22
+     "hits": 21
     },
     {
      "path": "/",
-     "hits": 20
+     "hits": 18
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 17
+     "hits": 14
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 16
+     "hits": 13
     },
     {
-     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
-     "hits": 15
+     "path": "/posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html",
+     "hits": 12
     }
    ],
    "verifiable": true
@@ -377,30 +377,30 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1334,
-   "verifiedHits": 1322,
-   "firstSeen": "2026-11-23",
+   "hits": 1241,
+   "verifiedHits": 1230,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 124
+     "hits": 118
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 34
+     "hits": 32
     },
     {
      "path": "/tools",
-     "hits": 31
+     "hits": 29
     },
     {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 30
+     "hits": 28
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 30
+     "hits": 28
     }
    ],
    "verifiable": true
@@ -410,30 +410,30 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1165,
+   "hits": 1079,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 211
+     "hits": 201
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 197
+     "hits": 170
     },
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
-     "hits": 48
+     "hits": 43
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 45
+     "hits": 43
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 43
+     "hits": 42
     }
    ],
    "verifiable": false
@@ -443,15 +443,11 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1101,
+   "hits": 1060,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
-    {
-     "path": "/authors/dex",
-     "hits": 4
-    },
     {
      "path": "/authors/rosalinda",
      "hits": 4
@@ -461,11 +457,15 @@
      "hits": 4
     },
     {
-     "path": "/wire.html",
-     "hits": 3
+     "path": "/authors/dex",
+     "hits": 4
     },
     {
      "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/wire.html",
      "hits": 3
     }
    ],
@@ -476,21 +476,17 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 836,
-   "verifiedHits": 548,
-   "firstSeen": "2026-11-23",
+   "hits": 786,
+   "verifiedHits": 501,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 30
+     "hits": 25
     },
     {
      "path": "/alternatives/novita-ai",
-     "hits": 4
-    },
-    {
-     "path": "/posts/context-editing-vs-compaction-for-long-running-agents.html",
      "hits": 4
     },
     {
@@ -498,7 +494,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/claude-code-vs-cowork.html",
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-chunk-code-for-rag.html",
      "hits": 2
     }
    ],
@@ -509,30 +509,30 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 831,
-   "verifiedHits": 799,
-   "firstSeen": "2026-11-23",
+   "hits": 745,
+   "verifiedHits": 715,
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
      "path": "/",
-     "hits": 559
+     "hits": 507
     },
     {
      "path": "/wire.html",
-     "hits": 15
+     "hits": 13
     },
     {
      "path": "/about.html",
-     "hits": 11
+     "hits": 9
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 8
+     "hits": 7
     },
     {
      "path": "/agents.html",
-     "hits": 8
+     "hits": 7
     }
    ],
    "verifiable": true
@@ -581,23 +581,23 @@
    "lastSeen": "2026-12-06",
    "topPaths": [
     {
-     "path": "/posts/json-mode-vs-function-calling-vs-constrained-decoding",
+     "path": "/posts/vllm-0-26-serving-tuning-head-dtype-attention-backends-kv-offload.html",
      "hits": 1
     },
     {
-     "path": "/posts/json-mode-vs-function-calling-vs-constrained-decoding.html",
+     "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials",
      "hits": 1
     },
     {
-     "path": "/posts/mid-conversation-system-messages-without-breaking-prompt-cache.html",
+     "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials.html",
      "hits": 1
     },
     {
-     "path": "/posts/langextract-grounded-structured-extraction",
+     "path": "/posts/2026-07-20-founders-wire-mcp-locks-kimi-k3-claude-code.html",
      "hits": 1
     },
     {
-     "path": "/posts/langextract-grounded-structured-extraction.html",
+     "path": "/posts/how-to-manage-context-in-a-long-running-agent.html",
      "hits": 1
     }
    ],
@@ -608,9 +608,9 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 110,
+   "hits": 102,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-01",
    "topPaths": [
     {
@@ -618,15 +618,15 @@
      "hits": 8
     },
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 4
-    },
-    {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 4
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
      "hits": 2
     },
     {
@@ -641,29 +641,29 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 60,
+   "hits": 48,
    "verifiedHits": 0,
-   "firstSeen": "2026-11-23",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07",
    "topPaths": [
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 3
-    },
-    {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free.html",
      "hits": 2
     },
     {
      "path": "/posts/mem0-vs-zep-vs-letta-self-host-august-2026.html",
+     "hits": 1
+    },
+    {
+     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
+     "hits": 1
+    },
+    {
+     "path": "/posts/vllm-sleep-mode-free-gpu-between-agent-turns.html",
+     "hits": 1
+    },
+    {
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 1
     }
    ],
