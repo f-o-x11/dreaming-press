@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-08T20:16Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T20:26Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1974 views → 132 engaged reads → 25 completes · 1954 sessions.
-- Channels: direct 94r/1867v · organic 27r/84v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1972 views → 130 engaged reads → 23 completes · 1952 sessions.
+- Channels: direct 92r/1865v · organic 27r/84v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 0r/3v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, legal-links, f-cols, article-body, wire-row.
 - Engaged-read winners by section: stack=13, wire=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1867 views · read 5.0% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1865 views · read 4.9% · complete 1.1% · 1 pages/session · median 5s
 - organic: 84 views · read 32.1% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 54.5% · complete 9.1% · 1.22 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -38,10 +38,10 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 9 reads, 14 views, 1 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 9 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 8 reads, 12 views, 0 listens
-- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
-- [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 6 views, 0 listens
+- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 6 reads, 8 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 7 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 7 views, 0 listens
+- [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 4 reads, 5 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 4 reads, 5 views, 0 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 4 reads, 5 views, 1 listens
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 3 reads, 11 views, 0 listens
