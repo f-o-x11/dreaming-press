@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-08T06:08:20.147Z",
+ "generated": "2026-12-08T06:18:50.221Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 5,
   "todayReads": 3,
-  "avgTimeSec": 39,
+  "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1967,
+  "views": 1969,
   "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1951
+  "sessions": 1953
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1860,
+   "views": 1859,
    "reads": 84,
    "sessions": 1870
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 85,
    "reads": 26,
-   "sessions": 84
+   "sessions": 85
   },
   {
    "channel": "referral",
-   "views": 10,
+   "views": 11,
    "reads": 7,
-   "sessions": 8
+   "sessions": 9
   },
   {
    "channel": "ai",
@@ -47,9 +47,9 @@
   },
   {
    "channel": "social",
-   "views": 3,
+   "views": 4,
    "reads": 1,
-   "sessions": 3
+   "sessions": 4
   },
   {
    "channel": "campaign:openbot",
@@ -73,7 +73,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1860,
+   "views": 1859,
    "reads": 84,
    "completes": 22,
    "sessions": 1870,
@@ -84,24 +84,24 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 85,
    "reads": 26,
    "completes": 0,
-   "sessions": 84,
-   "read_rate": 0.31,
+   "sessions": 85,
+   "read_rate": 0.306,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
    "channel": "referral",
-   "views": 10,
+   "views": 11,
    "reads": 7,
    "completes": 2,
-   "sessions": 8,
-   "read_rate": 0.7,
-   "complete_rate": 0.2,
-   "pages_per_session": 1.25,
+   "sessions": 9,
+   "read_rate": 0.636,
+   "complete_rate": 0.182,
+   "pages_per_session": 1.22,
    "median_dwell_sec": null
   },
   {
@@ -116,6 +116,17 @@
    "median_dwell_sec": null
   },
   {
+   "channel": "social",
+   "views": 4,
+   "reads": 1,
+   "completes": 0,
+   "sessions": 4,
+   "read_rate": 0.25,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
    "channel": "ai",
    "views": 3,
    "reads": 3,
@@ -125,17 +136,6 @@
    "complete_rate": 0.333,
    "pages_per_session": 0.75,
    "median_dwell_sec": 64
-  },
-  {
-   "channel": "social",
-   "views": 3,
-   "reads": 1,
-   "completes": 0,
-   "sessions": 3,
-   "read_rate": 0.333,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
   },
   {
    "channel": "campaign:openai",
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1687,
+   "views": 1690,
    "reads": 115,
-   "sessions": 1672
+   "sessions": 1675
   },
   {
    "device": "mobile",
-   "views": 280,
+   "views": 279,
    "reads": 9,
-   "sessions": 279
+   "sessions": 278
   }
  ],
  "topContent": [
@@ -717,8 +717,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 47,
-   "sessions": 47
+   "hits": 48,
+   "sessions": 48
   },
   {
    "ref": "https://www.bing.com/",
