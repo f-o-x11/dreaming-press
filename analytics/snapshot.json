@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-08T12:21:30.322Z",
+ "generated": "2026-12-08T12:31:50.557Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 5,
+  "readersNow": 6,
+  "todayReads": 6,
   "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1967,
-  "reads": 122,
+  "views": 1971,
+  "reads": 123,
   "completes": 26,
   "plays": 4,
-  "sessions": 1950
+  "sessions": 1954
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1860,
-   "reads": 84,
-   "sessions": 1868
+   "views": 1863,
+   "reads": 85,
+   "sessions": 1871
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 25,
-   "sessions": 82
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -73,22 +73,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1860,
-   "reads": 84,
+   "views": 1863,
+   "reads": 85,
    "completes": 22,
-   "sessions": 1868,
-   "read_rate": 0.045,
+   "sessions": 1871,
+   "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": 5
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 25,
    "completes": 0,
-   "sessions": 82,
-   "read_rate": 0.305,
+   "sessions": 83,
+   "read_rate": 0.301,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1689,
-   "reads": 113,
-   "sessions": 1673
+   "views": 1693,
+   "reads": 114,
+   "sessions": 1677
   },
   {
    "device": "mobile",
@@ -268,7 +268,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
+   "views": 12,
    "reads": 8,
    "plays": 0
   },
@@ -450,7 +450,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
+   "views": 12,
    "reads": 8,
    "plays": 0
   },
@@ -542,7 +542,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
+   "views": 12,
    "reads": 8,
    "plays": 0
   },
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 370,
+   "views": 371,
    "reads": 1,
-   "sessions": 370,
+   "sessions": 371,
    "avg_dwell_sec": 20
   },
   {
@@ -732,8 +732,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 13,
-   "sessions": 7
+   "hits": 14,
+   "sessions": 8
   },
   {
    "ref": "https://www.doubao.com/",
