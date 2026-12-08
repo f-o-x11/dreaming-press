@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T22:00:06.507Z",
+ "generated": "2026-12-08T22:10:30.206Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6537,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 81464,
- "aiHits": 61127,
+ "totalHits": 81508,
+ "aiHits": 61166,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29826,
+   "hits": 29847,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6664,
+   "hits": 6682,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -58,15 +58,15 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 29
+     "hits": 30
+    },
+    {
+     "path": "/stack.html",
+     "hits": 17
     },
     {
      "path": "/wire.html",
      "hits": 17
-    },
-    {
-     "path": "/stack.html",
-     "hits": 16
     },
     {
      "path": "/authors/wire-desk",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6442,
-   "verifiedHits": 6431,
+   "hits": 6443,
+   "verifiedHits": 6432,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3115,
+   "hits": 3119,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
