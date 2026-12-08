@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T01:28:20.011Z",
+ "generated": "2026-12-08T01:38:50.063Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6397,
+ "verifiedAiHits": 6399,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 77796,
- "aiHits": 58667,
+ "totalHits": 77824,
+ "aiHits": 58683,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28293,
+   "hits": 28307,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6131,
-   "verifiedHits": 6120,
+   "hits": 6137,
+   "verifiedHits": 6126,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2848,
+   "hits": 2851,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -344,10 +344,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1974,
-   "verifiedHits": 1962,
+   "hits": 1975,
+   "verifiedHits": 1963,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1244,
-   "verifiedHits": 1233,
+   "hits": 1245,
+   "verifiedHits": 1234,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 119
+     "hits": 120
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1061,
+   "hits": 1062,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -476,10 +476,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 786,
-   "verifiedHits": 501,
+   "hits": 788,
+   "verifiedHits": 503,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/",
