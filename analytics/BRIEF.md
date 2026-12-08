@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-08T14:25Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T14:35Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1963 views → 129 engaged reads → 27 completes · 1946 sessions.
-- Channels: direct 89r/1855v · organic 27r/83v · referral 6r/11v · ai 3r/3v · campaign:chatgpt.com 2r/5v · social 1r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1966 views → 129 engaged reads → 27 completes · 1949 sessions.
+- Channels: direct 89r/1858v · organic 27r/83v · referral 6r/11v · ai 3r/3v · campaign:chatgpt.com 2r/5v · social 1r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/5v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, article-body, qwant.com, kagi.com, gilallouche.com.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,13 +23,13 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1855 views · read 4.8% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1858 views · read 4.8% · complete 1.2% · 1 pages/session · median 5s
 - organic: 83 views · read 32.5% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 54.5% · complete 9.1% · 1.22 pages/session · median ?s
 - campaign:chatgpt.com: 5 views · read 40.0% · complete 40.0% · 1.25 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 100.0% · complete 33.3% · 0.75 pages/session · median 64s
-INSIGHT: referral converts 11x better per view than direct, which is 94% of all views.
+INSIGHT: referral converts 11x better per view than direct, which is 95% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -91,9 +91,9 @@ sample size dwarfs the engaged-read counts below.
 - /  — 544 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 131 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 retrieval fetches
+- /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
 - /posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html  — 30 retrieval fetches
-- /posts/local-llm-for-coding-on-your-own-machine.html  — 29 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 21 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 14 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 13 retrieval fetches
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1981 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×14
-- OAI-SearchBot (1275 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×124 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/open-source-llm-for-coding-september-2026.html ×30
+- OAI-SearchBot (1276 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×124 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (737 verified): / ×525 · /wire.html ×13 · /about.html ×9
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -119,9 +119,9 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (363h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6481 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1981, ChatGPT Search (OpenAI) 1275, ChatGPT (user browsing) 737).
+The real answer engines are crawling us — IP-verified: 6482 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1981, ChatGPT Search (OpenAI) 1276, ChatGPT (user browsing) 737).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 341 crawler fetches
+- /build  — 342 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 223 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 180 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 135 crawler fetches
@@ -131,8 +131,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 38 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
+- /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 crawler fetches
-- /posts/2026-07-22-founders-wire-mcp-lock-week-a2a-clouds-skills.html  — 30 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
