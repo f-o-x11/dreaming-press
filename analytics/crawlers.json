@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T01:59:49.918Z",
+ "generated": "2026-12-08T02:09:59.905Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6400,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 77876,
- "aiHits": 58718,
+ "totalHits": 77910,
+ "aiHits": 58735,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28340,
+   "hits": 28354,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6145,
-   "verifiedHits": 6134,
+   "hits": 6148,
+   "verifiedHits": 6137,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5874,
+   "hits": 5877,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -245,14 +245,14 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2859,
+   "hits": 2870,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 20
+     "hits": 21
     },
     {
      "path": "/",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1081,
+   "hits": 1083,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 203
+     "hits": 205
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -509,7 +509,7 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 747,
+   "hits": 748,
    "verifiedHits": 717,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",

@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T01:59:50.190Z",
+ "generated": "2026-12-08T02:10:00.239Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 0,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1944,
+  "views": 1945,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1928
+  "sessions": 1929
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1836,
+   "views": 1837,
    "reads": 83,
-   "sessions": 1846
+   "sessions": 1847
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1836,
+   "views": 1837,
    "reads": 83,
    "completes": 22,
-   "sessions": 1846,
+   "sessions": 1847,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1667,
+   "views": 1668,
    "reads": 114,
-   "sessions": 1652
+   "sessions": 1653
   },
   {
    "device": "mobile",
@@ -537,6 +537,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -564,16 +574,6 @@
    "author": "priya",
    "views": 9,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 1,
    "plays": 0
   },
   {
