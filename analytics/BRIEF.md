@@ -1,29 +1,29 @@
-# Analytics brief — auto-exported 2026-12-08T15:17Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T15:27Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1962 views → 128 engaged reads → 25 completes · 1947 sessions.
-- Channels: direct 90r/1856v · organic 27r/83v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1971 views → 131 engaged reads → 25 completes · 1948 sessions.
+- Channels: direct 93r/1865v · organic 27r/83v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 0r/3v.
-- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, article-body, qwant.com, kagi.com, gilallouche.com.
-- Engaged-read winners by section: stack=12, wire=3.
+- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, legal-links, f-cols, article-body, wire-row.
+- Engaged-read winners by section: stack=13, wire=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
+- legal-links: 3 clicks from 1 sessions
+- f-cols: 3 clicks from 3 sessions
 - article-body: 3 clicks from 1 sessions
-- f-cols: 2 clicks from 2 sessions
+- wire-row: 2 clicks from 2 sessions
 - dg-title: 2 clicks from 1 sessions
+- breadcrumb: 2 clicks from 1 sessions
 - brand: 2 clicks from 2 sessions
-- wire-row: 1 clicks from 1 sessions
 - tr-row: 1 clicks from 1 sessions
-- cited-list: 1 clicks from 1 sessions
-- card: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1856 views · read 4.8% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1865 views · read 5.0% · complete 1.2% · 1 pages/session · median 5s
 - organic: 83 views · read 32.5% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 54.5% · complete 9.1% · 1.22 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -42,13 +42,13 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 6 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 7 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 7 views, 0 listens
+- [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 4 reads, 5 views, 1 listens
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 3 reads, 11 views, 0 listens
-- [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 3 reads, 4 views, 0 listens
-- [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 3 reads, 4 views, 1 listens
+- [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 3 reads, 5 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 1 listens, 9 reads
-- [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 3 reads
+- [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 4 reads
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 1 listens, 3 reads
 - [wire] "How to Trigger an AI Agent: Cron vs Webhook vs Queue" — 1 listens, 1 reads
 
@@ -58,7 +58,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 370 views, 1 reads, 370 sessions, avg 20s
 - / — 68 views, 1 reads, 100 sessions, avg 7s
 - /build — 38 views, 0 reads, 38 sessions
-- /submit.html — 36 views, 2 reads, 33 sessions, avg 55s
+- /submit.html — 36 views, 1 reads, 32 sessions, avg 18s
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
 - /compare/:pair — 22 views, 0 reads, 22 sessions, avg 3s
 - /topics/:topic — 13 views, 0 reads, 13 sessions, avg 12s
