@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T03:32:50.009Z",
+ "generated": "2026-12-08T03:43:20.093Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6406,
+ "verifiedAiHits": 6407,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 78179,
- "aiHits": 58924,
+ "totalHits": 78202,
+ "aiHits": 58945,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28494,
+   "hits": 28507,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -32,12 +32,12 @@
      "hits": 20
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "path": "/posts/best-llm-for-writing-2026.html",
      "hits": 18
     },
     {
-     "path": "/posts/best-llm-for-writing-2026.html",
-     "hits": 17
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "hits": 18
     }
    ],
    "verifiable": false
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6175,
-   "verifiedHits": 6164,
+   "hits": 6176,
+   "verifiedHits": 6165,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6155,
+   "hits": 6159,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4734,
+   "hits": 4737,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1247,
-   "verifiedHits": 1236,
+   "hits": 1248,
+   "verifiedHits": 1237,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1063,
+   "hits": 1064,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
