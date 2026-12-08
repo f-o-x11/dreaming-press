@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T10:49:29.887Z",
+ "generated": "2026-12-08T10:59:40.114Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6459,
+ "verifiedAiHits": 6462,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 79486,
- "aiHits": 59869,
+ "totalHits": 79515,
+ "aiHits": 59894,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29054,
+   "hits": 29062,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6355,
+   "hits": 6363,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6280,
-   "verifiedHits": 6269,
+   "hits": 6284,
+   "verifiedHits": 6273,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 5585,
+   "hits": 5591,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1989,
-   "verifiedHits": 1977,
+   "hits": 1992,
+   "verifiedHits": 1980,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -355,7 +355,7 @@
     },
     {
      "path": "/",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
