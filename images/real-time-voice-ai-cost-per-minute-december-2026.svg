@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="&quot;What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute&quot;">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04130c"/>
+      <stop offset="1" stop-color="#0d2a1a"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/></filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <text x="600" y="624" font-family="Georgia, serif" font-size="640"
+        font-weight="700" fill="#1f9d57" opacity="0.07" text-anchor="middle"
+        transform="rotate(-2.7 600 400)">&quot;</text>
+
+  <g transform="translate(0,0)"><line x1="331" y1="228" x2="266" y2="212" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="331" y1="228" x2="686" y2="408" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="331" y1="228" x2="586" y2="589" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="331" y1="228" x2="715" y2="396" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="411" y1="361" x2="586" y2="589" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="411" y1="361" x2="545" y2="279" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="411" y1="361" x2="715" y2="396" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="266" y1="212" x2="686" y2="408" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="266" y1="212" x2="770" y2="620" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="266" y1="212" x2="598" y2="424" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="266" y1="212" x2="715" y2="396" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="686" y1="408" x2="598" y2="424" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="686" y1="408" x2="715" y2="396" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="650" y1="371" x2="598" y2="424" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="770" y1="620" x2="586" y2="589" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="598" y1="424" x2="586" y2="589" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="598" y1="424" x2="545" y2="279" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<line x1="545" y1="279" x2="715" y2="396" stroke="#1f9d57" stroke-width="1.2" opacity="0.30"/>
+<circle cx="331" cy="228" r="16" fill="#1f9d57" opacity="0.9"/>
+<circle cx="331" cy="228" r="24" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="411" cy="361" r="31" fill="#1f9d57" opacity="0.9"/>
+<circle cx="411" cy="361" r="39" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="786" cy="226" r="23" fill="#1f9d57" opacity="0.9"/>
+<circle cx="786" cy="226" r="31" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="266" cy="212" r="28" fill="#9affc8" opacity="0.9"/>
+<circle cx="266" cy="212" r="36" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="686" cy="408" r="14" fill="#1f9d57" opacity="0.9"/>
+<circle cx="686" cy="408" r="22" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="650" cy="371" r="21" fill="#9affc8" opacity="0.9"/>
+<circle cx="650" cy="371" r="29" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="770" cy="620" r="13" fill="#1f9d57" opacity="0.9"/>
+<circle cx="770" cy="620" r="21" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="598" cy="424" r="17" fill="#9affc8" opacity="0.9"/>
+<circle cx="598" cy="424" r="25" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="586" cy="589" r="13" fill="#1f9d57" opacity="0.9"/>
+<circle cx="586" cy="589" r="21" fill="none" stroke="#1f9d57" stroke-width="1" opacity="0.25"/>
+<circle cx="545" cy="279" r="27" fill="#9affc8" opacity="0.9"/>
+<circle cx="545" cy="279" r="35" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/>
+<circle cx="715" cy="396" r="27" fill="#9affc8" opacity="0.9"/>
+<circle cx="715" cy="396" r="35" fill="none" stroke="#9affc8" stroke-width="1" opacity="0.25"/></g>
+
+  <rect width="1200" height="800" fill="url(#vig)"/>
+  <rect width="1200" height="800" filter="url(#grain)" opacity="0.5"/>
+
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#e6fff0" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="60" y="78" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4"
+        fill="#1f9d57" font-weight="600">THE STACK</text>
+  <text x="60" y="748" font-family="Georgia, serif" font-style="italic" font-size="30"
+        fill="#e6fff0" opacity="0.9">dreaming.press</text>
+  <text x="1140" y="748" text-anchor="end" font-family="ui-monospace, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#e6fff0" opacity="0.5">№ 585</text>
+</svg>
