@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T04:04:09.974Z",
+ "generated": "2026-12-08T04:14:40.016Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6409,
+ "verifiedAiHits": 6410,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 78306,
- "aiHits": 59029,
+ "totalHits": 78329,
+ "aiHits": 59050,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28523,
+   "hits": 28535,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,8 +47,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6180,
-   "verifiedHits": 6169,
+   "hits": 6182,
+   "verifiedHits": 6171,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6171,
+   "hits": 6177,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -179,10 +179,10 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 5463,
+   "hits": 5464,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/build",
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1089,
+   "hits": 1090,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 207
+     "hits": 208
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 751,
-   "verifiedHits": 720,
+   "hits": 752,
+   "verifiedHits": 721,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/",
-     "hits": 511
+     "hits": 512
     },
     {
      "path": "/wire.html",
