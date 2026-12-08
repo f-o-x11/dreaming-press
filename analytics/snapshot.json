@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:05:30.296Z",
+ "generated": "2026-12-08T09:15:50.296Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1974,
-  "reads": 122,
-  "completes": 27,
+  "views": 1971,
+  "reads": 121,
+  "completes": 26,
   "plays": 4,
-  "sessions": 1957
+  "sessions": 1954
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1865,
+   "views": 1863,
    "reads": 83,
-   "sessions": 1874
+   "sessions": 1871
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 7,
-   "sessions": 10
+   "views": 11,
+   "reads": 6,
+   "sessions": 9
   },
   {
    "channel": "ai",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1865,
+   "views": 1863,
    "reads": 83,
    "completes": 22,
-   "sessions": 1874,
+   "sessions": 1871,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -95,13 +95,13 @@
   },
   {
    "channel": "referral",
-   "views": 12,
-   "reads": 7,
-   "completes": 2,
-   "sessions": 10,
-   "read_rate": 0.583,
-   "complete_rate": 0.167,
-   "pages_per_session": 1.2,
+   "views": 11,
+   "reads": 6,
+   "completes": 1,
+   "sessions": 9,
+   "read_rate": 0.545,
+   "complete_rate": 0.091,
+   "pages_per_session": 1.22,
    "median_dwell_sec": null
   },
   {
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1693,
-   "reads": 114,
-   "sessions": 1677
+   "views": 1691,
+   "reads": 113,
+   "sessions": 1675
   },
   {
    "device": "mobile",
-   "views": 281,
+   "views": 280,
    "reads": 8,
-   "sessions": 280
+   "sessions": 279
   }
  ],
  "topContent": [
@@ -373,16 +373,6 @@
    "plays": 0
   },
   {
-   "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
-   "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
-   "views": 7,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
@@ -398,6 +388,16 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
+   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
    "views": 4,
    "reads": 2,
    "plays": 0
@@ -597,13 +597,13 @@
    "plays": 0
   },
   {
-   "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
-   "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
-   "section": "wire",
+   "slug": "best-open-source-rl-frameworks-for-training-agents",
+   "title": "The Best Open-Source Frameworks for Training AI Agents with Reinforcement Learning",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
+   "author": "dex",
    "views": 7,
-   "reads": 2,
+   "reads": 0,
    "plays": 0
   }
  ],
@@ -747,8 +747,8 @@
   },
   {
    "ref": "https://bytedance.larkoffice.com/",
-   "hits": 7,
-   "sessions": 3
+   "hits": 4,
+   "sessions": 2
   },
   {
    "ref": "article-body",
