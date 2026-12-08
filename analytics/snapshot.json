@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T07:20:50.248Z",
+ "generated": "2026-12-08T07:31:20.365Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 3,
   "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1972,
+  "views": 1969,
   "reads": 123,
   "completes": 27,
   "plays": 4,
-  "sessions": 1955
+  "sessions": 1952
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1862,
+   "views": 1859,
    "reads": 83,
-   "sessions": 1872
+   "sessions": 1869
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1862,
+   "views": 1859,
    "reads": 83,
    "completes": 22,
-   "sessions": 1872,
+   "sessions": 1869,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1691,
+   "views": 1688,
    "reads": 114,
-   "sessions": 1675
+   "sessions": 1672
   },
   {
    "device": "mobile",
@@ -378,7 +378,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "priya",
-   "views": 8,
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -567,16 +567,6 @@
    "plays": 0
   },
   {
-   "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
-   "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
-   "views": 8,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -605,6 +595,16 @@
    "views": 7,
    "reads": 4,
    "plays": 0
+  },
+  {
+   "slug": "agent-database-land-grab-databricks-neon-snowflake-crunchy-lakebase",
+   "title": "Both Data Giants Bought a Postgres for the Agents — and Databricks' $188B Round Just Proved the Bet",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "priya",
+   "views": 7,
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topPages": [
@@ -623,13 +623,6 @@
    "avg_dwell_sec": 7
   },
   {
-   "path": "/submit.html",
-   "views": 37,
-   "reads": 2,
-   "sessions": 33,
-   "avg_dwell_sec": 55
-  },
-  {
    "path": "/best/:cat",
    "views": 36,
    "reads": 0,
@@ -642,6 +635,13 @@
    "reads": 0,
    "sessions": 36,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/submit.html",
+   "views": 36,
+   "reads": 2,
+   "sessions": 32,
+   "avg_dwell_sec": 55
   },
   {
    "path": "/compare/:pair",
