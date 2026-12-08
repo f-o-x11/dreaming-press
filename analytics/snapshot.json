@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:08:20.464Z",
+ "generated": "2026-12-08T21:18:50.329Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1974,
-  "reads": 129,
+  "views": 1976,
+  "reads": 128,
   "completes": 22,
   "plays": 4,
-  "sessions": 1955
+  "sessions": 1956
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1869,
+   "views": 1871,
    "reads": 91,
-   "sessions": 1871
+   "sessions": 1873
   },
   {
    "channel": "organic",
    "views": 82,
-   "reads": 27,
-   "sessions": 83
+   "reads": 26,
+   "sessions": 82
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1869,
+   "views": 1871,
    "reads": 91,
    "completes": 20,
-   "sessions": 1871,
+   "sessions": 1873,
    "read_rate": 0.049,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -85,12 +85,12 @@
   {
    "channel": "organic",
    "views": 82,
-   "reads": 27,
+   "reads": 26,
    "completes": 0,
-   "sessions": 83,
-   "read_rate": 0.329,
+   "sessions": 82,
+   "read_rate": 0.317,
    "complete_rate": 0,
-   "pages_per_session": 0.99,
+   "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1691,
-   "reads": 119,
-   "sessions": 1673
+   "views": 1693,
+   "reads": 118,
+   "sessions": 1674
   },
   {
    "device": "mobile",
@@ -268,16 +268,6 @@
  ],
  "topContent": [
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 9,
-   "plays": 1
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -286,6 +276,16 @@
    "views": 9,
    "reads": 9,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 8,
+   "plays": 1
   },
   {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
@@ -426,7 +426,7 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 13,
-   "reads": 9,
+   "reads": 8,
    "plays": 1
   },
   {
@@ -548,7 +548,7 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 13,
-   "reads": 9,
+   "reads": 8,
    "plays": 1
   },
   {
@@ -747,8 +747,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 14,
-   "sessions": 8
+   "hits": 13,
+   "sessions": 7
   },
   {
    "ref": "https://www.doubao.com/",
