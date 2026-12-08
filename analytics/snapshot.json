@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T05:26:50.403Z",
+ "generated": "2026-12-08T05:37:21.297Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 3,
-  "avgTimeSec": 108,
+  "avgTimeSec": 56,
   "postsThisWeek": 0
  },
  "funnel": {
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1859,
+   "views": 1860,
    "reads": 84,
-   "sessions": 1869
+   "sessions": 1870
   },
   {
    "channel": "organic",
@@ -41,9 +41,9 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 6,
+   "views": 5,
    "reads": 2,
-   "sessions": 5
+   "sessions": 4
   },
   {
    "channel": "social",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1859,
+   "views": 1860,
    "reads": 84,
    "completes": 22,
-   "sessions": 1869,
+   "sessions": 1870,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
@@ -106,13 +106,13 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 6,
+   "views": 5,
    "reads": 2,
    "completes": 2,
-   "sessions": 5,
-   "read_rate": 0.333,
-   "complete_rate": 0.333,
-   "pages_per_session": 1.2,
+   "sessions": 4,
+   "read_rate": 0.4,
+   "complete_rate": 0.4,
+   "pages_per_session": 1.25,
    "median_dwell_sec": null
   },
   {
@@ -232,9 +232,9 @@
   },
   {
    "assistant": "ChatGPT",
-   "views": 6,
+   "views": 5,
    "reads": 2,
-   "sessions": 5
+   "sessions": 4
   }
  ],
  "devices": [
