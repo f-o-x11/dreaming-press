@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:20:05.697Z",
+ "generated": "2026-12-08T11:30:06.388Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1973,
-  "reads": 121,
+  "views": 1967,
+  "reads": 120,
   "completes": 26,
   "plays": 4,
-  "sessions": 1956
+  "sessions": 1950
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1863,
+   "views": 1858,
    "reads": 83,
-   "sessions": 1871
+   "sessions": 1866
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 6,
-   "sessions": 9
+   "views": 10,
+   "reads": 5,
+   "sessions": 8
   },
   {
    "channel": "ai",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1863,
+   "views": 1858,
    "reads": 83,
    "completes": 22,
-   "sessions": 1871,
+   "sessions": 1866,
    "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -95,13 +95,13 @@
   },
   {
    "channel": "referral",
-   "views": 11,
-   "reads": 6,
+   "views": 10,
+   "reads": 5,
    "completes": 1,
-   "sessions": 9,
-   "read_rate": 0.545,
-   "complete_rate": 0.091,
-   "pages_per_session": 1.22,
+   "sessions": 8,
+   "read_rate": 0.5,
+   "complete_rate": 0.1,
+   "pages_per_session": 1.25,
    "median_dwell_sec": null
   },
   {
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1695,
-   "reads": 113,
-   "sessions": 1679
+   "views": 1690,
+   "reads": 112,
+   "sessions": 1674
   },
   {
    "device": "mobile",
-   "views": 278,
+   "views": 277,
    "reads": 8,
-   "sessions": 277
+   "sessions": 276
   }
  ],
  "topContent": [
@@ -746,11 +746,6 @@
    "sessions": 1
   },
   {
-   "ref": "https://bytedance.larkoffice.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "article-body",
    "hits": 3,
    "sessions": 1
@@ -762,6 +757,11 @@
   },
   {
    "ref": "https://gilallouche.com/",
+   "hits": 2,
+   "sessions": 1
+  },
+  {
+   "ref": "https://cn.bing.com/",
    "hits": 2,
    "sessions": 1
   }
