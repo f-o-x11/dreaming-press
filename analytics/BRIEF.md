@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-08T12:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T13:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 371 views, 1 reads, 371 sessions, avg 20s
+- /stack/:tool — 372 views, 1 reads, 372 sessions, avg 20s
 - / — 68 views, 1 reads, 100 sessions, avg 7s
 - /build — 37 views, 0 reads, 37 sessions
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
@@ -128,7 +128,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 59 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 43 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 42 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 37 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 38 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 crawler fetches
