@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T17:21:20.041Z",
+ "generated": "2026-12-08T17:31:30.168Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6496,
+ "verifiedAiHits": 6498,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 80674,
- "aiHits": 60704,
+ "totalHits": 80693,
+ "aiHits": 60711,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29567,
+   "hits": 29571,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6557,
+   "hits": 6558,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -80,14 +80,14 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6388,
-   "verifiedHits": 6377,
+   "hits": 6393,
+   "verifiedHits": 6382,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 50
+     "hits": 51
     },
     {
      "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
@@ -99,7 +99,7 @@
     },
     {
      "path": "/",
-     "hits": 30
+     "hits": 31
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6144,
+   "hits": 6151,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2001,
-   "verifiedHits": 1989,
+   "hits": 2003,
+   "verifiedHits": 1991,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [

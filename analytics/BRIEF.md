@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-08T17:21Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T17:31Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -100,7 +100,7 @@ sample size dwarfs the engaged-read counts below.
 - /wire.html  — 13 retrieval fetches
 
 Per engine:
-- PerplexityBot (1989 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×14
+- PerplexityBot (1991 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22 · / ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×14
 - OAI-SearchBot (1278 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×124 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (741 verified): / ×528 · /wire.html ×13 · /about.html ×9
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -119,9 +119,9 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (366h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6496 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1989, ChatGPT Search (OpenAI) 1278, ChatGPT (user browsing) 741).
+The real answer engines are crawling us — IP-verified: 6498 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1991, ChatGPT Search (OpenAI) 1278, ChatGPT (user browsing) 741).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 347 crawler fetches
+- /build  — 348 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 226 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 180 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 135 crawler fetches
