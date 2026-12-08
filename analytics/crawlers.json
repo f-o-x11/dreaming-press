@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T07:52:19.945Z",
+ "generated": "2026-12-08T08:02:50.092Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6432,
+ "verifiedAiHits": 6433,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 78910,
- "aiHits": 59468,
+ "totalHits": 78961,
+ "aiHits": 59508,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28800,
+   "hits": 28828,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,18 +47,18 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6268,
+   "hits": 6275,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
-     "path": "/authors/dex",
+     "path": "/build",
      "hits": 28
     },
     {
-     "path": "/build",
-     "hits": 27
+     "path": "/authors/dex",
+     "hits": 28
     },
     {
      "path": "/wire.html",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6235,
-   "verifiedHits": 6224,
+   "hits": 6238,
+   "verifiedHits": 6227,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5944,
+   "hits": 5948,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -179,7 +179,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 5480,
+   "hits": 5481,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2945,
+   "hits": 2949,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 757,
-   "verifiedHits": 726,
+   "hits": 758,
+   "verifiedHits": 727,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/",
-     "hits": 514
+     "hits": 515
     },
     {
      "path": "/wire.html",
@@ -575,13 +575,17 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 162,
+   "hits": 163,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/posts/fine-tuning-vs-rag.html",
+     "hits": 1
+    },
+    {
+     "path": "/posts/thinking-machines-inkling-open-weights-base-fine-tune-vs-rent.html",
      "hits": 1
     },
     {
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/mcp-server-ssrf-cloud-metadata-credentials.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/2026-07-20-founders-wire-mcp-locks-kimi-k3-claude-code.html",
      "hits": 1
     }
    ],
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 51,
+   "hits": 53,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -655,15 +655,15 @@
      "hits": 1
     },
     {
+     "path": "/posts/outlines-vs-xgrammar-vs-llguidance.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/mem0-vs-zep-vs-letta-self-host-august-2026.html",
      "hits": 1
     },
     {
      "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/vllm-sleep-mode-free-gpu-between-agent-turns.html",
      "hits": 1
     }
    ],
