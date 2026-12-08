@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-08T10:08Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T10:18Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 367 views, 1 reads, 367 sessions, avg 20s
+- /stack/:tool — 366 views, 1 reads, 366 sessions, avg 20s
 - / — 68 views, 1 reads, 100 sessions, avg 7s
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
 - /best/:cat — 36 views, 0 reads, 33 sessions, avg 13s
@@ -101,7 +101,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1977 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×18 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×14
-- OAI-SearchBot (1257 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×122 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
+- OAI-SearchBot (1259 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×122 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
 - ChatGPT-User (732 verified): / ×520 · /wire.html ×13 · /about.html ×9
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -116,10 +116,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (358h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (359h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6453 confirmed AI-engine fetches (GPTBot (OpenAI) 2487, Perplexity 1977, ChatGPT Search (OpenAI) 1257, ChatGPT (user browsing) 732).
+The real answer engines are crawling us — IP-verified: 6456 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1977, ChatGPT Search (OpenAI) 1259, ChatGPT (user browsing) 732).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 338 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 222 crawler fetches
