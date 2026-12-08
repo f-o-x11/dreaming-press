@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T14:35:40.167Z",
+ "generated": "2026-12-08T14:45:50.166Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6482,
+ "verifiedAiHits": 6484,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 80147,
- "aiHits": 60393,
+ "totalHits": 80169,
+ "aiHits": 60410,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29384,
+   "hits": 29385,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6469,
+   "hits": 6480,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -70,7 +70,7 @@
     },
     {
      "path": "/authors/wire-desk",
-     "hits": 10
+     "hits": 11
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6335,
-   "verifiedHits": 6324,
+   "hits": 6337,
+   "verifiedHits": 6326,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6041,
+   "hits": 6043,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -179,7 +179,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 5493,
+   "hits": 5494,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -212,7 +212,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 4831,
+   "hits": 4833,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1993,
-   "verifiedHits": 1981,
+   "hits": 1995,
+   "verifiedHits": 1983,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1077,
+   "hits": 1078,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
