@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T20:26:49.979Z",
+ "generated": "2026-12-08T20:37:20.159Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6522,
+ "verifiedAiHits": 6527,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 81231,
- "aiHits": 60968,
+ "totalHits": 81244,
+ "aiHits": 60973,
  "aiEngines": 14,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6424,
-   "verifiedHits": 6413,
+   "hits": 6428,
+   "verifiedHits": 6417,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6354,
+   "hits": 6358,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -278,8 +278,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2501,
-   "verifiedHits": 2488,
+   "hits": 2502,
+   "verifiedHits": 2489,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1305,
-   "verifiedHits": 1294,
+   "hits": 1309,
+   "verifiedHits": 1298,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -395,11 +395,11 @@
      "hits": 30
     },
     {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 30
     },
     {
-     "path": "/posts/gpu-rental-price-september-2026-b200-floor-under-4.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 30
     }
    ],
