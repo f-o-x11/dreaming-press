@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T02:10:00.239Z",
+ "generated": "2026-12-08T02:20:06.050Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 1,
-  "avgTimeSec": 0,
+  "todayReads": 3,
+  "avgTimeSec": 108,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1945,
-  "reads": 123,
+  "views": 1943,
+  "reads": 125,
   "completes": 27,
   "plays": 4,
-  "sessions": 1929
+  "sessions": 1927
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1837,
-   "reads": 83,
-   "sessions": 1847
+   "views": 1835,
+   "reads": 85,
+   "sessions": 1845
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1837,
-   "reads": 83,
+   "views": 1835,
+   "reads": 85,
    "completes": 22,
-   "sessions": 1847,
-   "read_rate": 0.045,
+   "sessions": 1845,
+   "read_rate": 0.046,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -240,9 +240,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1668,
-   "reads": 114,
-   "sessions": 1653
+   "views": 1666,
+   "reads": 116,
+   "sessions": 1651
   },
   {
    "device": "mobile",
@@ -323,6 +323,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
    "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
    "section": "wire",
@@ -389,16 +399,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -543,7 +543,7 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 11,
-   "reads": 1,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 354,
+   "views": 352,
    "reads": 1,
-   "sessions": 354,
+   "sessions": 352,
    "avg_dwell_sec": 20
   },
   {
