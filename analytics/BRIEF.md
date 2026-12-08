@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-08T12:11Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T12:21Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1967 views → 121 engaged reads → 26 completes · 1950 sessions.
-- Channels: direct 83r/1860v · organic 25r/82v · referral 6r/11v · ai 3r/3v · campaign:chatgpt.com 2r/5v · social 1r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1967 views → 122 engaged reads → 26 completes · 1950 sessions.
+- Channels: direct 84r/1860v · organic 25r/82v · referral 6r/11v · ai 3r/3v · campaign:chatgpt.com 2r/5v · social 1r/4v · campaign:openbot 1r/1v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 2r/5v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, article-body, qwant.com, kagi.com, gilallouche.com.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -36,8 +36,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 9 reads, 17 views, 1 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 8 reads, 11 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 8 reads, 8 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 7 reads, 10 views, 0 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 7 reads, 9 views, 0 listens
 - [stack] "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200" — 5 reads, 6 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 7 views, 0 listens
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 369 views, 1 reads, 369 sessions, avg 20s
+- /stack/:tool — 370 views, 1 reads, 370 sessions, avg 20s
 - / — 68 views, 1 reads, 100 sessions, avg 7s
 - /build — 37 views, 0 reads, 37 sessions
 - /submit.html — 37 views, 2 reads, 33 sessions, avg 55s
@@ -70,8 +70,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 25 views, 2 reads
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 17 views, 9 reads
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 15 views, 0 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 11 views, 8 reads
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 11 views, 3 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 views, 7 reads
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 9 views, 7 reads
 
 ## Arrived but left (fix these openings first)
@@ -116,7 +116,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (360h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (361h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6469 confirmed AI-engine fetches (GPTBot (OpenAI) 2488, Perplexity 1980, ChatGPT Search (OpenAI) 1267, ChatGPT (user browsing) 734).
