@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T14:56:20.290Z",
+ "generated": "2026-12-08T15:06:50.365Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 12,
+  "readersNow": 2,
+  "todayReads": 13,
   "avgTimeSec": 24,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1966,
-  "reads": 129,
-  "completes": 27,
+  "views": 1962,
+  "reads": 128,
+  "completes": 25,
   "plays": 4,
-  "sessions": 1949
+  "sessions": 1947
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1858,
-   "reads": 89,
-   "sessions": 1866
+   "views": 1856,
+   "reads": 90,
+   "sessions": 1865
   },
   {
    "channel": "organic",
@@ -37,13 +37,7 @@
    "channel": "ai",
    "views": 3,
    "reads": 3,
-   "sessions": 4
-  },
-  {
-   "channel": "campaign:chatgpt.com",
-   "views": 5,
-   "reads": 2,
-   "sessions": 4
+   "sessions": 3
   },
   {
    "channel": "social",
@@ -56,6 +50,12 @@
    "views": 1,
    "reads": 1,
    "sessions": 1
+  },
+  {
+   "channel": "campaign:chatgpt.com",
+   "views": 3,
+   "reads": 0,
+   "sessions": 3
   },
   {
    "channel": "campaign:openai",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1858,
-   "reads": 89,
+   "views": 1856,
+   "reads": 90,
    "completes": 23,
-   "sessions": 1866,
+   "sessions": 1865,
    "read_rate": 0.048,
    "complete_rate": 0.012,
    "pages_per_session": 1,
@@ -105,17 +105,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "campaign:chatgpt.com",
-   "views": 5,
-   "reads": 2,
-   "completes": 2,
-   "sessions": 4,
-   "read_rate": 0.4,
-   "complete_rate": 0.4,
-   "pages_per_session": 1.25,
-   "median_dwell_sec": null
-  },
-  {
    "channel": "social",
    "views": 4,
    "reads": 1,
@@ -131,11 +120,22 @@
    "views": 3,
    "reads": 3,
    "completes": 1,
-   "sessions": 4,
+   "sessions": 3,
    "read_rate": 1,
    "complete_rate": 0.333,
-   "pages_per_session": 0.75,
-   "median_dwell_sec": 64
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "campaign:chatgpt.com",
+   "views": 3,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 3,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
   },
   {
    "channel": "campaign:openai",
@@ -232,17 +232,17 @@
   },
   {
    "assistant": "ChatGPT",
-   "views": 5,
-   "reads": 2,
-   "sessions": 4
+   "views": 3,
+   "reads": 0,
+   "sessions": 3
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 1686,
-   "reads": 120,
-   "sessions": 1670
+   "views": 1682,
+   "reads": 119,
+   "sessions": 1668
   },
   {
    "device": "mobile",
@@ -258,7 +258,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 15,
+   "views": 14,
    "reads": 9,
    "plays": 1
   },
@@ -343,6 +343,16 @@
    "plays": 0
   },
   {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 3,
+   "plays": 1
+  },
+  {
    "slug": "ai-agent-security-jobs",
    "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
    "section": "stack",
@@ -391,16 +401,6 @@
    "views": 4,
    "reads": 2,
    "plays": 0
-  },
-  {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
   }
  ],
  "topListens": [
@@ -410,8 +410,18 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 15,
+   "views": 14,
    "reads": 9,
+   "plays": 1
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 3,
    "plays": 1
   },
   {
@@ -422,16 +432,6 @@
    "author": "dex",
    "views": 3,
    "reads": 3,
-   "plays": 1
-  },
-  {
-   "slug": "fast-apply-models-morph-vs-relace-vs-cursor",
-   "title": "Fast-Apply Models: How Cursor, Morph, and Relace Write Edits at 4,000+ Tokens/Second",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 2,
-   "reads": 2,
    "plays": 1
   },
   {
@@ -517,16 +517,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 9,
-   "plays": 1
-  },
-  {
    "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
    "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
    "section": "stack",
@@ -535,6 +525,16 @@
    "views": 15,
    "reads": 0,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 14,
+   "reads": 9,
+   "plays": 1
   },
   {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
@@ -631,16 +631,16 @@
   },
   {
    "path": "/submit.html",
-   "views": 37,
+   "views": 36,
    "reads": 2,
    "sessions": 33,
    "avg_dwell_sec": 55
   },
   {
    "path": "/best/:cat",
-   "views": 36,
+   "views": 35,
    "reads": 0,
-   "sessions": 33,
+   "sessions": 32,
    "avg_dwell_sec": 13
   },
   {
