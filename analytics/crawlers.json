@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T23:33:19.984Z",
+ "generated": "2026-12-08T23:43:30.090Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6546,
+ "verifiedAiHits": 6548,
  "logsScanned": 30,
  "windowStart": "2026-11-24",
  "windowEnd": "2026-12-08",
- "totalHits": 81688,
- "aiHits": 61245,
+ "totalHits": 81805,
+ "aiHits": 61248,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29869,
+   "hits": 29870,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -76,12 +76,45 @@
    "verifiable": false
   },
   {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 6567,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-08",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 33
+    },
+    {
+     "path": "/comparisons",
+     "hits": 26
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 21
+    },
+    {
+     "path": "/wire.html",
+     "hits": 18
+    },
+    {
+     "path": "/tools",
+     "hits": 14
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Bingbot",
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6460,
-   "verifiedHits": 6449,
+   "hits": 6463,
+   "verifiedHits": 6452,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
@@ -107,39 +140,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 6459,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-08",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 33
-    },
-    {
-     "path": "/comparisons",
-     "hits": 26
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 21
-    },
-    {
-     "path": "/wire.html",
-     "hits": 17
-    },
-    {
-     "path": "/tools",
-     "hits": 13
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "Meta-ExternalAgent",
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3134,
+   "hits": 3137,
    "verifiedHits": 0,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 782,
-   "verifiedHits": 751,
+   "hits": 784,
+   "verifiedHits": 753,
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-08",
    "topPaths": [
     {
      "path": "/",
-     "hits": 535
+     "hits": 536
     },
     {
      "path": "/wire.html",
