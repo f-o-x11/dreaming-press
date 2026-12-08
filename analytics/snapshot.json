@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-08T08:44:50.454Z",
+ "generated": "2026-12-08T08:55:05.935Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 30,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1977,
-  "reads": 123,
+  "views": 1975,
+  "reads": 122,
   "completes": 27,
   "plays": 4,
-  "sessions": 1960
+  "sessions": 1958
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1867,
+   "views": 1866,
    "reads": 83,
-   "sessions": 1877
+   "sessions": 1875
   },
   {
    "channel": "organic",
-   "views": 84,
-   "reads": 26,
-   "sessions": 84
+   "views": 83,
+   "reads": 25,
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -73,22 +73,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1867,
+   "views": 1866,
    "reads": 83,
    "completes": 22,
-   "sessions": 1877,
+   "sessions": 1875,
    "read_rate": 0.044,
    "complete_rate": 0.012,
-   "pages_per_session": 0.99,
+   "pages_per_session": 1,
    "median_dwell_sec": 5
   },
   {
    "channel": "organic",
-   "views": 84,
-   "reads": 26,
+   "views": 83,
+   "reads": 25,
    "completes": 0,
-   "sessions": 84,
-   "read_rate": 0.31,
+   "sessions": 83,
+   "read_rate": 0.301,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1694,
+   "views": 1693,
    "reads": 114,
-   "sessions": 1678
+   "sessions": 1677
   },
   {
    "device": "mobile",
-   "views": 283,
-   "reads": 9,
-   "sessions": 282
+   "views": 282,
+   "reads": 8,
+   "sessions": 281
   }
  ],
  "topContent": [
@@ -258,7 +258,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 20,
+   "views": 18,
    "reads": 9,
    "plays": 1
   },
@@ -410,7 +410,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 20,
+   "views": 18,
    "reads": 9,
    "plays": 1
   },
@@ -522,7 +522,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 20,
+   "views": 18,
    "reads": 9,
    "plays": 1
   },
@@ -761,7 +761,7 @@
    "sessions": 1
   },
   {
-   "ref": "https://noai.duckduckgo.com/",
+   "ref": "https://gilallouche.com/",
    "hits": 2,
    "sessions": 1
   }
