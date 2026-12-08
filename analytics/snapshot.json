@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-08T04:35:05.328Z",
+ "generated": "2026-12-08T04:45:06.176Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 3,
   "avgTimeSec": 108,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1960,
-  "reads": 125,
+  "views": 1963,
+  "reads": 124,
   "completes": 27,
   "plays": 4,
-  "sessions": 1944
+  "sessions": 1947
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1852,
-   "reads": 85,
-   "sessions": 1862
+   "views": 1855,
+   "reads": 84,
+   "sessions": 1865
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1852,
-   "reads": 85,
+   "views": 1855,
+   "reads": 84,
    "completes": 22,
-   "sessions": 1862,
-   "read_rate": 0.046,
+   "sessions": 1865,
+   "read_rate": 0.045,
    "complete_rate": 0.012,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -240,15 +240,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1682,
-   "reads": 116,
-   "sessions": 1667
+   "views": 1683,
+   "reads": 115,
+   "sessions": 1668
   },
   {
    "device": "mobile",
-   "views": 278,
+   "views": 280,
    "reads": 9,
-   "sessions": 277
+   "sessions": 279
   }
  ],
  "topContent": [
@@ -333,16 +333,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
-   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 5,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "opencode-vs-claude-code",
    "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
    "section": "wire",
@@ -399,6 +389,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
+   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -610,9 +610,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 365,
+   "views": 367,
    "reads": 1,
-   "sessions": 365,
+   "sessions": 367,
    "avg_dwell_sec": 20
   },
   {
