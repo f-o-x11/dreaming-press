@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:02:20.549Z",
+ "generated": "2026-12-08T23:12:30.428Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1981,
+  "views": 1979,
   "reads": 128,
   "completes": 22,
   "plays": 4,
-  "sessions": 1961
+  "sessions": 1959
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1875,
    "reads": 91,
-   "sessions": 1878
+   "sessions": 1877
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 81,
    "reads": 26,
-   "sessions": 82
+   "sessions": 81
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1875,
    "reads": 91,
    "completes": 20,
-   "sessions": 1878,
+   "sessions": 1877,
    "read_rate": 0.049,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 81,
    "reads": 26,
    "completes": 0,
-   "sessions": 82,
-   "read_rate": 0.317,
+   "sessions": 81,
+   "read_rate": 0.321,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1692,
+   "views": 1690,
    "reads": 118,
-   "sessions": 1673
+   "sessions": 1671
   },
   {
    "device": "mobile",
@@ -660,9 +660,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 22,
+   "views": 21,
    "reads": 0,
-   "sessions": 22,
+   "sessions": 21,
    "avg_dwell_sec": 3
   },
   {
@@ -732,8 +732,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 46,
-   "sessions": 46
+   "hits": 45,
+   "sessions": 45
   },
   {
    "ref": "https://www.bing.com/",
