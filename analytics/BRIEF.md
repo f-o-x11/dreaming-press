@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-08T17:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-08T18:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1972 views → 133 engaged reads → 25 completes · 1952 sessions.
-- Channels: direct 94r/1864v · organic 28r/85v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1974 views → 133 engaged reads → 25 completes · 1954 sessions.
+- Channels: direct 94r/1866v · organic 28r/85v · referral 6r/11v · ai 3r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 0r/3v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, legal-links, f-cols, article-body, wire-row.
 - Engaged-read winners by section: stack=13, wire=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1864 views · read 5.0% · complete 1.2% · 1 pages/session · median 5s
+- direct: 1866 views · read 5.0% · complete 1.2% · 1 pages/session · median 5s
 - organic: 85 views · read 32.9% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 54.5% · complete 9.1% · 1.22 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -67,7 +67,7 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 24 views, 2 reads
+- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 26 views, 2 reads
 - [stack] "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts" — 15 views, 0 reads
 - [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 14 views, 9 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 12 views, 8 reads
