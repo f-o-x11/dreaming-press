@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:47:40.478Z",
+ "generated": "2026-12-08T20:57:50.202Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
@@ -8,24 +8,24 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1974,
-  "reads": 130,
-  "completes": 23,
+  "views": 1973,
+  "reads": 129,
+  "completes": 22,
   "plays": 4,
-  "sessions": 1954
+  "sessions": 1953
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1867,
-   "reads": 92,
-   "sessions": 1870
+   "reads": 91,
+   "sessions": 1869
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 83,
    "reads": 27,
-   "sessions": 84
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -74,9 +74,9 @@
   {
    "channel": "direct",
    "views": 1867,
-   "reads": 92,
-   "completes": 21,
-   "sessions": 1870,
+   "reads": 91,
+   "completes": 20,
+   "sessions": 1869,
    "read_rate": 0.049,
    "complete_rate": 0.011,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 83,
    "reads": 27,
    "completes": 0,
-   "sessions": 84,
-   "read_rate": 0.321,
+   "sessions": 83,
+   "read_rate": 0.325,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1691,
-   "reads": 120,
-   "sessions": 1672
+   "views": 1690,
+   "reads": 119,
+   "sessions": 1671
   },
   {
    "device": "mobile",
@@ -328,16 +328,6 @@
    "plays": 0
   },
   {
-   "slug": "cheapest-gpu-rental-november-2026",
-   "title": "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "opencode-vs-claude-code",
    "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
    "section": "wire",
@@ -374,6 +364,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "cheapest-gpu-rental-november-2026",
+   "title": "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 3,
    "plays": 0
   },
@@ -510,10 +510,10 @@
    "plays": 0
   },
   {
-   "slug": "cheapest-gpu-rental-november-2026",
-   "title": "The Cheapest GPU Rental Right Now (November 2026): What 'Cheapest' Actually Means for H100, H200, and B200",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
    "reads": 4,
@@ -625,9 +625,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 368,
+   "views": 369,
    "reads": 1,
-   "sessions": 368,
+   "sessions": 369,
    "avg_dwell_sec": 20
   },
   {
@@ -737,8 +737,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 29,
-   "sessions": 17
+   "hits": 28,
+   "sessions": 16
   },
   {
    "ref": "https://search.brave.com/",
