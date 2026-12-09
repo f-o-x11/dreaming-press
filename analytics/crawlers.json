@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T19:44:20.186Z",
+ "generated": "2026-12-09T19:54:50.106Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6145,
+ "verifiedAiHits": 6150,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 79808,
- "aiHits": 59650,
+ "totalHits": 79831,
+ "aiHits": 59673,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29130,
+   "hits": 29146,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1295,
-   "verifiedHits": 1284,
+   "hits": 1299,
+   "verifiedHits": 1288,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -391,11 +391,11 @@
      "hits": 38
     },
     {
-     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
-     "hits": 31
+     "path": "/tools",
+     "hits": 32
     },
     {
-     "path": "/tools",
+     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
      "hits": 31
     },
     {
@@ -404,6 +404,39 @@
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Claude-User",
+   "label": "Claude (user browsing)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 1118,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-09",
+   "topPaths": [
+    {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 214
+    },
+    {
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 159
+    },
+    {
+     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
+     "hits": 43
+    },
+    {
+     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
+     "hits": 40
+    },
+    {
+     "path": "/posts/best-open-source-vector-database-2026.html",
+     "hits": 36
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "Applebot",
@@ -434,39 +467,6 @@
     {
      "path": "/wire.html",
      "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Claude-User",
-   "label": "Claude (user browsing)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 1116,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09",
-   "topPaths": [
-    {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 214
-    },
-    {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 159
-    },
-    {
-     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 43
-    },
-    {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 40
-    },
-    {
-     "path": "/posts/best-open-source-vector-database-2026.html",
-     "hits": 36
     }
    ],
    "verifiable": false
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 747,
-   "verifiedHits": 716,
+   "hits": 748,
+   "verifiedHits": 717,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 517
+     "hits": 518
     },
     {
      "path": "/about.html",
