@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-09T08:51:20.407Z",
+ "generated": "2026-12-09T09:01:30.313Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 8,
-  "avgTimeSec": 26,
+  "readersNow": 3,
+  "todayReads": 9,
+  "avgTimeSec": 25,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1978,
-  "reads": 130,
+  "views": 1980,
+  "reads": 131,
   "completes": 20,
   "plays": 4,
-  "sessions": 1958
+  "sessions": 1960
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1877,
    "reads": 93,
-   "sessions": 1879
+   "sessions": 1880
   },
   {
    "channel": "organic",
-   "views": 77,
-   "reads": 26,
-   "sessions": 77
+   "views": 79,
+   "reads": 27,
+   "sessions": 79
   },
   {
    "channel": "referral",
@@ -76,7 +76,7 @@
    "views": 1877,
    "reads": 93,
    "completes": 18,
-   "sessions": 1879,
+   "sessions": 1880,
    "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 77,
-   "reads": 26,
+   "views": 79,
+   "reads": 27,
    "completes": 0,
-   "sessions": 77,
-   "read_rate": 0.338,
+   "sessions": 79,
+   "read_rate": 0.342,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1684,
-   "reads": 119,
-   "sessions": 1665
+   "views": 1686,
+   "reads": 120,
+   "sessions": 1667
   },
   {
    "device": "mobile",
@@ -394,22 +394,22 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-trace-and-evaluate-an-ai-agent-with-langfuse",
    "title": "How to Trace and Evaluate an AI Agent with Langfuse: A Python Walkthrough (v4 SDK)",
    "section": "stack",
    "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 2,
    "plays": 0
   },
@@ -738,13 +738,13 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 41,
-   "sessions": 41
+   "hits": 42,
+   "sessions": 42
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 28,
-   "sessions": 16
+   "hits": 30,
+   "sessions": 17
   },
   {
    "ref": "https://duckduckgo.com/",
