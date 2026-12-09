@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:20:50.168Z",
+ "generated": "2026-12-09T13:31:20.248Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1977,
-  "reads": 131,
+  "views": 1973,
+  "reads": 130,
   "completes": 17,
   "plays": 4,
-  "sessions": 1955
+  "sessions": 1952
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1873,
-   "reads": 91,
-   "sessions": 1875
+   "views": 1869,
+   "reads": 90,
+   "sessions": 1872
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1873,
-   "reads": 91,
+   "views": 1869,
+   "reads": 90,
    "completes": 15,
-   "sessions": 1875,
-   "read_rate": 0.049,
+   "sessions": 1872,
+   "read_rate": 0.048,
    "complete_rate": 0.008,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1685,
-   "reads": 119,
-   "sessions": 1664
+   "views": 1681,
+   "reads": 118,
+   "sessions": 1661
   },
   {
    "device": "mobile",
@@ -294,16 +294,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 7,
-   "plays": 1
-  },
-  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -311,6 +301,16 @@
    "author": "dex",
    "views": 9,
    "reads": 7,
+   "plays": 1
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
    "plays": 1
   },
   {
@@ -426,16 +426,6 @@
  ],
  "topListens": [
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 7,
-   "plays": 1
-  },
-  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -443,6 +433,16 @@
    "author": "dex",
    "views": 9,
    "reads": 7,
+   "plays": 1
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
    "plays": 1
   },
   {
@@ -553,8 +553,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 11,
-   "reads": 7,
+   "views": 10,
+   "reads": 6,
    "plays": 1
   },
   {
@@ -631,9 +631,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 373,
+   "views": 370,
    "reads": 1,
-   "sessions": 373,
+   "sessions": 370,
    "avg_dwell_sec": 20
   },
   {
