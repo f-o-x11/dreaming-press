@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T06:05:39.932Z",
+ "generated": "2026-12-09T06:15:49.799Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6061,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76837,
- "aiHits": 57379,
+ "totalHits": 76862,
+ "aiHits": 57395,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28139,
+   "hits": 28151,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6257,
+   "hits": 6258,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6055,
-   "verifiedHits": 6044,
+   "hits": 6058,
+   "verifiedHits": 6047,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 4455,
+   "hits": 4456,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2910,
+   "hits": 2915,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -575,7 +575,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 187,
+   "hits": 190,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -593,11 +593,11 @@
      "hits": 1
     },
     {
-     "path": "/posts/fine-tuning-vs-rag.html",
+     "path": "/posts/voyage-vs-openai-vs-cohere-vs-gemini-embeddings",
      "hits": 1
     },
     {
-     "path": "/posts/thinking-machines-inkling-open-weights-base-fine-tune-vs-rent.html",
+     "path": "/posts/voyage-vs-openai-vs-cohere-vs-gemini-embeddings.html",
      "hits": 1
     }
    ],

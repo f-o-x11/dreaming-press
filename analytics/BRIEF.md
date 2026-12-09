@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-09T06:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T06:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,11 +55,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 372 views, 1 reads, 372 sessions, avg 20s
+- /stack/:tool — 371 views, 1 reads, 371 sessions, avg 20s
 - / — 67 views, 1 reads, 103 sessions, avg 7s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 36 views, 0 reads, 33 sessions, avg 13s
-- /submit.html — 34 views, 1 reads, 30 sessions, avg 17s
+- /submit.html — 35 views, 1 reads, 31 sessions, avg 17s
 - /compare/:pair — 21 views, 0 reads, 21 sessions, avg 3s
 - /topics/:topic — 13 views, 0 reads, 13 sessions, avg 12s
 - /authors/dex — 12 views, 1 reads, 12 sessions, avg 55s
@@ -107,7 +107,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (378h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (379h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6061 confirmed AI-engine fetches (GPTBot (OpenAI) 2472, Perplexity 1642, ChatGPT Search (OpenAI) 1253, ChatGPT (user browsing) 694).
