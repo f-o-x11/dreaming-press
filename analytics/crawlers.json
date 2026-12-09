@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T21:07:39.936Z",
+ "generated": "2026-12-09T21:17:50.114Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6163,
+ "verifiedAiHits": 6164,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 79965,
- "aiHits": 59778,
+ "totalHits": 79972,
+ "aiHits": 59781,
  "aiEngines": 16,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6806,
+   "hits": 6808,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6545,
+   "hits": 6547,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6253,
-   "verifiedHits": 6242,
+   "hits": 6255,
+   "verifiedHits": 6244,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1307,
-   "verifiedHits": 1296,
+   "hits": 1308,
+   "verifiedHits": 1297,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -392,7 +392,7 @@
     },
     {
      "path": "/tools",
-     "hits": 32
+     "hits": 33
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
