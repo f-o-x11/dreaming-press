@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T12:08:20.227Z",
+ "generated": "2026-12-09T12:18:50.532Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 12,
   "avgTimeSec": 17,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1987,
+  "views": 1985,
   "reads": 133,
   "completes": 19,
   "plays": 4,
-  "sessions": 1965
+  "sessions": 1963
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1882,
+   "views": 1880,
    "reads": 93,
-   "sessions": 1884
+   "sessions": 1882
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1882,
+   "views": 1880,
    "reads": 93,
    "completes": 17,
-   "sessions": 1884,
+   "sessions": 1882,
    "read_rate": 0.049,
    "complete_rate": 0.009,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1692,
+   "views": 1690,
    "reads": 121,
-   "sessions": 1671
+   "sessions": 1669
   },
   {
    "device": "mobile",
@@ -608,16 +608,6 @@
    "plays": 0
   },
   {
-   "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
-   "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 8,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -625,6 +615,16 @@
    "author": "dex",
    "views": 7,
    "reads": 5,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 7,
+   "reads": 4,
    "plays": 0
   }
  ],
@@ -659,9 +659,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 33,
+   "views": 34,
    "reads": 1,
-   "sessions": 30,
+   "sessions": 31,
    "avg_dwell_sec": 18
   },
   {
