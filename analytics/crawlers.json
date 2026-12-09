@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T00:04:00.021Z",
+ "generated": "2026-12-09T00:14:16.096Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6021,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 75938,
- "aiHits": 56704,
+ "totalHits": 75945,
+ "aiHits": 56709,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27637,
+   "hits": 27638,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,10 +47,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6269,
+   "hits": 6271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
@@ -113,10 +113,10 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5993,
-   "verifiedHits": 5982,
+   "hits": 5994,
+   "verifiedHits": 5983,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
@@ -476,10 +476,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 796,
-   "verifiedHits": 508,
+   "hits": 797,
+   "verifiedHits": 509,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
@@ -641,11 +641,15 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 52,
+   "hits": 54,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
+    {
+     "path": "/posts/code-retrieval-for-ai-coding-agents.html",
+     "hits": 2
+    },
     {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
      "hits": 2
@@ -660,10 +664,6 @@
     },
     {
      "path": "/posts/north-mini-code-vs-devstral-small-2-vs-qwen3-coder-30b-one-gpu.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/tuning-chunked-prefill-max-num-batched-tokens.html",
      "hits": 1
     }
    ],
