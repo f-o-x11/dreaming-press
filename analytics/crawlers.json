@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T00:14:16.096Z",
+ "generated": "2026-12-09T00:24:39.889Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6021,
+ "verifiedAiHits": 6023,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 75945,
- "aiHits": 56709,
+ "totalHits": 75958,
+ "aiHits": 56719,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27638,
+   "hits": 27645,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,10 +80,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6174,
+   "hits": 6175,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5994,
-   "verifiedHits": 5983,
+   "hits": 5996,
+   "verifiedHits": 5985,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -278,10 +278,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2480,
-   "verifiedHits": 2467,
+   "hits": 2481,
+   "verifiedHits": 2468,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
@@ -410,10 +410,10 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1059,
+   "hits": 1060,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 716,
-   "verifiedHits": 687,
+   "hits": 717,
+   "verifiedHits": 688,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 490
+     "hits": 491
     },
     {
      "path": "/about.html",
