@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-09T01:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T01:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -79,7 +79,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 508 retrieval fetches
+- /  — 509 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 127 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 35 retrieval fetches
 - /tools  — 31 retrieval fetches
@@ -93,7 +93,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (1636 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
 - OAI-SearchBot (1238 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×120 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×35 · /tools ×31
-- ChatGPT-User (688 verified): / ×491 · /about.html ×8 · /agents.html ×7
+- ChatGPT-User (689 verified): / ×492 · /about.html ×8 · /agents.html ×7
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -107,10 +107,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (373h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (374h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6030 confirmed AI-engine fetches (GPTBot (OpenAI) 2468, Perplexity 1636, ChatGPT Search (OpenAI) 1238, ChatGPT (user browsing) 688).
+The real answer engines are crawling us — IP-verified: 6031 confirmed AI-engine fetches (GPTBot (OpenAI) 2468, Perplexity 1636, ChatGPT Search (OpenAI) 1238, ChatGPT (user browsing) 689).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 343 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 215 crawler fetches
@@ -122,7 +122,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 40 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 36 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 35 crawler fetches
-- /posts/cheapest-gpu-rental-november-2026.html  — 29 crawler fetches
+- /posts/cheapest-gpu-rental-november-2026.html  — 30 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 

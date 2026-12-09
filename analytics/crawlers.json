@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T01:05:49.859Z",
+ "generated": "2026-12-09T01:16:20.177Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6030,
+ "verifiedAiHits": 6031,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76064,
- "aiHits": 56805,
+ "totalHits": 76096,
+ "aiHits": 56829,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27712,
+   "hits": 27730,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6282,
+   "hits": 6286,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6184,
+   "hits": 6185,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6004,
-   "verifiedHits": 5993,
+   "hits": 6006,
+   "verifiedHits": 5995,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -127,12 +127,12 @@
      "hits": 40
     },
     {
-     "path": "/",
+     "path": "/posts/cheapest-gpu-rental-november-2026.html",
      "hits": 30
     },
     {
-     "path": "/posts/cheapest-gpu-rental-november-2026.html",
-     "hits": 29
+     "path": "/",
+     "hits": 30
     },
     {
      "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
@@ -245,10 +245,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2859,
+   "hits": 2863,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
@@ -476,14 +476,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 799,
-   "verifiedHits": 511,
+   "hits": 800,
+   "verifiedHits": 512,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/alternatives/novita-ai",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 717,
-   "verifiedHits": 688,
+   "hits": 718,
+   "verifiedHits": 689,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 491
+     "hits": 492
     },
     {
      "path": "/about.html",
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 54,
+   "hits": 55,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -655,15 +655,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/how-to-run-local-memory-server-openmemory-mcp.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/lm-studio-bionic-local-agent-open-models.html",
      "hits": 1
     },
     {
      "path": "/posts/outlines-vs-xgrammar-vs-llguidance.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/north-mini-code-vs-devstral-small-2-vs-qwen3-coder-30b-one-gpu.html",
      "hits": 1
     }
    ],
