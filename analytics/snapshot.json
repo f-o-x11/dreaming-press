@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-09T09:22:00.122Z",
+ "generated": "2026-12-09T09:32:30.217Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 10,
+  "todayReads": 11,
   "avgTimeSec": 25,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1981,
-  "reads": 132,
+  "views": 1983,
+  "reads": 133,
   "completes": 20,
   "plays": 4,
-  "sessions": 1961
+  "sessions": 1963
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1878,
+   "views": 1879,
    "reads": 94,
-   "sessions": 1881
+   "sessions": 1882
   },
   {
    "channel": "organic",
-   "views": 79,
-   "reads": 27,
-   "sessions": 79
+   "views": 80,
+   "reads": 28,
+   "sessions": 80
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1878,
+   "views": 1879,
    "reads": 94,
    "completes": 18,
-   "sessions": 1881,
+   "sessions": 1882,
    "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 79,
-   "reads": 27,
+   "views": 80,
+   "reads": 28,
    "completes": 0,
-   "sessions": 79,
-   "read_rate": 0.342,
+   "sessions": 80,
+   "read_rate": 0.35,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -261,15 +261,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1687,
+   "views": 1688,
    "reads": 121,
-   "sessions": 1668
+   "sessions": 1669
   },
   {
    "device": "mobile",
-   "views": 294,
-   "reads": 11,
-   "sessions": 293
+   "views": 295,
+   "reads": 12,
+   "sessions": 294
   }
  ],
  "topContent": [
@@ -334,6 +334,16 @@
    "plays": 0
   },
   {
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -347,16 +357,6 @@
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
@@ -506,22 +506,22 @@
    "plays": 0
   },
   {
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 4,
    "plays": 0
   }
@@ -743,8 +743,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 30,
-   "sessions": 17
+   "hits": 32,
+   "sessions": 18
   },
   {
    "ref": "https://duckduckgo.com/",
