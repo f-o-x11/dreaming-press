@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T08:30:20.152Z",
+ "generated": "2026-12-09T08:40:50.288Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 4,
   "todayReads": 8,
   "avgTimeSec": 26,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1974,
+  "views": 1978,
   "reads": 130,
   "completes": 20,
   "plays": 4,
-  "sessions": 1954
+  "sessions": 1958
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1874,
+   "views": 1877,
    "reads": 93,
-   "sessions": 1876
+   "sessions": 1879
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "ai",
-   "views": 3,
+   "views": 4,
    "reads": 3,
-   "sessions": 3
+   "sessions": 4
   },
   {
    "channel": "social",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1874,
+   "views": 1877,
    "reads": 93,
    "completes": 18,
-   "sessions": 1876,
+   "sessions": 1879,
    "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -105,6 +105,17 @@
    "median_dwell_sec": null
   },
   {
+   "channel": "ai",
+   "views": 4,
+   "reads": 3,
+   "completes": 1,
+   "sessions": 4,
+   "read_rate": 0.75,
+   "complete_rate": 0.25,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
    "channel": "social",
    "views": 4,
    "reads": 1,
@@ -112,17 +123,6 @@
    "sessions": 4,
    "read_rate": 0.25,
    "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
-   "channel": "ai",
-   "views": 3,
-   "reads": 3,
-   "completes": 1,
-   "sessions": 3,
-   "read_rate": 1,
-   "complete_rate": 0.333,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -250,14 +250,20 @@
    "views": 3,
    "reads": 0,
    "sessions": 3
+  },
+  {
+   "assistant": "Kimi",
+   "views": 1,
+   "reads": 0,
+   "sessions": 1
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 1680,
+   "views": 1684,
    "reads": 119,
-   "sessions": 1661
+   "sessions": 1665
   },
   {
    "device": "mobile",
@@ -660,9 +666,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 21,
+   "views": 22,
    "reads": 0,
-   "sessions": 21,
+   "sessions": 22,
    "avg_dwell_sec": 3
   },
   {
