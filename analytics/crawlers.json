@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T05:24:49.944Z",
+ "generated": "2026-12-09T05:34:59.881Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6055,
+ "verifiedAiHits": 6057,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76744,
- "aiHits": 57313,
+ "totalHits": 76776,
+ "aiHits": 57330,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28098,
+   "hits": 28112,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6238,
+   "hits": 6250,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6048,
-   "verifiedHits": 6037,
+   "hits": 6050,
+   "verifiedHits": 6039,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 4452,
+   "hits": 4453,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1261,
-   "verifiedHits": 1250,
+   "hits": 1263,
+   "verifiedHits": 1252,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -399,11 +399,44 @@
      "hits": 30
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 29
+     "path": "/posts/gpu-rental-price-october-2026.html",
+     "hits": 30
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 1065,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-09",
+   "topPaths": [
+    {
+     "path": "/authors/rosalinda",
+     "hits": 4
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 4
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 3
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/wire.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "Claude-User",
@@ -434,39 +467,6 @@
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
      "hits": 36
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 1064,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09",
-   "topPaths": [
-    {
-     "path": "/authors/rosalinda",
-     "hits": 4
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 4
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 3
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/wire.html",
-     "hits": 3
     }
    ],
    "verifiable": false
