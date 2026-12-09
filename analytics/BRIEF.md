@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-09T22:19Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T22:30Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -91,7 +91,7 @@ sample size dwarfs the engaged-read counts below.
 - /dashboard  — 11 retrieval fetches
 
 Per engine:
-- PerplexityBot (1675 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
+- PerplexityBot (1677 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
 - OAI-SearchBot (1301 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×126 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×39 · /tools ×33
 - ChatGPT-User (719 verified): / ×520 · /about.html ×8 · /agents.html ×7
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -110,7 +110,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (395h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6170 confirmed AI-engine fetches (GPTBot (OpenAI) 2475, Perplexity 1675, ChatGPT Search (OpenAI) 1301, ChatGPT (user browsing) 719).
+The real answer engines are crawling us — IP-verified: 6172 confirmed AI-engine fetches (GPTBot (OpenAI) 2475, Perplexity 1677, ChatGPT Search (OpenAI) 1301, ChatGPT (user browsing) 719).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 355 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 230 crawler fetches
