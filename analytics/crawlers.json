@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T05:34:59.881Z",
+ "generated": "2026-12-09T05:45:06.529Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6057,
+ "verifiedAiHits": 6059,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76776,
- "aiHits": 57330,
+ "totalHits": 76808,
+ "aiHits": 57359,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28112,
+   "hits": 28131,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6362,
+   "hits": 6367,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6250,
+   "hits": 6251,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6050,
-   "verifiedHits": 6039,
+   "hits": 6052,
+   "verifiedHits": 6041,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 4453,
+   "hits": 4454,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1263,
-   "verifiedHits": 1252,
+   "hits": 1264,
+   "verifiedHits": 1253,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 722,
-   "verifiedHits": 693,
+   "hits": 723,
+   "verifiedHits": 694,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 185,
+   "hits": 187,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -589,15 +589,15 @@
      "hits": 1
     },
     {
+     "path": "/posts/cognee-vs-graphiti-vs-mem0-agent-memory.html",
+     "hits": 1
+    },
+    {
      "path": "/posts/fine-tuning-vs-rag.html",
      "hits": 1
     },
     {
      "path": "/posts/thinking-machines-inkling-open-weights-base-fine-tune-vs-rent.html",
-     "hits": 1
-    },
-    {
-     "path": "/series/responses-api-agent-features",
      "hits": 1
     }
    ],
