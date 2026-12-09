@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T01:26:39.785Z",
+ "generated": "2026-12-09T01:36:49.899Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6032,
+ "verifiedAiHits": 6033,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76125,
- "aiHits": 56855,
+ "totalHits": 76135,
+ "aiHits": 56865,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27755,
+   "hits": 27759,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6286,
+   "hits": 6289,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1250,
-   "verifiedHits": 1239,
+   "hits": 1251,
+   "verifiedHits": 1240,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 120
+     "hits": 121
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 55,
+   "hits": 57,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -659,11 +659,11 @@
      "hits": 1
     },
     {
-     "path": "/posts/lm-studio-bionic-local-agent-open-models.html",
+     "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
      "hits": 1
     },
     {
-     "path": "/posts/outlines-vs-xgrammar-vs-llguidance.html",
+     "path": "/posts/lm-studio-bionic-local-agent-open-models.html",
      "hits": 1
     }
    ],
