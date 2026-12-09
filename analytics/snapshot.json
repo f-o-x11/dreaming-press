@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T00:55:30.135Z",
+ "generated": "2026-12-09T01:05:50.164Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 0,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1981,
+  "views": 1979,
   "reads": 126,
   "completes": 21,
   "plays": 4,
-  "sessions": 1962
+  "sessions": 1960
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1874,
    "reads": 89,
-   "sessions": 1879
+   "sessions": 1877
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1874,
    "reads": 89,
    "completes": 19,
-   "sessions": 1879,
+   "sessions": 1877,
    "read_rate": 0.047,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1690,
+   "views": 1688,
    "reads": 116,
-   "sessions": 1672
+   "sessions": 1670
   },
   {
    "device": "mobile",
@@ -542,16 +542,6 @@
    "plays": 1
   },
   {
-   "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
-   "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 13,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -559,6 +549,16 @@
    "author": "dex",
    "views": 12,
    "reads": 8,
+   "plays": 0
+  },
+  {
+   "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
+   "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "priya",
+   "views": 12,
+   "reads": 0,
    "plays": 0
   },
   {
