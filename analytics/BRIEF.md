@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-09T11:26Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T11:36Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -37,7 +37,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 9 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 8 reads, 12 views, 0 listens
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 7 reads, 12 views, 1 listens
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 7 reads, 11 views, 1 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 5 reads, 7 views, 0 listens
@@ -69,7 +69,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 17 views, 2 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 12 views, 8 reads
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 12 views, 7 reads
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 11 views, 7 reads
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 11 views, 3 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 9 views, 9 reads
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 9 views, 7 reads
@@ -92,7 +92,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1646 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
-- OAI-SearchBot (1267 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×123 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /tools ×31
+- OAI-SearchBot (1269 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×123 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /tools ×31
 - ChatGPT-User (703 verified): / ×504 · /about.html ×8 · /agents.html ×7
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -110,7 +110,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (384h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6089 confirmed AI-engine fetches (GPTBot (OpenAI) 2473, Perplexity 1646, ChatGPT Search (OpenAI) 1267, ChatGPT (user browsing) 703).
+The real answer engines are crawling us — IP-verified: 6091 confirmed AI-engine fetches (GPTBot (OpenAI) 2473, Perplexity 1646, ChatGPT Search (OpenAI) 1269, ChatGPT (user browsing) 703).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 350 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
