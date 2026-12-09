@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T20:05:05.629Z",
+ "generated": "2026-12-09T20:15:30.035Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6152,
+ "verifiedAiHits": 6154,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 79858,
- "aiHits": 59698,
+ "totalHits": 79864,
+ "aiHits": 59703,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29151,
+   "hits": 29154,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1301,
-   "verifiedHits": 1290,
+   "hits": 1302,
+   "verifiedHits": 1291,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -395,15 +395,48 @@
      "hits": 32
     },
     {
-     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 31
     },
     {
-     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 30
+     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
+     "hits": 31
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 1119,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-09",
+   "topPaths": [
+    {
+     "path": "/authors/rosalinda",
+     "hits": 4
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 4
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 3
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/wire.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "Claude-User",
@@ -434,39 +467,6 @@
     {
      "path": "/posts/best-open-source-vector-database-2026.html",
      "hits": 36
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 1118,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09",
-   "topPaths": [
-    {
-     "path": "/authors/rosalinda",
-     "hits": 4
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 4
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 3
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/wire.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 748,
-   "verifiedHits": 717,
+   "hits": 749,
+   "verifiedHits": 718,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 518
+     "hits": 519
     },
     {
      "path": "/about.html",
