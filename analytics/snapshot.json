@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T11:16:10.085Z",
+ "generated": "2026-12-09T11:26:25.824Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 11,
-  "avgTimeSec": 20,
+  "avgTimeSec": 18,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1985,
+  "views": 1984,
   "reads": 133,
   "completes": 20,
   "plays": 4,
-  "sessions": 1963
+  "sessions": 1962
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1881,
+   "views": 1880,
    "reads": 94,
-   "sessions": 1882
+   "sessions": 1881
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1881,
+   "views": 1880,
    "reads": 94,
    "completes": 18,
-   "sessions": 1882,
+   "sessions": 1881,
    "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1690,
+   "views": 1689,
    "reads": 121,
-   "sessions": 1669
+   "sessions": 1668
   },
   {
    "device": "mobile",
@@ -568,16 +568,6 @@
    "plays": 0
   },
   {
-   "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
-   "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -613,6 +603,16 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
+   "views": 8,
+   "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten",
+   "title": "LLM API Pricing, November 2026: What You Actually Pay Per Token After the GPT-6.2 and Gemini 4 Cuts",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "priya",
    "views": 8,
    "reads": 0,
    "plays": 0
@@ -687,10 +687,10 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 11,
+   "views": 12,
    "reads": 0,
-   "sessions": 11,
-   "avg_dwell_sec": 3
+   "sessions": 12,
+   "avg_dwell_sec": 4
   },
   {
    "path": "/authors/dex",
