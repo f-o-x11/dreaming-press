@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T18:10:29.998Z",
+ "generated": "2026-12-09T18:20:49.994Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6134,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 79585,
- "aiHits": 59481,
+ "totalHits": 79623,
+ "aiHits": 59509,
  "aiEngines": 15,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 29030,
+   "hits": 29037,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,14 +47,14 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6719,
+   "hits": 6737,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 37
+     "hits": 38
     },
     {
      "path": "/authors/dex",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6513,
+   "hits": 6517,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6217,
-   "verifiedHits": 6206,
+   "hits": 6221,
+   "verifiedHits": 6210,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -157,7 +157,7 @@
     },
     {
      "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 44
+     "hits": 45
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1106,
+   "hits": 1108,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 817,
-   "verifiedHits": 528,
+   "hits": 819,
+   "verifiedHits": 530,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 744,
+   "hits": 745,
    "verifiedHits": 714,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",

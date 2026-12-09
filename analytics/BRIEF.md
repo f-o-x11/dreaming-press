@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-09T18:10Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T18:20Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1979 views → 127 engaged reads → 15 completes · 1958 sessions.
-- Channels: direct 86r/1873v · organic 30r/81v · referral 6r/12v · ai 3r/4v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1980 views → 127 engaged reads → 15 completes · 1959 sessions.
+- Channels: direct 86r/1874v · organic 30r/81v · referral 6r/12v · ai 3r/4v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, doubao.com, l.meta.ai, legal-links, f-cols, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1873 views · read 4.6% · complete 0.7% · 1 pages/session · median 5s
+- direct: 1874 views · read 4.6% · complete 0.7% · 1 pages/session · median 5s
 - organic: 81 views · read 37.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 12 views · read 50.0% · complete 8.3% · 1.2 pages/session · median ?s
 - ai: 4 views · read 75.0% · complete 25.0% · 1 pages/session · median ?s
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 367 views, 1 reads, 367 sessions, avg 20s
+- /stack/:tool — 368 views, 1 reads, 368 sessions, avg 20s
 - / — 65 views, 1 reads, 100 sessions, avg 7s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -107,18 +107,18 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (390h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (391h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6134 confirmed AI-engine fetches (GPTBot (OpenAI) 2473, Perplexity 1666, ChatGPT Search (OpenAI) 1281, ChatGPT (user browsing) 714).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 354 crawler fetches
+- /build  — 355 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 227 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 165 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 136 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 56 crawler fetches
 - /tools  — 46 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 44 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 43 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 38 crawler fetches
 - /posts/best-open-source-vector-database-2026.html  — 36 crawler fetches
