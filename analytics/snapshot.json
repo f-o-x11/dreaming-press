@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-09T23:01:20.365Z",
+ "generated": "2026-12-09T23:11:30.345Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 16,
   "avgTimeSec": 21,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1989,
+  "views": 1990,
   "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 1969
+  "sessions": 1970
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 31,
-   "sessions": 82
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 31,
    "completes": 0,
-   "sessions": 82,
-   "read_rate": 0.378,
+   "sessions": 83,
+   "read_rate": 0.373,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -267,9 +267,9 @@
   },
   {
    "device": "mobile",
-   "views": 296,
+   "views": 297,
    "reads": 12,
-   "sessions": 296
+   "sessions": 297
   }
  ],
  "topContent": [
@@ -329,7 +329,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
+   "views": 7,
    "reads": 5,
    "plays": 0
   },
@@ -501,7 +501,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
+   "views": 7,
    "reads": 5,
    "plays": 0
   },
@@ -608,6 +608,16 @@
    "plays": 0
   },
   {
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -615,16 +625,6 @@
    "author": "rosalinda",
    "views": 7,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "haystack-vs-langchain-vs-llamaindex",
-   "title": "Haystack vs LangChain vs LlamaIndex: Picking a RAG Framework in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 0,
    "plays": 0
   }
  ],
@@ -743,8 +743,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 35,
-   "sessions": 19
+   "hits": 36,
+   "sessions": 20
   },
   {
    "ref": "https://search.brave.com/",
