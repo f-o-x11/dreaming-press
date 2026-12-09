@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T13:31:19.951Z",
+ "generated": "2026-12-09T13:41:30.088Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6101,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 78747,
- "aiHits": 58873,
+ "totalHits": 78912,
+ "aiHits": 59031,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28716,
+   "hits": 28747,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6447,
+   "hits": 6448,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -109,44 +109,11 @@
    "verifiable": false
   },
   {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6140,
-   "verifiedHits": 6129,
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 50
-    },
-    {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 42
-    },
-    {
-     "path": "/posts/cheapest-gpu-rental-november-2026.html",
-     "hits": 30
-    },
-    {
-     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
-     "hits": 30
-    },
-    {
-     "path": "/",
-     "hits": 30
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "Meta-ExternalAgent",
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 6139,
+   "hits": 6263,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -173,6 +140,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6143,
+   "verifiedHits": 6132,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-09",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 50
+    },
+    {
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
+     "hits": 42
+    },
+    {
+     "path": "/posts/cheapest-gpu-rental-november-2026.html",
+     "hits": 30
+    },
+    {
+     "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
+     "hits": 30
+    },
+    {
+     "path": "/",
+     "hits": 30
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "ClaudeBot",
@@ -212,7 +212,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 4488,
+   "hits": 4489,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 3005,
+   "hits": 3008,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -267,7 +267,7 @@
      "hits": 9
     },
     {
-     "path": "/dispatches.html",
+     "path": "/apps",
      "hits": 8
     }
    ],
@@ -641,13 +641,17 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 59,
+   "hits": 61,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/posts/code-retrieval-for-ai-coding-agents.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/coding-agent-edit-formats-diff-vs-whole-file.html",
      "hits": 2
     },
     {
@@ -660,10 +664,6 @@
     },
     {
      "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
-     "hits": 1
-    },
-    {
-     "path": "/alternatives/anon",
      "hits": 1
     }
    ],
