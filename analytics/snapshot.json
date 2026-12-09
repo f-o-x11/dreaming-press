@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T03:41:20.328Z",
+ "generated": "2026-12-09T03:51:50.243Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 0,
+  "readersNow": 1,
+  "todayReads": 1,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1980,
-  "reads": 126,
+  "views": 1981,
+  "reads": 127,
   "completes": 21,
   "plays": 4,
-  "sessions": 1962
+  "sessions": 1963
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1876,
-   "reads": 89,
-   "sessions": 1880
+   "views": 1877,
+   "reads": 90,
+   "sessions": 1881
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1876,
-   "reads": 89,
+   "views": 1877,
+   "reads": 90,
    "completes": 19,
-   "sessions": 1880,
-   "read_rate": 0.047,
+   "sessions": 1881,
+   "read_rate": 0.048,
    "complete_rate": 0.01,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -261,9 +261,9 @@
   },
   {
    "device": "mobile",
-   "views": 292,
-   "reads": 10,
-   "sessions": 291
+   "views": 293,
+   "reads": 11,
+   "sessions": 292
   }
  ],
  "topContent": [
@@ -398,19 +398,19 @@
    "plays": 0
   },
   {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "slug": "how-to-trace-and-evaluate-an-ai-agent-with-langfuse",
+   "title": "How to Trace and Evaluate an AI Agent with Langfuse: A Python Walkthrough (v4 SDK)",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
-   "views": 4,
+   "views": 6,
    "reads": 2,
    "plays": 0
   },
   {
-   "slug": "mcp-tool-annotations-explained",
-   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
-   "section": "wire",
+   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
+   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
