@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:35:50.427Z",
+ "generated": "2026-12-09T15:46:00.401Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1978,
-  "reads": 129,
+  "views": 1976,
+  "reads": 127,
   "completes": 16,
   "plays": 4,
-  "sessions": 1958
+  "sessions": 1956
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1874,
-   "reads": 89,
-   "sessions": 1878
+   "views": 1872,
+   "reads": 87,
+   "sessions": 1876
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1874,
-   "reads": 89,
+   "views": 1872,
+   "reads": 87,
    "completes": 14,
-   "sessions": 1878,
-   "read_rate": 0.047,
+   "sessions": 1876,
+   "read_rate": 0.046,
    "complete_rate": 0.007,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1687,
-   "reads": 118,
-   "sessions": 1668
+   "views": 1685,
+   "reads": 116,
+   "sessions": 1666
   },
   {
    "device": "mobile",
@@ -354,22 +354,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 9,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 3,
    "plays": 0
   },
@@ -631,9 +631,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 368,
+   "views": 369,
    "reads": 1,
-   "sessions": 368,
+   "sessions": 369,
    "avg_dwell_sec": 20
   },
   {

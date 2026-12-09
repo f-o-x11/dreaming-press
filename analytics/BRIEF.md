@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-09T15:35Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-09T15:46Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 1978 views → 129 engaged reads → 16 completes · 1958 sessions.
-- Channels: direct 89r/1874v · organic 29r/80v · referral 6r/11v · ai 3r/4v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
+- Funnel: 1976 views → 127 engaged reads → 16 completes · 1956 sessions.
+- Channels: direct 87r/1872v · organic 29r/80v · referral 6r/11v · ai 3r/4v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · campaign:openai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 3r/3v · ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, doubao.com, l.meta.ai, legal-links, f-cols, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1874 views · read 4.7% · complete 0.7% · 1 pages/session · median 5s
+- direct: 1872 views · read 4.6% · complete 0.7% · 1 pages/session · median 5s
 - organic: 80 views · read 36.2% · complete 0.0% · 1 pages/session · median ?s
 - referral: 11 views · read 54.5% · complete 9.1% · 1.22 pages/session · median ?s
 - ai: 4 views · read 75.0% · complete 25.0% · 1 pages/session · median ?s
@@ -43,8 +43,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 5 reads, 7 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 6 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 4 reads, 7 views, 0 listens
-- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 5 views, 0 listens
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 3 reads, 9 views, 0 listens
+- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 4 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 7 reads
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 368 views, 1 reads, 368 sessions, avg 20s
+- /stack/:tool — 369 views, 1 reads, 369 sessions, avg 20s
 - / — 66 views, 1 reads, 103 sessions, avg 7s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -86,12 +86,12 @@ sample size dwarfs the engaged-read counts below.
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 30 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 21 retrieval fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 14 retrieval fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 15 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 12 retrieval fetches
 - /posts/2026-11-21-founders-wire-chip-license-overseas-data-centers-meta-muse-charm-300-agent-memory-money.html  — 11 retrieval fetches
 
 Per engine:
-- PerplexityBot (1650 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
+- PerplexityBot (1659 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
 - OAI-SearchBot (1280 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×125 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×38 · /tools ×31
 - ChatGPT-User (710 verified): / ×511 · /about.html ×8 · /agents.html ×7
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -110,10 +110,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (388h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6113 confirmed AI-engine fetches (GPTBot (OpenAI) 2473, Perplexity 1650, ChatGPT Search (OpenAI) 1280, ChatGPT (user browsing) 710).
+The real answer engines are crawling us — IP-verified: 6122 confirmed AI-engine fetches (GPTBot (OpenAI) 2473, Perplexity 1659, ChatGPT Search (OpenAI) 1280, ChatGPT (user browsing) 710).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 352 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 221 crawler fetches
+- /build  — 353 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 222 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 165 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 136 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 54 crawler fetches
