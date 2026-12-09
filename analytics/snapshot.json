@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T10:14:20.240Z",
+ "generated": "2026-12-09T10:24:50.460Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 5,
   "todayReads": 11,
-  "avgTimeSec": 22,
+  "avgTimeSec": 20,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1983,
+  "views": 1987,
   "reads": 133,
   "completes": 20,
   "plays": 4,
-  "sessions": 1963
+  "sessions": 1964
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1879,
+   "views": 1883,
    "reads": 94,
-   "sessions": 1882
+   "sessions": 1883
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1879,
+   "views": 1883,
    "reads": 94,
    "completes": 18,
-   "sessions": 1882,
+   "sessions": 1883,
    "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1688,
+   "views": 1692,
    "reads": 121,
-   "sessions": 1669
+   "sessions": 1670
   },
   {
    "device": "mobile",
@@ -309,7 +309,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 7,
    "plays": 1
   },
@@ -319,7 +319,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -441,7 +441,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 7,
    "plays": 1
   },
@@ -491,7 +491,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -593,7 +593,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 7,
    "plays": 1
   },
@@ -603,7 +603,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -728,11 +728,11 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/apps",
-   "views": 4,
+   "path": "/dashboard",
+   "views": 5,
    "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": null
+   "sessions": 5,
+   "avg_dwell_sec": 3
   }
  ],
  "referrers": [
