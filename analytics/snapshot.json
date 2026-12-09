@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:00:06.324Z",
+ "generated": "2026-12-09T13:10:30.262Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1981,
+  "views": 1979,
   "reads": 132,
   "completes": 18,
   "plays": 4,
-  "sessions": 1959
+  "sessions": 1957
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1874,
    "reads": 92,
-   "sessions": 1878
+   "sessions": 1876
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1876,
+   "views": 1874,
    "reads": 92,
    "completes": 16,
-   "sessions": 1878,
+   "sessions": 1876,
    "read_rate": 0.049,
    "complete_rate": 0.009,
    "pages_per_session": 1,
@@ -267,9 +267,9 @@
   },
   {
    "device": "mobile",
-   "views": 294,
+   "views": 292,
    "reads": 12,
-   "sessions": 293
+   "sessions": 291
   }
  ],
  "topContent": [
@@ -369,7 +369,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 11,
+   "views": 9,
    "reads": 3,
    "plays": 0
   },
@@ -558,16 +558,6 @@
    "plays": 1
   },
   {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -595,6 +585,16 @@
    "author": "dex",
    "views": 9,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 3,
    "plays": 0
   },
   {
