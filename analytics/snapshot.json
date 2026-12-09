@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-09T20:15:30.323Z",
+ "generated": "2026-12-09T20:25:50.494Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
-  "todayReads": 15,
-  "avgTimeSec": 18,
+  "todayReads": 16,
+  "avgTimeSec": 21,
   "postsThisWeek": 0
  },
  "funnel": {
   "views": 1982,
-  "reads": 126,
+  "reads": 127,
   "completes": 14,
   "plays": 4,
   "sessions": 1963
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1876,
    "reads": 85,
    "sessions": 1882
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 30,
-   "sessions": 80
+   "views": 81,
+   "reads": 31,
+   "sessions": 81
   },
   {
    "channel": "referral",
@@ -73,7 +73,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1876,
    "reads": 85,
    "completes": 12,
    "sessions": 1882,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 30,
+   "views": 81,
+   "reads": 31,
    "completes": 0,
-   "sessions": 80,
-   "read_rate": 0.375,
+   "sessions": 81,
+   "read_rate": 0.383,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -261,15 +261,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1688,
-   "reads": 114,
-   "sessions": 1669
+   "views": 1689,
+   "reads": 115,
+   "sessions": 1670
   },
   {
    "device": "mobile",
-   "views": 294,
+   "views": 293,
    "reads": 12,
-   "sessions": 294
+   "sessions": 293
   }
  ],
  "topContent": [
@@ -638,9 +638,9 @@
   },
   {
    "path": "/",
-   "views": 64,
+   "views": 63,
    "reads": 1,
-   "sessions": 99,
+   "sessions": 98,
    "avg_dwell_sec": 7
   },
   {
@@ -672,6 +672,13 @@
    "avg_dwell_sec": 3
   },
   {
+   "path": "/alternatives/:tool",
+   "views": 13,
+   "reads": 1,
+   "sessions": 13,
+   "avg_dwell_sec": 33
+  },
+  {
    "path": "/topics/:topic",
    "views": 13,
    "reads": 0,
@@ -684,13 +691,6 @@
    "reads": 1,
    "sessions": 12,
    "avg_dwell_sec": 53
-  },
-  {
-   "path": "/alternatives/:tool",
-   "views": 12,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 4
   },
   {
    "path": "/authors/dex",
@@ -748,8 +748,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 15,
-   "sessions": 8
+   "hits": 17,
+   "sessions": 9
   },
   {
    "ref": "https://duckduckgo.com/",
