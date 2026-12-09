@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T19:12:50.325Z",
+ "generated": "2026-12-09T19:23:20.405Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 0,
   "todayReads": 15,
   "avgTimeSec": 18,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1983,
+  "views": 1980,
   "reads": 127,
   "completes": 15,
   "plays": 4,
-  "sessions": 1962
+  "sessions": 1961
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1874,
    "reads": 86,
-   "sessions": 1881
+   "sessions": 1880
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1877,
+   "views": 1874,
    "reads": 86,
    "completes": 13,
-   "sessions": 1881,
+   "sessions": 1880,
    "read_rate": 0.046,
    "complete_rate": 0.007,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1689,
+   "views": 1686,
    "reads": 115,
-   "sessions": 1668
+   "sessions": 1667
   },
   {
    "device": "mobile",
@@ -638,9 +638,9 @@
   },
   {
    "path": "/",
-   "views": 65,
+   "views": 64,
    "reads": 1,
-   "sessions": 100,
+   "sessions": 99,
    "avg_dwell_sec": 7
   },
   {
@@ -659,9 +659,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 35,
+   "views": 34,
    "reads": 1,
-   "sessions": 32,
+   "sessions": 31,
    "avg_dwell_sec": 18
   },
   {
@@ -700,18 +700,18 @@
    "avg_dwell_sec": 55
   },
   {
-   "path": "/tools",
-   "views": 8,
-   "reads": 0,
-   "sessions": 8,
-   "avg_dwell_sec": 7
-  },
-  {
    "path": "/about.html",
    "views": 7,
    "reads": 2,
    "sessions": 7,
    "avg_dwell_sec": 81
+  },
+  {
+   "path": "/tools",
+   "views": 7,
+   "reads": 0,
+   "sessions": 7,
+   "avg_dwell_sec": 7
   },
   {
    "path": "/authors/wire-desk",
