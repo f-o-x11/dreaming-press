@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T05:14:29.809Z",
+ "generated": "2026-12-09T05:24:49.944Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6053,
+ "verifiedAiHits": 6055,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76715,
- "aiHits": 57287,
+ "totalHits": 76744,
+ "aiHits": 57313,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28075,
+   "hits": 28098,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6236,
+   "hits": 6238,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6047,
-   "verifiedHits": 6036,
+   "hits": 6048,
+   "verifiedHits": 6037,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1652,
-   "verifiedHits": 1640,
+   "hits": 1653,
+   "verifiedHits": 1641,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1260,
-   "verifiedHits": 1249,
+   "hits": 1261,
+   "verifiedHits": 1250,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -575,13 +575,17 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 184,
+   "hits": 185,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/posts/multi-agent-orchestration-supervisor-vs-swarm-vs-handoffs.html",
+     "hits": 1
+    },
+    {
+     "path": "/posts/the-price-fell-the-bill-rose.html",
      "hits": 1
     },
     {
@@ -594,10 +598,6 @@
     },
     {
      "path": "/series/responses-api-agent-features",
-     "hits": 1
-    },
-    {
-     "path": "/posts/zcode-vs-cursor-3-vs-claude-code-agent-environment",
      "hits": 1
     }
    ],

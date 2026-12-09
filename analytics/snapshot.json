@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T05:14:30.131Z",
+ "generated": "2026-12-09T05:24:50.220Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 5,
+  "readersNow": 4,
+  "todayReads": 7,
   "avgTimeSec": 37,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1985,
-  "reads": 130,
+  "views": 1988,
+  "reads": 132,
   "completes": 21,
   "plays": 4,
-  "sessions": 1964
+  "sessions": 1967
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1881,
-   "reads": 93,
-   "sessions": 1882
+   "views": 1884,
+   "reads": 95,
+   "sessions": 1885
   },
   {
    "channel": "organic",
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1881,
-   "reads": 93,
+   "views": 1884,
+   "reads": 95,
    "completes": 19,
-   "sessions": 1882,
-   "read_rate": 0.049,
+   "sessions": 1885,
+   "read_rate": 0.05,
    "complete_rate": 0.01,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1695,
-   "reads": 119,
-   "sessions": 1675
+   "views": 1698,
+   "reads": 121,
+   "sessions": 1678
   },
   {
    "device": "mobile",
@@ -298,6 +298,16 @@
    "plays": 0
   },
   {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 7,
+   "plays": 1
+  },
+  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -308,22 +318,12 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 6,
-   "plays": 1
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 7,
+   "views": 8,
    "reads": 5,
    "plays": 0
   },
@@ -435,8 +435,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
-   "reads": 6,
+   "views": 8,
+   "reads": 7,
    "plays": 1
   },
   {
@@ -495,7 +495,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 7,
+   "views": 8,
    "reads": 5,
    "plays": 0
   },
@@ -582,6 +582,16 @@
    "plays": 0
   },
   {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 7,
+   "plays": 1
+  },
+  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -592,22 +602,12 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 6,
-   "plays": 1
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 7,
+   "views": 8,
    "reads": 5,
    "plays": 0
   },
