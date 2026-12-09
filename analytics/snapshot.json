@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-09T04:22:50.146Z",
+ "generated": "2026-12-09T04:33:20.327Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 3,
-  "avgTimeSec": 2,
+  "readersNow": 4,
+  "todayReads": 4,
+  "avgTimeSec": 37,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1982,
-  "reads": 129,
+  "views": 1983,
+  "reads": 130,
   "completes": 21,
   "plays": 4,
   "sessions": 1963
@@ -17,8 +17,8 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1878,
-   "reads": 92,
+   "views": 1879,
+   "reads": 93,
    "sessions": 1881
   },
   {
@@ -73,8 +73,8 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1878,
-   "reads": 92,
+   "views": 1879,
+   "reads": 93,
    "completes": 19,
    "sessions": 1881,
    "read_rate": 0.049,
@@ -255,15 +255,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1690,
-   "reads": 118,
-   "sessions": 1672
+   "views": 1693,
+   "reads": 119,
+   "sessions": 1674
   },
   {
    "device": "mobile",
-   "views": 292,
+   "views": 290,
    "reads": 11,
-   "sessions": 291
+   "sessions": 289
   }
  ],
  "topContent": [
@@ -308,6 +308,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -324,16 +334,6 @@
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 4,
    "plays": 0
   },
@@ -490,22 +490,22 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 4,
    "plays": 0
   },
@@ -592,6 +592,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -610,24 +620,14 @@
    "views": 7,
    "reads": 0,
    "plays": 0
-  },
-  {
-   "slug": "haystack-vs-langchain-vs-llamaindex",
-   "title": "Haystack vs LangChain vs LlamaIndex: Picking a RAG Framework in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 0,
-   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 370,
+   "views": 371,
    "reads": 1,
-   "sessions": 370,
+   "sessions": 371,
    "avg_dwell_sec": 20
   },
   {
