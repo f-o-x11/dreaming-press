@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T03:10:10.350Z",
+ "generated": "2026-12-09T03:20:40.102Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 3,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1984,
+  "views": 1983,
   "reads": 126,
   "completes": 21,
   "plays": 4,
-  "sessions": 1965
+  "sessions": 1964
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1880,
+   "views": 1879,
    "reads": 89,
-   "sessions": 1883
+   "sessions": 1882
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1880,
+   "views": 1879,
    "reads": 89,
    "completes": 19,
-   "sessions": 1883,
+   "sessions": 1882,
    "read_rate": 0.047,
    "complete_rate": 0.01,
    "pages_per_session": 1,
@@ -255,9 +255,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1691,
+   "views": 1690,
    "reads": 116,
-   "sessions": 1673
+   "sessions": 1672
   },
   {
    "device": "mobile",
@@ -398,19 +398,19 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
-   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
-   "section": "wire",
+   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
+   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
+   "author": "dex",
    "views": 4,
    "reads": 2,
    "plays": 0
   },
   {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
-   "section": "stack",
+   "slug": "mcp-tool-annotations-explained",
+   "title": "MCP Tool Annotations, Explained: What readOnlyHint, destructiveHint, and idempotentHint Actually Guarantee",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
