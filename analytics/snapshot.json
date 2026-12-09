@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-09T04:12:40.265Z",
+ "generated": "2026-12-09T04:22:50.146Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 1,
-  "avgTimeSec": 3,
+  "readersNow": 3,
+  "todayReads": 3,
+  "avgTimeSec": 2,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1981,
-  "reads": 127,
+  "views": 1982,
+  "reads": 129,
   "completes": 21,
   "plays": 4,
   "sessions": 1963
@@ -17,8 +17,8 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1877,
-   "reads": 90,
+   "views": 1878,
+   "reads": 92,
    "sessions": 1881
   },
   {
@@ -73,11 +73,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1877,
-   "reads": 90,
+   "views": 1878,
+   "reads": 92,
    "completes": 19,
    "sessions": 1881,
-   "read_rate": 0.048,
+   "read_rate": 0.049,
    "complete_rate": 0.01,
    "pages_per_session": 1,
    "median_dwell_sec": 5
@@ -255,15 +255,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1688,
-   "reads": 116,
-   "sessions": 1671
+   "views": 1690,
+   "reads": 118,
+   "sessions": 1672
   },
   {
    "device": "mobile",
-   "views": 293,
+   "views": 292,
    "reads": 11,
-   "sessions": 292
+   "sessions": 291
   }
  ],
  "topContent": [
@@ -308,12 +308,32 @@
    "plays": 0
   },
   {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 5,
+   "plays": 1
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "rosalinda",
    "views": 7,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 4,
    "plays": 0
   },
@@ -338,32 +358,12 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 1
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 11,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 3,
    "plays": 0
   },
@@ -435,8 +435,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 5,
-   "reads": 4,
+   "views": 6,
+   "reads": 5,
    "plays": 1
   },
   {
@@ -500,19 +500,19 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 5,
+   "views": 6,
    "reads": 4,
    "plays": 0
   },
   {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
@@ -634,7 +634,7 @@
    "path": "/",
    "views": 67,
    "reads": 1,
-   "sessions": 102,
+   "sessions": 103,
    "avg_dwell_sec": 7
   },
   {
