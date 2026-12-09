@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:30:05.542Z",
+ "generated": "2026-12-09T22:40:20.229Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1990,
+  "views": 1989,
   "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 1970
+  "sessions": 1969
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1883,
+   "views": 1882,
    "reads": 84,
-   "sessions": 1888
+   "sessions": 1887
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1883,
+   "views": 1882,
    "reads": 84,
    "completes": 11,
-   "sessions": 1888,
+   "sessions": 1887,
    "read_rate": 0.045,
    "complete_rate": 0.006,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1694,
+   "views": 1693,
    "reads": 114,
-   "sessions": 1674
+   "sessions": 1673
   },
   {
    "device": "mobile",
@@ -714,13 +714,6 @@
    "avg_dwell_sec": 7
   },
   {
-   "path": "/authors/wire-desk",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/stack.html",
    "views": 6,
    "reads": 0,
@@ -729,6 +722,13 @@
   },
   {
    "path": "/apps",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/wire-desk",
    "views": 5,
    "reads": 0,
    "sessions": 5,
