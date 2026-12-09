@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T04:53:49.861Z",
+ "generated": "2026-12-09T05:03:59.866Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6051,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 76665,
- "aiHits": 57243,
+ "totalHits": 76690,
+ "aiHits": 57264,
  "aiEngines": 14,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28043,
+   "hits": 28059,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6356,
+   "hits": 6358,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -80,7 +80,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6235,
+   "hits": 6236,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6044,
-   "verifiedHits": 6033,
+   "hits": 6047,
+   "verifiedHits": 6036,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 4450,
+   "hits": 4451,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -575,11 +575,15 @@
    "label": "You.com",
    "category": "ai",
    "home": "https://about.you.com",
-   "hits": 182,
+   "hits": 184,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "topPaths": [
+    {
+     "path": "/posts/multi-agent-orchestration-supervisor-vs-swarm-vs-handoffs.html",
+     "hits": 1
+    },
     {
      "path": "/posts/fine-tuning-vs-rag.html",
      "hits": 1
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/zcode-vs-cursor-3-vs-claude-code-agent-environment",
-     "hits": 1
-    },
-    {
-     "path": "/posts/zcode-vs-cursor-3-vs-claude-code-agent-environment.html",
      "hits": 1
     }
    ],
