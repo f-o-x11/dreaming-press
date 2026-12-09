@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T20:46:49.999Z",
+ "generated": "2026-12-09T20:57:20.003Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6163,
  "logsScanned": 30,
  "windowStart": "2026-11-25",
  "windowEnd": "2026-12-09",
- "totalHits": 79929,
- "aiHits": 59751,
+ "totalHits": 79943,
+ "aiHits": 59763,
  "aiEngines": 16,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6794,
+   "hits": 6806,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -58,7 +58,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 29
+     "hits": 30
     },
     {
      "path": "/stack.html",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1120,
+   "hits": 1121,
    "verifiedHits": 0,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
@@ -476,14 +476,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 824,
-   "verifiedHits": 535,
+   "hits": 825,
+   "verifiedHits": 536,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09",
    "topPaths": [
     {
      "path": "/",
-     "hits": 27
+     "hits": 28
     },
     {
      "path": "/alternatives/novita-ai",
