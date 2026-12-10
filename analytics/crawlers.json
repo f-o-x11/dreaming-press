@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T00:23:49.775Z",
+ "generated": "2026-12-10T00:34:19.776Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5693,
+ "verifiedAiHits": 5695,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 71061,
- "aiHits": 52519,
+ "totalHits": 71084,
+ "aiHits": 52534,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27220,
+   "hits": 27225,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6454,
+   "hits": 6462,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5969,
+   "hits": 5974,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -124,7 +124,7 @@
     },
     {
      "path": "/comparisons",
-     "hits": 24
+     "hits": 25
     },
     {
      "path": "/authors/dex",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5778,
-   "verifiedHits": 5767,
+   "hits": 5781,
+   "verifiedHits": 5770,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -245,10 +245,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2477,
-   "verifiedHits": 2464,
+   "hits": 2478,
+   "verifiedHits": 2465,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/build",
@@ -377,10 +377,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1199,
-   "verifiedHits": 1188,
+   "hits": 1200,
+   "verifiedHits": 1189,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
