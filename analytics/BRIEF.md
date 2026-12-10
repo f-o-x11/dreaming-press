@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-10T17:37Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-10T17:47Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2081 views → 122 engaged reads → 13 completes · 2071 sessions.
-- Channels: direct 80r/1981v · organic 33r/80v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2082 views → 122 engaged reads → 13 completes · 2072 sessions.
+- Channels: direct 80r/1982v · organic 33r/80v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, legal-links, article-body, wire-row, qwant.com.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1981 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 1982 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 80 views · read 41.2% · complete 1.3% · 1 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -139,8 +139,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-creative-writing-october-2026.html  — 44 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 42 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 40 crawler fetches
+- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 32 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 32 crawler fetches
-- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 31 crawler fetches
 - /posts/cheapest-gpu-rental-november-2026.html  — 31 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
