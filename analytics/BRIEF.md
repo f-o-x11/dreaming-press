@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-10T16:45Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-10T16:55Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2083 views → 121 engaged reads → 13 completes · 2073 sessions.
-- Channels: direct 79r/1982v · organic 33r/80v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · internal-nav 0r/0v.
+- Funnel: 2081 views → 121 engaged reads → 13 completes · 2071 sessions.
+- Channels: direct 79r/1980v · organic 33r/80v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, legal-links, article-body, wire-row, qwant.com.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1982 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 1980 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 80 views · read 41.2% · complete 1.3% · 1 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -62,12 +62,12 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 27 views, 1 reads, 25 sessions, avg 22s
 - /compare/:pair — 19 views, 0 reads, 19 sessions, avg 4s
 - /topics/:topic — 13 views, 0 reads, 13 sessions, avg 12s
-- /alternatives/:tool — 12 views, 1 reads, 12 sessions, avg 48s
+- /agents.html — 11 views, 1 reads, 11 sessions, avg 53s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 18 views, 2 reads
+- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 17 views, 2 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 12 views, 12 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 12 views, 8 reads
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 9 views, 7 reads
@@ -80,7 +80,7 @@ human just asked a question. Not index crawlers, which enumerate everything and 
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
 - /  — 521 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 125 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 121 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 42 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
@@ -134,7 +134,7 @@ The real answer engines are crawling us — IP-verified: 6354 confirmed AI-engin
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 343 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 226 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 159 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 155 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 142 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 44 crawler fetches
