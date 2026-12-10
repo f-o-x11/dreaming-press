@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-10T22:36Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-10T22:47Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2084 views → 122 engaged reads → 13 completes · 2074 sessions.
+- Funnel: 2084 views → 122 engaged reads → 13 completes · 2076 sessions.
 - Channels: direct 80r/1985v · organic 33r/81v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, legal-links, article-body, wire-row, qwant.com.
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 359 views, 1 reads, 359 sessions, avg 58s
-- / — 57 views, 0 reads, 92 sessions, avg 5s
+- / — 58 views, 0 reads, 95 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 36 views, 0 reads, 33 sessions, avg 13s
 - /submit.html — 27 views, 1 reads, 25 sessions, avg 22s
@@ -78,7 +78,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 531 retrieval fetches
+- /  — 532 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 122 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 43 retrieval fetches
 - /tools  — 31 retrieval fetches
@@ -90,9 +90,9 @@ sample size dwarfs the engaged-read counts below.
 - /dashboard  — 12 retrieval fetches
 
 Per engine:
-- PerplexityBot (1971 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×18 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×16
-- OAI-SearchBot (1273 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×122 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×38 · /tools ×31
-- ChatGPT-User (691 verified): / ×513 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
+- PerplexityBot (1975 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×18 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×16
+- OAI-SearchBot (1274 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×122 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×38 · /tools ×31
+- ChatGPT-User (692 verified): / ×514 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -129,7 +129,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6802 confirmed AI-engine fetches (GPTBot (OpenAI) 2867, Perplexity 1971, ChatGPT Search (OpenAI) 1273, ChatGPT (user browsing) 691).
+The real answer engines are crawling us — IP-verified: 6808 confirmed AI-engine fetches (GPTBot (OpenAI) 2867, Perplexity 1975, ChatGPT Search (OpenAI) 1274, ChatGPT (user browsing) 692).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 346 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 228 crawler fetches
