@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:16:50.311Z",
+ "generated": "2026-12-10T17:27:20.255Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,11 +8,11 @@
   "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2082,
+  "views": 2081,
   "reads": 122,
   "completes": 13,
   "plays": 4,
-  "sessions": 2072
+  "sessions": 2071
  },
  "channels": [
   {
@@ -53,9 +53,9 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 3,
+   "views": 2,
    "reads": 0,
-   "sessions": 3
+   "sessions": 2
   },
   {
    "channel": "internal-nav",
@@ -110,17 +110,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "campaign:chatgpt.com",
-   "views": 3,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 3,
-   "read_rate": 0,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
    "channel": "ai",
    "views": 3,
    "reads": 2,
@@ -128,6 +117,17 @@
    "sessions": 3,
    "read_rate": 0.667,
    "complete_rate": 0.333,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "campaign:chatgpt.com",
+   "views": 2,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 2,
+   "read_rate": 0,
+   "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -230,9 +230,9 @@
   },
   {
    "assistant": "ChatGPT",
-   "views": 3,
+   "views": 2,
    "reads": 0,
-   "sessions": 3
+   "sessions": 2
   },
   {
    "assistant": "Kimi",
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1720,
+   "views": 1719,
    "reads": 108,
-   "sessions": 1706
+   "sessions": 1705
   },
   {
    "device": "mobile",
