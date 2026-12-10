@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T06:57:19.834Z",
+ "generated": "2026-12-10T07:07:50.057Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5872,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 72715,
- "aiHits": 53915,
+ "totalHits": 72761,
+ "aiHits": 53946,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27713,
+   "hits": 27738,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6556,
+   "hits": 6560,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6066,
+   "hits": 6072,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5894,
-   "verifiedHits": 5883,
+   "hits": 5898,
+   "verifiedHits": 5887,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1028,
+   "hits": 1030,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -674,7 +674,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 37,
+   "hits": 42,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-10",
@@ -690,6 +690,10 @@
     {
      "path": "/posts/how-to-add-elicitation-remote-mcp-server-stateless.html",
      "hits": 2
+    },
+    {
+     "path": "/posts/langchain-1-middleware-vs-langgraph-nodes-where-agent-logic-goes.html",
+     "hits": 1
     }
    ],
    "verifiable": false
