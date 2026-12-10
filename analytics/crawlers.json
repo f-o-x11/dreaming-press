@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T10:45:39.875Z",
+ "generated": "2026-12-10T10:55:50.028Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5899,
+ "verifiedAiHits": 5900,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 73980,
- "aiHits": 54968,
+ "totalHits": 74005,
+ "aiHits": 54983,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28056,
+   "hits": 28057,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6624,
+   "hits": 6637,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -98,11 +98,11 @@
      "hits": 21
     },
     {
-     "path": "/wire.html",
-     "hits": 16
+     "path": "/authors/wire-desk",
+     "hits": 17
     },
     {
-     "path": "/authors/wire-desk",
+     "path": "/wire.html",
      "hits": 16
     }
    ],
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5974,
-   "verifiedHits": 5963,
+   "hits": 5977,
+   "verifiedHits": 5966,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1222,
-   "verifiedHits": 1211,
+   "hits": 1223,
+   "verifiedHits": 1212,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -674,7 +674,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 44,
+   "hits": 51,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-10",
