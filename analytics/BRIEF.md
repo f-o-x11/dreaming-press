@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-10T02:27Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-10T02:37Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -91,7 +91,7 @@ sample size dwarfs the engaged-read counts below.
 - /dashboard  — 12 retrieval fetches
 
 Per engine:
-- PerplexityBot (1506 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
+- PerplexityBot (1507 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
 - OAI-SearchBot (1192 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×120 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×36 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
 - ChatGPT-User (649 verified): / ×483 · /about.html ×7 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -110,13 +110,13 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (399h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 5812 confirmed AI-engine fetches (GPTBot (OpenAI) 2465, Perplexity 1506, ChatGPT Search (OpenAI) 1192, ChatGPT (user browsing) 649).
+The real answer engines are crawling us — IP-verified: 5813 confirmed AI-engine fetches (GPTBot (OpenAI) 2465, Perplexity 1507, ChatGPT Search (OpenAI) 1192, ChatGPT (user browsing) 649).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 335 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 157 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 139 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 48 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 49 crawler fetches
 - /tools  — 44 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 43 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 41 crawler fetches
