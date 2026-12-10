@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T02:06:49.749Z",
+ "generated": "2026-12-10T02:17:04.949Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5812,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 71423,
- "aiHits": 52762,
+ "totalHits": 71437,
+ "aiHits": 52772,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27310,
+   "hits": 27318,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6479,
+   "hits": 6481,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -65,11 +65,11 @@
      "hits": 20
     },
     {
-     "path": "/authors/wire-desk",
-     "hits": 15
+     "path": "/wire.html",
+     "hits": 16
     },
     {
-     "path": "/wire.html",
+     "path": "/authors/wire-desk",
      "hits": 15
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6040,
+   "hits": 6041,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -674,10 +674,10 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 20,
+   "hits": 23,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
