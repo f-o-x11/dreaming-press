@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T12:32:44.246Z",
+ "generated": "2026-12-10T12:42:20.326Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6203,
+ "verifiedAiHits": 6205,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 76558,
- "aiHits": 57420,
+ "totalHits": 76950,
+ "aiHits": 57806,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28395,
+   "hits": 28450,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 9182,
+   "hits": 9504,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -58,18 +58,18 @@
     },
     {
      "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-03-08-delegation-is-a-skill.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 15
     },
     {
-     "path": "/posts/2026-09-30-founders-wire-devday-gpt-6-1-sol-dots-500-tier-amd-world-labs.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-24-hybrid-search-bm25-vs-dense-vs-rrf.html",
+     "path": "/posts/2026-11-10-founders-wire-anthropic-ships-fable-5-2-and-prices-its-ipo.html",
      "hits": 15
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6666,
+   "hits": 6672,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6186,
+   "hits": 6188,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6051,
-   "verifiedHits": 6040,
+   "hits": 6052,
+   "verifiedHits": 6041,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2821,
+   "hits": 2824,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1249,
-   "verifiedHits": 1238,
+   "hits": 1251,
+   "verifiedHits": 1240,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1045,
+   "hits": 1046,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 36
+     "hits": 37
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
