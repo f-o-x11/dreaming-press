@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T08:30:41.808Z",
+ "generated": "2026-12-10T08:40:50.304Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 85,
   "postsThisWeek": 0
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1910,
+   "views": 1911,
    "reads": 81,
-   "sessions": 1919
+   "sessions": 1920
   },
   {
    "channel": "organic",
@@ -58,12 +58,6 @@
    "sessions": 3
   },
   {
-   "channel": "campaign:openai",
-   "views": 1,
-   "reads": 0,
-   "sessions": 1
-  },
-  {
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
@@ -73,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1910,
+   "views": 1911,
    "reads": 81,
    "completes": 10,
-   "sessions": 1919,
+   "sessions": 1920,
    "read_rate": 0.042,
    "complete_rate": 0.005,
    "pages_per_session": 1,
@@ -134,17 +128,6 @@
    "sessions": 3,
    "read_rate": 0.667,
    "complete_rate": 0.333,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
-   "channel": "campaign:openai",
-   "views": 1,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 1,
-   "read_rate": 0,
-   "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -631,9 +614,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 366,
+   "views": 367,
    "reads": 1,
-   "sessions": 366,
+   "sessions": 367,
    "avg_dwell_sec": 58
   },
   {
