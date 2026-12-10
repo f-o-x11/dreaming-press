@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T13:09:43.926Z",
+ "generated": "2026-12-10T13:21:55.383Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6207,
+ "verifiedAiHits": 6208,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 77302,
- "aiHits": 58130,
+ "totalHits": 77484,
+ "aiHits": 58310,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28450,
+   "hits": 28452,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 9813,
+   "hits": 9987,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -61,15 +61,15 @@
      "hits": 16
     },
     {
+     "path": "/posts/2026-07-28-founders-wire-mcp-final-amodei-open-weights-enigma.html",
+     "hits": 16
+    },
+    {
      "path": "/posts/2026-08-07-founders-wire-meta-coding-agent-openai-atlas-claude-code.html",
      "hits": 16
     },
     {
      "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-23-self-rag-vs-corrective-rag.html",
      "hits": 16
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6681,
+   "hits": 6683,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6203,
+   "hits": 6204,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6065,
-   "verifiedHits": 6054,
+   "hits": 6066,
+   "verifiedHits": 6055,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1252,
-   "verifiedHits": 1241,
+   "hits": 1253,
+   "verifiedHits": 1242,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1050,
+   "hits": 1051,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -421,7 +421,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 135
+     "hits": 136
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
