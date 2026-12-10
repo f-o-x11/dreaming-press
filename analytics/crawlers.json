@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T12:19:59.871Z",
+ "generated": "2026-12-10T12:32:44.246Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6203,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 76083,
- "aiHits": 56954,
+ "totalHits": 76558,
+ "aiHits": 57420,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28342,
+   "hits": 28395,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 8769,
+   "hits": 9182,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -57,20 +57,20 @@
      "hits": 26
     },
     {
-     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
-     "hits": 14
-    },
-    {
-     "path": "/posts/2026-11-10-founders-wire-anthropic-ships-fable-5-2-and-prices-its-ipo.html",
-     "hits": 14
-    },
-    {
      "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
-     "hits": 14
+     "hits": 15
     },
     {
-     "path": "/posts/2026-10-28-founders-wire-anthropic-s1-the-bill-comes-due.html",
-     "hits": 14
+     "path": "/posts/2026-09-30-founders-wire-devday-gpt-6-1-sol-dots-500-tier-amd-world-labs.html",
+     "hits": 15
+    },
+    {
+     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
+     "hits": 15
+    },
+    {
+     "path": "/posts/2026-06-24-hybrid-search-bm25-vs-dense-vs-rrf.html",
+     "hits": 15
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6183,
+   "hits": 6186,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6046,
-   "verifiedHits": 6035,
+   "hits": 6051,
+   "verifiedHits": 6040,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 999,
+   "hits": 1000,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
