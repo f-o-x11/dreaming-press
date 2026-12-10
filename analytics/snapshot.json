@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-10T13:42:24.595Z",
+ "generated": "2026-12-10T13:53:43.030Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 7,
   "todayReads": 4,
-  "avgTimeSec": 56,
+  "avgTimeSec": 51,
   "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2085,
+  "views": 2092,
   "reads": 122,
   "completes": 13,
   "plays": 4,
-  "sessions": 2075
+  "sessions": 2082
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1982,
+   "views": 1988,
    "reads": 79,
-   "sessions": 1997
+   "sessions": 2004
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 34,
-   "sessions": 82
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1982,
+   "views": 1988,
    "reads": 79,
    "completes": 10,
-   "sessions": 1997,
+   "sessions": 2004,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 82,
+   "views": 83,
    "reads": 34,
    "completes": 1,
-   "sessions": 82,
-   "read_rate": 0.415,
+   "sessions": 83,
+   "read_rate": 0.41,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -244,15 +244,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1729,
+   "views": 1732,
    "reads": 109,
-   "sessions": 1715
+   "sessions": 1718
   },
   {
    "device": "mobile",
-   "views": 356,
+   "views": 360,
    "reads": 13,
-   "sessions": 360
+   "sessions": 364
   }
  ],
  "topContent": [
@@ -649,10 +649,10 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 18,
+   "views": 19,
    "reads": 0,
-   "sessions": 18,
-   "avg_dwell_sec": 3
+   "sessions": 19,
+   "avg_dwell_sec": 4
   },
   {
    "path": "/topics/:topic",
@@ -730,12 +730,12 @@
    "sessions": 38
   },
   {
-   "ref": "https://search.brave.com/",
-   "hits": 17,
-   "sessions": 9
+   "ref": "https://duckduckgo.com/",
+   "hits": 18,
+   "sessions": 10
   },
   {
-   "ref": "https://duckduckgo.com/",
+   "ref": "https://search.brave.com/",
    "hits": 17,
    "sessions": 9
   },
