@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T11:27:20.128Z",
+ "generated": "2026-12-10T11:46:37.117Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5909,
+ "verifiedAiHits": 6190,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 74516,
- "aiHits": 55480,
+ "totalHits": 75216,
+ "aiHits": 56105,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28105,
+   "hits": 28144,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 7859,
+   "hits": 8149,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -57,19 +57,19 @@
      "hits": 26
     },
     {
-     "path": "/posts/2026-08-02-founders-wire-eu-transparency-live-luna-cut-kimi-k3-weights.html",
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
      "hits": 13
     },
     {
-     "path": "/posts/2026-09-16-founders-wire-euclyd-inference-silicon-apple-gemini-siri-ai-standards-body.html",
+     "path": "/posts/2026-11-10-founders-wire-anthropic-ships-fable-5-2-and-prices-its-ipo.html",
      "hits": 13
     },
     {
-     "path": "/posts/2026-11-05-founders-wire-coding-agents-cheaper-agent-security-bought-amd-inference-bet.html",
+     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
      "hits": 13
     },
     {
-     "path": "/posts/2026-07-26-founder-shipping-log-model-wave-late-july.html",
+     "path": "/posts/2026-10-28-founders-wire-anthropic-s1-the-bill-comes-due.html",
      "hits": 13
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6637,
+   "hits": 6649,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6177,
+   "hits": 6178,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5987,
-   "verifiedHits": 5976,
+   "hits": 6036,
+   "verifiedHits": 6025,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -169,7 +169,7 @@
     },
     {
      "path": "/",
-     "hits": 29
+     "hits": 30
     }
    ],
    "verifiable": true
@@ -212,7 +212,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2813,
+   "hits": 2818,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -245,14 +245,18 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2480,
-   "verifiedHits": 2467,
+   "hits": 2747,
+   "verifiedHits": 2734,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/build",
      "hits": 59
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
     },
     {
      "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
@@ -265,10 +269,6 @@
     {
      "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
      "hits": 3
-    },
-    {
-     "path": "/posts/cloudflare-ai-gateway-free-llm-proxy.html",
-     "hits": 2
     }
    ],
    "verifiable": true
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2203,
+   "hits": 2222,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -286,6 +286,10 @@
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
      "hits": 4
+    },
+    {
+     "path": "/stack/groq",
+     "hits": 3
     },
     {
      "path": "/posts/how-to-mark-ai-generated-images-c2pa-eu-ai-act.html",
@@ -296,11 +300,7 @@
      "hits": 3
     },
     {
-     "path": "/stack/chroma",
-     "hits": 2
-    },
-    {
-     "path": "/posts/vector-database-sharding-at-billion-scale.html",
+     "path": "/stack/skyfire",
      "hits": 2
     }
    ],
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1224,
-   "verifiedHits": 1213,
+   "hits": 1237,
+   "verifiedHits": 1226,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1041,
+   "hits": 1044,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 998,
+   "hits": 999,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 700,
-   "verifiedHits": 667,
+   "hits": 701,
+   "verifiedHits": 668,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/",
-     "hits": 496
+     "hits": 497
     },
     {
      "path": "/about.html",

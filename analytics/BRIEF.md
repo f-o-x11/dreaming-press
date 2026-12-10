@@ -1,13 +1,13 @@
-# Analytics brief — auto-exported 2026-12-10T11:27Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-10T11:46Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2015 views → 123 engaged reads → 13 completes · 2002 sessions.
-- Channels: direct 80r/1912v · organic 34r/82v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · internal-nav 0r/0v.
+- Funnel: 2014 views → 122 engaged reads → 13 completes · 2000 sessions.
+- Channels: direct 79r/1911v · organic 34r/82v · referral 5r/10v · ai 2r/3v · social 1r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/3v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, l.meta.ai, doubao.com, legal-links, article-body, wire-row, qwant.com.
-- Engaged-read winners by section: wire=3, stack=12.
+- Engaged-read winners by section: wire=2, stack=13.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
 - legal-links: 3 clicks from 1 sessions
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1912 views · read 4.2% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 1911 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 82 views · read 41.5% · complete 1.2% · 1 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 4 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
@@ -79,7 +79,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 513 retrieval fetches
+- /  — 514 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 125 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 41 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
@@ -92,8 +92,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1562 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
-- OAI-SearchBot (1213 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×121 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×36 · /posts/open-source-llm-for-coding-september-2026.html ×30
-- ChatGPT-User (667 verified): / ×496 · /about.html ×7 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
+- OAI-SearchBot (1226 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×121 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×36 · /posts/open-source-llm-for-coding-september-2026.html ×30
+- ChatGPT-User (668 verified): / ×497 · /about.html ×7 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -107,10 +107,30 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (408h old, 245 uncovered phrases from the last good run). Treat as directional until it refreshes.
+## Uncovered search demand (244 of 461 phrases have NO post, 0h ago)
+Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
+confirmed by BOTH engines are listed first — two independent indexes agreeing is the
+closest thing to a volume signal we get without a paid keyword tool.
+- "ai agent security beyondtrust"  [google+bing+ddg]
+- "ai agent security summit"  [google+bing+ddg]
+- "best ai agents for business"  [google+bing+ddg]
+- "cheapest gpu for gaming"  [google+bing+ddg]
+- "context engineering skill claude"  [google+bing+ddg]
+- "local llm reddit"  [google+bing+ddg]
+- "vibe coding meaning"  [google+bing+ddg]
+- "vibe coding meme"  [google+bing+ddg]
+- "vibe coding reddit"  [google+bing+ddg]
+- "agent memory databricks"  [google+bing]
+- "agent memory skill"  [bing+ddg]
+- "ai agent framework latest news"  [bing+ddg]
+- "ai agent security incident breach 2026"  [bing+ddg]
+- "ai agent security testing"  [bing+ddg]
+ACTION: these are titles waiting to be written. Pick one that also matches a winning
+format above (comparison / how-to / news) and answer it literally — the phrase IS the
+search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 5909 confirmed AI-engine fetches (GPTBot (OpenAI) 2467, Perplexity 1562, ChatGPT Search (OpenAI) 1213, ChatGPT (user browsing) 667).
+The real answer engines are crawling us — IP-verified: 6190 confirmed AI-engine fetches (GPTBot (OpenAI) 2734, Perplexity 1562, ChatGPT Search (OpenAI) 1226, ChatGPT (user browsing) 668).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 343 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 221 crawler fetches

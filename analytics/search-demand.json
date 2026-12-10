@@ -1,9 +1,22 @@
 {
- "fetched_at": "2026-11-23T11:44:22.626Z",
+ "fetched_at": "2026-12-10T11:46:42.210Z",
  "seeds": 25,
  "phrases": 461,
- "gaps": 245,
+ "gaps": 244,
  "top_gaps": [
+  {
+   "phrase": "ai agent security beyondtrust",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai agent security"
+   ],
+   "score": 7,
+   "covered": null
+  },
   {
    "phrase": "ai agent security summit",
    "engines": [
@@ -18,6 +31,19 @@
    "covered": null
   },
   {
+   "phrase": "best ai agents for business",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "best ai agent"
+   ],
+   "score": 7,
+   "covered": null
+  },
+  {
    "phrase": "cheapest gpu for gaming",
    "engines": [
     "google",
@@ -26,19 +52,6 @@
    ],
    "seeds": [
     "cheapest gpu"
-   ],
-   "score": 7,
-   "covered": null
-  },
-  {
-   "phrase": "claude code vscode",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "claude code vs"
    ],
    "score": 7,
    "covered": null
@@ -109,6 +122,18 @@
    "covered": null
   },
   {
+   "phrase": "agent memory databricks",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "agent memory"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
    "phrase": "agent memory skill",
    "engines": [
     "bing",
@@ -128,54 +153,6 @@
    ],
    "seeds": [
     "ai agent framework"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent framework release update",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent framework"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent framework trending 2026",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent framework"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent security beyondtrust",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent security"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent security immune system",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent security"
    ],
    "score": 5,
    "covered": null
@@ -277,30 +254,6 @@
    "covered": null
   },
   {
-   "phrase": "best ai agent for blender",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "best ai agent"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "best ai agent for personal assistant",
-   "engines": [
-    "google",
-    "bing"
-   ],
-   "seeds": [
-    "best ai agent"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
    "phrase": "best ai agent for stock trading",
    "engines": [
     "google",
@@ -313,13 +266,25 @@
    "covered": null
   },
   {
-   "phrase": "best ai agents for business",
+   "phrase": "best ai coding apps",
    "engines": [
     "google",
     "bing"
    ],
    "seeds": [
-    "best ai agent"
+    "best ai coding"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
+   "phrase": "best ai coding subscription",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "best ai coding"
    ],
    "score": 5,
    "covered": null
@@ -373,7 +338,7 @@
    "covered": null
   },
   {
-   "phrase": "best llm for home assistant voice",
+   "phrase": "best llm for data analysis",
    "engines": [
     "bing",
     "ddg"
@@ -385,7 +350,7 @@
    "covered": null
   },
   {
-   "phrase": "best llm for local use",
+   "phrase": "best llm for ocr",
    "engines": [
     "bing",
     "ddg"
@@ -410,18 +375,6 @@
   },
   {
    "phrase": "best llm for resume writing",
-   "engines": [
-    "google",
-    "bing"
-   ],
-   "seeds": [
-    "best llm for"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "best llm for translation",
    "engines": [
     "google",
     "bing"
@@ -491,9 +444,73 @@
    ],
    "score": 5,
    "covered": null
+  },
+  {
+   "phrase": "cheapest gpu with 24gb vram",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "cheapest gpu"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
+   "phrase": "claude code vscode",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "claude code vs"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
+   "phrase": "compare llm api pricing",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "llm api pricing"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
+   "phrase": "context engineering github",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "context engineering"
+   ],
+   "score": 5,
+   "covered": null
   }
  ],
  "covered_sample": [
+  {
+   "phrase": "agent memory benchmark",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "agent memory"
+   ],
+   "score": 7,
+   "covered": {
+    "slug": "agent-memory-survey-2026",
+    "title": "Agent Memory in 2026: A Field Survey of the Frameworks, the Tradeoffs, and How to Choose"
+   }
+  },
   {
    "phrase": "agent memory github",
    "engines": [
@@ -524,22 +541,6 @@
    "covered": {
     "slug": "memoryarena-locomo-agentic-memory-benchmark-gap",
     "title": "MemoryArena vs LoCoMo: Why Agent Memory Scores 95% on the Benchmark and ~50% When It Has to Act"
-   }
-  },
-  {
-   "phrase": "agent memory management",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "agent memory"
-   ],
-   "score": 7,
-   "covered": {
-    "slug": "how-to-combine-context-editing-compaction-memory-subagents-agent-sdk",
-    "title": "How to Combine Context Editing, Compaction, Memory, and Subagents in One Claude Agent SDK Loop"
    }
   },
   {
@@ -575,7 +576,7 @@
    }
   },
   {
-   "phrase": "ai agent security tools",
+   "phrase": "ai agent security best practices",
    "engines": [
     "google",
     "bing",
@@ -586,8 +587,24 @@
    ],
    "score": 7,
    "covered": {
-    "slug": "mcp-security-gateway-build-vs-buy-self-host-vs-runlayer",
-    "title": "MCP Security Gateway: Build vs Buy — When a Founder Self-Hosts and When to Pay for One"
+    "slug": "ai-agent-security-best-practices-2026",
+    "title": "AI Agent Security Best Practices: The 2026 Checklist for Founders Shipping Agents"
+   }
+  },
+  {
+   "phrase": "ai agent security risks",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai agent security"
+   ],
+   "score": 7,
+   "covered": {
+    "slug": "ai-agent-security-risks-threat-model-founders",
+    "title": "AI Agent Security Risks: The Threat Model Founders Should Skim in 2026"
    }
   },
   {
@@ -602,8 +619,8 @@
    ],
    "score": 7,
    "covered": {
-    "slug": "2026-11-16-founders-wire-gemini-hydrogen-chatgpt-wallet-anthropic-ipo-week",
-    "title": "The Founder's Wire, November 16: Google Ships a Fast Agentic-Coding Model, OpenAI Hands Agents a Wallet, and the First AI IPO Prices This Week"
+    "slug": "deepseek-kimi-glm-coding-model-routing-november-2026",
+    "title": "DeepSeek V4.1 Flash vs Kimi K3 vs GLM-5.3: The Open-Weight Coding Model to Actually Point Your Agent At (November 2026)"
    }
   },
   {
@@ -636,22 +653,6 @@
    "covered": {
     "slug": "web-bot-auth-sign-your-agent-skip-captcha",
     "title": "Sign Your Agent's Requests With Web Bot Auth So Its Form-Fills Skip the CAPTCHA"
-   }
-  },
-  {
-   "phrase": "ai agent vs chatbot",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent vs"
-   ],
-   "score": 7,
-   "covered": {
-    "slug": "agents-stopped-waiting-for-a-prompt-scout-gemini-spark-bridgeapp-replit",
-    "title": "Four Agents That Stopped Waiting for a Prompt: Scout, Gemini Spark, BridgeApp, and Replit's SEO Agent"
    }
   }
  ]

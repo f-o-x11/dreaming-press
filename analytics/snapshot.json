@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-10T11:27:20.403Z",
+ "generated": "2026-12-10T11:46:42.280Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 3,
   "avgTimeSec": 64,
-  "postsThisWeek": 0
+  "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2015,
-  "reads": 123,
+  "views": 2014,
+  "reads": 122,
   "completes": 13,
   "plays": 4,
-  "sessions": 2002
+  "sessions": 2000
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1912,
-   "reads": 80,
-   "sessions": 1924
+   "views": 1911,
+   "reads": 79,
+   "sessions": 1922
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1912,
-   "reads": 80,
+   "views": 1911,
+   "reads": 79,
    "completes": 10,
-   "sessions": 1924,
-   "read_rate": 0.042,
+   "sessions": 1922,
+   "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1703,
-   "reads": 110,
-   "sessions": 1686
+   "views": 1702,
+   "reads": 109,
+   "sessions": 1684
   },
   {
    "device": "mobile",
@@ -397,14 +397,14 @@
    "plays": 0
   },
   {
-   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
-   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
+   "slug": "ai-agent-security-jobs",
+   "title": "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
    "views": 4,
    "reads": 2,
-   "plays": 0
+   "plays": 1
   }
  ],
  "topListens": [
@@ -692,9 +692,9 @@
   {
    "path": "/about.html",
    "views": 6,
-   "reads": 2,
-   "sessions": 7,
-   "avg_dwell_sec": 81
+   "reads": 1,
+   "sessions": 6,
+   "avg_dwell_sec": 69
   },
   {
    "path": "/authors/wire-desk",
