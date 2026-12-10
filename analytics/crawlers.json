@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T06:46:49.928Z",
+ "generated": "2026-12-10T06:57:19.834Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5872,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 72512,
- "aiHits": 53721,
+ "totalHits": 72715,
+ "aiHits": 53915,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27704,
+   "hits": 27713,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 6649,
+   "hits": 6834,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -674,11 +674,15 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 28,
+   "hits": 37,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-10",
    "topPaths": [
+    {
+     "path": "/posts/how-to-cancel-an-llm-request-on-client-disconnect.html",
+     "hits": 2
+    },
     {
      "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
      "hits": 2
