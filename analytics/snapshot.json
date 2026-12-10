@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T18:50:00.165Z",
+ "generated": "2026-12-10T19:00:05.877Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 6,
   "avgTimeSec": 39,
   "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2079,
+  "views": 2080,
   "reads": 122,
   "completes": 13,
   "plays": 4,
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 1979,
+   "views": 1981,
    "reads": 80,
-   "sessions": 1993
+   "sessions": 1994
   },
   {
    "channel": "organic",
@@ -53,9 +53,9 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "views": 1,
    "reads": 0,
-   "sessions": 2
+   "sessions": 1
   },
   {
    "channel": "internal-nav",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1979,
+   "views": 1981,
    "reads": 80,
    "completes": 10,
-   "sessions": 1993,
+   "sessions": 1994,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -122,10 +122,10 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "views": 1,
    "reads": 0,
    "completes": 0,
-   "sessions": 2,
+   "sessions": 1,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
@@ -230,9 +230,9 @@
   },
   {
    "assistant": "ChatGPT",
-   "views": 2,
+   "views": 1,
    "reads": 0,
-   "sessions": 2
+   "sessions": 1
   },
   {
    "assistant": "Kimi",
@@ -244,15 +244,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1716,
+   "views": 1718,
    "reads": 108,
-   "sessions": 1702
+   "sessions": 1703
   },
   {
    "device": "mobile",
-   "views": 363,
+   "views": 362,
    "reads": 14,
-   "sessions": 367
+   "sessions": 366
   }
  ],
  "topContent": [
@@ -614,17 +614,17 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 357,
+   "views": 358,
    "reads": 1,
-   "sessions": 357,
+   "sessions": 358,
    "avg_dwell_sec": 58
   },
   {
    "path": "/",
    "views": 56,
    "reads": 0,
-   "sessions": 91,
-   "avg_dwell_sec": 4
+   "sessions": 90,
+   "avg_dwell_sec": 5
   },
   {
    "path": "/build",
@@ -690,13 +690,6 @@
    "avg_dwell_sec": 8
   },
   {
-   "path": "/about.html",
-   "views": 6,
-   "reads": 1,
-   "sessions": 6,
-   "avg_dwell_sec": 69
-  },
-  {
    "path": "/authors/wire-desk",
    "views": 6,
    "reads": 0,
@@ -709,6 +702,13 @@
    "reads": 0,
    "sessions": 6,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/about.html",
+   "views": 5,
+   "reads": 1,
+   "sessions": 5,
+   "avg_dwell_sec": 69
   },
   {
    "path": "/apps",
