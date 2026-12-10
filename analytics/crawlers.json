@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T20:22:49.920Z",
+ "generated": "2026-12-10T20:33:00.122Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6658,
+ "verifiedAiHits": 6783,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 78909,
- "aiHits": 59430,
+ "totalHits": 79047,
+ "aiHits": 59559,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28818,
+   "hits": 28821,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6391,
+   "hits": 6398,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6164,
-   "verifiedHits": 6153,
+   "hits": 6165,
+   "verifiedHits": 6154,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 3480,
+   "hits": 3481,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -206,6 +206,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 2874,
+   "verifiedHits": 2861,
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-10",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 59
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
+     "hits": 3
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "Sogou",
@@ -239,39 +272,6 @@
     }
    ],
    "verifiable": false
-  },
-  {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 2751,
-   "verifiedHits": 2738,
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-10",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 59
-    },
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/ai-broke-hawk-256-cryptanalysis-what-founders-do.md",
-     "hits": 3
-    }
-   ],
-   "verifiable": true
   },
   {
    "name": "YandexBot",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1277,
-   "verifiedHits": 1266,
+   "hits": 1279,
+   "verifiedHits": 1268,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1015,
+   "hits": 1016,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
