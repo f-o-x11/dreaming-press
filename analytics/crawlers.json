@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T16:19:00.127Z",
+ "generated": "2026-12-10T16:25:05.059Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6352,
+ "verifiedAiHits": 6353,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 78079,
- "aiHits": 58788,
+ "totalHits": 78110,
+ "aiHits": 58808,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28614,
+   "hits": 28626,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6735,
+   "hits": 6740,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -95,7 +95,7 @@
     },
     {
      "path": "/stack.html",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/authors/wire-desk",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6266,
+   "hits": 6275,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6117,
-   "verifiedHits": 6106,
+   "hits": 6119,
+   "verifiedHits": 6108,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1705,
-   "verifiedHits": 1693,
+   "hits": 1706,
+   "verifiedHits": 1694,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1062,
+   "hits": 1064,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 37
+     "hits": 38
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
