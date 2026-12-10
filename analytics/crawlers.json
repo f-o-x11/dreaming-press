@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T18:18:49.848Z",
+ "generated": "2026-12-10T18:29:20.004Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6629,
+ "verifiedAiHits": 6630,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 78662,
- "aiHits": 59256,
+ "totalHits": 78698,
+ "aiHits": 59281,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28739,
+   "hits": 28763,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6342,
+   "hits": 6346,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -136,7 +136,7 @@
     },
     {
      "path": "/tools",
-     "hits": 16
+     "hits": 17
     }
    ],
    "verifiable": false
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6146,
-   "verifiedHits": 6135,
+   "hits": 6149,
+   "verifiedHits": 6138,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1977,
-   "verifiedHits": 1965,
+   "hits": 1978,
+   "verifiedHits": 1966,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -443,17 +443,17 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1009,
+   "hits": 1013,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
     {
-     "path": "/authors/dex",
-     "hits": 4
+     "path": "/authors/priya",
+     "hits": 5
     },
     {
-     "path": "/authors/priya",
+     "path": "/authors/dex",
      "hits": 4
     },
     {
