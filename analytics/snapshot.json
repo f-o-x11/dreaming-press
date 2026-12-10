@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-10T06:26:04.710Z",
+ "generated": "2026-12-10T06:36:30.322Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 62,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2011,
+  "views": 2007,
   "reads": 125,
   "completes": 11,
   "plays": 4,
-  "sessions": 1993
+  "sessions": 1989
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1903,
    "reads": 82,
-   "sessions": 1911
+   "sessions": 1910
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 81,
    "reads": 33,
-   "sessions": 84
+   "sessions": 81
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 6,
-   "sessions": 10
+   "sessions": 9
   },
   {
    "channel": "ai",
@@ -76,7 +76,7 @@
    "views": 1903,
    "reads": 82,
    "completes": 9,
-   "sessions": 1911,
+   "sessions": 1910,
    "read_rate": 0.043,
    "complete_rate": 0.005,
    "pages_per_session": 1,
@@ -84,24 +84,24 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 81,
    "reads": 33,
    "completes": 0,
-   "sessions": 84,
-   "read_rate": 0.393,
+   "sessions": 81,
+   "read_rate": 0.407,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 6,
    "completes": 1,
-   "sessions": 10,
-   "read_rate": 0.5,
-   "complete_rate": 0.083,
-   "pages_per_session": 1.2,
+   "sessions": 9,
+   "read_rate": 0.545,
+   "complete_rate": 0.091,
+   "pages_per_session": 1.22,
    "median_dwell_sec": null
   },
   {
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1705,
+   "views": 1701,
    "reads": 112,
-   "sessions": 1685
+   "sessions": 1681
   },
   {
    "device": "mobile",
@@ -631,10 +631,10 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 369,
+   "views": 364,
    "reads": 1,
-   "sessions": 369,
-   "avg_dwell_sec": 20
+   "sessions": 364,
+   "avg_dwell_sec": 58
   },
   {
    "path": "/",
@@ -738,8 +738,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 41,
-   "sessions": 41
+   "hits": 38,
+   "sessions": 38
   },
   {
    "ref": "https://www.bing.com/",
