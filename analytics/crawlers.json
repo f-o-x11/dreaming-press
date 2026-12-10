@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T00:54:39.704Z",
+ "generated": "2026-12-10T01:04:50.018Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5695,
+ "verifiedAiHits": 5696,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 71124,
- "aiHits": 52556,
+ "totalHits": 71147,
+ "aiHits": 52562,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27237,
+   "hits": 27241,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5981,
+   "hits": 5991,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5790,
-   "verifiedHits": 5779,
+   "hits": 5795,
+   "verifiedHits": 5784,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 3440,
+   "hits": 3441,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -476,10 +476,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 786,
-   "verifiedHits": 509,
+   "hits": 788,
+   "verifiedHits": 511,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 675,
-   "verifiedHits": 646,
+   "hits": 676,
+   "verifiedHits": 647,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/",
-     "hits": 481
+     "hits": 482
     },
     {
      "path": "/about.html",
