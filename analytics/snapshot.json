@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-10T15:36:24.577Z",
+ "generated": "2026-12-10T15:47:39.040Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 5,
-  "avgTimeSec": 46,
+  "avgTimeSec": 42,
   "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2085,
-  "reads": 122,
+  "views": 2082,
+  "reads": 121,
   "completes": 13,
   "plays": 4,
-  "sessions": 2075
+  "sessions": 2073
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1981,
+   "views": 1980,
    "reads": 79,
-   "sessions": 1996
+   "sessions": 1995
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 34,
-   "sessions": 83
+   "views": 81,
+   "reads": 33,
+   "sessions": 81
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1981,
+   "views": 1980,
    "reads": 79,
    "completes": 10,
-   "sessions": 1996,
+   "sessions": 1995,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 34,
+   "views": 81,
+   "reads": 33,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.41,
+   "sessions": 81,
+   "read_rate": 0.407,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1726,
-   "reads": 109,
-   "sessions": 1712
+   "views": 1723,
+   "reads": 108,
+   "sessions": 1710
   },
   {
    "device": "mobile",
@@ -623,8 +623,8 @@
    "path": "/",
    "views": 56,
    "reads": 0,
-   "sessions": 91,
-   "avg_dwell_sec": 5
+   "sessions": 92,
+   "avg_dwell_sec": 4
   },
   {
    "path": "/build",
@@ -677,9 +677,9 @@
   },
   {
    "path": "/authors/dex",
-   "views": 11,
+   "views": 10,
    "reads": 1,
-   "sessions": 11,
+   "sessions": 10,
    "avg_dwell_sec": 55
   },
   {
@@ -720,14 +720,14 @@
  ],
  "referrers": [
   {
-   "ref": "https://www.bing.com/",
-   "hits": 39,
-   "sessions": 21
+   "ref": "https://www.google.com/",
+   "hits": 37,
+   "sessions": 37
   },
   {
-   "ref": "https://www.google.com/",
-   "hits": 38,
-   "sessions": 38
+   "ref": "https://www.bing.com/",
+   "hits": 37,
+   "sessions": 20
   },
   {
    "ref": "https://duckduckgo.com/",
