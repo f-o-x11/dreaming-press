@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-10T19:00:05.877Z",
+ "generated": "2026-12-10T19:10:30.378Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 6,
   "avgTimeSec": 39,
   "postsThisWeek": 16
  },
  "funnel": {
-  "views": 2080,
+  "views": 2079,
   "reads": 122,
   "completes": 13,
   "plays": 4,
-  "sessions": 2069
+  "sessions": 2068
  },
  "channels": [
   {
@@ -49,12 +49,6 @@
    "channel": "campaign:openbot",
    "views": 1,
    "reads": 1,
-   "sessions": 1
-  },
-  {
-   "channel": "campaign:chatgpt.com",
-   "views": 1,
-   "reads": 0,
    "sessions": 1
   },
   {
@@ -117,17 +111,6 @@
    "sessions": 3,
    "read_rate": 0.667,
    "complete_rate": 0.333,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
-   "channel": "campaign:chatgpt.com",
-   "views": 1,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 1,
-   "read_rate": 0,
-   "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -229,12 +212,6 @@
    "sessions": 2
   },
   {
-   "assistant": "ChatGPT",
-   "views": 1,
-   "reads": 0,
-   "sessions": 1
-  },
-  {
    "assistant": "Kimi",
    "views": 1,
    "reads": 0,
@@ -250,9 +227,9 @@
   },
   {
    "device": "mobile",
-   "views": 362,
+   "views": 361,
    "reads": 14,
-   "sessions": 366
+   "sessions": 365
   }
  ],
  "topContent": [
@@ -704,18 +681,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/about.html",
-   "views": 5,
-   "reads": 1,
-   "sessions": 5,
-   "avg_dwell_sec": 69
-  },
-  {
    "path": "/apps",
    "views": 5,
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/dashboard",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": 3
   }
  ],
  "referrers": [
