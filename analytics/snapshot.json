@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T23:52:50.288Z",
+ "generated": "2026-12-10T00:03:00.316Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 17,
-  "avgTimeSec": 21,
+  "readersNow": 4,
+  "todayReads": 0,
+  "avgTimeSec": 0,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 1991,
+  "views": 1993,
   "reads": 125,
   "completes": 11,
   "plays": 4,
-  "sessions": 1971
+  "sessions": 1973
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1883,
+   "views": 1885,
    "reads": 82,
-   "sessions": 1888
+   "sessions": 1890
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1883,
+   "views": 1885,
    "reads": 82,
    "completes": 9,
-   "sessions": 1888,
+   "sessions": 1890,
    "read_rate": 0.044,
    "complete_rate": 0.005,
    "pages_per_session": 1,
@@ -267,9 +267,9 @@
   },
   {
    "device": "mobile",
-   "views": 298,
+   "views": 300,
    "reads": 12,
-   "sessions": 298
+   "sessions": 300
   }
  ],
  "topContent": [
@@ -598,6 +598,16 @@
    "plays": 0
   },
   {
+   "slug": "local-llm-for-coding-on-your-own-machine",
+   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "discovery-loop-jeff-dean-ai-for-science-founder-opportunity-map",
    "title": "Jeff Dean Left Google to Build a 'Discovery Loop.' The Real Story Is the Category He Just Made Fundable",
    "section": "wire",
@@ -615,16 +625,6 @@
    "author": "dex",
    "views": 7,
    "reads": 5,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
-   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "rosalinda",
-   "views": 7,
-   "reads": 4,
    "plays": 0
   }
  ],
