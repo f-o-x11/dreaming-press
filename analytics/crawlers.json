@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T21:04:19.996Z",
+ "generated": "2026-12-10T21:14:30.009Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6786,
+ "verifiedAiHits": 6789,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 79153,
- "aiHits": 59635,
+ "totalHits": 79174,
+ "aiHits": 59648,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28881,
+   "hits": 28887,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6829,
+   "hits": 6832,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6412,
+   "hits": 6416,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6176,
-   "verifiedHits": 6165,
+   "hits": 6177,
+   "verifiedHits": 6166,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2876,
-   "verifiedHits": 2863,
+   "hits": 2878,
+   "verifiedHits": 2865,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1279,
-   "verifiedHits": 1268,
+   "hits": 1280,
+   "verifiedHits": 1269,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -391,15 +391,15 @@
      "hits": 37
     },
     {
+     "path": "/tools",
+     "hits": 31
+    },
+    {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 30
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 30
-    },
-    {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 30
     }
    ],
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1090,
+   "hits": 1091,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1019,
+   "hits": 1021,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 809,
-   "verifiedHits": 521,
+   "hits": 810,
+   "verifiedHits": 522,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
