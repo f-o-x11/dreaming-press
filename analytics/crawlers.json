@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T06:36:30.006Z",
+ "generated": "2026-12-10T06:46:49.928Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5869,
+ "verifiedAiHits": 5872,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 72064,
- "aiHits": 53288,
+ "totalHits": 72512,
+ "aiHits": 53721,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27677,
+   "hits": 27704,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -38,6 +38,39 @@
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 16
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Meta-ExternalAgent",
+   "label": "Meta AI",
+   "category": "ai",
+   "home": "https://developers.facebook.com/docs/sharing/bot",
+   "hits": 6649,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-10",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 26
+    },
+    {
+     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
+     "hits": 11
+    },
+    {
+     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
+     "hits": 11
+    },
+    {
+     "path": "/posts/2026-11-20-founders-wire-apple-builds-its-own-agent-arizona-opens-criminal-probe-anthropic-ant-debuts.html",
+     "hits": 10
+    },
+    {
+     "path": "/posts/2026-11-10-founders-wire-anthropic-ships-fable-5-2-and-prices-its-ipo.html",
+     "hits": 10
     }
    ],
    "verifiable": false
@@ -76,44 +109,11 @@
    "verifiable": false
   },
   {
-   "name": "Meta-ExternalAgent",
-   "label": "Meta AI",
-   "category": "ai",
-   "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 6249,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-10",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 26
-    },
-    {
-     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
-     "hits": 10
-    },
-    {
-     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
-     "hits": 10
-    },
-    {
-     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
-     "hits": 9
-    },
-    {
-     "path": "/posts/2026-06-22-clip-vs-siglip-vs-jina-clip-multimodal-embeddings.html",
-     "hits": 9
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6059,
+   "hits": 6066,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -132,7 +132,7 @@
     },
     {
      "path": "/wire.html",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/tools",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5889,
-   "verifiedHits": 5878,
+   "hits": 5894,
+   "verifiedHits": 5883,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1213,
-   "verifiedHits": 1202,
+   "hits": 1216,
+   "verifiedHits": 1205,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1025,
+   "hits": 1028,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -674,7 +674,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 25,
+   "hits": 28,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-10",
