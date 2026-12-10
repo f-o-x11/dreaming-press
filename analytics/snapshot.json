@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-10T03:30:05.882Z",
+ "generated": "2026-12-10T03:40:30.362Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 0,
-  "avgTimeSec": 13,
+  "readersNow": 3,
+  "todayReads": 1,
+  "avgTimeSec": 62,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2001,
-  "reads": 125,
+  "views": 2004,
+  "reads": 126,
   "completes": 11,
   "plays": 4,
-  "sessions": 1983
+  "sessions": 1986
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1893,
+   "views": 1895,
    "reads": 82,
-   "sessions": 1900
+   "sessions": 1903
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 32,
-   "sessions": 83
+   "views": 84,
+   "reads": 33,
+   "sessions": 84
   },
   {
    "channel": "referral",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1893,
+   "views": 1895,
    "reads": 82,
    "completes": 9,
-   "sessions": 1900,
+   "sessions": 1903,
    "read_rate": 0.043,
    "complete_rate": 0.005,
    "pages_per_session": 1,
@@ -84,11 +84,11 @@
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 32,
+   "views": 84,
+   "reads": 33,
    "completes": 0,
-   "sessions": 83,
-   "read_rate": 0.386,
+   "sessions": 84,
+   "read_rate": 0.393,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -267,9 +267,9 @@
   },
   {
    "device": "mobile",
-   "views": 303,
-   "reads": 12,
-   "sessions": 305
+   "views": 306,
+   "reads": 13,
+   "sessions": 308
   }
  ],
  "topContent": [
@@ -279,8 +279,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 10,
+   "views": 11,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -389,7 +389,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
+   "views": 18,
    "reads": 2,
    "plays": 0
   },
@@ -471,8 +471,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 10,
+   "views": 11,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -533,7 +533,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
+   "views": 18,
    "reads": 2,
    "plays": 0
   },
@@ -553,8 +553,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 10,
+   "views": 11,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -743,8 +743,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 36,
-   "sessions": 20
+   "hits": 38,
+   "sessions": 21
   },
   {
    "ref": "https://search.brave.com/",
