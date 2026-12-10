@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-10T07:07:50.340Z",
+ "generated": "2026-12-10T07:18:20.212Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
   "todayReads": 3,
-  "avgTimeSec": 62,
+  "avgTimeSec": 85,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2010,
+  "views": 2009,
   "reads": 126,
-  "completes": 11,
+  "completes": 12,
   "plays": 4,
-  "sessions": 1992
+  "sessions": 1991
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1905,
+   "views": 1904,
    "reads": 82,
    "sessions": 1912
   },
@@ -73,7 +73,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1905,
+   "views": 1904,
    "reads": 82,
    "completes": 9,
    "sessions": 1912,
@@ -86,10 +86,10 @@
    "channel": "organic",
    "views": 82,
    "reads": 34,
-   "completes": 0,
+   "completes": 1,
    "sessions": 82,
    "read_rate": 0.415,
-   "complete_rate": 0,
+   "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1704,
+   "views": 1703,
    "reads": 113,
-   "sessions": 1684
+   "sessions": 1683
   },
   {
    "device": "mobile",
@@ -738,7 +738,7 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 40,
+   "hits": 41,
    "sessions": 22
   },
   {
