@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T05:24:25.668Z",
+ "generated": "2026-12-10T05:34:39.905Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5859,
+ "verifiedAiHits": 5862,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 71878,
- "aiHits": 53146,
+ "totalHits": 71905,
+ "aiHits": 53169,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27577,
+   "hits": 27593,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6532,
+   "hits": 6535,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -62,7 +62,7 @@
     },
     {
      "path": "/stack.html",
-     "hits": 20
+     "hits": 21
     },
     {
      "path": "/wire.html",
@@ -70,7 +70,7 @@
     },
     {
      "path": "/authors/wire-desk",
-     "hits": 15
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5866,
-   "verifiedHits": 5855,
+   "hits": 5868,
+   "verifiedHits": 5857,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 3449,
+   "hits": 3450,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -278,10 +278,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2201,
+   "hits": 2203,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-10",
    "topPaths": [
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1207,
-   "verifiedHits": 1196,
+   "hits": 1210,
+   "verifiedHits": 1199,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
