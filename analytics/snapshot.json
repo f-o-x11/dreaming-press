@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T10:55:50.303Z",
+ "generated": "2026-12-10T11:06:20.142Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 3,
-  "avgTimeSec": 72,
+  "avgTimeSec": 64,
   "postsThisWeek": 0
  },
  "funnel": {
@@ -12,14 +12,14 @@
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2004
+  "sessions": 2005
  },
  "channels": [
   {
    "channel": "direct",
    "views": 1917,
    "reads": 81,
-   "sessions": 1926
+   "sessions": 1927
   },
   {
    "channel": "organic",
@@ -70,10 +70,10 @@
    "views": 1917,
    "reads": 81,
    "completes": 10,
-   "sessions": 1926,
+   "sessions": 1927,
    "read_rate": 0.042,
    "complete_rate": 0.005,
-   "pages_per_session": 1,
+   "pages_per_session": 0.99,
    "median_dwell_sec": 5
   },
   {
@@ -252,7 +252,7 @@
    "device": "mobile",
    "views": 312,
    "reads": 13,
-   "sessions": 315
+   "sessions": 316
   }
  ],
  "topContent": [
