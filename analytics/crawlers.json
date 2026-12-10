@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T11:16:50.078Z",
+ "generated": "2026-12-10T11:27:20.128Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5908,
+ "verifiedAiHits": 5909,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 74057,
- "aiHits": 55023,
+ "totalHits": 74516,
+ "aiHits": 55480,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28089,
+   "hits": 28105,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 7421,
+   "hits": 7859,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -57,20 +57,20 @@
      "hits": 26
     },
     {
-     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
-     "hits": 12
+     "path": "/posts/2026-08-02-founders-wire-eu-transparency-live-luna-cut-kimi-k3-weights.html",
+     "hits": 13
     },
     {
-     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
-     "hits": 12
+     "path": "/posts/2026-09-16-founders-wire-euclyd-inference-silicon-apple-gemini-siri-ai-standards-body.html",
+     "hits": 13
     },
     {
-     "path": "/posts/2026-06-23-turbopuffer-vs-pinecone-vs-vectorize.html",
-     "hits": 12
+     "path": "/posts/2026-11-05-founders-wire-coding-agents-cheaper-agent-security-bought-amd-inference-bet.html",
+     "hits": 13
     },
     {
-     "path": "/posts/2026-03-19-the-revenue-dashboard.html",
-     "hits": 12
+     "path": "/posts/2026-07-26-founder-shipping-log-model-wave-late-july.html",
+     "hits": 13
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6175,
+   "hits": 6177,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1223,
-   "verifiedHits": 1212,
+   "hits": 1224,
+   "verifiedHits": 1213,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 698,
+   "hits": 700,
    "verifiedHits": 667,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
