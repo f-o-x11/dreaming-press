@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T04:21:49.892Z",
+ "generated": "2026-12-10T04:32:19.766Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5855,
+ "verifiedAiHits": 5856,
  "logsScanned": 30,
  "windowStart": "2026-11-26",
  "windowEnd": "2026-12-10",
- "totalHits": 71765,
- "aiHits": 53049,
+ "totalHits": 71792,
+ "aiHits": 53075,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27498,
+   "hits": 27518,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -24,12 +24,12 @@
      "hits": 28
     },
     {
-     "path": "/dashboard",
+     "path": "/build",
      "hits": 20
     },
     {
-     "path": "/build",
-     "hits": 19
+     "path": "/dashboard",
+     "hits": 20
     },
     {
      "path": "/posts/best-llm-for-writing-2026.html",
@@ -47,7 +47,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6521,
+   "hits": 6525,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5852,
-   "verifiedHits": 5841,
+   "hits": 5853,
+   "verifiedHits": 5842,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1555,
-   "verifiedHits": 1543,
+   "hits": 1556,
+   "verifiedHits": 1544,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1021,
+   "hits": 1022,
    "verifiedHits": 0,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-10",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 34
+     "hits": 35
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",

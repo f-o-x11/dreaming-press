@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-10T04:21:50.178Z",
+ "generated": "2026-12-10T04:32:20.058Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 62,
   "postsThisWeek": 0
  },
  "funnel": {
-  "views": 2012,
-  "reads": 126,
+  "views": 2010,
+  "reads": 125,
   "completes": 11,
   "plays": 4,
-  "sessions": 1994
+  "sessions": 1993
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1903,
-   "reads": 82,
-   "sessions": 1911
+   "views": 1901,
+   "reads": 81,
+   "sessions": 1910
   },
   {
    "channel": "organic",
@@ -73,10 +73,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1903,
-   "reads": 82,
+   "views": 1901,
+   "reads": 81,
    "completes": 9,
-   "sessions": 1911,
+   "sessions": 1910,
    "read_rate": 0.043,
    "complete_rate": 0.005,
    "pages_per_session": 1,
@@ -261,9 +261,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1706,
-   "reads": 113,
-   "sessions": 1686
+   "views": 1704,
+   "reads": 112,
+   "sessions": 1685
   },
   {
    "device": "mobile",
@@ -304,16 +304,6 @@
    "plays": 1
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
-   "plays": 1
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -322,6 +312,16 @@
    "views": 9,
    "reads": 6,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
+   "plays": 1
   },
   {
    "slug": "opencode-vs-claude-code",
@@ -441,8 +441,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 6,
+   "views": 9,
+   "reads": 5,
    "plays": 1
   },
   {
@@ -558,16 +558,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
-   "plays": 1
-  },
-  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -586,6 +576,16 @@
    "views": 9,
    "reads": 6,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
+   "plays": 1
   },
   {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
@@ -631,9 +631,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 373,
+   "views": 372,
    "reads": 1,
-   "sessions": 373,
+   "sessions": 372,
    "avg_dwell_sec": 20
   },
   {
