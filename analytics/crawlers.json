@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:45:06.163Z",
+ "generated": "2026-12-11T11:55:30.268Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6665,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 76225,
- "aiHits": 57299,
+ "totalHits": 76288,
+ "aiHits": 57355,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27794,
+   "hits": 27799,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10235,
+   "hits": 10281,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -57,19 +57,19 @@
      "hits": 26
     },
     {
+     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
+     "hits": 17
+    },
+    {
+     "path": "/posts/2026-03-08-delegation-is-a-skill.html",
+     "hits": 17
+    },
+    {
      "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
      "hits": 16
     },
     {
      "path": "/posts/2026-06-21-litellm-vs-portkey-vs-tensorzero.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-23-best-open-source-rag-platforms.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
      "hits": 16
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6819,
+   "hits": 6822,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5994,
-   "verifiedHits": 5983,
+   "hits": 5999,
+   "verifiedHits": 5988,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 2441,
+   "hits": 2442,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1080,
+   "hits": 1081,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 775,
+   "hits": 777,
    "verifiedHits": 495,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
