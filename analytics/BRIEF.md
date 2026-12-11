@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-11T20:14Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T20:24Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2135 views → 125 engaged reads → 13 completes · 2132 sessions.
-- Channels: direct 83r/2034v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2135 views → 126 engaged reads → 13 completes · 2132 sessions.
+- Channels: direct 84r/2034v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -35,7 +35,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 13 reads, 14 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 reads, 15 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 11 reads, 15 views, 0 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 365 views, 0 reads, 366 sessions, avg 10s
-- / — 54 views, 0 reads, 92 sessions, avg 4s
+- / — 53 views, 0 reads, 91 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 4s
@@ -67,7 +67,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 17 views, 2 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 15 views, 10 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 15 views, 11 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 14 views, 13 reads
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 9 views, 7 reads
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 9 views, 6 reads
@@ -83,7 +83,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 43 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 retrieval fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 29 retrieval fetches
+- /posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html  — 30 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 20 retrieval fetches
 - /dashboard  — 16 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 14 retrieval fetches
@@ -91,7 +91,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1933 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
-- OAI-SearchBot (1265 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×116 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
+- OAI-SearchBot (1268 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×116 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (682 verified): / ×509 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×6
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (244 of 461 phrases have NO post, 32h ago)
+## Uncovered search demand (244 of 461 phrases have NO post, 33h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -129,7 +129,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6768 confirmed AI-engine fetches (GPTBot (OpenAI) 2888, Perplexity 1933, ChatGPT Search (OpenAI) 1265, ChatGPT (user browsing) 682).
+The real answer engines are crawling us — IP-verified: 6771 confirmed AI-engine fetches (GPTBot (OpenAI) 2888, Perplexity 1933, ChatGPT Search (OpenAI) 1268, ChatGPT (user browsing) 682).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 347 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 223 crawler fetches
