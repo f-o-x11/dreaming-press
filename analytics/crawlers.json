@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:55:30.268Z",
+ "generated": "2026-12-11T12:05:50.777Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6665,
+ "verifiedAiHits": 6666,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 76288,
- "aiHits": 57355,
+ "totalHits": 76704,
+ "aiHits": 57762,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27799,
+   "hits": 27821,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10281,
+   "hits": 10662,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -57,20 +57,20 @@
      "hits": 26
     },
     {
+     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
+     "hits": 17
+    },
+    {
+     "path": "/posts/2026-06-21-litellm-vs-portkey-vs-tensorzero.html",
+     "hits": 17
+    },
+    {
      "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
      "hits": 17
     },
     {
      "path": "/posts/2026-03-08-delegation-is-a-skill.html",
      "hits": 17
-    },
-    {
-     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-21-litellm-vs-portkey-vs-tensorzero.html",
-     "hits": 16
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6347,
+   "hits": 6350,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5999,
-   "verifiedHits": 5988,
+   "hits": 6003,
+   "verifiedHits": 5992,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 2442,
+   "hits": 2443,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1260,
-   "verifiedHits": 1249,
+   "hits": 1261,
+   "verifiedHits": 1250,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1081,
+   "hits": 1083,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -429,7 +429,7 @@
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 39
+     "hits": 40
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 777,
+   "hits": 779,
    "verifiedHits": 495,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
