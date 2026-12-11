@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T02:15:05.715Z",
+ "generated": "2026-12-11T02:25:06.083Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6542,
+ "verifiedAiHits": 6543,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 74272,
- "aiHits": 55868,
+ "totalHits": 74326,
+ "aiHits": 55912,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27015,
+   "hits": 27053,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6509,
+   "hits": 6514,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6099,
+   "hits": 6107,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -132,7 +132,7 @@
     },
     {
      "path": "/wire.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/tools",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5824,
-   "verifiedHits": 5813,
+   "hits": 5826,
+   "verifiedHits": 5815,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 682,
-   "verifiedHits": 647,
+   "hits": 683,
+   "verifiedHits": 648,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/",
-     "hits": 481
+     "hits": 482
     },
     {
      "path": "/about.html",
