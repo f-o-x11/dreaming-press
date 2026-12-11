@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-11T15:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T15:43Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2118 views → 124 engaged reads → 13 completes · 2108 sessions.
+- Funnel: 2118 views → 124 engaged reads → 13 completes · 2109 sessions.
 - Channels: direct 82r/2017v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 366 views, 0 reads, 366 sessions
+- /stack/:tool — 366 views, 0 reads, 367 sessions, avg 10s
 - / — 55 views, 0 reads, 92 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -78,7 +78,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 521 retrieval fetches
+- /  — 522 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 116 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 43 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
@@ -92,7 +92,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (1916 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
 - OAI-SearchBot (1260 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×116 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
-- ChatGPT-User (676 verified): / ×504 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×6
+- ChatGPT-User (677 verified): / ×505 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×6
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -129,10 +129,10 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6739 confirmed AI-engine fetches (GPTBot (OpenAI) 2887, Perplexity 1916, ChatGPT Search (OpenAI) 1260, ChatGPT (user browsing) 676).
+The real answer engines are crawling us — IP-verified: 6740 confirmed AI-engine fetches (GPTBot (OpenAI) 2887, Perplexity 1916, ChatGPT Search (OpenAI) 1260, ChatGPT (user browsing) 677).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 346 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 151 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 126 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches

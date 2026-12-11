@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:33:20.628Z",
+ "generated": "2026-12-11T15:43:50.466Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -12,14 +12,14 @@
   "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2108
+  "sessions": 2109
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2017,
    "reads": 82,
-   "sessions": 2030
+   "sessions": 2031
   },
   {
    "channel": "organic",
@@ -70,7 +70,7 @@
    "views": 2017,
    "reads": 82,
    "completes": 10,
-   "sessions": 2030,
+   "sessions": 2031,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -252,7 +252,7 @@
    "device": "mobile",
    "views": 359,
    "reads": 13,
-   "sessions": 364
+   "sessions": 365
   }
  ],
  "topContent": [
@@ -616,8 +616,8 @@
    "path": "/stack/:tool",
    "views": 366,
    "reads": 0,
-   "sessions": 366,
-   "avg_dwell_sec": null
+   "sessions": 367,
+   "avg_dwell_sec": 10
   },
   {
    "path": "/",
