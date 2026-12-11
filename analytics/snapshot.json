@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-11T08:08:20.449Z",
+ "generated": "2026-12-11T08:18:50.527Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 3,
+  "readersNow": 2,
+  "todayReads": 4,
   "avgTimeSec": 9,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2093,
-  "reads": 125,
+  "views": 2094,
+  "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 2083
+  "sessions": 2084
  },
  "channels": [
   {
@@ -34,16 +34,16 @@
    "sessions": 8
   },
   {
+   "channel": "social",
+   "views": 5,
+   "reads": 2,
+   "sessions": 5
+  },
+  {
    "channel": "ai",
    "views": 3,
    "reads": 2,
    "sessions": 3
-  },
-  {
-   "channel": "social",
-   "views": 4,
-   "reads": 1,
-   "sessions": 4
   },
   {
    "channel": "campaign:openbot",
@@ -94,11 +94,11 @@
   },
   {
    "channel": "social",
-   "views": 4,
-   "reads": 1,
+   "views": 5,
+   "reads": 2,
    "completes": 0,
-   "sessions": 4,
-   "read_rate": 0.25,
+   "sessions": 5,
+   "read_rate": 0.4,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -221,9 +221,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1732,
-   "reads": 111,
-   "sessions": 1718
+   "views": 1733,
+   "reads": 112,
+   "sessions": 1719
   },
   {
    "device": "mobile",
@@ -239,8 +239,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
-   "reads": 12,
+   "views": 14,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -431,8 +431,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
-   "reads": 12,
+   "views": 14,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -503,8 +503,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
-   "reads": 12,
+   "views": 14,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -727,6 +727,11 @@
    "sessions": 2
   },
   {
+   "ref": "https://www.qwant.com/",
+   "hits": 4,
+   "sessions": 2
+  },
+  {
    "ref": "legal-links",
    "hits": 3,
    "sessions": 1
@@ -740,11 +745,6 @@
    "ref": "wire-row",
    "hits": 2,
    "sessions": 2
-  },
-  {
-   "ref": "https://www.qwant.com/",
-   "hits": 2,
-   "sessions": 1
   }
  ]
 }
