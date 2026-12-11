@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T20:03:50.200Z",
+ "generated": "2026-12-11T20:14:20.212Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6764,
+ "verifiedAiHits": 6768,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 78458,
- "aiHits": 59232,
+ "totalHits": 78472,
+ "aiHits": 59238,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28323,
+   "hits": 28324,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6428,
+   "hits": 6434,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6128,
-   "verifiedHits": 6117,
+   "hits": 6129,
+   "verifiedHits": 6118,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1272,
-   "verifiedHits": 1261,
+   "hits": 1276,
+   "verifiedHits": 1265,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1122,
+   "hits": 1123,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 208
+     "hits": 209
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 797,
-   "verifiedHits": 510,
+   "hits": 798,
+   "verifiedHits": 511,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [

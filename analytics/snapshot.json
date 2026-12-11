@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-11T20:03:50.458Z",
+ "generated": "2026-12-11T20:14:20.501Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 7,
   "avgTimeSec": 10,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2133,
+  "views": 2135,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2130
+  "sessions": 2132
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2032,
+   "views": 2034,
    "reads": 83,
-   "sessions": 2052
+   "sessions": 2054
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2032,
+   "views": 2034,
    "reads": 83,
    "completes": 10,
-   "sessions": 2052,
+   "sessions": 2054,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1773,
+   "views": 1775,
    "reads": 112,
-   "sessions": 1759
+   "sessions": 1761
   },
   {
    "device": "mobile",
@@ -272,7 +272,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 10,
    "plays": 0
   },
@@ -464,7 +464,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 10,
    "plays": 0
   },
@@ -521,6 +521,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 10,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -528,16 +538,6 @@
    "author": "dex",
    "views": 14,
    "reads": 13,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 10,
    "plays": 0
   },
   {
