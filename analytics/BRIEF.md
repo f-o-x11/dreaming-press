@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-11T16:56Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T17:06Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2123 views → 124 engaged reads → 13 completes · 2114 sessions.
-- Channels: direct 82r/2022v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2124 views → 124 engaged reads → 13 completes · 2115 sessions.
+- Channels: direct 82r/2023v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2022 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 2023 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 80 views · read 40.0% · complete 1.3% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 364 views, 0 reads, 365 sessions, avg 10s
+- /stack/:tool — 365 views, 0 reads, 366 sessions, avg 10s
 - / — 55 views, 0 reads, 92 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -132,7 +132,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 6752 confirmed AI-engine fetches (GPTBot (OpenAI) 2887, Perplexity 1928, ChatGPT Search (OpenAI) 1260, ChatGPT (user browsing) 677).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 346 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 219 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 220 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 151 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 126 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
