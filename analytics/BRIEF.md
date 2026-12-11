@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-11T08:39Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T08:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2094 views → 126 engaged reads → 13 completes · 2084 sessions.
-- Channels: direct 82r/1992v · organic 34r/83v · referral 5r/10v · social 2r/5v · ai 2r/3v · campaign:openbot 1r/1v · internal-nav 0r/0v.
+- Funnel: 2092 views → 126 engaged reads → 13 completes · 2082 sessions.
+- Channels: direct 82r/1990v · organic 34r/83v · referral 5r/10v · social 2r/5v · ai 2r/3v · campaign:openbot 1r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 1992 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 1990 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 83 views · read 41.0% · complete 1.2% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 364 views, 0 reads, 364 sessions
+- /stack/:tool — 363 views, 0 reads, 363 sessions
 - / — 54 views, 0 reads, 91 sessions, avg 4s
 - /build — 36 views, 0 reads, 36 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -139,9 +139,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 44 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 41 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 41 crawler fetches
+- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 30 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 crawler fetches
 - /posts/cheapest-gpu-rental-november-2026.html  — 29 crawler fetches
-- /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 29 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
