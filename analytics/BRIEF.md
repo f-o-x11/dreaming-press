@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-11T18:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T18:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2128 views → 124 engaged reads → 13 completes · 2120 sessions.
+- Funnel: 2128 views → 124 engaged reads → 13 completes · 2123 sessions.
 - Channels: direct 82r/2027v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
@@ -55,7 +55,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 365 views, 0 reads, 366 sessions, avg 10s
-- / — 54 views, 0 reads, 91 sessions, avg 4s
+- / — 54 views, 0 reads, 92 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 4s
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (244 of 461 phrases have NO post, 30h ago)
+## Uncovered search demand (244 of 461 phrases have NO post, 31h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -134,7 +134,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 346 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 221 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 152 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 126 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 127 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 44 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 43 crawler fetches
