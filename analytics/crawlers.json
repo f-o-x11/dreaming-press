@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:04:50.114Z",
+ "generated": "2026-12-11T11:14:50.721Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6661,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 75961,
- "aiHits": 57064,
+ "totalHits": 76031,
+ "aiHits": 57123,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27737,
+   "hits": 27763,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10073,
+   "hits": 10105,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 26
+    },
+    {
+     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
@@ -66,10 +70,6 @@
     },
     {
      "path": "/posts/2026-08-07-founders-wire-meta-coding-agent-openai-atlas-claude-code.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-08-01-founders-wire-openai-price-cut-eu-chatbot-rule-agent-security.html",
      "hits": 16
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6341,
+   "hits": 6342,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5987,
-   "verifiedHits": 5976,
+   "hits": 5989,
+   "verifiedHits": 5978,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 2438,
+   "hits": 2439,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -278,14 +278,18 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 2117,
+   "hits": 2121,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
      "hits": 4
+    },
+    {
+     "path": "/",
+     "hits": 3
     },
     {
      "path": "/stack/groq",
@@ -298,10 +302,6 @@
     {
      "path": "/posts/openai-agents-sdk-run-error-handlers-refusal-invalid-output.html",
      "hits": 3
-    },
-    {
-     "path": "/stack/skyfire",
-     "hits": 2
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 825,
+   "hits": 827,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 766,
+   "hits": 768,
    "verifiedHits": 492,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
