@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-11T05:32Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T05:42Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -78,7 +78,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 505 retrieval fetches
+- /  — 506 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 116 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 41 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 retrieval fetches
@@ -91,8 +91,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (1849 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×17 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×14
-- OAI-SearchBot (1225 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×116 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×36 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
-- ChatGPT-User (657 verified): / ×488 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
+- OAI-SearchBot (1226 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×116 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×36 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
+- ChatGPT-User (658 verified): / ×489 · /about.html ×8 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×5
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -129,7 +129,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6605 confirmed AI-engine fetches (GPTBot (OpenAI) 2874, Perplexity 1849, ChatGPT Search (OpenAI) 1225, ChatGPT (user browsing) 657).
+The real answer engines are crawling us — IP-verified: 6607 confirmed AI-engine fetches (GPTBot (OpenAI) 2874, Perplexity 1849, ChatGPT Search (OpenAI) 1226, ChatGPT (user browsing) 658).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 338 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 214 crawler fetches
