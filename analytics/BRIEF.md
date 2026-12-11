@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-11T00:51Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T01:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -138,7 +138,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
 - /tools  — 46 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 42 crawler fetches
-- /posts/best-llm-for-creative-writing-october-2026.html  — 40 crawler fetches
+- /posts/best-llm-for-creative-writing-october-2026.html  — 41 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 36 crawler fetches
 - /posts/cheapest-gpu-rental-november-2026.html  — 29 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 29 crawler fetches
