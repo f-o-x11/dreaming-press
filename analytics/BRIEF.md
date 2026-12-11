@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-11T22:18Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T22:28Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2138 views → 126 engaged reads → 13 completes · 2136 sessions.
-- Channels: direct 84r/2037v · organic 32r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2139 views → 125 engaged reads → 13 completes · 2137 sessions.
+- Channels: direct 84r/2039v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2037 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
-- organic: 80 views · read 40.0% · complete 1.3% · 1.01 pages/session · median ?s
+- direct: 2039 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- organic: 79 views · read 39.2% · complete 1.3% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 4 views · read 50.0% · complete 25.0% · 1 pages/session · median 26s
@@ -35,7 +35,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 13 reads, 14 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 11 reads, 15 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 reads, 14 views, 0 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 364 views, 0 reads, 366 sessions, avg 10s
+- /stack/:tool — 365 views, 0 reads, 367 sessions, avg 10s
 - / — 51 views, 0 reads, 89 sessions, avg 4s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
@@ -67,8 +67,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 17 views, 2 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 15 views, 11 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 14 views, 13 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 10 reads
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 9 views, 7 reads
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 9 views, 6 reads
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 9 views, 3 reads
@@ -134,7 +134,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 347 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 224 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 154 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 127 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 128 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
 - /tools  — 49 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 44 crawler fetches

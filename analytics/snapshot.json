@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-11T22:18:20.960Z",
+ "generated": "2026-12-11T22:28:50.679Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 8,
   "avgTimeSec": 10,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2138,
-  "reads": 126,
+  "views": 2139,
+  "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2136
+  "sessions": 2137
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2037,
+   "views": 2039,
    "reads": 84,
-   "sessions": 2058
+   "sessions": 2060
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 32,
-   "sessions": 79
+   "views": 79,
+   "reads": 31,
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2037,
+   "views": 2039,
    "reads": 84,
    "completes": 10,
-   "sessions": 2058,
+   "sessions": 2060,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 32,
+   "views": 79,
+   "reads": 31,
    "completes": 1,
-   "sessions": 79,
-   "read_rate": 0.4,
+   "sessions": 78,
+   "read_rate": 0.392,
    "complete_rate": 0.013,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -245,14 +245,14 @@
   {
    "device": "desktop",
    "views": 1778,
-   "reads": 113,
+   "reads": 112,
    "sessions": 1764
   },
   {
    "device": "mobile",
-   "views": 360,
+   "views": 361,
    "reads": 13,
-   "sessions": 372
+   "sessions": 373
   }
  ],
  "topContent": [
@@ -272,8 +272,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 11,
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -464,8 +464,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 11,
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -521,16 +521,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 11,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -538,6 +528,16 @@
    "author": "dex",
    "views": 14,
    "reads": 13,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -614,9 +614,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 364,
+   "views": 365,
    "reads": 0,
-   "sessions": 366,
+   "sessions": 367,
    "avg_dwell_sec": 10
   },
   {
@@ -736,8 +736,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 13,
-   "sessions": 7
+   "hits": 11,
+   "sessions": 6
   },
   {
    "ref": "https://l.meta.ai/",
