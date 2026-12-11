@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-11T23:30Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T23:41Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2139 views → 125 engaged reads → 13 completes · 2138 sessions.
-- Channels: direct 84r/2039v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2140 views → 125 engaged reads → 13 completes · 2139 sessions.
+- Channels: direct 84r/2040v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, article-body, wire-row.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2039 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 2040 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 79 views · read 39.2% · complete 1.3% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -137,8 +137,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 128 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
 - /tools  — 49 crawler fetches
+- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 45 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 44 crawler fetches
-- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 44 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 44 crawler fetches
 - /posts/cheapest-gpu-rental-november-2026.html  — 30 crawler fetches
 - /posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html  — 30 crawler fetches
