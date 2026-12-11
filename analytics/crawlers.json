@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T06:24:50.046Z",
+ "generated": "2026-12-11T06:35:00.277Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6611,
+ "verifiedAiHits": 6612,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 75092,
- "aiHits": 56468,
+ "totalHits": 75133,
+ "aiHits": 56492,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27344,
+   "hits": 27366,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -24,12 +24,12 @@
      "hits": 26
     },
     {
-     "path": "/dashboard",
+     "path": "/build",
      "hits": 20
     },
     {
-     "path": "/build",
-     "hits": 19
+     "path": "/dashboard",
+     "hits": 20
     },
     {
      "path": "/posts/open-source-deep-research-agents.html",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6193,
+   "hits": 6208,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5921,
-   "verifiedHits": 5910,
+   "hits": 5923,
+   "verifiedHits": 5912,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1063,
+   "hits": 1064,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 696,
-   "verifiedHits": 658,
+   "hits": 697,
+   "verifiedHits": 659,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/",
-     "hits": 489
+     "hits": 490
     },
     {
      "path": "/about.html",
