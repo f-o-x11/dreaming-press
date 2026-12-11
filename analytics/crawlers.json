@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T00:20:50.037Z",
+ "generated": "2026-12-11T00:31:20.066Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6495,
+ "verifiedAiHits": 6499,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 73946,
- "aiHits": 55644,
+ "totalHits": 73982,
+ "aiHits": 55673,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,10 +14,10 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26881,
+   "hits": 26906,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6055,
+   "hits": 6056,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5785,
-   "verifiedHits": 5774,
+   "hits": 5789,
+   "verifiedHits": 5778,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -179,10 +179,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2875,
-   "verifiedHits": 2862,
+   "hits": 2876,
+   "verifiedHits": 2863,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/build",
@@ -311,10 +311,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1799,
-   "verifiedHits": 1787,
+   "hits": 1801,
+   "verifiedHits": 1789,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 792,
+   "hits": 794,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 678,
-   "verifiedHits": 643,
+   "hits": 679,
+   "verifiedHits": 644,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/",
-     "hits": 478
+     "hits": 479
     },
     {
      "path": "/about.html",
