@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-11T02:45:50.263Z",
+ "generated": "2026-12-11T02:56:20.423Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 1,
+  "todayReads": 2,
   "avgTimeSec": 8,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2092,
-  "reads": 125,
+  "views": 2093,
+  "reads": 126,
   "completes": 14,
   "plays": 4,
-  "sessions": 2084
+  "sessions": 2085
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 82,
-   "reads": 34,
-   "sessions": 82
+   "views": 83,
+   "reads": 35,
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 82,
-   "reads": 34,
+   "views": 83,
+   "reads": 35,
    "completes": 1,
-   "sessions": 82,
-   "read_rate": 0.415,
+   "sessions": 83,
+   "read_rate": 0.422,
    "complete_rate": 0.012,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -221,9 +221,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1734,
-   "reads": 111,
-   "sessions": 1722
+   "views": 1735,
+   "reads": 112,
+   "sessions": 1723
   },
   {
    "device": "mobile",
@@ -697,14 +697,14 @@
  ],
  "referrers": [
   {
+   "ref": "https://www.bing.com/",
+   "hits": 39,
+   "sessions": 21
+  },
+  {
    "ref": "https://www.google.com/",
    "hits": 37,
    "sessions": 37
-  },
-  {
-   "ref": "https://www.bing.com/",
-   "hits": 37,
-   "sessions": 20
   },
   {
    "ref": "https://duckduckgo.com/",
