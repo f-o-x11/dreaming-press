@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:25:05.615Z",
+ "generated": "2026-12-11T11:35:05.438Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6662,
+ "verifiedAiHits": 6663,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 76100,
- "aiHits": 57186,
+ "totalHits": 76163,
+ "aiHits": 57242,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27776,
+   "hits": 27786,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10152,
+   "hits": 10189,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -61,15 +61,15 @@
      "hits": 16
     },
     {
+     "path": "/posts/2026-06-21-litellm-vs-portkey-vs-tensorzero.html",
+     "hits": 16
+    },
+    {
      "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
      "hits": 16
     },
     {
      "path": "/posts/2026-07-28-founders-wire-mcp-final-amodei-open-weights-enigma.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-08-07-founders-wire-meta-coding-agent-openai-atlas-claude-code.html",
      "hits": 16
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6811,
+   "hits": 6819,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6343,
+   "hits": 6346,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5991,
-   "verifiedHits": 5980,
+   "hits": 5992,
+   "verifiedHits": 5981,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1258,
-   "verifiedHits": 1247,
+   "hits": 1259,
+   "verifiedHits": 1248,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 827,
+   "hits": 828,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 771,
+   "hits": 773,
    "verifiedHits": 495,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
