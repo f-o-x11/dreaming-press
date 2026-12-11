@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-11T07:05:50.638Z",
+ "generated": "2026-12-11T07:16:20.449Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 2,
   "avgTimeSec": 10,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2140,
+  "views": 2117,
   "reads": 125,
   "completes": 14,
   "plays": 4,
-  "sessions": 2131
+  "sessions": 2108
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2039,
+   "views": 2016,
    "reads": 82,
-   "sessions": 2055
+   "sessions": 2032
   },
   {
    "channel": "organic",
@@ -61,11 +61,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2039,
+   "views": 2016,
    "reads": 82,
    "completes": 11,
-   "sessions": 2055,
-   "read_rate": 0.04,
+   "sessions": 2032,
+   "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
    "median_dwell_sec": 5
@@ -221,15 +221,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1778,
+   "views": 1756,
    "reads": 111,
-   "sessions": 1765
+   "sessions": 1743
   },
   {
    "device": "mobile",
-   "views": 362,
+   "views": 361,
    "reads": 14,
-   "sessions": 366
+   "sessions": 365
   }
  ],
  "topContent": [
@@ -289,7 +289,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 7,
    "reads": 4,
    "plays": 1
   },
@@ -401,7 +401,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 7,
    "reads": 4,
    "plays": 1
   },
@@ -558,16 +558,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 1
-  },
-  {
    "slug": "discovery-loop-jeff-dean-ai-for-science-founder-opportunity-map",
    "title": "Jeff Dean Left Google to Build a 'Discovery Loop.' The Real Story Is the Category He Just Made Fundable",
    "section": "wire",
@@ -586,6 +576,16 @@
    "views": 7,
    "reads": 5,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 4,
+   "plays": 1
   }
  ],
  "topPages": [
@@ -604,18 +604,18 @@
    "avg_dwell_sec": 4
   },
   {
-   "path": "/build",
-   "views": 37,
-   "reads": 0,
-   "sessions": 37,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/best/:cat",
    "views": 36,
    "reads": 0,
    "sessions": 33,
    "avg_dwell_sec": 13
+  },
+  {
+   "path": "/build",
+   "views": 36,
+   "reads": 0,
+   "sessions": 36,
+   "avg_dwell_sec": null
   },
   {
    "path": "/submit.html",
@@ -633,17 +633,10 @@
   },
   {
    "path": "/agents.html",
-   "views": 14,
-   "reads": 1,
-   "sessions": 14,
-   "avg_dwell_sec": 53
-  },
-  {
-   "path": "/topics/:topic",
    "views": 13,
-   "reads": 0,
+   "reads": 1,
    "sessions": 13,
-   "avg_dwell_sec": 12
+   "avg_dwell_sec": 53
   },
   {
    "path": "/alternatives/:tool",
@@ -651,6 +644,13 @@
    "reads": 1,
    "sessions": 11,
    "avg_dwell_sec": 48
+  },
+  {
+   "path": "/topics/:topic",
+   "views": 11,
+   "reads": 0,
+   "sessions": 11,
+   "avg_dwell_sec": 12
   },
   {
    "path": "/authors/dex",
@@ -688,10 +688,10 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/stack.html",
-   "views": 5,
+   "path": "/authors/priya",
+   "views": 4,
    "reads": 0,
-   "sessions": 5,
+   "sessions": 4,
    "avg_dwell_sec": null
   }
  ],
