@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T16:46:20.281Z",
+ "generated": "2026-12-11T16:56:30.292Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6748,
+ "verifiedAiHits": 6752,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 78013,
- "aiHits": 58912,
+ "totalHits": 78028,
+ "aiHits": 58925,
  "aiEngines": 16,
  "bots": [
   {
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 7022,
+   "hits": 7030,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6072,
-   "verifiedHits": 6061,
+   "hits": 6074,
+   "verifiedHits": 6063,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 2458,
+   "hits": 2459,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1936,
-   "verifiedHits": 1924,
+   "hits": 1940,
+   "verifiedHits": 1928,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -334,7 +334,7 @@
     },
     {
      "path": "/dashboard",
-     "hits": 11
+     "hits": 12
     }
    ],
    "verifiable": true

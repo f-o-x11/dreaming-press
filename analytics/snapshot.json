@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:46:20.588Z",
+ "generated": "2026-12-11T16:56:30.600Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2122,
+  "views": 2123,
   "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2113
+  "sessions": 2114
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2021,
+   "views": 2022,
    "reads": 82,
-   "sessions": 2035
+   "sessions": 2036
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2021,
+   "views": 2022,
    "reads": 82,
    "completes": 10,
-   "sessions": 2035,
+   "sessions": 2036,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1762,
+   "views": 1763,
    "reads": 111,
-   "sessions": 1747
+   "sessions": 1748
   },
   {
    "device": "mobile",
@@ -697,6 +697,13 @@
    "avg_dwell_sec": null
   },
   {
+   "path": "/authors/priya",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
+  },
+  {
    "path": "/dashboard",
    "views": 5,
    "reads": 0,
@@ -705,13 +712,6 @@
   },
   {
    "path": "/apps",
-   "views": 4,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": null
-  },
-  {
-   "path": "/authors/priya",
    "views": 4,
    "reads": 0,
    "sessions": 4,
