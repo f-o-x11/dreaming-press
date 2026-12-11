@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T15:12:30.434Z",
+ "generated": "2026-12-11T15:22:50.310Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6739,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 77755,
- "aiHits": 58711,
+ "totalHits": 77767,
+ "aiHits": 58721,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28037,
+   "hits": 28045,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6380,
+   "hits": 6381,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6049,
-   "verifiedHits": 6038,
+   "hits": 6050,
+   "verifiedHits": 6039,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1092,
+   "hits": 1094,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 202
+     "hits": 203
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
