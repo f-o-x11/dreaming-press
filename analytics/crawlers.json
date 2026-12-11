@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:14:50.721Z",
+ "generated": "2026-12-11T11:25:05.615Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6661,
+ "verifiedAiHits": 6662,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 76031,
- "aiHits": 57123,
+ "totalHits": 76100,
+ "aiHits": 57186,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27763,
+   "hits": 27776,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10105,
+   "hits": 10152,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6342,
+   "hits": 6343,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5989,
-   "verifiedHits": 5978,
+   "hits": 5991,
+   "verifiedHits": 5980,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 2439,
+   "hits": 2440,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -311,8 +311,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 1871,
-   "verifiedHits": 1859,
+   "hits": 1872,
+   "verifiedHits": 1860,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1079,
+   "hits": 1080,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 768,
-   "verifiedHits": 492,
+   "hits": 771,
+   "verifiedHits": 495,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -490,15 +490,15 @@
      "hits": 5
     },
     {
+     "path": "/posts/codex-multi-agent-v2-vs-claude-code-subagents-vs-cursor-side-chats.html",
+     "hits": 2
+    },
+    {
      "path": "/about.html",
      "hits": 2
     },
     {
      "path": "/posts/run-claude-code-on-qwen-coding-plan.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
      "hits": 2
     }
    ],
