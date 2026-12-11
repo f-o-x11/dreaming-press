@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:22:50.612Z",
+ "generated": "2026-12-11T15:33:20.628Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2119,
+  "views": 2118,
   "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2110
+  "sessions": 2108
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2018,
+   "views": 2017,
    "reads": 82,
-   "sessions": 2032
+   "sessions": 2030
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2018,
+   "views": 2017,
    "reads": 82,
    "completes": 10,
-   "sessions": 2032,
+   "sessions": 2030,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1760,
+   "views": 1759,
    "reads": 111,
-   "sessions": 1746
+   "sessions": 1744
   },
   {
    "device": "mobile",
@@ -312,7 +312,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 4,
    "plays": 1
   },
@@ -424,7 +424,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 4,
    "plays": 1
   },
@@ -601,14 +601,14 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "slug": "how-to-trace-and-evaluate-an-ai-agent-with-langfuse",
+   "title": "How to Trace and Evaluate an AI Agent with Langfuse: A Python Walkthrough (v4 SDK)",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
    "views": 7,
-   "reads": 4,
-   "plays": 1
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topPages": [
@@ -623,7 +623,7 @@
    "path": "/",
    "views": 55,
    "reads": 0,
-   "sessions": 93,
+   "sessions": 92,
    "avg_dwell_sec": 4
   },
   {
