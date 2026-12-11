@@ -2050,7 +2050,13 @@ const COMPARISON_CLUSTERS = [
   // (for-founders/for-ceos/solopreneur/moat/go-to-market/fundrais/founder-guide/
   // news-roundup/weekly-ai/state-of-ai) match nothing today and await the recurring
   // founder-news format this cluster exists to collect.
-  ["AI for Founders",        /(^|-)(founders|for-founders|for-ceos|solopreneur|lock-in|moat|go-to-market|fundrais|founder-guide|news-roundup|weekly-ai|state-of-ai)(-|$)/],
+  // `for-business` homes the founder buyer's-guide decision pieces whose slug leads
+  // with the search phrase ("best-ai-agents-for-business-…") rather than a `founders`
+  // token — the same demand as best-ai-agent-platform-…-founders-decision-guide, so it
+  // rails with the other founder decision guides instead of orphaning to the catch-all.
+  // Bounded `for-business` is corpus-scanned to appear in only that one slug and in no
+  // earlier cluster regex, so first-match-wins poaches nothing.
+  ["AI for Founders",        /(^|-)(founders|for-founders|for-ceos|for-business|solopreneur|lock-in|moat|go-to-market|fundrais|founder-guide|news-roundup|weekly-ai|state-of-ai)(-|$)/],
 ];
 export const COMPARISON_CATCHALL = "More comparisons";
 // a demand piece is a Wire/Stack "…-vs-…" comparison, a "best-…" guide, or a
