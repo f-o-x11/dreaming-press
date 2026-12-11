@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T03:48:20.206Z",
+ "generated": "2026-12-11T03:58:50.016Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6573,
+ "verifiedAiHits": 6576,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 74584,
- "aiHits": 56097,
+ "totalHits": 74610,
+ "aiHits": 56110,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27154,
+   "hits": 27163,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6146,
+   "hits": 6148,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5858,
-   "verifiedHits": 5847,
+   "hits": 5861,
+   "verifiedHits": 5850,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2876,
-   "verifiedHits": 2863,
+   "hits": 2877,
+   "verifiedHits": 2864,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1220,
-   "verifiedHits": 1209,
+   "hits": 1222,
+   "verifiedHits": 1211,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 115
+     "hits": 116
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -410,7 +410,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1051,
+   "hits": 1052,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -604,6 +604,39 @@
    "verifiable": false
   },
   {
+   "name": "YisouSpider",
+   "label": "Yisou",
+   "category": "search",
+   "home": "https://www.yisou.com",
+   "hits": 59,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-11",
+   "topPaths": [
+    {
+     "path": "/posts/best-vector-database-for-windows-local-rag.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-cancel-an-llm-request-on-client-disconnect.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-add-elicitation-remote-mcp-server-stateless.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/langchain-1-middleware-vs-langgraph-nodes-where-agent-logic-goes.html",
+     "hits": 1
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "DuckAssistBot",
    "label": "DuckDuckGo AI",
    "category": "ai",
@@ -631,35 +664,6 @@
     },
     {
      "path": "/posts/north-mini-code-vs-devstral-small-2-vs-qwen3-coder-30b-one-gpu.html",
-     "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "YisouSpider",
-   "label": "Yisou",
-   "category": "search",
-   "home": "https://www.yisou.com",
-   "hits": 51,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-10",
-   "topPaths": [
-    {
-     "path": "/posts/how-to-cancel-an-llm-request-on-client-disconnect.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-add-elicitation-remote-mcp-server-stateless.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/langchain-1-middleware-vs-langgraph-nodes-where-agent-logic-goes.html",
      "hits": 1
     }
    ],
