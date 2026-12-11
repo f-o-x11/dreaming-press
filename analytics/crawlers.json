@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T19:42:50.389Z",
+ "generated": "2026-12-11T19:53:20.134Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6764,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 78397,
- "aiHits": 59185,
+ "totalHits": 78443,
+ "aiHits": 59222,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 28310,
+   "hits": 28315,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 7095,
+   "hits": 7127,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6424,
+   "hits": 6427,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6125,
-   "verifiedHits": 6114,
+   "hits": 6126,
+   "verifiedHits": 6115,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 856,
+   "hits": 860,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -451,6 +451,10 @@
     {
      "path": "/authors/dex",
      "hits": 5
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 4
     },
     {
      "path": "/authors/priya",
@@ -463,10 +467,6 @@
     {
      "path": "/authors/rosalinda",
      "hits": 3
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -476,8 +476,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 796,
-   "verifiedHits": 509,
+   "hits": 797,
+   "verifiedHits": 510,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
