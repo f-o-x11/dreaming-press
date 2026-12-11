@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-11T10:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-11T10:44Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -132,7 +132,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 6658 confirmed AI-engine fetches (GPTBot (OpenAI) 2886, Perplexity 1858, ChatGPT Search (OpenAI) 1246, ChatGPT (user browsing) 668).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 344 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 215 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 216 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 151 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 125 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
