@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T09:41:20.348Z",
+ "generated": "2026-12-11T09:51:50.203Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6628,
+ "verifiedAiHits": 6630,
  "logsScanned": 30,
  "windowStart": "2026-11-27",
  "windowEnd": "2026-12-11",
- "totalHits": 75696,
- "aiHits": 56875,
+ "totalHits": 75732,
+ "aiHits": 56890,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27621,
+   "hits": 27632,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6313,
+   "hits": 6320,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5968,
-   "verifiedHits": 5957,
+   "hits": 5970,
+   "verifiedHits": 5959,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -157,7 +157,7 @@
     },
     {
      "path": "/build",
-     "hits": 46
+     "hits": 47
     },
     {
      "path": "/posts/vertical-ai-agents-legal-health-finance-where-2026-funding-is-going.html",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1244,
-   "verifiedHits": 1233,
+   "hits": 1246,
+   "verifiedHits": 1235,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
@@ -410,14 +410,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1072,
+   "hits": 1074,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 198
+     "hits": 199
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 813,
+   "hits": 816,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -608,7 +608,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 63,
+   "hits": 72,
    "verifiedHits": 0,
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-11",
@@ -622,15 +622,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/ollama-0-32-6-openai-streaming-parity-local-agents.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/how-to-cancel-an-llm-request-on-client-disconnect.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/vercel-ai-sdk-7-vs-langgraph-typescript-agent-runtime-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-add-elicitation-remote-mcp-server-stateless.html",
      "hits": 2
     }
    ],

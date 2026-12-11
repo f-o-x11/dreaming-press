@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-11T09:41:20.658Z",
+ "generated": "2026-12-11T09:51:50.483Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 4,
-  "avgTimeSec": 8,
+  "avgTimeSec": 10,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2093,
+  "views": 2096,
   "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 2083
+  "sessions": 2086
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 1990,
+   "views": 1993,
    "reads": 82,
-   "sessions": 2005
+   "sessions": 2008
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 1990,
+   "views": 1993,
    "reads": 82,
    "completes": 10,
-   "sessions": 2005,
+   "sessions": 2008,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -112,7 +112,7 @@
    "read_rate": 0.5,
    "complete_rate": 0.25,
    "pages_per_session": 1,
-   "median_dwell_sec": null
+   "median_dwell_sec": 26
   },
   {
    "channel": "campaign:openbot",
@@ -227,9 +227,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1735,
+   "views": 1738,
    "reads": 112,
-   "sessions": 1721
+   "sessions": 1724
   },
   {
    "device": "mobile",
@@ -365,7 +365,7 @@
    "section": "stack",
    "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
-   "views": 6,
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
