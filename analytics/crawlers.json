@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T08:39:20.116Z",
+ "generated": "2026-12-12T08:49:40.234Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6777,
+ "verifiedAiHits": 6784,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72461,
- "aiHits": 54904,
+ "totalHits": 72489,
+ "aiHits": 54928,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27086,
+   "hits": 27097,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -24,12 +24,12 @@
      "hits": 24
     },
     {
-     "path": "/dashboard",
+     "path": "/build",
      "hits": 19
     },
     {
-     "path": "/build",
-     "hits": 18
+     "path": "/dashboard",
+     "hits": 19
     },
     {
      "path": "/posts/open-source-deep-research-agents.html",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6910,
+   "hits": 6914,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5856,
-   "verifiedHits": 5845,
+   "hits": 5860,
+   "verifiedHits": 5849,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -165,7 +165,7 @@
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
-     "hits": 27
+     "hits": 28
     },
     {
      "path": "/",
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2890,
-   "verifiedHits": 2877,
+   "hits": 2894,
+   "verifiedHits": 2881,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1411,
+   "hits": 1412,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1227,
-   "verifiedHits": 1216,
+   "hits": 1228,
+   "verifiedHits": 1217,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1116,
+   "hits": 1117,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 684,
-   "verifiedHits": 647,
+   "hits": 686,
+   "verifiedHits": 649,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/",
-     "hits": 487
+     "hits": 488
     },
     {
      "path": "/about.html",
