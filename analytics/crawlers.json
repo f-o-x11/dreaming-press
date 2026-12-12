@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T13:38:49.988Z",
+ "generated": "2026-12-12T13:49:19.902Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6859,
+ "verifiedAiHits": 6860,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 74790,
- "aiHits": 56907,
+ "totalHits": 74839,
+ "aiHits": 56945,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27446,
+   "hits": 27456,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6370,
+   "hits": 6371,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5976,
-   "verifiedHits": 5965,
+   "hits": 5978,
+   "verifiedHits": 5967,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1483,
+   "hits": 1488,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -377,14 +377,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1137,
+   "hits": 1139,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 199
+     "hits": 200
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -410,7 +410,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1017,
+   "hits": 1019,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -505,18 +505,51 @@
    "verifiable": false
   },
   {
+   "name": "CCBot",
+   "label": "Common Crawl (feeds many LLMs)",
+   "category": "ai",
+   "home": "https://commoncrawl.org/ccbot",
+   "hits": 699,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-12",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 7
+    },
+    {
+     "path": "/newsroom",
+     "hits": 3
+    },
+    {
+     "path": "/agents.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/laminar-vs-langfuse-agent-native-observability.html",
+     "hits": 2
+    },
+    {
+     "path": "/global-tech-news",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "ChatGPT-User",
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 697,
-   "verifiedHits": 660,
+   "hits": 698,
+   "verifiedHits": 661,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/",
-     "hits": 494
+     "hits": 495
     },
     {
      "path": "/about.html",
@@ -538,44 +571,11 @@
    "verifiable": true
   },
   {
-   "name": "CCBot",
-   "label": "Common Crawl (feeds many LLMs)",
-   "category": "ai",
-   "home": "https://commoncrawl.org/ccbot",
-   "hits": 676,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-12",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 7
-    },
-    {
-     "path": "/newsroom",
-     "hits": 3
-    },
-    {
-     "path": "/agents.html",
-     "hits": 3
-    },
-    {
-     "path": "/global-tech-news",
-     "hits": 2
-    },
-    {
-     "path": "/dashboard",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "YisouSpider",
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 173,
+   "hits": 176,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
