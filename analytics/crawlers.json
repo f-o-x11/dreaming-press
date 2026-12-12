@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T22:15:50.056Z",
+ "generated": "2026-12-12T22:26:19.936Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7305,
+ "verifiedAiHits": 7316,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 76721,
- "aiHits": 58279,
+ "totalHits": 76753,
+ "aiHits": 58302,
  "aiEngines": 16,
  "bots": [
   {
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 7199,
+   "hits": 7203,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6521,
+   "hits": 6523,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6145,
-   "verifiedHits": 6134,
+   "hits": 6150,
+   "verifiedHits": 6139,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 3019,
-   "verifiedHits": 3006,
+   "hits": 3028,
+   "verifiedHits": 3015,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1554,
+   "hits": 1556,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1280,
-   "verifiedHits": 1269,
+   "hits": 1282,
+   "verifiedHits": 1271,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -674,11 +674,15 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 26,
+   "hits": 34,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-12",
    "topPaths": [
+    {
+     "path": "/posts/how-to-read-an-agent-memory-benchmark.html",
+     "hits": 2
+    },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
      "hits": 2
