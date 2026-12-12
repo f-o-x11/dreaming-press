@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T03:39:49.949Z",
+ "generated": "2026-12-12T03:50:05.192Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6754,
+ "verifiedAiHits": 6756,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 71776,
- "aiHits": 54492,
+ "totalHits": 71812,
+ "aiHits": 54513,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26812,
+   "hits": 26829,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6165,
+   "hits": 6168,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5763,
-   "verifiedHits": 5752,
+   "hits": 5767,
+   "verifiedHits": 5756,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -245,8 +245,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2046,
-   "verifiedHits": 2034,
+   "hits": 2047,
+   "verifiedHits": 2035,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -344,14 +344,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1218,
-   "verifiedHits": 1207,
+   "hits": 1219,
+   "verifiedHits": 1208,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 111
+     "hits": 112
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -608,14 +608,14 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 119,
+   "hits": 127,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 2
+     "hits": 4
     },
     {
      "path": "/posts/best-vector-database-for-windows-local-rag.html",
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 54,
+   "hits": 56,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -659,11 +659,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/tensorzero-shutdown-llmops-squeeze.html",
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 1
     },
     {
-     "path": "/posts/hnsw-vs-ivf-vs-diskann.html",
+     "path": "/posts/tensorzero-shutdown-llmops-squeeze.html",
      "hits": 1
     }
    ],
