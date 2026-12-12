@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:32:30.918Z",
+ "generated": "2026-12-12T10:42:40.433Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,24 +8,24 @@
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2140,
-  "reads": 125,
+  "views": 2138,
+  "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2135
+  "sessions": 2133
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2039,
-   "reads": 84,
-   "sessions": 2058
+   "views": 2038,
+   "reads": 83,
+   "sessions": 2056
   },
   {
    "channel": "organic",
-   "views": 80,
+   "views": 79,
    "reads": 31,
-   "sessions": 79
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2039,
-   "reads": 84,
+   "views": 2038,
+   "reads": 83,
    "completes": 10,
-   "sessions": 2058,
+   "sessions": 2056,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 80,
+   "views": 79,
    "reads": 31,
    "completes": 1,
-   "sessions": 79,
-   "read_rate": 0.388,
+   "sessions": 78,
+   "read_rate": 0.392,
    "complete_rate": 0.013,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -249,9 +249,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1780,
-   "reads": 112,
-   "sessions": 1759
+   "views": 1778,
+   "reads": 111,
+   "sessions": 1757
   },
   {
    "device": "mobile",
@@ -312,16 +312,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 4,
-   "plays": 1
-  },
-  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
@@ -340,6 +330,16 @@
    "views": 6,
    "reads": 3,
    "plays": 0
+  },
+  {
+   "slug": "best-llm-for-16gb-vram-november-2026",
+   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 3,
+   "plays": 1
   },
   {
    "slug": "best-llm-for-creative-writing-october-2026",
@@ -429,8 +429,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 6,
-   "reads": 4,
+   "views": 5,
+   "reads": 3,
    "plays": 1
   },
   {
@@ -619,9 +619,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 363,
+   "views": 362,
    "reads": 0,
-   "sessions": 367,
+   "sessions": 366,
    "avg_dwell_sec": 8
   },
   {
@@ -741,8 +741,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 11,
-   "sessions": 6
+   "hits": 10,
+   "sessions": 5
   },
   {
    "ref": "https://l.meta.ai/",

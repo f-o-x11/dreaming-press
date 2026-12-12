@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-12T10:32Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-12T10:42Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2140 views → 125 engaged reads → 13 completes · 2135 sessions.
-- Channels: direct 84r/2039v · organic 31r/80v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2138 views → 124 engaged reads → 13 completes · 2133 sessions.
+- Channels: direct 83r/2038v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2039 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
-- organic: 80 views · read 38.8% · complete 1.3% · 1.01 pages/session · median ?s
+- direct: 2038 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- organic: 79 views · read 39.2% · complete 1.3% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 4 views · read 50.0% · complete 25.0% · 1 pages/session · median 26s
@@ -39,22 +39,22 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 4 reads, 6 views, 1 listens
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 3 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 3 reads, 5 views, 1 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 5 views, 0 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 3 reads, 5 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 7 reads
-- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 1 listens, 4 reads
+- [stack] "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context" — 1 listens, 3 reads
 - [stack] "AI Agent Security Jobs in 2026: The Roles, the Pay, and How to Break In" — 1 listens, 2 reads
 - [wire] "How to Trigger an AI Agent: Cron vs Webhook vs Queue" — 1 listens, 1 reads
 
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 363 views, 0 reads, 367 sessions, avg 8s
+- /stack/:tool — 362 views, 0 reads, 366 sessions, avg 8s
 - / — 47 views, 0 reads, 85 sessions, avg 5s
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
 - /build — 35 views, 0 reads, 35 sessions
@@ -131,7 +131,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6810 confirmed AI-engine fetches (GPTBot (OpenAI) 2895, Perplexity 2041, ChatGPT Search (OpenAI) 1224, ChatGPT (user browsing) 650).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 304 crawler fetches
+- /build  — 305 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 212 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 153 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 118 crawler fetches

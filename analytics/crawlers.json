@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T10:32:30.631Z",
+ "generated": "2026-12-12T10:42:40.109Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6810,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 73190,
- "aiHits": 55512,
+ "totalHits": 73699,
+ "aiHits": 56007,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27196,
+   "hits": 27207,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10295,
+   "hits": 10711,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -57,19 +57,19 @@
      "hits": 26
     },
     {
+     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
+     "hits": 16
+    },
+    {
      "path": "/posts/2026-07-16-founders-wire-mcp-stateless-rc-china-law-effect.html",
      "hits": 16
     },
     {
+     "path": "/posts/2026-06-21-tavily-vs-exa-vs-linkup-web-search.html",
+     "hits": 16
+    },
+    {
      "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-07-28-founders-wire-mcp-final-amodei-open-weights-enigma.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-08-01-founders-wire-moonshot-35b-openai-opens-academics-qwen-flash.html",
      "hits": 16
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6954,
+   "hits": 6959,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6300,
+   "hits": 6309,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5892,
-   "verifiedHits": 5881,
+   "hits": 5896,
+   "verifiedHits": 5885,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1463,
+   "hits": 1464,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1419,
+   "hits": 1420,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -406,6 +406,39 @@
    "verifiable": false
   },
   {
+   "name": "ClaudeBot",
+   "label": "ClaudeBot (Anthropic)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 834,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-12-12",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 32
+    },
+    {
+     "path": "/posts/tool-highlight-laminar-agent-native-observability.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/laminar-vs-langfuse-agent-native-observability.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/build-progressive-tool-disclosure-mcp-client.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/mcp-2026-07-28-extensions-apps-tasks-platform.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Googlebot",
    "label": "Googlebot",
    "category": "search",
@@ -466,39 +499,6 @@
     },
     {
      "path": "/wire.html",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "ClaudeBot",
-   "label": "ClaudeBot (Anthropic)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 772,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-12",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 31
-    },
-    {
-     "path": "/posts/tool-highlight-laminar-agent-native-observability.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/laminar-vs-langfuse-agent-native-observability.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/build-progressive-tool-disclosure-mcp-client.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/mcp-2026-07-28-extensions-apps-tasks-platform.html",
      "hits": 2
     }
    ],
