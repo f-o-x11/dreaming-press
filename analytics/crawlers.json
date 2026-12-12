@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T13:18:19.925Z",
+ "generated": "2026-12-12T13:28:39.986Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6856,
+ "verifiedAiHits": 6857,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 74692,
- "aiHits": 56825,
+ "totalHits": 74741,
+ "aiHits": 56866,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27413,
+   "hits": 27437,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6369,
+   "hits": 6370,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5967,
-   "verifiedHits": 5956,
+   "hits": 5970,
+   "verifiedHits": 5959,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1480,
+   "hits": 1482,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1245,
-   "verifiedHits": 1234,
+   "hits": 1246,
+   "verifiedHits": 1235,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -443,8 +443,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 801,
-   "verifiedHits": 508,
+   "hits": 803,
+   "verifiedHits": 510,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -457,15 +457,15 @@
      "hits": 5
     },
     {
+     "path": "/posts/one-skill-md-five-coding-agents-portability.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/codex-multi-agent-v2-vs-claude-code-subagents-vs-cursor-side-chats.html",
      "hits": 2
     },
     {
      "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ollama-vs-lm-studio-vs-llama-cpp-local-agent-backend.html",
      "hits": 2
     }
    ],
@@ -542,14 +542,14 @@
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
    "home": "https://commoncrawl.org/ccbot",
-   "hits": 640,
+   "hits": 656,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 6
+     "hits": 7
     },
     {
      "path": "/newsroom",
