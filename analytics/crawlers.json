@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T07:57:20.003Z",
+ "generated": "2026-12-12T08:07:49.896Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6774,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72316,
- "aiHits": 54823,
+ "totalHits": 72330,
+ "aiHits": 54829,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27024,
+   "hits": 27029,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5835,
-   "verifiedHits": 5824,
+   "hits": 5839,
+   "verifiedHits": 5828,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1443,
+   "hits": 1445,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -292,15 +292,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/openai-agents-sdk-0-18-hosted-multi-agent-beta.html",
+     "hits": 2
+    },
+    {
      "path": "/",
      "hits": 2
     },
     {
      "path": "/graphql",
-     "hits": 2
-    },
-    {
-     "path": "/stack/amp",
      "hits": 2
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1408,
+   "hits": 1409,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -410,8 +410,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 786,
-   "verifiedHits": 499,
+   "hits": 787,
+   "verifiedHits": 500,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -608,7 +608,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 137,
+   "hits": 138,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
