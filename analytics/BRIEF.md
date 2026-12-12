@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-12T16:44Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-12T16:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2147 views → 123 engaged reads → 13 completes · 2149 sessions.
-- Channels: direct 82r/2044v · organic 31r/82v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2147 views → 122 engaged reads → 13 completes · 2149 sessions.
+- Channels: direct 81r/2044v · organic 31r/82v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -35,7 +35,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 13 reads, 15 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 10 reads, 14 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 9 reads, 13 views, 0 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 363 views, 0 reads, 367 sessions, avg 8s
+- /stack/:tool — 364 views, 0 reads, 368 sessions, avg 8s
 - / — 48 views, 0 reads, 86 sessions, avg 5s
 - /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
@@ -67,7 +67,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 15 views, 13 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 10 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 13 views, 9 reads
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 11 views, 2 reads
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 9 views, 7 reads
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 9 views, 6 reads
@@ -98,7 +98,7 @@ adjacent comparison, a deeper version. A page pulled hundreds of times by the bo
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
 
 ## WRITE MORE LIKE THESE — SUPPRESSED (not enough support yet)
-2 piece(s) clear 10 engaged reads; this block needs 5 before a "winning
+1 piece(s) clear 10 engaged reads; this block needs 5 before a "winning
 format" distribution means anything (best in-window: 13 reads). Inferring a pattern from
 single-digit samples is curve-fitting, and a confident wrong steer costs more than none.
 ACTION: commission from "WHAT ANSWER ENGINES ARE PULLING" above — its sample size is in the
@@ -132,7 +132,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 7116 confirmed AI-engine fetches (GPTBot (OpenAI) 2918, Perplexity 2286, ChatGPT Search (OpenAI) 1244, ChatGPT (user browsing) 668).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 319 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 154 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 120 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 52 crawler fetches
