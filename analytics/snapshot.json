@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-12T20:32:20.350Z",
+ "generated": "2026-12-12T20:42:50.321Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 2,
   "avgTimeSec": 13,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2155,
+  "views": 2156,
   "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2156
+  "sessions": 2157
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2050,
+   "views": 2051,
    "reads": 83,
-   "sessions": 2074
+   "sessions": 2075
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2050,
+   "views": 2051,
    "reads": 83,
    "completes": 10,
-   "sessions": 2074,
+   "sessions": 2075,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -249,9 +249,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1794,
+   "views": 1795,
    "reads": 111,
-   "sessions": 1771
+   "sessions": 1772
   },
   {
    "device": "mobile",
@@ -382,16 +382,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
    "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
    "section": "stack",
@@ -408,6 +398,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -633,9 +633,9 @@
   },
   {
    "path": "/build",
-   "views": 36,
+   "views": 37,
    "reads": 0,
-   "sessions": 36,
+   "sessions": 37,
    "avg_dwell_sec": null
   },
   {
