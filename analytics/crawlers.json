@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T17:25:20.094Z",
+ "generated": "2026-12-12T17:35:50.120Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7120,
+ "verifiedAiHits": 7149,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 75882,
- "aiHits": 57729,
+ "totalHits": 75953,
+ "aiHits": 57788,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27759,
+   "hits": 27772,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 7090,
+   "hits": 7104,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6418,
+   "hits": 6419,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6060,
-   "verifiedHits": 6049,
+   "hits": 6067,
+   "verifiedHits": 6056,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2931,
-   "verifiedHits": 2918,
+   "hits": 2956,
+   "verifiedHits": 2943,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -245,8 +245,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2301,
-   "verifiedHits": 2289,
+   "hits": 2304,
+   "verifiedHits": 2292,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1521,
+   "hits": 1522,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1255,
-   "verifiedHits": 1244,
+   "hits": 1256,
+   "verifiedHits": 1245,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1161,
+   "hits": 1164,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -388,19 +388,19 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 118
+     "hits": 119
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
      "hits": 42
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
      "hits": 40
     },
     {
-     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 39
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "hits": 40
     }
    ],
    "verifiable": false
@@ -476,7 +476,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 813,
+   "hits": 816,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
