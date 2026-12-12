@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-12T02:37:40.089Z",
+ "generated": "2026-12-12T02:47:50.476Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 0,
   "avgTimeSec": 2,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2132,
+  "views": 2131,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2133
+  "sessions": 2132
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2033,
+   "views": 2031,
    "reads": 84,
-   "sessions": 2058
+   "sessions": 2056
   },
   {
    "channel": "organic",
-   "views": 78,
+   "views": 79,
    "reads": 31,
-   "sessions": 77
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2033,
+   "views": 2031,
    "reads": 84,
    "completes": 10,
-   "sessions": 2058,
+   "sessions": 2056,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 78,
+   "views": 79,
    "reads": 31,
    "completes": 1,
-   "sessions": 77,
-   "read_rate": 0.397,
+   "sessions": 78,
+   "read_rate": 0.392,
    "complete_rate": 0.013,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1772,
+   "views": 1771,
    "reads": 112,
-   "sessions": 1760
+   "sessions": 1759
   },
   {
    "device": "mobile",
@@ -337,22 +337,22 @@
    "plays": 0
   },
   {
-   "slug": "gpu-rental-price-october-2026",
-   "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
    "reads": 3,
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "slug": "gpu-rental-price-october-2026",
+   "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 4,
+   "views": 5,
    "reads": 3,
    "plays": 0
   },
@@ -621,9 +621,9 @@
   },
   {
    "path": "/",
-   "views": 50,
+   "views": 48,
    "reads": 0,
-   "sessions": 90,
+   "sessions": 88,
    "avg_dwell_sec": 4
   },
   {
@@ -726,8 +726,8 @@
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 34,
-   "sessions": 34
+   "hits": 35,
+   "sessions": 35
   },
   {
    "ref": "https://duckduckgo.com/",
