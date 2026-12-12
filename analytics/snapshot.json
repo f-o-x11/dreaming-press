@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T11:24:20.332Z",
+ "generated": "2026-12-12T11:42:36.249Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 12,
-  "postsThisWeek": 12
+  "postsThisWeek": 15
  },
  "funnel": {
   "views": 2139,
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2039,
+   "views": 2038,
    "reads": 83,
-   "sessions": 2057
+   "sessions": 2056
   },
   {
    "channel": "organic",
-   "views": 79,
+   "views": 80,
    "reads": 31,
-   "sessions": 78
+   "sessions": 79
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2039,
+   "views": 2038,
    "reads": 83,
    "completes": 10,
-   "sessions": 2057,
+   "sessions": 2056,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 79,
+   "views": 80,
    "reads": 31,
    "completes": 1,
-   "sessions": 78,
-   "read_rate": 0.392,
+   "sessions": 79,
+   "read_rate": 0.388,
    "complete_rate": 0.013,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -377,7 +377,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -541,7 +541,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -725,14 +725,14 @@
  ],
  "referrers": [
   {
+   "ref": "https://www.google.com/",
+   "hits": 37,
+   "sessions": 37
+  },
+  {
    "ref": "https://www.bing.com/",
    "hits": 37,
    "sessions": 20
-  },
-  {
-   "ref": "https://www.google.com/",
-   "hits": 36,
-   "sessions": 36
   },
   {
    "ref": "https://duckduckgo.com/",

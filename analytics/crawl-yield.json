@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-10T11:46:37.215Z",
+ "generated": "2026-12-12T11:42:31.181Z",
  "window_days": 14,
- "log_window": "2026-11-26 → 2026-12-10",
+ "log_window": "2026-11-28 → 2026-12-12",
  "totals": {
-  "verified_fetches": 6190,
-  "retrieval_fetches": 3456,
-  "index_fetches": 2734,
-  "referred_sessions": 3,
-  "retrieval_fetches_per_session": 1152,
-  "click_through_pct": 0.087
+  "verified_fetches": 6819,
+  "retrieval_fetches": 3924,
+  "index_fetches": 2895,
+  "referred_sessions": 0,
+  "retrieval_fetches_per_session": 3924,
+  "click_through_pct": 0
  },
  "engines": [
   {
    "engine": "ChatGPT",
-   "verified_fetches": 4628,
-   "retrieval_fetches": 1894,
-   "index_fetches": 2734,
-   "referred_sessions": 3,
-   "referred_views": 3,
+   "verified_fetches": 4774,
+   "retrieval_fetches": 1879,
+   "index_fetches": 2895,
+   "referred_sessions": 0,
+   "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 631,
-   "click_through_pct": 0.158,
+   "fetches_per_session": 1879,
+   "click_through_pct": 0,
    "bots": [
     {
      "name": "GPTBot",
-     "verified": 2734,
+     "verified": 2895,
      "retrieval": false
     },
     {
@@ -34,25 +34,25 @@
     },
     {
      "name": "ChatGPT-User",
-     "verified": 668,
+     "verified": 653,
      "retrieval": true
     }
    ]
   },
   {
    "engine": "Perplexity",
-   "verified_fetches": 1562,
-   "retrieval_fetches": 1562,
+   "verified_fetches": 2045,
+   "retrieval_fetches": 2045,
    "index_fetches": 0,
    "referred_sessions": 0,
    "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 1562,
+   "fetches_per_session": 2045,
    "click_through_pct": 0,
    "bots": [
     {
      "name": "PerplexityBot",
-     "verified": 1562,
+     "verified": 2045,
      "retrieval": true
     }
    ]
