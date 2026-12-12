@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T06:24:40.204Z",
+ "generated": "2026-12-12T06:34:50.087Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6769,
+ "verifiedAiHits": 6770,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72122,
- "aiHits": 54715,
+ "totalHits": 72135,
+ "aiHits": 54719,
  "aiEngines": 16,
  "bots": [
   {
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5813,
-   "verifiedHits": 5802,
+   "hits": 5818,
+   "verifiedHits": 5807,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -157,7 +157,11 @@
     },
     {
      "path": "/build",
-     "hits": 45
+     "hits": 46
+    },
+    {
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 27
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
@@ -166,10 +170,6 @@
     {
      "path": "/",
      "hits": 27
-    },
-    {
-     "path": "/posts/ai-agent-security-jobs.html",
-     "hits": 26
     }
    ],
    "verifiable": true
@@ -278,10 +278,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1435,
+   "hits": 1437,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1403,
+   "hits": 1404,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -377,7 +377,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1104,
+   "hits": 1106,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -410,8 +410,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 778,
-   "verifiedHits": 491,
+   "hits": 780,
+   "verifiedHits": 493,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 680,
-   "verifiedHits": 643,
+   "hits": 681,
+   "verifiedHits": 644,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/",
-     "hits": 485
+     "hits": 486
     },
     {
      "path": "/about.html",

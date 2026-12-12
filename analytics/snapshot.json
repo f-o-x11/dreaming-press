@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:24:40.500Z",
+ "generated": "2026-12-12T06:34:50.400Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
@@ -8,18 +8,18 @@
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2127,
+  "views": 2126,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2125
+  "sessions": 2124
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2027,
+   "views": 2026,
    "reads": 84,
-   "sessions": 2049
+   "sessions": 2048
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2027,
+   "views": 2026,
    "reads": 84,
    "completes": 10,
-   "sessions": 2049,
+   "sessions": 2048,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -249,9 +249,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1766,
+   "views": 1765,
    "reads": 112,
-   "sessions": 1750
+   "sessions": 1749
   },
   {
    "device": "mobile",
@@ -596,6 +596,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "opencode-vs-claude-code",
    "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
    "section": "wire",
@@ -603,16 +613,6 @@
    "author": "dex",
    "views": 7,
    "reads": 5,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-trace-and-evaluate-an-ai-agent-with-langfuse",
-   "title": "How to Trace and Evaluate an AI Agent with Langfuse: A Python Walkthrough (v4 SDK)",
-   "section": "stack",
-   "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 2,
    "plays": 0
   }
  ],
