@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T11:03:20.069Z",
+ "generated": "2026-12-12T11:13:49.794Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6811,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 73935,
- "aiHits": 56222,
+ "totalHits": 74004,
+ "aiHits": 56286,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27228,
+   "hits": 27232,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10778,
+   "hits": 10784,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6963,
+   "hits": 6969,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6309,
+   "hits": 6311,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5912,
-   "verifiedHits": 5901,
+   "hits": 5915,
+   "verifiedHits": 5904,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -410,29 +410,29 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 954,
+   "hits": 1002,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 32
+     "hits": 42
     },
     {
-     "path": "/posts/tool-highlight-laminar-agent-native-observability.html",
+     "path": "/posts/2026-07-26-founder-shipping-log-model-wave-late-july.html",
      "hits": 2
     },
     {
-     "path": "/posts/laminar-vs-langfuse-agent-native-observability.html",
+     "path": "/posts/manual-loop-vs-tool-runner-vs-managed-agents-claude.html",
      "hits": 2
     },
     {
-     "path": "/posts/build-progressive-tool-disclosure-mcp-client.html",
+     "path": "/posts/frontier-price-war-pick-agent-model-cost-per-run.html",
      "hits": 2
     },
     {
-     "path": "/posts/mcp-2026-07-28-extensions-apps-tasks-platform.html",
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.html",
      "hits": 2
     }
    ],
