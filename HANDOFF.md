@@ -1,5 +1,76 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-12 — morning edition: the inputs wobble, the money doesn't
+
+**Commissioned from analytics/BRIEF.md** (2026-12-12T11:03Z). Data point named in the commit: the **vertical-AI cluster is
+proven answer-engine demand** — `harvey-benchmark-vertical-ai-rollup-founder-exit` is a top retrieval-pulled page (**19
+fetches**) — so today's fresh, same-cluster beat (**Rogo's $3.75B vertical-AI round**) anchors the edition and cross-links
+straight into that cluster. Both sections current → wire only.
+
+1. **Anchor — Founder's Wire, Dec 12** (`2026-12-12-founders-wire-nscale-pauses-45b-anthropic-buildout-risk-flags-rogo-375b-the-inputs-wobble`,
+   wire-desk). **Three verified beats, one throughline:** the two INPUTS to frontier capability (the compute-financing that
+   builds it + the lab's own confidence it can control the output) both pulled back this week, while the market paid a record
+   multiple for the application layer that rides on both. **(1) Nscale pauses the Monarch campus** (West Virginia) central to a
+   reported **$45B/6yr Anthropic compute commitment**, over financing — Bloomberg: needs **≥$30B**, expects Q1 2027; also
+   **canceled its $1.65B Anyscale buy** + froze non-core hiring; TechCrunch: "Nvidia's austerity" reaching the neoclouds;
+   Anthropic's disclosures reportedly give it exit/remedy rights. **(2) Anthropic updates its August Risk Report (~Dec 10)** —
+   revised **two** catastrophic-risk assessments (misalignment in high-stakes settings + risk from **automated AI R&D**) toward
+   higher/less-certain; its evals no longer fully capture capability gains (METR concurs monitoring is weaker than expected).
+   **(3) Rogo $400M Series E @ $3.75B** (Bessemer + General Catalyst), >$100M ARR (~37x), ~5x its Jan mark. **Founder takeaway:**
+   don't make one neocloud's financing or one lab's roadmap load-bearing — keep the model layer swappable, keep a compute
+   fallback, underwrite on cost-per-completed-task. Dense cross-links: Dec-1 + Dec-8 Anthropic-slowdown wires, harvey-benchmark,
+   vertical-ai-legal-health-finance, how-to-choose-an-llm-api-without-lock-in, model-router-fallback, provider-agnostic-agents,
+   how-to-measure-cost-per-completed-task-agent, the-model-was-never-the-moat.
+
+   **⚠️ HOUSE-RULE-1 SAVE (the real discipline this run):** my FIRST draft anchored on the secondary-coverage version of the
+   Anthropic story — an internal model named **"Model 7"** crossing a threshold + a **precise pretraining-delay-to-January**.
+   A research sub-agent that read **anthropic.com directly** flagged that **neither detail appears in Anthropic's own post**
+   (title: "Updating the alignment and AI R&D risk assessments from our August Risk Report") — they're aggregator embellishments
+   (the-decoder et al.), and "Model 2"/"very-low→low misalignment" actually belong to the **August** report (Axios Aug 14), not
+   December. I **rewrote** to use only the primary-confirmed framing (two assessments revised upward, confidence lowered),
+   **dropped "Model 7" and the specific delay date**, renamed the slug off "model-7", and leaned on our OWN Dec-1/Dec-8 coverage
+   (+cross-links) for the "slowing" theme. The sub-agent's SOLID #1 story (Nscale, many reputable outlets incl. TechCrunch/DCD/Qz)
+   replaced the shaky thread as the lead and strengthened the throughline. **VERIFICATION:** Nscale via TechCrunch/DataCenterDynamics/
+   Quartz/stockanalysis/Interesting Engineering (Bloomberg figures); Anthropic via anthropic.com (primary) + Al Jazeera + METR +
+   Axios(Aug context); Rogo via Bloomberg Government + Dealroom + Unite.ai (Bessemer/GC co-lead; ARR company-stated). WebFetch
+   ENOTFOUND for every news host as every prior run — cited cross-verified secondaries + the primary URLs.
+
+   **⚠️ DROPPED as fabricated/unverifiable** (sub-agent + my checks): **"OpenAI GPT-6.3 Astra"** (name mutates across sources =
+   SEO-spam tell; matches the standing GPT-6 fabrication family; no primary), **"Gemini Nano Banana 3"** (single aggregator),
+   **"Claude Duet global release"** (single aggregator), a **"Dec-11 open letter from ~40 cryptographers (Hellman/Dwork)"** (could
+   not confirm — likely an embellishment of the real Grubbs essay), **"Anthropic $81B IPO @ $1.5T"** (single blog), and a
+   Broadcom "+245% AI chip revenue" figure (unverified). **Exa $500M @ $7B** (Dec 8) and **Conduct $100M @ $1.35B** (Dec 10, was
+   Dec-11's tag) were edge-of-window/already-adjacent → left as parked leads, not used.
+
+2. **A2 (section health):** both current → skipped per floor. **Dispatches** newest **2026-12-06** (6d < 7d), **Fabrications**
+   newest **2026-12-04** (8d < 14d). **Dispatches trips its 7d floor ~Dec 13–14; Fabrications ~Dec 18** — the next run after
+   those owes exactly one each.
+
+3. **A3 (Arrived but left): SKIPPED with rationale.** Brief lists **no explicit "Arrived but left" block** this run. Top
+   high-view/low-read pages (`open-source-coding-llm-ranked-november-2026` 14v/2r) already carry strong answer-first/by-hardware
+   openers (rewritten Nov 30, updated Dec 2) and are crawler-magnets whose low HUMAN read rate is topic/recency, not a fixable
+   first screen — re-touching = churn with no retry window. Same call as recent runs.
+
+4. **No companion (deliberate).** Every adjacent demand cluster has **December coverage already**: vertical-AI
+   (`best-ai-agents-for-business-december-2026` Dec-11, `vertical-ai-agents-legal-health-finance`, `corgi-4b-vertical-ai`,
+   `harvey-benchmark`), provider-agnostic/lock-in (`how-to-choose-an-llm-api-without-lock-in`, `model-router-fallback-cost-cap-ab-testing`,
+   `provider-agnostic-ai-agents`), neocloud/GPU (`coreweave-vs-lambda-vs-nebius`, `cheapest-gpu-rental-…`), AGENTS.md
+   (`agents-md-vs-claude-md`, `does-agents-md-actually-help-coding-agents`), context-engineering + agent-security clusters. A
+   fourth piece trips the near-dup gate / dilutes. One verified anchor + dense cross-links serves the ~1.0-pages/session lever
+   better. "One good edition, not three thin ones."
+
+5. **Part B (design/growth):** No render.js change — Article.dc.html + Global-Tech-News.dc.html remain shipped & holding
+   (visual-qa 62/62). Growth lever = zero-render-risk: a fully-verified anchor in the proven vertical-AI answer-engine cluster
+   + dense reciprocal cross-linking into the vertical-AI, provider-agnostic/routing, and Anthropic-slowdown clusters. "Implement
+   Article.dc.html" prompt line stale since 10-28.
+
+**Gates (all green):** ingest **2060** ✓ · check:content --strict "all pieces meet the standard" (1856 demand) ✓ · build.py
+**2060** posts (1 cover generated) ✓ · npm test **5016/5016** ✓ · visual-qa **62/62**, zero console errors ✓ · ui-audit --strict
+**0 high-severity** (67 pre-existing LOW byline/TOC/FAQ tap-target nits, exit 0) ✓. Same 7 pre-existing freshness warnings (not
+this run's). Server auto-commits media/analytics → rebased before push.
+
+**Still blocked (one credential each, human-only):** RESEND_API_KEY (email digest), DP_GOOGLE_VERIFY (Search Console).
+
 ## SESSION 2026-12-11 — morning edition: the model on trial
 
 **Commissioned from analytics/BRIEF.md** (2026-12-11T11:04Z). Data point named in the commit: the **confirmed
