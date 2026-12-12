@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-12T07:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-12T07:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2127 views → 125 engaged reads → 13 completes · 2126 sessions.
-- Channels: direct 84r/2027v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2125 views → 125 engaged reads → 13 completes · 2124 sessions.
+- Channels: direct 84r/2025v · organic 31r/79v · referral 5r/10v · social 2r/5v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, legal-links, dash-range, article-body.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2027 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
+- direct: 2025 views · read 4.1% · complete 0.5% · 0.99 pages/session · median 5s
 - organic: 79 views · read 39.2% · complete 1.3% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -54,8 +54,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 363 views, 0 reads, 365 sessions, avg 10s
-- / — 46 views, 0 reads, 87 sessions, avg 4s
+- /stack/:tool — 362 views, 0 reads, 364 sessions, avg 10s
+- / — 45 views, 0 reads, 86 sessions, avg 4s
 - /best/:cat — 35 views, 0 reads, 32 sessions, avg 13s
 - /build — 35 views, 0 reads, 35 sessions
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 4s
