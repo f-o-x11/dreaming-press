@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T06:14:29.923Z",
+ "generated": "2026-12-12T06:24:40.204Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6766,
+ "verifiedAiHits": 6769,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72080,
- "aiHits": 54680,
+ "totalHits": 72122,
+ "aiHits": 54715,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26941,
+   "hits": 26961,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6862,
+   "hits": 6874,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6195,
+   "hits": 6199,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5810,
-   "verifiedHits": 5799,
+   "hits": 5813,
+   "verifiedHits": 5802,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -245,8 +245,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2048,
-   "verifiedHits": 2036,
+   "hits": 2049,
+   "verifiedHits": 2037,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1222,
-   "verifiedHits": 1211,
+   "hits": 1224,
+   "verifiedHits": 1213,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -358,15 +358,15 @@
      "hits": 36
     },
     {
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "hits": 30
+    },
+    {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 29
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 29
-    },
-    {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 29
     }
    ],
