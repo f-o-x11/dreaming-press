@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T09:20:05.970Z",
+ "generated": "2026-12-12T09:30:30.197Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6785,
+ "verifiedAiHits": 6801,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72602,
- "aiHits": 55012,
+ "totalHits": 72668,
+ "aiHits": 55065,
  "aiEngines": 16,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10025,
+   "hits": 10061,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 26
+    },
+    {
+     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
+     "hits": 15
     },
     {
      "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
@@ -66,10 +70,6 @@
     },
     {
      "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-03-08-delegation-is-a-skill.html",
      "hits": 15
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6270,
+   "hits": 6271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5868,
-   "verifiedHits": 5857,
+   "hits": 5875,
+   "verifiedHits": 5864,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 2894,
-   "verifiedHits": 2881,
+   "hits": 2907,
+   "verifiedHits": 2894,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1414,
+   "hits": 1415,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1229,
-   "verifiedHits": 1218,
+   "hits": 1232,
+   "verifiedHits": 1221,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -571,6 +571,39 @@
    "verifiable": false
   },
   {
+   "name": "YisouSpider",
+   "label": "Yisou",
+   "category": "search",
+   "home": "https://www.yisou.com",
+   "hits": 153,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-12",
+   "topPaths": [
+    {
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/tool-choice-auto-vs-required-vs-forced.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/human-in-the-loop-approval-gate-agent-tool-calls.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/best-vector-database-for-windows-local-rag.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/2026-06-22-mcp-authorization-oauth.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "YouBot",
    "label": "You.com",
    "category": "ai",
@@ -599,39 +632,6 @@
     {
      "path": "/posts/expose-agent-as-mcp-server.html",
      "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "YisouSpider",
-   "label": "Yisou",
-   "category": "search",
-   "home": "https://www.yisou.com",
-   "hits": 148,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-12",
-   "topPaths": [
-    {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/tool-choice-auto-vs-required-vs-forced.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/human-in-the-loop-approval-gate-agent-tool-calls.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/best-vector-database-for-windows-local-rag.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-06-22-mcp-authorization-oauth.html",
-     "hits": 2
     }
    ],
    "verifiable": false
