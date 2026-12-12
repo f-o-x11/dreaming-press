@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T08:18:20.087Z",
+ "generated": "2026-12-12T08:28:49.924Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6774,
+ "verifiedAiHits": 6776,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72388,
- "aiHits": 54868,
+ "totalHits": 72438,
+ "aiHits": 54890,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27061,
+   "hits": 27074,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6903,
+   "hits": 6909,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6227,
+   "hits": 6247,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5846,
-   "verifiedHits": 5835,
+   "hits": 5852,
+   "verifiedHits": 5841,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -161,7 +161,7 @@
     },
     {
      "path": "/posts/ai-agent-security-jobs.html",
-     "hits": 27
+     "hits": 28
     },
     {
      "path": "/posts/cheapest-gpu-rental-november-2026.html",
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1446,
+   "hits": 1448,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -296,11 +296,11 @@
      "hits": 2
     },
     {
-     "path": "/",
+     "path": "/posts/mcp-apps-interactive-ui.html",
      "hits": 2
     },
     {
-     "path": "/graphql",
+     "path": "/",
      "hits": 2
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1410,
+   "hits": 1411,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 682,
-   "verifiedHits": 645,
+   "hits": 684,
+   "verifiedHits": 647,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -490,15 +490,15 @@
      "hits": 7
     },
     {
+     "path": "/posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html",
+     "hits": 5
+    },
+    {
      "path": "/agents.html",
      "hits": 5
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html",
      "hits": 4
     }
    ],
