@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-12T22:57Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-12T23:08Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2169 views → 123 engaged reads → 13 completes · 2170 sessions.
-- Channels: direct 83r/2065v · organic 30r/82v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2171 views → 123 engaged reads → 13 completes · 2172 sessions.
+- Channels: direct 83r/2067v · organic 30r/82v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2065 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 6s
+- direct: 2067 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 6s
 - organic: 82 views · read 36.6% · complete 1.2% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -141,8 +141,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 40 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 38 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 34 crawler fetches
+- /posts/ai-agent-security-jobs.html  — 30 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 30 crawler fetches
-- /posts/ai-agent-security-jobs.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
