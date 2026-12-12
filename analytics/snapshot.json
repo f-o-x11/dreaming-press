@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-12T00:22:50.288Z",
+ "generated": "2026-12-12T00:33:20.509Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 0,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2143,
+  "views": 2140,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2143
+  "sessions": 2141
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2042,
+   "views": 2040,
    "reads": 84,
-   "sessions": 2066
+   "sessions": 2065
   },
   {
    "channel": "organic",
-   "views": 80,
+   "views": 79,
    "reads": 31,
-   "sessions": 79
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2042,
+   "views": 2040,
    "reads": 84,
    "completes": 10,
-   "sessions": 2066,
+   "sessions": 2065,
    "read_rate": 0.041,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 80,
+   "views": 79,
    "reads": 31,
    "completes": 1,
-   "sessions": 79,
-   "read_rate": 0.388,
+   "sessions": 78,
+   "read_rate": 0.392,
    "complete_rate": 0.013,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1781,
+   "views": 1778,
    "reads": 112,
-   "sessions": 1768
+   "sessions": 1766
   },
   {
    "device": "mobile",
@@ -676,13 +676,6 @@
    "avg_dwell_sec": 55
   },
   {
-   "path": "/tools",
-   "views": 7,
-   "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 8
-  },
-  {
    "path": "/topics/:topic",
    "views": 7,
    "reads": 0,
@@ -711,6 +704,13 @@
    "avg_dwell_sec": 3
   },
   {
+   "path": "/tools",
+   "views": 5,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": 8
+  },
+  {
    "path": "/apps",
    "views": 4,
    "reads": 0,
@@ -726,8 +726,8 @@
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 36,
-   "sessions": 36
+   "hits": 35,
+   "sessions": 35
   },
   {
    "ref": "https://duckduckgo.com/",
