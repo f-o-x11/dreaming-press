@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-12T17:04Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-12T17:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 364 views, 0 reads, 368 sessions, avg 8s
+- /stack/:tool — 363 views, 0 reads, 367 sessions, avg 8s
 - / — 48 views, 0 reads, 86 sessions, avg 5s
 - /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
@@ -90,7 +90,7 @@ sample size dwarfs the engaged-read counts below.
 - /dashboard  — 12 retrieval fetches
 
 Per engine:
-- PerplexityBot (2286 verified): / ×19 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×16
+- PerplexityBot (2289 verified): / ×19 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×16
 - OAI-SearchBot (1244 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×112 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×37 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (668 verified): / ×500 · /about.html ×7 · /posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html ×6
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (243 of 461 phrases have NO post, 5h ago)
+## Uncovered search demand (243 of 461 phrases have NO post, 6h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -129,7 +129,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7116 confirmed AI-engine fetches (GPTBot (OpenAI) 2918, Perplexity 2286, ChatGPT Search (OpenAI) 1244, ChatGPT (user browsing) 668).
+The real answer engines are crawling us — IP-verified: 7119 confirmed AI-engine fetches (GPTBot (OpenAI) 2918, Perplexity 2289, ChatGPT Search (OpenAI) 1244, ChatGPT (user browsing) 668).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 319 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
