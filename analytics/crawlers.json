@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T07:25:59.807Z",
+ "generated": "2026-12-12T07:36:27.205Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6774,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72250,
- "aiHits": 54786,
+ "totalHits": 72271,
+ "aiHits": 54794,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27001,
+   "hits": 27007,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5829,
-   "verifiedHits": 5818,
+   "hits": 5831,
+   "verifiedHits": 5820,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1441,
+   "hits": 1443,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -286,6 +286,10 @@
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
      "hits": 3
+    },
+    {
+     "path": "/posts/chroma-vs-lancedb.html",
+     "hits": 2
     },
     {
      "path": "/",
@@ -297,10 +301,6 @@
     },
     {
      "path": "/stack/amp",
-     "hits": 2
-    },
-    {
-     "path": "/stack/chroma",
      "hits": 2
     }
    ],
@@ -377,7 +377,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1109,
+   "hits": 1111,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -388,7 +388,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 115
+     "hits": 116
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
@@ -410,8 +410,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 783,
-   "verifiedHits": 496,
+   "hits": 785,
+   "verifiedHits": 498,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -608,7 +608,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 130,
+   "hits": 137,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-12",
@@ -622,15 +622,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/human-in-the-loop-approval-gate-agent-tool-calls.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/best-vector-database-for-windows-local-rag.html",
      "hits": 2
     },
     {
      "path": "/posts/2026-06-22-mcp-authorization-oauth.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ollama-0-32-6-openai-streaming-parity-local-agents.html",
      "hits": 2
     }
    ],
