@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T09:40:50.120Z",
+ "generated": "2026-12-12T09:51:20.193Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6801,
+ "verifiedAiHits": 6802,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72719,
- "aiHits": 55106,
+ "totalHits": 72818,
+ "aiHits": 55174,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27141,
+   "hits": 27153,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10092,
+   "hits": 10136,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -61,15 +61,15 @@
      "hits": 15
     },
     {
+     "path": "/posts/2026-07-16-founders-wire-mcp-stateless-rc-china-law-effect.html",
+     "hits": 15
+    },
+    {
+     "path": "/posts/2026-06-21-tavily-vs-exa-vs-linkup-web-search.html",
+     "hits": 15
+    },
+    {
      "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-21-litellm-vs-portkey-vs-tensorzero.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
      "hits": 15
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6926,
+   "hits": 6931,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6271,
+   "hits": 6293,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5875,
-   "verifiedHits": 5864,
+   "hits": 5880,
+   "verifiedHits": 5869,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1448,
+   "hits": 1452,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -300,7 +300,7 @@
      "hits": 2
     },
     {
-     "path": "/",
+     "path": "/posts/mcp-deprecation-policy-12-month-guarantee.html",
      "hits": 2
     }
    ],
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1232,
-   "verifiedHits": 1221,
+   "hits": 1233,
+   "verifiedHits": 1222,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1120,
+   "hits": 1123,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 196
+     "hits": 197
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -400,7 +400,7 @@
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 38
+     "hits": 39
     }
    ],
    "verifiable": false
@@ -509,7 +509,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 669,
+   "hits": 672,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
