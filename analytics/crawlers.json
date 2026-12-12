@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T10:22:19.937Z",
+ "generated": "2026-12-12T10:32:30.631Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6808,
+ "verifiedAiHits": 6810,
  "logsScanned": 30,
  "windowStart": "2026-11-28",
  "windowEnd": "2026-12-12",
- "totalHits": 72982,
- "aiHits": 55315,
+ "totalHits": 73190,
+ "aiHits": 55512,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27191,
+   "hits": 27196,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10170,
+   "hits": 10295,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -57,20 +57,20 @@
      "hits": 26
     },
     {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
-     "hits": 15
-    },
-    {
      "path": "/posts/2026-07-16-founders-wire-mcp-stateless-rc-china-law-effect.html",
-     "hits": 15
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-tavily-vs-exa-vs-linkup-web-search.html",
-     "hits": 15
+     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
-     "hits": 15
+     "path": "/posts/2026-07-28-founders-wire-mcp-final-amodei-open-weights-enigma.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-08-01-founders-wire-moonshot-35b-openai-opens-academics-qwen-flash.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6948,
+   "hits": 6954,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6294,
+   "hits": 6300,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5891,
-   "verifiedHits": 5880,
+   "hits": 5892,
+   "verifiedHits": 5881,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -245,8 +245,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2051,
-   "verifiedHits": 2039,
+   "hits": 2053,
+   "verifiedHits": 2041,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1461,
+   "hits": 1463,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 780,
+   "hits": 782,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
@@ -476,7 +476,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 713,
+   "hits": 772,
    "verifiedHits": 0,
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-12",
