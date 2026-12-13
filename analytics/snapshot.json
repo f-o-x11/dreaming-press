@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T16:33:50.296Z",
+ "generated": "2026-12-13T16:44:20.293Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 6,
   "avgTimeSec": 15,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2224,
-  "reads": 127,
+  "views": 2223,
+  "reads": 126,
   "completes": 13,
   "plays": 4,
   "sessions": 2241
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 33,
-   "sessions": 85
+   "views": 87,
+   "reads": 32,
+   "sessions": 84
   },
   {
    "channel": "referral",
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 88,
-   "reads": 33,
+   "views": 87,
+   "reads": 32,
    "completes": 1,
-   "sessions": 85,
-   "read_rate": 0.375,
+   "sessions": 84,
+   "read_rate": 0.368,
    "complete_rate": 0.011,
    "pages_per_session": 1.04,
    "median_dwell_sec": null
@@ -254,8 +254,8 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1856,
-   "reads": 115,
+   "views": 1855,
+   "reads": 114,
    "sessions": 1832
   },
   {
@@ -272,8 +272,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 12,
+   "views": 13,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -464,8 +464,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 12,
+   "views": 13,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -521,16 +521,6 @@
  ],
  "topViews": [
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 12,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -538,6 +528,16 @@
    "author": "dex",
    "views": 14,
    "reads": 10,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 11,
    "plays": 0
   },
   {
@@ -730,14 +730,14 @@
  ],
  "referrers": [
   {
-   "ref": "https://www.bing.com/",
-   "hits": 43,
-   "sessions": 22
-  },
-  {
    "ref": "https://www.google.com/",
    "hits": 41,
    "sessions": 41
+  },
+  {
+   "ref": "https://www.bing.com/",
+   "hits": 41,
+   "sessions": 21
   },
   {
    "ref": "https://duckduckgo.com/",
