@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T01:33:39.900Z",
+ "generated": "2026-12-13T01:43:50.041Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7176,
+ "verifiedAiHits": 7177,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72168,
- "aiHits": 54601,
+ "totalHits": 72185,
+ "aiHits": 54608,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26381,
+   "hits": 26386,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5762,
-   "verifiedHits": 5751,
+   "hits": 5764,
+   "verifiedHits": 5753,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1452,
+   "hits": 1455,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -300,7 +300,7 @@
      "hits": 2
     },
     {
-     "path": "/posts/chroma-vs-lancedb.html",
+     "path": "/posts/claude-agent-sdk-subscription-billing-change.html",
      "hits": 2
     }
    ],
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1125,
+   "hits": 1126,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 679,
-   "verifiedHits": 642,
+   "hits": 680,
+   "verifiedHits": 643,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/",
-     "hits": 474
+     "hits": 475
     },
     {
      "path": "/about.html",
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 249,
+   "hits": 254,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-13",
