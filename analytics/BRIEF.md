@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-13T17:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-13T17:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2225 views → 126 engaged reads → 13 completes · 2244 sessions.
+- Funnel: 2225 views → 126 engaged reads → 13 completes · 2246 sessions.
 - Channels: direct 84r/2117v · organic 32r/86v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, m.baidu.com, f-cols, legal-links.
@@ -56,7 +56,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 358 views, 0 reads, 362 sessions, avg 7s
 - / — 45 views, 0 reads, 82 sessions, avg 5s
-- /build — 37 views, 0 reads, 37 sessions
+- /build — 36 views, 0 reads, 36 sessions
 - /best/:cat — 32 views, 0 reads, 29 sessions, avg 13s
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 4s
 - /submit.html — 29 views, 1 reads, 27 sessions, avg 20s
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (243 of 461 phrases have NO post, 29h ago)
+## Uncovered search demand (243 of 461 phrases have NO post, 30h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
