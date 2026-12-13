@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T01:23:10.270Z",
+ "generated": "2026-12-13T01:33:40.190Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 23,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2186,
-  "reads": 126,
+  "views": 2185,
+  "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2185
+  "sessions": 2183
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2080,
+   "views": 2079,
    "reads": 84,
-   "sessions": 2102
+   "sessions": 2101
   },
   {
    "channel": "organic",
    "views": 84,
-   "reads": 32,
-   "sessions": 83
+   "reads": 31,
+   "sessions": 82
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2080,
+   "views": 2079,
    "reads": 84,
    "completes": 10,
-   "sessions": 2102,
+   "sessions": 2101,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -79,12 +79,12 @@
   {
    "channel": "organic",
    "views": 84,
-   "reads": 32,
+   "reads": 31,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.381,
+   "sessions": 82,
+   "read_rate": 0.369,
    "complete_rate": 0.012,
-   "pages_per_session": 1.01,
+   "pages_per_session": 1.02,
    "median_dwell_sec": null
   },
   {
@@ -254,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1819,
+   "views": 1818,
    "reads": 113,
-   "sessions": 1793
+   "sessions": 1792
   },
   {
    "device": "mobile",
    "views": 367,
-   "reads": 13,
-   "sessions": 392
+   "reads": 12,
+   "sessions": 391
   }
  ],
  "topContent": [
@@ -714,14 +714,14 @@
    "avg_dwell_sec": 7
   },
   {
-   "path": "/authors/priya",
-   "views": 5,
+   "path": "/apps",
+   "views": 4,
    "reads": 0,
-   "sessions": 5,
+   "sessions": 4,
    "avg_dwell_sec": null
   },
   {
-   "path": "/apps",
+   "path": "/authors/priya",
    "views": 4,
    "reads": 0,
    "sessions": 4,
@@ -741,8 +741,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 19,
-   "sessions": 11
+   "hits": 18,
+   "sessions": 10
   },
   {
    "ref": "https://search.brave.com/",
