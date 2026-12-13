@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T00:41:29.854Z",
+ "generated": "2026-12-13T00:51:49.873Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7172,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72054,
- "aiHits": 54526,
+ "totalHits": 72084,
+ "aiHits": 54546,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26325,
+   "hits": 26341,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,14 +47,14 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10434,
+   "hits": 10436,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6268,
+   "hits": 6271,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5743,
-   "verifiedHits": 5732,
+   "hits": 5748,
+   "verifiedHits": 5737,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1450,
+   "hits": 1451,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -296,11 +296,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/chroma-vs-lancedb.html",
+     "path": "/compare/pydantic-ai-vs-langgraph",
      "hits": 2
     },
     {
-     "path": "/posts/openai-agents-sdk-0-18-hosted-multi-agent-beta.html",
+     "path": "/posts/chroma-vs-lancedb.html",
      "hits": 2
     }
    ],
@@ -344,14 +344,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1120,
+   "hits": 1122,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 188
+     "hits": 189
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -476,10 +476,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 765,
+   "hits": 766,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/authors/dex",
