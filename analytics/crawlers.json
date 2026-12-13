@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T12:25:05.024Z",
+ "generated": "2026-12-13T12:35:05.721Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7515,
+ "verifiedAiHits": 7517,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 75018,
- "aiHits": 56810,
+ "totalHits": 75095,
+ "aiHits": 56883,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27148,
+   "hits": 27156,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11308,
+   "hits": 11365,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6944,
+   "hits": 6948,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6454,
+   "hits": 6455,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5971,
-   "verifiedHits": 5960,
+   "hits": 5973,
+   "verifiedHits": 5962,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1222,
-   "verifiedHits": 1211,
+   "hits": 1223,
+   "verifiedHits": 1212,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1160,
+   "hits": 1161,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -362,12 +362,12 @@
      "hits": 45
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 42
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 41
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 42
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 814,
+   "hits": 815,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 694,
-   "verifiedHits": 657,
+   "hits": 695,
+   "verifiedHits": 658,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/",
-     "hits": 484
+     "hits": 485
     },
     {
      "path": "/about.html",
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 612,
+   "hits": 613,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
