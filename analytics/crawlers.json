@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T02:35:50.076Z",
+ "generated": "2026-12-13T02:46:19.977Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7179,
+ "verifiedAiHits": 7180,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72363,
- "aiHits": 54701,
+ "totalHits": 72395,
+ "aiHits": 54711,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26468,
+   "hits": 26476,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6309,
+   "hits": 6313,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5777,
-   "verifiedHits": 5766,
+   "hits": 5780,
+   "verifiedHits": 5769,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1460,
+   "hits": 1464,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1130,
+   "hits": 1131,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -476,7 +476,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 768,
+   "hits": 769,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 681,
-   "verifiedHits": 644,
+   "hits": 682,
+   "verifiedHits": 645,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/",
-     "hits": 476
+     "hits": 477
     },
     {
      "path": "/about.html",
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 274,
+   "hits": 284,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-13",
@@ -585,19 +585,19 @@
      "hits": 4
     },
     {
+     "path": "/posts/webhooks-vs-polling-for-long-running-agent-tasks",
+     "hits": 2
+    },
+    {
+     "path": "/posts/webhooks-vs-polling-for-long-running-agent-tasks.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/tool-choice-auto-vs-required-vs-forced.html",
      "hits": 2
     },
     {
      "path": "/posts/human-in-the-loop-approval-gate-agent-tool-calls.html",
-     "hits": 2
-    },
-    {
-     "path": "/stack/deepinfra",
-     "hits": 2
-    },
-    {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 2
     }
    ],
