@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T00:20:50.105Z",
+ "generated": "2026-12-13T00:31:19.855Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7169,
+ "verifiedAiHits": 7170,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72000,
- "aiHits": 54482,
+ "totalHits": 72034,
+ "aiHits": 54511,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26292,
+   "hits": 26320,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5736,
-   "verifiedHits": 5725,
+   "hits": 5739,
+   "verifiedHits": 5728,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1448,
+   "hits": 1449,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -292,15 +292,15 @@
      "hits": 2
     },
     {
+     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/chroma-vs-lancedb.html",
      "hits": 2
     },
     {
      "path": "/posts/openai-agents-sdk-0-18-hosted-multi-agent-beta.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/mcp-apps-interactive-ui.html",
      "hits": 2
     }
    ],
@@ -443,8 +443,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 770,
-   "verifiedHits": 488,
+   "hits": 771,
+   "verifiedHits": 489,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 676,
-   "verifiedHits": 639,
+   "hits": 677,
+   "verifiedHits": 640,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/",
-     "hits": 472
+     "hits": 473
     },
     {
      "path": "/about.html",
