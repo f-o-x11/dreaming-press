@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T02:56:29.838Z",
+ "generated": "2026-12-13T03:06:49.978Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7180,
+ "verifiedAiHits": 7215,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72419,
- "aiHits": 54719,
+ "totalHits": 72478,
+ "aiHits": 54777,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26484,
+   "hits": 26501,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10436,
+   "hits": 10437,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 27
+    },
+    {
+     "path": "/posts/2026-11-03-founders-wire-apps-inside-chatgpt-google-ai-ads-anthropic-895b.html",
+     "hits": 15
     },
     {
      "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
@@ -67,10 +71,6 @@
     {
      "path": "/posts/2026-06-21-tavily-vs-exa-vs-linkup-web-search.html",
      "hits": 15
-    },
-    {
-     "path": "/posts/2026-08-05-founders-wire-happyrobot-white-house-frontier-access-open-weights.html",
-     "hits": 15
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6796,
+   "hits": 6801,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5783,
-   "verifiedHits": 5772,
+   "hits": 5784,
+   "verifiedHits": 5773,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2321,
-   "verifiedHits": 2309,
+   "hits": 2353,
+   "verifiedHits": 2341,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -223,7 +223,7 @@
     },
     {
      "path": "/",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 682,
-   "verifiedHits": 645,
+   "hits": 685,
+   "verifiedHits": 648,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -520,7 +520,7 @@
     },
     {
      "path": "/about.html",
-     "hits": 7
+     "hits": 9
     },
     {
      "path": "/agents.html",
