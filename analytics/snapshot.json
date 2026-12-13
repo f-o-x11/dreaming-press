@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:05:00.086Z",
+ "generated": "2026-12-13T07:15:05.508Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -9,10 +9,10 @@
  },
  "funnel": {
   "views": 2188,
-  "reads": 125,
+  "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2200
+  "sessions": 2199
  },
  "channels": [
   {
@@ -24,8 +24,8 @@
   {
    "channel": "organic",
    "views": 83,
-   "reads": 31,
-   "sessions": 82
+   "reads": 30,
+   "sessions": 81
   },
   {
    "channel": "referral",
@@ -79,12 +79,12 @@
   {
    "channel": "organic",
    "views": 83,
-   "reads": 31,
+   "reads": 30,
    "completes": 1,
-   "sessions": 82,
-   "read_rate": 0.373,
+   "sessions": 81,
+   "read_rate": 0.361,
    "complete_rate": 0.012,
-   "pages_per_session": 1.01,
+   "pages_per_session": 1.02,
    "median_dwell_sec": null
   },
   {
@@ -255,8 +255,8 @@
   {
    "device": "desktop",
    "views": 1821,
-   "reads": 113,
-   "sessions": 1799
+   "reads": 112,
+   "sessions": 1798
   },
   {
    "device": "mobile",
@@ -337,16 +337,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "gpu-rental-price-october-2026",
    "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
@@ -383,6 +373,16 @@
    "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
    "views": 7,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 2,
    "plays": 0
   },
@@ -746,8 +746,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 10,
-   "sessions": 6
+   "hits": 9,
+   "sessions": 5
   },
   {
    "ref": "https://l.meta.ai/",
