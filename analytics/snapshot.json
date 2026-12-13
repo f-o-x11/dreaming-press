@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T01:02:20.243Z",
+ "generated": "2026-12-13T01:12:50.232Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 4,
   "todayReads": 3,
-  "avgTimeSec": 69,
+  "avgTimeSec": 27,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2180,
+  "views": 2185,
   "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 2179
+  "sessions": 2183
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2075,
+   "views": 2079,
    "reads": 84,
-   "sessions": 2096
+   "sessions": 2100
   },
   {
    "channel": "organic",
-   "views": 83,
+   "views": 84,
    "reads": 32,
-   "sessions": 82
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 7
+   "sessions": 8
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2075,
+   "views": 2079,
    "reads": 84,
    "completes": 10,
-   "sessions": 2096,
+   "sessions": 2100,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 83,
+   "views": 84,
    "reads": 32,
    "completes": 1,
-   "sessions": 82,
-   "read_rate": 0.386,
+   "sessions": 83,
+   "read_rate": 0.381,
    "complete_rate": 0.012,
    "pages_per_session": 1.01,
    "median_dwell_sec": null
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 7,
+   "sessions": 8,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -206,6 +206,11 @@
    "sessions": 1
   },
   {
+   "surface": "mtabbar",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "cited-list",
    "clicks": 1,
    "sessions": 1
@@ -249,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1816,
+   "views": 1817,
    "reads": 113,
-   "sessions": 1790
+   "sessions": 1791
   },
   {
    "device": "mobile",
-   "views": 364,
+   "views": 368,
    "reads": 13,
-   "sessions": 389
+   "sessions": 392
   }
  ],
  "topContent": [
@@ -702,18 +707,18 @@
    "avg_dwell_sec": null
   },
   {
+   "path": "/tools",
+   "views": 6,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": 7
+  },
+  {
    "path": "/authors/priya",
    "views": 5,
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/tools",
-   "views": 5,
-   "reads": 0,
-   "sessions": 5,
-   "avg_dwell_sec": 7
   },
   {
    "path": "/apps",
@@ -741,8 +746,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 10,
-   "sessions": 5
+   "hits": 11,
+   "sessions": 6
   },
   {
    "ref": "https://l.meta.ai/",
