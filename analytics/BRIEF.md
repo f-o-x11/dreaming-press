@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-13T05:31Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-13T05:42Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2087 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 6s
+- direct: 2087 views · read 4.0% · complete 0.5% · 0.99 pages/session · median 7s
 - organic: 84 views · read 36.9% · complete 1.2% · 1.02 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 361 views, 0 reads, 365 sessions, avg 8s
+- /stack/:tool — 362 views, 0 reads, 366 sessions, avg 8s
 - / — 47 views, 0 reads, 83 sessions, avg 5s
 - /build — 39 views, 0 reads, 39 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
@@ -91,7 +91,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2341 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×19 · /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html ×15
-- OAI-SearchBot (1194 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×108 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
+- OAI-SearchBot (1196 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×108 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
 - ChatGPT-User (649 verified): / ×478 · /about.html ×9 · /agents.html ×6
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -129,7 +129,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7222 confirmed AI-engine fetches (GPTBot (OpenAI) 3038, Perplexity 2341, ChatGPT Search (OpenAI) 1194, ChatGPT (user browsing) 649).
+The real answer engines are crawling us — IP-verified: 7224 confirmed AI-engine fetches (GPTBot (OpenAI) 3038, Perplexity 2341, ChatGPT Search (OpenAI) 1196, ChatGPT (user browsing) 649).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 302 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 205 crawler fetches
