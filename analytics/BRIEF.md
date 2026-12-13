@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-13T06:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-13T07:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2189 views → 125 engaged reads → 13 completes · 2200 sessions.
-- Channels: direct 84r/2083v · organic 31r/84v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2188 views → 125 engaged reads → 13 completes · 2200 sessions.
+- Channels: direct 84r/2083v · organic 31r/83v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, m.baidu.com, f-cols, legal-links.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -24,7 +24,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
 - direct: 2083 views · read 4.0% · complete 0.5% · 0.98 pages/session · median 7s
-- organic: 84 views · read 36.9% · complete 1.2% · 1.02 pages/session · median ?s
+- organic: 83 views · read 37.3% · complete 1.2% · 1.01 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
 - ai: 4 views · read 50.0% · complete 25.0% · 1 pages/session · median 26s
@@ -40,8 +40,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
 - [stack] "AI Agent Frameworks: What Actually Changed This Fall (October 2026)" — 3 reads, 9 views, 0 listens
-- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 6 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
+- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 5 views, 0 listens
 - [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 3 reads, 5 views, 0 listens
 - [stack] "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial" — 3 reads, 3 views, 0 listens
 
@@ -140,8 +140,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 42 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 33 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 33 crawler fetches
+- /posts/ai-agent-security-jobs.html  — 30 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 30 crawler fetches
-- /posts/ai-agent-security-jobs.html  — 29 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
