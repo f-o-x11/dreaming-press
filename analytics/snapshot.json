@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-13T08:06:20.294Z",
+ "generated": "2026-12-13T08:16:50.166Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 13,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2190,
+  "views": 2193,
   "reads": 124,
   "completes": 13,
   "plays": 4,
-  "sessions": 2201
+  "sessions": 2204
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2085,
+   "views": 2088,
    "reads": 84,
-   "sessions": 2120
+   "sessions": 2123
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2085,
+   "views": 2088,
    "reads": 84,
    "completes": 10,
-   "sessions": 2120,
+   "sessions": 2123,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.98,
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1822,
+   "views": 1825,
    "reads": 112,
-   "sessions": 1799
+   "sessions": 1802
   },
   {
    "device": "mobile",
@@ -591,6 +591,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "discovery-loop-jeff-dean-ai-for-science-founder-opportunity-map",
    "title": "Jeff Dean Left Google to Build a 'Discovery Loop.' The Real Story Is the Category He Just Made Fundable",
    "section": "wire",
@@ -608,16 +618,6 @@
    "author": "dex",
    "views": 8,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 5,
    "plays": 0
   }
  ],
