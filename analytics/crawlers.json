@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T05:00:50.032Z",
+ "generated": "2026-12-13T05:11:08.847Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7220,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72715,
- "aiHits": 54933,
+ "totalHits": 72748,
+ "aiHits": 54951,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26623,
+   "hits": 26638,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6327,
+   "hits": 6333,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5831,
-   "verifiedHits": 5820,
+   "hits": 5838,
+   "verifiedHits": 5827,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1485,
+   "hits": 1487,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1135,
+   "hits": 1136,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 580,
+   "hits": 582,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -552,19 +552,19 @@
      "hits": 6
     },
     {
+     "path": "/posts/why-ai-agents-fail-in-production",
+     "hits": 2
+    },
+    {
+     "path": "/posts/why-ai-agents-fail-in-production.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/companion-law-goes-global-china-california-new-york.md",
      "hits": 2
     },
     {
      "path": "/posts/how-to-authenticate-an-ai-agent-identity.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/agent-tooling-moved-state-out-of-the-request-july-2026.md",
-     "hits": 2
-    },
-    {
-     "path": "/compare/pipedream-connect-vs-merge-agent-handler",
      "hits": 2
     }
    ],
