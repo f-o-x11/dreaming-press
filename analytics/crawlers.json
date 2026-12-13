@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T03:48:19.998Z",
+ "generated": "2026-12-13T03:58:49.854Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7217,
+ "verifiedAiHits": 7218,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 72567,
- "aiHits": 54839,
+ "totalHits": 72587,
+ "aiHits": 54851,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26552,
+   "hits": 26563,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5798,
-   "verifiedHits": 5787,
+   "hits": 5804,
+   "verifiedHits": 5793,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1475,
+   "hits": 1477,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -311,14 +311,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1200,
-   "verifiedHits": 1189,
+   "hits": 1201,
+   "verifiedHits": 1190,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 107
+     "hits": 108
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
