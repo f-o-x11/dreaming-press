@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-13T05:42:00.250Z",
+ "generated": "2026-12-13T05:52:30.184Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 4,
   "todayReads": 3,
-  "avgTimeSec": 16,
+  "avgTimeSec": 14,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2193,
+  "views": 2191,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2198
+  "sessions": 2199
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2087,
+   "views": 2085,
    "reads": 84,
-   "sessions": 2116
+   "sessions": 2117
   },
   {
    "channel": "organic",
@@ -67,14 +67,14 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2087,
+   "views": 2085,
    "reads": 84,
    "completes": 10,
-   "sessions": 2116,
+   "sessions": 2117,
    "read_rate": 0.04,
    "complete_rate": 0.005,
-   "pages_per_session": 0.99,
-   "median_dwell_sec": 7
+   "pages_per_session": 0.98,
+   "median_dwell_sec": 6
   },
   {
    "channel": "organic",
@@ -254,13 +254,13 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1825,
+   "views": 1824,
    "reads": 113,
-   "sessions": 1800
+   "sessions": 1801
   },
   {
    "device": "mobile",
-   "views": 368,
+   "views": 367,
    "reads": 12,
    "sessions": 398
   }
@@ -601,16 +601,6 @@
    "plays": 0
   },
   {
-   "slug": "local-llm-for-coding-on-your-own-machine",
-   "title": "Local LLM for Coding: The Best Models to Run on Your Own Machine (August 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "one-skill-md-five-coding-agents-portability",
    "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
@@ -619,19 +609,29 @@
    "views": 8,
    "reads": 0,
    "plays": 0
+  },
+  {
+   "slug": "opencode-vs-claude-code",
+   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 362,
+   "views": 363,
    "reads": 0,
-   "sessions": 366,
-   "avg_dwell_sec": 8
+   "sessions": 367,
+   "avg_dwell_sec": 7
   },
   {
    "path": "/",
-   "views": 47,
+   "views": 46,
    "reads": 0,
    "sessions": 83,
    "avg_dwell_sec": 5
@@ -651,18 +651,18 @@
    "avg_dwell_sec": 13
   },
   {
-   "path": "/submit.html",
-   "views": 30,
-   "reads": 1,
-   "sessions": 28,
-   "avg_dwell_sec": 21
-  },
-  {
    "path": "/compare/:pair",
    "views": 29,
    "reads": 0,
    "sessions": 29,
    "avg_dwell_sec": 4
+  },
+  {
+   "path": "/submit.html",
+   "views": 29,
+   "reads": 1,
+   "sessions": 27,
+   "avg_dwell_sec": 23
   },
   {
    "path": "/agents.html",
