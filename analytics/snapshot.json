@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T10:41:50.172Z",
+ "generated": "2026-12-13T10:52:20.291Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 3,
   "todayReads": 4,
-  "avgTimeSec": 13,
+  "avgTimeSec": 14,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2205,
+  "views": 2208,
   "reads": 125,
   "completes": 13,
   "plays": 4,
-  "sessions": 2217
+  "sessions": 2220
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2099,
+   "views": 2100,
    "reads": 84,
-   "sessions": 2136
+   "sessions": 2138
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 86,
    "reads": 31,
-   "sessions": 81
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2099,
+   "views": 2100,
    "reads": 84,
    "completes": 10,
-   "sessions": 2136,
+   "sessions": 2138,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.98,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 86,
    "reads": 31,
    "completes": 1,
-   "sessions": 81,
-   "read_rate": 0.369,
+   "sessions": 83,
+   "read_rate": 0.36,
    "complete_rate": 0.012,
    "pages_per_session": 1.04,
    "median_dwell_sec": null
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1837,
+   "views": 1840,
    "reads": 113,
-   "sessions": 1812
+   "sessions": 1815
   },
   {
    "device": "mobile",
@@ -382,7 +382,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 5,
+   "views": 6,
    "reads": 2,
    "plays": 0
   },
@@ -731,8 +731,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 39,
-   "sessions": 39
+   "hits": 40,
+   "sessions": 40
   },
   {
    "ref": "https://www.bing.com/",
@@ -746,8 +746,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 9,
-   "sessions": 5
+   "hits": 10,
+   "sessions": 6
   },
   {
    "ref": "https://l.meta.ai/",
