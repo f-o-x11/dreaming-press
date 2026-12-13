@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T00:31:20.179Z",
+ "generated": "2026-12-13T00:41:30.134Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 1,
+  "readersNow": 4,
+  "todayReads": 3,
   "avgTimeSec": 69,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2179,
-  "reads": 124,
+  "views": 2182,
+  "reads": 126,
   "completes": 13,
   "plays": 4,
-  "sessions": 2180
+  "sessions": 2182
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2076,
+   "views": 2077,
    "reads": 84,
-   "sessions": 2098
+   "sessions": 2099
   },
   {
    "channel": "organic",
-   "views": 81,
-   "reads": 30,
-   "sessions": 81
+   "views": 83,
+   "reads": 32,
+   "sessions": 82
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2076,
+   "views": 2077,
    "reads": 84,
    "completes": 10,
-   "sessions": 2098,
+   "sessions": 2099,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.99,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 81,
-   "reads": 30,
+   "views": 83,
+   "reads": 32,
    "completes": 1,
-   "sessions": 81,
-   "read_rate": 0.37,
+   "sessions": 82,
+   "read_rate": 0.386,
    "complete_rate": 0.012,
-   "pages_per_session": 1,
+   "pages_per_session": 1.01,
    "median_dwell_sec": null
   },
   {
@@ -249,9 +249,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1815,
-   "reads": 111,
-   "sessions": 1791
+   "views": 1818,
+   "reads": 113,
+   "sessions": 1793
   },
   {
    "device": "mobile",
@@ -546,6 +546,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -573,16 +583,6 @@
    "author": "dex",
    "views": 9,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 1,
    "plays": 0
   },
   {
@@ -760,17 +760,17 @@
    "sessions": 2
   },
   {
+   "ref": "http://m.baidu.com/s?wd=stiffhsi",
+   "hits": 4,
+   "sessions": 1
+  },
+  {
    "ref": "f-cols",
    "hits": 4,
    "sessions": 3
   },
   {
    "ref": "legal-links",
-   "hits": 3,
-   "sessions": 1
-  },
-  {
-   "ref": "dash-range",
    "hits": 3,
    "sessions": 1
   }
