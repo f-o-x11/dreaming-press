@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T09:50:05.939Z",
+ "generated": "2026-12-13T10:00:29.935Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7281,
+ "verifiedAiHits": 7282,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 73515,
- "aiHits": 55458,
+ "totalHits": 73813,
+ "aiHits": 55751,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26969,
+   "hits": 26982,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10437,
+   "hits": 10716,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -58,19 +58,19 @@
     },
     {
      "path": "/posts/2026-11-03-founders-wire-apps-inside-chatgpt-google-ai-ads-anthropic-895b.html",
-     "hits": 15
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
-     "hits": 15
+     "path": "/posts/2026-09-03-founders-wire-gemini-38-flash-build-vs-buy-agent-reliability-wonderful.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-16-founders-wire-mcp-stateless-rc-china-law-effect.html",
-     "hits": 15
+     "path": "/posts/2026-06-20-two-ways-to-show-an-agent-a-page.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-tavily-vs-exa-vs-linkup-web-search.html",
-     "hits": 15
+     "path": "/posts/2026-09-20-founders-wire-raindrop-agent-monitoring-frontier-safety-standards-astra-for-law.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6422,
+   "hits": 6423,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5925,
-   "verifiedHits": 5914,
+   "hits": 5927,
+   "verifiedHits": 5916,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1212,
-   "verifiedHits": 1201,
+   "hits": 1213,
+   "verifiedHits": 1202,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 797,
+   "hits": 799,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
