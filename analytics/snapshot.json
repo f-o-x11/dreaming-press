@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T18:27:20.243Z",
+ "generated": "2026-12-13T18:37:50.255Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 6,
+  "readersNow": 4,
+  "todayReads": 7,
   "avgTimeSec": 15,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2229,
-  "reads": 126,
+  "views": 2227,
+  "reads": 127,
   "completes": 13,
   "plays": 4,
-  "sessions": 2252
+  "sessions": 2250
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2121,
-   "reads": 84,
-   "sessions": 2170
+   "views": 2118,
+   "reads": 85,
+   "sessions": 2167
   },
   {
    "channel": "organic",
-   "views": 86,
+   "views": 87,
    "reads": 32,
-   "sessions": 83
+   "sessions": 84
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2121,
-   "reads": 84,
+   "views": 2118,
+   "reads": 85,
    "completes": 10,
-   "sessions": 2170,
+   "sessions": 2167,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.98,
@@ -78,12 +78,12 @@
   },
   {
    "channel": "organic",
-   "views": 86,
+   "views": 87,
    "reads": 32,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.372,
-   "complete_rate": 0.012,
+   "sessions": 84,
+   "read_rate": 0.368,
+   "complete_rate": 0.011,
    "pages_per_session": 1.04,
    "median_dwell_sec": null
   },
@@ -254,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1860,
-   "reads": 114,
-   "sessions": 1836
+   "views": 1859,
+   "reads": 115,
+   "sessions": 1835
   },
   {
    "device": "mobile",
-   "views": 369,
+   "views": 368,
    "reads": 12,
-   "sessions": 416
+   "sessions": 415
   }
  ],
  "topContent": [
@@ -314,6 +314,16 @@
    "author": "dex",
    "views": 7,
    "reads": 5,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -373,16 +383,6 @@
    "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
    "author": "dex",
    "views": 7,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 2,
    "plays": 0
   },
@@ -499,22 +499,22 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 7,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
-   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "rosalinda",
-   "views": 6,
    "reads": 3,
    "plays": 0
   }
@@ -581,6 +581,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -609,31 +619,21 @@
    "views": 8,
    "reads": 0,
    "plays": 0
-  },
-  {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 0,
-   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 356,
+   "views": 353,
    "reads": 0,
-   "sessions": 360,
+   "sessions": 357,
    "avg_dwell_sec": 7
   },
   {
    "path": "/",
-   "views": 45,
+   "views": 44,
    "reads": 0,
-   "sessions": 82,
+   "sessions": 81,
    "avg_dwell_sec": 5
   },
   {
@@ -730,14 +730,14 @@
  ],
  "referrers": [
   {
+   "ref": "https://www.google.com/",
+   "hits": 41,
+   "sessions": 41
+  },
+  {
    "ref": "https://www.bing.com/",
    "hits": 41,
    "sessions": 21
-  },
-  {
-   "ref": "https://www.google.com/",
-   "hits": 40,
-   "sessions": 40
   },
   {
    "ref": "https://duckduckgo.com/",
