@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T10:52:20.020Z",
+ "generated": "2026-12-13T11:02:29.847Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7325,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 74269,
- "aiHits": 56146,
+ "totalHits": 74315,
+ "aiHits": 56184,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27028,
+   "hits": 27045,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11001,
+   "hits": 11019,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6441,
+   "hits": 6442,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5937,
-   "verifiedHits": 5926,
+   "hits": 5943,
+   "verifiedHits": 5932,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -344,14 +344,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1155,
+   "hits": 1157,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 192
+     "hits": 193
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 803,
+   "hits": 804,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 607,
+   "hits": 608,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
