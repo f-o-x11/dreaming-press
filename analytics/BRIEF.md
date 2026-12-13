@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-13T06:23Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-13T06:33Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2190 views → 125 engaged reads → 13 completes · 2199 sessions.
+- Funnel: 2190 views → 125 engaged reads → 13 completes · 2200 sessions.
 - Channels: direct 84r/2084v · organic 31r/84v · referral 5r/10v · social 2r/6v · ai 2r/4v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 2r/2v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: google.com, bing.com, duckduckgo.com, search.brave.com, l.meta.ai, doubao.com, qwant.com, m.baidu.com, f-cols, legal-links.
@@ -55,11 +55,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 363 views, 0 reads, 367 sessions, avg 7s
-- / — 46 views, 0 reads, 82 sessions, avg 5s
+- / — 45 views, 0 reads, 81 sessions, avg 5s
 - /build — 39 views, 0 reads, 39 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 4s
-- /submit.html — 28 views, 1 reads, 26 sessions, avg 23s
+- /submit.html — 27 views, 1 reads, 25 sessions, avg 23s
 - /agents.html — 14 views, 1 reads, 14 sessions, avg 47s
 - /alternatives/:tool — 13 views, 1 reads, 13 sessions, avg 33s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
