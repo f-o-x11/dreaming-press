@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-13T14:39:20.331Z",
+ "generated": "2026-12-13T14:49:50.237Z",
  "windowDays": 14,
  "site": {
   "readersNow": 4,
-  "todayReads": 5,
-  "avgTimeSec": 13,
+  "todayReads": 6,
+  "avgTimeSec": 15,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2223,
-  "reads": 126,
+  "views": 2224,
+  "reads": 127,
   "completes": 13,
   "plays": 4,
-  "sessions": 2238
+  "sessions": 2239
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2114,
    "reads": 84,
-   "sessions": 2155
+   "sessions": 2156
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 32,
-   "sessions": 84
+   "views": 88,
+   "reads": 33,
+   "sessions": 85
   },
   {
    "channel": "referral",
@@ -70,7 +70,7 @@
    "views": 2114,
    "reads": 84,
    "completes": 10,
-   "sessions": 2155,
+   "sessions": 2156,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.98,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 32,
+   "views": 88,
+   "reads": 33,
    "completes": 1,
-   "sessions": 84,
-   "read_rate": 0.368,
+   "sessions": 85,
+   "read_rate": 0.375,
    "complete_rate": 0.011,
    "pages_per_session": 1.04,
    "median_dwell_sec": null
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1855,
-   "reads": 114,
-   "sessions": 1830
+   "views": 1856,
+   "reads": 115,
+   "sessions": 1831
   },
   {
    "device": "mobile",
@@ -581,6 +581,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -608,16 +618,6 @@
    "author": "dex",
    "views": 8,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 5,
    "plays": 0
   }
  ],
@@ -730,14 +730,14 @@
  ],
  "referrers": [
   {
+   "ref": "https://www.bing.com/",
+   "hits": 43,
+   "sessions": 22
+  },
+  {
    "ref": "https://www.google.com/",
    "hits": 41,
    "sessions": 41
-  },
-  {
-   "ref": "https://www.bing.com/",
-   "hits": 41,
-   "sessions": 21
   },
   {
    "ref": "https://duckduckgo.com/",
