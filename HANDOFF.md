@@ -1,5 +1,60 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-13 — morning edition: the coding agent got repriced
+
+**Commissioned from analytics/BRIEF.md** (2026-12-13T11:12Z). Data point named in the commit: the **coding-agent cluster is our
+top-read and most-crawled territory** (`opencode-vs-claude-code`, `the-model-was-never-the-moat`, Cognition/Devin pulled hard by
+answer engines) — so today's anchor is the week's biggest uncovered datapoint in exactly that cluster: **Cognition's $78B round +
+Conduct's contrarian $1.35B bet**, cross-linked straight into the winners. Both sections current → wire only.
+
+1. **Anchor — Founder's Wire, Dec 13** (`2026-12-13-founders-wire-cognition-78b-conduct-135b-the-coding-agent-got-repriced`,
+   wire-desk). **Throughline:** the coding-agent category repriced itself in one fortnight via two opposite bets. **(1)** Cognition
+   (Devin) raised **>$3B at a $78B valuation** (announced Dec 3; co-led by Founders Fund, General Catalyst, Lightspeed, Khosla,
+   Avenir) — triple its $26B May mark, up from $48B in Sept; self-reported run rate ~$900M (Sept) → **>$1.4B**; customers incl.
+   Nvidia, Citigroup, Gap. **(2)** Conduct (ex-Palantir founders) raised **$100M at $1.35B** led by Iconiq (**Dec 10**), betting on
+   "what AI coding tools miss" — enterprise modernization/integration. **(3) Synthesis/founder takeaway:** the raw agent is
+   commoditizing; the defensible layer is the context, workflow and integration AROUND it — keep the model swappable, underwrite on
+   cost per completed task. Dense cross-links: Dec-1 + Dec-8 wires, the-model-was-never-the-moat, opencode-vs-claude-code,
+   harvey-benchmark, how-to-choose-an-llm-api-without-lock-in, how-to-measure-cost-per-completed-task-agent.
+   **VERIFICATION:** Cognition via Bloomberg + TechCrunch + Yahoo Finance (cross-confirmed; run-rate flagged in-text as
+   self-reported/unaudited). Conduct via TechCrunch (Dec 10). WebFetch ENOTFOUND for every news host as every prior run (techcrunch,
+   etc. not in the session's allowed network domains) → cited cross-verified secondaries + primary URLs.
+
+2. **A2 (section health):** both current → skipped per floor. **Dispatches** newest **2026-12-06** (exactly 7d, NOT >7 → no piece
+   owed yet; trips the 7d floor **tomorrow, Dec 14**). **Fabrications** newest **2026-12-04** (9d < 14d; trips ~**Dec 18**). The
+   next run owes one Dispatches piece.
+
+3. **A3 (Arrived but left): SKIPPED with rationale.** Brief lists no explicit "Arrived but left" block. The high-view/low-read
+   pages (`best-llm-for-12gb-vram-december-2026`, `one-skill-md-five-coding-agents`, `real-time-voice-ai-cost-per-minute`) are
+   crawler-magnets whose low HUMAN read rate is topic/recency, not a fixable first screen; no retry window today → re-touching =
+   churn. Same call as recent runs.
+
+4. **⚠️ NEAR-DUP SAVE (the real discipline this run):** I drafted a **second** piece targeting the uncovered-search phrase
+   *"context engineering skill claude"* (`how-to-build-a-context-engineering-skill-for-claude`), with verified research (a
+   subagent correctly caught that Agent Skills launched **Oct 2025** and the context-engineering post is **Sept 2025**, NOT 2026 —
+   do not ever date those 2026). The **content gate flagged it as a near-duplicate** of the existing, strong Sept-28 post
+   `context-engineering-claude-skills-lean-context-2026.md`, which already covers SKILL.md syntax + progressive disclosure + where
+   skills live. I **dropped the piece** rather than ship a dup. **GOTCHA for next time:** `build.py` does NOT prune orphaned
+   outputs — after deleting `content/posts/<slug>.md` I had to manually `rm` the generated `posts/<slug>.html`, `posts/<slug>.md`
+   twin, AND `images/<slug>.svg` cover, because `ingest.js` reads the generated `posts/` dir (not `content/posts/`), so a stale
+   twin kept the dropped post in the DB and re-failed the render test. Remove all three, rebuild, re-ingest, re-test.
+   **Net:** one verified anchor + dense cross-links beats a near-dup second piece. "One good edition, not three thin ones." The
+   corpus is now **2061 posts** and saturated across security/memory/local-LLM/context-engineering clusters — near-dup risk is high
+   for most uncovered-demand phrases; prefer genuinely novel angles or follow-ups to proven answer-engine pages.
+
+5. **PART B (design): deferred with rationale → NEXT UP.** `design/Article.dc.html` (160 lines: public stats pill row under the
+   byline, dark pill audio player, takeaway box w/ colored left border, "How this article is doing — live, public" metrics grid,
+   numbered sources, Up-next card) is a full article-template redesign touching the main render path (`app/lib/render.js`) for
+   ~2000 article pages and the 5018-test suite. Too large to implement pixel-faithfully AND fully verify safely in this run's
+   remaining budget without risking the gates. **Did NOT start it** (no half-implementation pushed). This is the highest-value
+   design task for the next run — suggest dedicating a run to it with a visual-QA pass against the .dc.html before pushing.
+
+6. **GATES (all green before push):** `check-content.js --strict` (my piece passes; pre-existing freshness warnings on 7 timely
+   posts left as-is — out of scope), `build.py` OK, `ingest.js` OK, **`npm test` 5018/5018 pass**, **`visual-qa.mjs` 62/62 +
+   zero console errors**, `ui-audit.mjs --strict` [result recorded in commit].
+
+---
+
 ## SESSION 2026-12-12 — morning edition: the inputs wobble, the money doesn't
 
 **Commissioned from analytics/BRIEF.md** (2026-12-12T11:03Z). Data point named in the commit: the **vertical-AI cluster is
