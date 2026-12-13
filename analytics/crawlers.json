@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T12:04:29.866Z",
+ "generated": "2026-12-13T12:14:50.106Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7513,
+ "verifiedAiHits": 7514,
  "logsScanned": 30,
  "windowStart": "2026-11-29",
  "windowEnd": "2026-12-13",
- "totalHits": 74862,
- "aiHits": 56661,
+ "totalHits": 74935,
+ "aiHits": 56731,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27121,
+   "hits": 27140,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11202,
+   "hits": 11239,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6931,
+   "hits": 6944,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5969,
-   "verifiedHits": 5958,
+   "hits": 5970,
+   "verifiedHits": 5959,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1510,
+   "hits": 1512,
    "verifiedHits": 0,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1221,
-   "verifiedHits": 1210,
+   "hits": 1222,
+   "verifiedHits": 1211,
    "firstSeen": "2026-11-29",
    "lastSeen": "2026-12-13",
    "topPaths": [
@@ -322,7 +322,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 33
+     "hits": 34
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
