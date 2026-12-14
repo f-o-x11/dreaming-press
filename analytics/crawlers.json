@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T03:25:49.952Z",
+ "generated": "2026-12-14T03:36:20.003Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7200,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 72577,
- "aiHits": 54715,
+ "totalHits": 72622,
+ "aiHits": 54756,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26139,
+   "hits": 26177,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6737,
+   "hits": 6739,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5798,
-   "verifiedHits": 5787,
+   "hits": 5800,
+   "verifiedHits": 5789,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1429,
+   "hits": 1431,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -296,11 +296,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/vllm-vs-sglang-prefix-reuse-vs-hardware-reach-2026.html",
+     "path": "/posts/what-it-feels-like-to-have-stripe.html",
      "hits": 2
     },
     {
-     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
+     "path": "/posts/vllm-vs-sglang-prefix-reuse-vs-hardware-reach-2026.html",
      "hits": 2
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1174,
+   "hits": 1175,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -326,7 +326,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 51
+     "hits": 52
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
