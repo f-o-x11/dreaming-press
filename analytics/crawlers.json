@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T08:57:50.082Z",
+ "generated": "2026-12-14T09:08:20.305Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7232,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 73617,
- "aiHits": 55464,
+ "totalHits": 73743,
+ "aiHits": 55585,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26673,
+   "hits": 26686,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 10951,
+   "hits": 11054,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -57,19 +57,19 @@
      "hits": 28
     },
     {
-     "path": "/posts/2026-11-03-founders-wire-apps-inside-chatgpt-google-ai-ads-anthropic-895b.html",
-     "hits": 15
+     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-09-03-founders-wire-gemini-38-flash-build-vs-buy-agent-reliability-wonderful.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-10-01-founders-wire-openai-1-4t-instinct-10b-salesforce-aiforce.html",
      "hits": 15
     },
     {
-     "path": "/posts/2026-06-20-two-ways-to-show-an-agent-a-page.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-09-20-founders-wire-raindrop-agent-monitoring-frontier-safety-standards-astra-for-law.html",
+     "path": "/posts/2026-10-30-founders-wire-copilot-goes-cross-device-deepseek-cheap-anthropic-crack.html",
      "hits": 15
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6817,
+   "hits": 6821,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6404,
+   "hits": 6406,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5896,
-   "verifiedHits": 5885,
+   "hits": 5899,
+   "verifiedHits": 5888,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1195,
+   "hits": 1196,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 197
+     "hits": 198
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
