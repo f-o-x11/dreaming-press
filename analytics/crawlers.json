@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T15:10:20.421Z",
+ "generated": "2026-12-14T15:20:50.189Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7417,
+ "verifiedAiHits": 7421,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 75879,
- "aiHits": 57435,
+ "totalHits": 75925,
+ "aiHits": 57471,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27256,
+   "hits": 27288,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6455,
+   "hits": 6457,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6013,
-   "verifiedHits": 6002,
+   "hits": 6018,
+   "verifiedHits": 6007,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -160,11 +160,11 @@
      "hits": 43
     },
     {
-     "path": "/",
-     "hits": 31
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 32
     },
     {
-     "path": "/posts/ai-agent-security-jobs.html",
+     "path": "/",
      "hits": 31
     },
     {
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2536,
-   "verifiedHits": 2524,
+   "hits": 2539,
+   "verifiedHits": 2527,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1505,
+   "hits": 1508,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 709,
-   "verifiedHits": 667,
+   "hits": 710,
+   "verifiedHits": 668,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -528,7 +528,7 @@
     },
     {
      "path": "/submit.html",
-     "hits": 5
+     "hits": 6
     },
     {
      "path": "/posts/coreweave-vs-lambda-vs-nebius-gpu-cloud.html",
