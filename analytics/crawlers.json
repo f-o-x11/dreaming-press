@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T18:37:50.078Z",
+ "generated": "2026-12-14T18:48:00.089Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7767,
+ "verifiedAiHits": 7770,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 76799,
- "aiHits": 58199,
+ "totalHits": 76823,
+ "aiHits": 58208,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27578,
+   "hits": 27583,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6522,
+   "hits": 6532,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6068,
-   "verifiedHits": 6057,
+   "hits": 6071,
+   "verifiedHits": 6060,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1242,
+   "hits": 1243,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1192,
-   "verifiedHits": 1181,
+   "hits": 1194,
+   "verifiedHits": 1183,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -371,6 +371,39 @@
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 853,
+   "verifiedHits": 0,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-14",
+   "topPaths": [
+    {
+     "path": "/authors/priya",
+     "hits": 4
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 4
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/authors/rosalinda",
+     "hits": 3
+    },
+    {
+     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "CCBot",
@@ -400,39 +433,6 @@
     },
     {
      "path": "/dashboard",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 851,
-   "verifiedHits": 0,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-14",
-   "topPaths": [
-    {
-     "path": "/authors/priya",
-     "hits": 4
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 4
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.html",
      "hits": 2
     }
    ],
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 719,
-   "verifiedHits": 674,
+   "hits": 720,
+   "verifiedHits": 675,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 481
+     "hits": 482
     },
     {
      "path": "/about.html",
