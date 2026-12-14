@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T23:16:20.219Z",
+ "generated": "2026-12-14T23:26:30.153Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7821,
+ "verifiedAiHits": 7824,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 77458,
- "aiHits": 58636,
+ "totalHits": 77482,
+ "aiHits": 58659,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27849,
+   "hits": 27868,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6133,
-   "verifiedHits": 6122,
+   "hits": 6134,
+   "verifiedHits": 6123,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1267,
+   "hits": 1268,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1214,
-   "verifiedHits": 1203,
+   "hits": 1215,
+   "verifiedHits": 1204,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 727,
-   "verifiedHits": 681,
+   "hits": 729,
+   "verifiedHits": 683,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 487
+     "hits": 489
     },
     {
      "path": "/about.html",
