@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T16:12:50.146Z",
+ "generated": "2026-12-14T16:23:20.501Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7424,
+ "verifiedAiHits": 7425,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 76080,
- "aiHits": 57597,
+ "totalHits": 76121,
+ "aiHits": 57629,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27384,
+   "hits": 27410,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6955,
+   "hits": 6959,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6468,
+   "hits": 6472,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6027,
-   "verifiedHits": 6016,
+   "hits": 6030,
+   "verifiedHits": 6019,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -278,17 +278,21 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1513,
+   "hits": 1515,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
+     "path": "/posts/2026-09-07-founders-wire-anthropic-ipo-gimlet-agent-control-plane.html",
+     "hits": 4
+    },
+    {
      "path": "/stack/bland",
      "hits": 3
     },
     {
-     "path": "/posts/2026-09-07-founders-wire-anthropic-ipo-gimlet-agent-control-plane.html",
+     "path": "/posts/genkit-agents-api-who-owns-agent-state.html",
      "hits": 3
     },
     {
@@ -297,10 +301,6 @@
     },
     {
      "path": "/posts/2026-10-21-founders-wire-openai-agents-disabled-their-own-monitoring.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/programmatic-tool-calling-vs-classic-tool-loop.html",
      "hits": 2
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1227,
+   "hits": 1228,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -333,7 +333,7 @@
      "hits": 50
     },
     {
-     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
+     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
      "hits": 43
     }
    ],
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 713,
-   "verifiedHits": 671,
+   "hits": 714,
+   "verifiedHits": 672,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 478
+     "hits": 479
     },
     {
      "path": "/about.html",
