@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-14T04:07Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T04:17Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2209 views → 123 engaged reads → 13 completes · 2245 sessions.
-- Channels: direct 83r/2111v · organic 31r/77v · referral 5r/10v · social 2r/6v · ai 1r/3v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2208 views → 123 engaged reads → 13 completes · 2244 sessions.
+- Channels: direct 83r/2110v · organic 31r/77v · referral 5r/10v · social 2r/6v · ai 1r/3v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Doubao 1r/1v · Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, doubao.com.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2111 views · read 3.9% · complete 0.5% · 0.97 pages/session · median 7s
+- direct: 2110 views · read 3.9% · complete 0.5% · 0.97 pages/session · median 7s
 - organic: 77 views · read 40.3% · complete 1.3% · 1.04 pages/session · median ?s
 - referral: 10 views · read 50.0% · complete 10.0% · 1.25 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (243 of 461 phrases have NO post, 40h ago)
+## Uncovered search demand (243 of 461 phrases have NO post, 41h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -132,10 +132,10 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 7204 confirmed AI-engine fetches (GPTBot (OpenAI) 3019, Perplexity 2395, ChatGPT Search (OpenAI) 1152, ChatGPT (user browsing) 638).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 282 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 209 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 210 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 103 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 93 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 52 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 53 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 51 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 49 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 45 crawler fetches
