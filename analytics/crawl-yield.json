@@ -1,58 +1,58 @@
 {
- "generated": "2026-12-12T11:42:31.181Z",
+ "generated": "2026-12-14T11:40:39.452Z",
  "window_days": 14,
- "log_window": "2026-11-28 → 2026-12-12",
+ "log_window": "2026-11-30 → 2026-12-14",
  "totals": {
-  "verified_fetches": 6819,
-  "retrieval_fetches": 3924,
-  "index_fetches": 2895,
+  "verified_fetches": 7258,
+  "retrieval_fetches": 4232,
+  "index_fetches": 3026,
   "referred_sessions": 0,
-  "retrieval_fetches_per_session": 3924,
+  "retrieval_fetches_per_session": 4232,
   "click_through_pct": 0
  },
  "engines": [
   {
    "engine": "ChatGPT",
-   "verified_fetches": 4774,
-   "retrieval_fetches": 1879,
-   "index_fetches": 2895,
+   "verified_fetches": 4848,
+   "retrieval_fetches": 1822,
+   "index_fetches": 3026,
    "referred_sessions": 0,
    "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 1879,
+   "fetches_per_session": 1822,
    "click_through_pct": 0,
    "bots": [
     {
      "name": "GPTBot",
-     "verified": 2895,
+     "verified": 3026,
      "retrieval": false
     },
     {
      "name": "OAI-SearchBot",
-     "verified": 1226,
+     "verified": 1168,
      "retrieval": true
     },
     {
      "name": "ChatGPT-User",
-     "verified": 653,
+     "verified": 654,
      "retrieval": true
     }
    ]
   },
   {
    "engine": "Perplexity",
-   "verified_fetches": 2045,
-   "retrieval_fetches": 2045,
+   "verified_fetches": 2410,
+   "retrieval_fetches": 2410,
    "index_fetches": 0,
    "referred_sessions": 0,
    "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 2045,
+   "fetches_per_session": 2410,
    "click_through_pct": 0,
    "bots": [
     {
      "name": "PerplexityBot",
-     "verified": 2045,
+     "verified": 2410,
      "retrieval": true
     }
    ]

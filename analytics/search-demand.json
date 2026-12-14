@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-12T11:42:36.187Z",
+ "fetched_at": "2026-12-14T11:40:44.542Z",
  "seeds": 25,
- "phrases": 461,
- "gaps": 243,
+ "phrases": 453,
+ "gaps": 238,
  "top_gaps": [
   {
    "phrase": "ai agent security beyondtrust",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai agent security"
+   ],
+   "score": 7,
+   "covered": null
+  },
+  {
+   "phrase": "ai agent security summit",
    "engines": [
     "google",
     "bing",
@@ -133,18 +146,6 @@
   },
   {
    "phrase": "ai agent security incident breach 2026",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent security"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent security summit",
    "engines": [
     "bing",
     "ddg"
@@ -348,6 +349,18 @@
    "covered": null
   },
   {
+   "phrase": "best llm for resume writing",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "best llm for"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
    "phrase": "best vector database comparison",
    "engines": [
     "bing",
@@ -478,18 +491,6 @@
    ],
    "score": 5,
    "covered": null
-  },
-  {
-   "phrase": "fine tune as a verb",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "fine tune vs"
-   ],
-   "score": 5,
-   "covered": null
   }
  ],
  "covered_sample": [
@@ -542,7 +543,7 @@
    }
   },
   {
-   "phrase": "agent memory mcp",
+   "phrase": "agent memory management",
    "engines": [
     "google",
     "bing",
@@ -553,8 +554,8 @@
    ],
    "score": 7,
    "covered": {
-    "slug": "tool-highlight-atlaso-one-mcp-memory-across-coding-agents",
-    "title": "Tool Highlight: Atlaso — One MCP Memory That Follows You Across Claude Code, Cursor, and Codex"
+    "slug": "how-to-combine-context-editing-compaction-memory-subagents-agent-sdk",
+    "title": "How to Combine Context Editing, Compaction, Memory, and Subagents in One Claude Agent SDK Loop"
    }
   },
   {
