@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-14T14:39Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T14:49Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -90,7 +90,7 @@ sample size dwarfs the engaged-read counts below.
 - /dashboard  — 13 retrieval fetches
 
 Per engine:
-- PerplexityBot (2517 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×16
+- PerplexityBot (2522 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×16
 - OAI-SearchBot (1181 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×103 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (662 verified): / ×476 · /about.html ×12 · /agents.html ×9
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -129,10 +129,10 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7405 confirmed AI-engine fetches (GPTBot (OpenAI) 3045, Perplexity 2517, ChatGPT Search (OpenAI) 1181, ChatGPT (user browsing) 662).
+The real answer engines are crawling us — IP-verified: 7410 confirmed AI-engine fetches (GPTBot (OpenAI) 3045, Perplexity 2522, ChatGPT Search (OpenAI) 1181, ChatGPT (user browsing) 662).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 293 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 219 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 107 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 95 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 58 crawler fetches
