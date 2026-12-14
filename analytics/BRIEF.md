@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-14T04:38Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T04:48Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -54,7 +54,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 337 views, 0 reads, 341 sessions, avg 7s
+- /stack/:tool — 336 views, 0 reads, 340 sessions, avg 7s
 - / — 44 views, 0 reads, 82 sessions, avg 5s
 - /build — 36 views, 0 reads, 36 sessions
 - /best/:cat — 31 views, 0 reads, 28 sessions, avg 13s
@@ -135,13 +135,13 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 210 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 103 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 93 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 53 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 54 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 51 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 49 crawler fetches
 - /posts/best-llm-for-creative-writing-october-2026.html  — 45 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 crawler fetches
-- /posts/ai-agent-security-jobs.html  — 30 crawler fetches
+- /posts/ai-agent-security-jobs.html  — 31 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
