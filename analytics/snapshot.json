@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T07:45:05.713Z",
+ "generated": "2026-12-14T07:55:30.266Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 53,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2168,
+  "views": 2162,
   "reads": 123,
   "completes": 13,
   "plays": 4,
-  "sessions": 2208
+  "sessions": 2202
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2069,
+   "views": 2063,
    "reads": 83,
-   "sessions": 2134
+   "sessions": 2128
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2069,
+   "views": 2063,
    "reads": 83,
    "completes": 10,
-   "sessions": 2134,
+   "sessions": 2128,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1798,
+   "views": 1792,
    "reads": 110,
-   "sessions": 1782
+   "sessions": 1776
   },
   {
    "device": "mobile",
@@ -624,9 +624,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 307,
+   "views": 303,
    "reads": 0,
-   "sessions": 311,
+   "sessions": 307,
    "avg_dwell_sec": 7
   },
   {
@@ -638,9 +638,9 @@
   },
   {
    "path": "/build",
-   "views": 31,
+   "views": 30,
    "reads": 0,
-   "sessions": 31,
+   "sessions": 30,
    "avg_dwell_sec": null
   },
   {
