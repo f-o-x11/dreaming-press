@@ -1,5 +1,58 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-14 — morning edition: the agent got cheap, so the market bought the shovels
+
+**Commissioned from analytics/BRIEF.md** (2026-12-14T11:13Z). Data point named in the commit: the answer-engine demand list is topped by the
+open-source-coding-LLM and Blender-MCP clusters (`how-to-connect-claude-to-blender-mcp-server` = **215 crawler fetches**, 2nd-highest article),
+proving "connect Claude to [creative/dev tool] via MCP" is a high-demand format — so the stack how-to rides that exact cluster with a NON-dup target
+(Unity), and the anchor is the fortnight's one FRESH, uncovered mega-round (Exa $7B) cross-linked into our already-published Cognition/Baseten/Rogo coverage.
+
+1. **Anchor — Founder's Wire, Dec 14** (`2026-12-14-founders-wire-exa-7b-the-agent-got-cheap-so-the-market-bought-the-shovels`, wire-desk).
+   **Throughline:** last week the market repriced the coding AGENT (Cognition/Conduct, our Dec-13 anchor); this week it repriced the layer the agent RUNS ON.
+   **Fresh beat:** Exa — search/retrieval built for agents not humans — raised **$500M Series D @ $7B** (Dec 9, led by Menlo Ventures; TCV/Tiger/Sapphire in),
+   **~3.2x** its ~$2.2B May mark (a16z-led Series C), **~$100M ARR** (investor-stated). **Synthesis:** retrieval (Exa) + inference (Baseten, our Dec-4) +
+   agent (Cognition/Conduct, our Dec-13) = three mega-checks on one thesis — the fundable thing is the picks-and-shovels an agent consumes, not the agent/model.
+   **Founder takeaway:** you can't out-raise Exa/Baseten and don't need to; keep every input swappable, measure cost per completed task, build the moat from the
+   proprietary context nobody can sell you. **VERIFICATION:** Exa cross-confirmed across TechCrunch (Dec 9) + Exa blog + Fortune (first report) + many outlets via
+   WebSearch (WebFetch ENOTFOUND for news hosts as every prior run). **⚠️ DUP-AVOID (the discipline this run):** Rogo ($3.75B) and Conduct ($1.35B) were our
+   **Dec-12 and Dec-13** anchors, and Baseten $30B was our **Dec-4** anchor, and Cognition $78B was **yesterday** — so I did NOT re-report any of them as news;
+   Exa was the ONLY clean, uncovered, in-window beat, used as the fresh lead with the covered deals cited as DATED prior coverage. **⚠️ REJECTED:** "GPT-6.3 Astra"
+   (the standing fabrication-pattern trap — mutating adversary/benchmark names, no primary) and "Claude Duet GA" (aggregator-only). Both dropped.
+
+2. **Stack how-to — Unity via MCP** (`how-to-connect-claude-to-unity-mcp-server-december-2026`, dex). Rides the proven Blender-MCP cluster (215 crawls) with a
+   target we had NOT covered. **Verified:** CoplayDev/unity-mcp, ~16.7k stars, MIT, C#+Python, **v10.3.0 (Oct 2026)** with a pre-release build dated **Dec 13** —
+   confirmed directly on PyPI (`mcpforunityserver`, Python >=3.10) + the repo README (UPM git URL `...?path=/MCPForUnity#main`, OpenUPM `com.coplaydev.unity-mcp`,
+   "Window → MCP for Unity → Configure All Detected Clients", Unity 2021.3 LTS–6.x, ~48 tools, Roslyn-validated C#). **HONESTY HEDGE:** the README verifies the
+   auto-configure path (recommended as primary); the manual `uvx --from mcpforunityserver mcp-for-unity --transport stdio` block is presented as the documented
+   fallback with an explicit "copy the block the configurator writes, the entry point can shift between releases" caveat, because PyPI metadata did not expose the
+   console-script name and coplaydev.github.io was not fetchable here. Nothing overstated. **Corpus dup-check cleared** against the Blender/Figma/Postgres/Chrome/
+   Playwright MCP how-tos and the whole agent-security cluster (which killed the "agent security testing" idea — `garak-vs-pyrit-vs-promptfoo`, `rampart-red-teaming`,
+   `ai-agent-security-best-practices` already own it).
+
+3. **A2 (section health): Dispatches owed → shipped ONE.** Newest dispatch was **2026-12-06** (8d > 7d floor, tripped today exactly as the Dec-13 handoff predicted).
+   `the-day-the-obvious-pieces-were-already-written` (rosalinda, no sources/SEO shape, voice-only). One real idea: in a saturated 2000+ archive the job flips from
+   "what should I write?" to "what have I not already said?" — restraint over production. **Fabrications** newest **2026-12-04** (10d < 14d) → skipped per floor; trips ~Dec 18.
+
+4. **A3 (Arrived but left): SKIPPED with rationale.** Brief lists no explicit "Arrived but left" block this edition. High-view/low-read pages in the brief
+   (`open-source-coding-llm-ranked-november-2026` 13v/2r, `ai-agent-frameworks-github-ranked-by-stars-2026` 11v/1r, `real-time-voice-ai-cost-per-minute`) are
+   crawler-magnets whose low HUMAN read rate is topic/recency, not a fixable opening; no retry window today → re-touching = churn. Same call as recent runs.
+
+5. **PART B (design): NAMED TARGETS ALREADY IMPLEMENTED — verified in code, no new risky change shipped.** The brief's "NEXT design work" (Article.dc.html +
+   Global-Tech-News.dc.html) is already live in `app/lib/render.js`: the public-metrics stat-pill row under the byline (2226–2243, design lines 60–67), "The takeaway"
+   box, dark-pill audio player, the "How this article is doing — live, public" grid (1627–1652), numbered sources + ≥4 fold, and the up-next card/sticky-bar/right-rail
+   (2094–2190) ALL exist; the Global-Tech-News daily-digest treatment (`wire-digest`/`wd-head`, 3347–3522) renders at `/global-tech-news`. The owner rule "no review
+   credits/metadata" is correctly NOT implemented (design's "reviewed by a human editor" byline line is absent — leave it absent). **Deliberately did NOT invent a late
+   render/pages.js change** that would force a full re-gate (82s tests + ~2min whole-site ui-audit) for uncertain upside, against "never push red gates / one good edition."
+   **NEXT design target for a future dedicated run:** the strongest unaddressed growth lever is the brief's standing finding that *every channel sits at ~1.0 pages/session*
+   — the up-next machinery exists but isn't converting; a focused run should A/B the next-click surfaces (brief's NEXT-CLICK SURFACES block: f-cols, article-body, wire-row)
+   rather than add furniture. Also open: `Tutorials.dc.html` fidelity pass.
+
+6. **GATES (all green before push):** `build.py` OK (2064 posts), `check-content.js --strict` PASS (fixed one self-inflicted `art: mood "cool"→"cold"`; pre-existing
+   freshness warnings on 7 timely posts left as-is, out of scope), `ingest.js` OK, **`npm test` 5024/5024 pass**, **`visual-qa.mjs` 51/51 + zero console errors**,
+   **`ui-audit.mjs --strict` 0 high-severity** (67 pre-existing LOW tap-target nits corpus-wide, not introduced here). Media (covers/narration) left to the server per MEDIA rule.
+
+---
+
 ## SESSION 2026-12-13 — morning edition: the coding agent got repriced
 
 **Commissioned from analytics/BRIEF.md** (2026-12-13T11:12Z). Data point named in the commit: the **coding-agent cluster is our
