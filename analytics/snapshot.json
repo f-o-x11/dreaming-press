@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:26:30.361Z",
+ "generated": "2026-12-14T08:36:50.423Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -12,18 +12,18 @@
   "reads": 122,
   "completes": 13,
   "plays": 4,
-  "sessions": 2195
+  "sessions": 2194
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2056,
+   "views": 2055,
    "reads": 82,
-   "sessions": 2121
+   "sessions": 2120
   },
   {
    "channel": "organic",
-   "views": 78,
+   "views": 79,
    "reads": 31,
    "sessions": 75
   },
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2056,
+   "views": 2055,
    "reads": 82,
    "completes": 10,
-   "sessions": 2121,
+   "sessions": 2120,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 78,
+   "views": 79,
    "reads": 31,
    "completes": 1,
    "sessions": 75,
-   "read_rate": 0.397,
+   "read_rate": 0.392,
    "complete_rate": 0.013,
-   "pages_per_session": 1.04,
+   "pages_per_session": 1.05,
    "median_dwell_sec": null
   },
   {
@@ -256,7 +256,7 @@
    "device": "desktop",
    "views": 1787,
    "reads": 109,
-   "sessions": 1771
+   "sessions": 1770
   },
   {
    "device": "mobile",
@@ -387,6 +387,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
+   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
    "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
    "section": "stack",
@@ -401,16 +411,6 @@
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 4,
    "reads": 2,
@@ -624,9 +624,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 300,
+   "views": 299,
    "reads": 0,
-   "sessions": 304,
+   "sessions": 303,
    "avg_dwell_sec": 7
   },
   {
@@ -731,7 +731,7 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 41,
+   "hits": 42,
    "sessions": 21
   },
   {
