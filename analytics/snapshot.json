@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T09:39:50.163Z",
+ "generated": "2026-12-14T09:50:06.379Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 53,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2147,
+  "views": 2146,
   "reads": 121,
   "completes": 13,
   "plays": 4,
-  "sessions": 2185
+  "sessions": 2184
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2046,
+   "views": 2045,
    "reads": 81,
-   "sessions": 2111
+   "sessions": 2110
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2046,
+   "views": 2045,
    "reads": 81,
    "completes": 10,
-   "sessions": 2111,
+   "sessions": 2110,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1781,
+   "views": 1780,
    "reads": 108,
-   "sessions": 1763
+   "sessions": 1762
   },
   {
    "device": "mobile",
@@ -611,12 +611,12 @@
    "plays": 0
   },
   {
-   "slug": "discovery-loop-jeff-dean-ai-for-science-founder-opportunity-map",
-   "title": "Jeff Dean Left Google to Build a 'Discovery Loop.' The Real Story Is the Category He Just Made Fundable",
-   "section": "wire",
+   "slug": "one-skill-md-five-coding-agents-portability",
+   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 8,
+   "author": "dex",
+   "views": 9,
    "reads": 0,
    "plays": 0
   }
@@ -624,9 +624,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 295,
+   "views": 294,
    "reads": 0,
-   "sessions": 299,
+   "sessions": 298,
    "avg_dwell_sec": 7
   },
   {
