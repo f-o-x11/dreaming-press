@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T15:41:30.515Z",
+ "generated": "2026-12-14T15:51:50.470Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 2,
   "avgTimeSec": 37,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2174,
-  "reads": 120,
-  "completes": 13,
+  "views": 2169,
+  "reads": 118,
+  "completes": 12,
   "plays": 4,
-  "sessions": 2213
+  "sessions": 2209
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2074,
-   "reads": 81,
-   "sessions": 2140
+   "views": 2070,
+   "reads": 80,
+   "sessions": 2136
   },
   {
    "channel": "organic",
@@ -40,16 +40,16 @@
    "sessions": 6
   },
   {
-   "channel": "ai",
-   "views": 3,
-   "reads": 1,
-   "sessions": 3
-  },
-  {
    "channel": "campaign:openbot",
    "views": 1,
    "reads": 1,
    "sessions": 1
+  },
+  {
+   "channel": "ai",
+   "views": 2,
+   "reads": 0,
+   "sessions": 3
   },
   {
    "channel": "campaign:chatgpt.com",
@@ -67,12 +67,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2074,
-   "reads": 81,
-   "completes": 10,
-   "sessions": 2140,
+   "views": 2070,
+   "reads": 80,
+   "completes": 9,
+   "sessions": 2136,
    "read_rate": 0.039,
-   "complete_rate": 0.005,
+   "complete_rate": 0.004,
    "pages_per_session": 0.97,
    "median_dwell_sec": 7
   },
@@ -111,13 +111,13 @@
   },
   {
    "channel": "ai",
-   "views": 3,
-   "reads": 1,
+   "views": 2,
+   "reads": 0,
    "completes": 1,
    "sessions": 3,
-   "read_rate": 0.333,
-   "complete_rate": 0.333,
-   "pages_per_session": 1,
+   "read_rate": 0,
+   "complete_rate": 0.5,
+   "pages_per_session": 0.67,
    "median_dwell_sec": 26
   },
   {
@@ -233,12 +233,6 @@
  ],
  "assistants": [
   {
-   "assistant": "Doubao",
-   "views": 1,
-   "reads": 1,
-   "sessions": 1
-  },
-  {
    "assistant": "Kimi",
    "views": 1,
    "reads": 0,
@@ -249,20 +243,26 @@
    "views": 1,
    "reads": 0,
    "sessions": 1
+  },
+  {
+   "assistant": "Doubao",
+   "views": 0,
+   "reads": 0,
+   "sessions": 1
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 1797,
-   "reads": 106,
-   "sessions": 1779
+   "views": 1794,
+   "reads": 104,
+   "sessions": 1777
   },
   {
    "device": "mobile",
-   "views": 377,
+   "views": 375,
    "reads": 14,
-   "sessions": 434
+   "sessions": 432
   }
  ],
  "topContent": [
@@ -342,7 +342,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 5,
+   "views": 4,
    "reads": 3,
    "plays": 0
   },
@@ -363,16 +363,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-trace-and-evaluate-an-ai-agent-with-langfuse",
-   "title": "How to Trace and Evaluate an AI Agent with Langfuse: A Python Walkthrough (v4 SDK)",
-   "section": "stack",
-   "tags": "[\"tutorial\",\"howto\",\"langfuse\",\"observability\",\"evals\",\"ai-agents\"]",
-   "author": "dex",
-   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -412,6 +402,16 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
+   "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "agno-vs-langgraph-vs-crewai",
+   "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
    "views": 3,
    "reads": 2,
    "plays": 0
@@ -680,9 +680,9 @@
   },
   {
    "path": "/authors/dex",
-   "views": 9,
+   "views": 10,
    "reads": 1,
-   "sessions": 9,
+   "sessions": 10,
    "avg_dwell_sec": 55
   },
   {
@@ -775,7 +775,7 @@
    "sessions": 1
   },
   {
-   "ref": "https://www.doubao.com/",
+   "ref": "dash-range",
    "hits": 3,
    "sessions": 1
   }

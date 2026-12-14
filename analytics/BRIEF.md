@@ -1,12 +1,12 @@
-# Analytics brief — auto-exported 2026-12-14T15:41Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T15:51Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2174 views → 120 engaged reads → 13 completes · 2213 sessions.
-- Channels: direct 81r/2074v · organic 31r/80v · referral 4r/9v · social 2r/6v · ai 1r/3v · campaign:openbot 1r/1v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
-- AI assistants (our real front door): Doubao 1r/1v · Kimi 0r/1v · Grok 0r/1v.
-- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, doubao.com.
+- Funnel: 2169 views → 118 engaged reads → 12 completes · 2209 sessions.
+- Channels: direct 80r/2070v · organic 31r/80v · referral 4r/9v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · Doubao 0r/0v.
+- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
@@ -23,11 +23,10 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2074 views · read 3.9% · complete 0.5% · 0.97 pages/session · median 7s
+- direct: 2070 views · read 3.9% · complete 0.4% · 0.97 pages/session · median 7s
 - organic: 80 views · read 38.8% · complete 1.3% · 1.07 pages/session · median ?s
 - referral: 9 views · read 44.4% · complete 11.1% · 1.29 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-- ai: 3 views · read 33.3% · complete 33.3% · 1 pages/session · median 26s
 INSIGHT: referral converts 11x better per view than direct, which is 95% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
@@ -41,7 +40,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
-- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 3 reads, 5 views, 0 listens
+- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 3 reads, 4 views, 0 listens
 - [stack] "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial" — 3 reads, 3 views, 0 listens
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 13 views, 0 listens
 
