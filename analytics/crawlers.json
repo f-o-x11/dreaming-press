@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T10:52:50.047Z",
+ "generated": "2026-12-14T11:03:10.051Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7244,
+ "verifiedAiHits": 7250,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 74603,
- "aiHits": 56339,
+ "totalHits": 74639,
+ "aiHits": 56372,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26822,
+   "hits": 26834,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11607,
+   "hits": 11616,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6853,
+   "hits": 6858,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5930,
-   "verifiedHits": 5919,
+   "hits": 5932,
+   "verifiedHits": 5921,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1176,
-   "verifiedHits": 1165,
+   "hits": 1177,
+   "verifiedHits": 1166,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 827,
+   "hits": 828,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -509,29 +509,29 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 684,
-   "verifiedHits": 648,
+   "hits": 689,
+   "verifiedHits": 653,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 470
+     "hits": 471
     },
     {
      "path": "/about.html",
-     "hits": 11
+     "hits": 12
     },
     {
      "path": "/agents.html",
-     "hits": 8
+     "hits": 9
     },
     {
-     "path": "/posts/coreweave-vs-lambda-vs-nebius-gpu-cloud.html",
+     "path": "/submit.html",
      "hits": 5
     },
     {
-     "path": "/posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html",
+     "path": "/posts/coreweave-vs-lambda-vs-nebius-gpu-cloud.html",
      "hits": 5
     }
    ],
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 642,
+   "hits": 643,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
