@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T21:22:20.317Z",
+ "generated": "2026-12-14T21:32:30.245Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7806,
+ "verifiedAiHits": 7807,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 77201,
- "aiHits": 58462,
+ "totalHits": 77216,
+ "aiHits": 58469,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27732,
+   "hits": 27738,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6564,
+   "hits": 6569,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6104,
-   "verifiedHits": 6093,
+   "hits": 6106,
+   "verifiedHits": 6095,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -476,14 +476,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 774,
-   "verifiedHits": 495,
+   "hits": 775,
+   "verifiedHits": 496,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 34
+     "hits": 35
     },
     {
      "path": "/alternatives/novita-ai",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 725,
-   "verifiedHits": 679,
+   "hits": 726,
+   "verifiedHits": 680,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
