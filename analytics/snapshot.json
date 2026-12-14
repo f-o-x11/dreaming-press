@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T11:03:10.340Z",
+ "generated": "2026-12-14T11:13:15.890Z",
  "windowDays": 14,
  "site": {
   "readersNow": 4,
   "todayReads": 2,
-  "avgTimeSec": 41,
+  "avgTimeSec": 40,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2157,
-  "reads": 121,
+  "views": 2158,
+  "reads": 120,
   "completes": 13,
   "plays": 4,
-  "sessions": 2195
+  "sessions": 2197
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2057,
-   "reads": 82,
-   "sessions": 2122
+   "views": 2058,
+   "reads": 81,
+   "sessions": 2124
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2057,
-   "reads": 82,
+   "views": 2058,
+   "reads": 81,
    "completes": 10,
-   "sessions": 2122,
-   "read_rate": 0.04,
+   "sessions": 2124,
+   "read_rate": 0.039,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
    "median_dwell_sec": 7
@@ -254,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1790,
-   "reads": 107,
-   "sessions": 1772
+   "views": 1791,
+   "reads": 106,
+   "sessions": 1773
   },
   {
    "device": "mobile",
    "views": 367,
    "reads": 14,
-   "sessions": 423
+   "sessions": 424
   }
  ],
  "topContent": [
@@ -551,8 +551,8 @@
    "plays": 0
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
@@ -561,12 +561,12 @@
    "plays": 0
   },
   {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 10,
+   "views": 11,
    "reads": 1,
    "plays": 0
   },
@@ -675,8 +675,8 @@
    "path": "/alternatives/:tool",
    "views": 13,
    "reads": 1,
-   "sessions": 15,
-   "avg_dwell_sec": 24
+   "sessions": 16,
+   "avg_dwell_sec": 22
   },
   {
    "path": "/authors/dex",
