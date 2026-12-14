@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T15:00:05.958Z",
+ "generated": "2026-12-14T15:10:20.421Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7413,
+ "verifiedAiHits": 7417,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 75865,
- "aiHits": 57425,
+ "totalHits": 75879,
+ "aiHits": 57435,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27251,
+   "hits": 27256,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6009,
-   "verifiedHits": 5998,
+   "hits": 6013,
+   "verifiedHits": 6002,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -160,12 +160,12 @@
      "hits": 43
     },
     {
-     "path": "/posts/ai-agent-security-jobs.html",
+     "path": "/",
      "hits": 31
     },
     {
-     "path": "/",
-     "hits": 30
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 31
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1225,
+   "hits": 1226,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 705,
-   "verifiedHits": 663,
+   "hits": 709,
+   "verifiedHits": 667,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/",
-     "hits": 477
+     "hits": 478
     },
     {
      "path": "/about.html",
@@ -524,7 +524,7 @@
     },
     {
      "path": "/agents.html",
-     "hits": 9
+     "hits": 10
     },
     {
      "path": "/submit.html",
