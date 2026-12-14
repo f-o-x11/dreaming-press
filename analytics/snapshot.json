@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T15:51:50.470Z",
+ "generated": "2026-12-14T16:02:20.367Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 2,
   "avgTimeSec": 37,
   "postsThisWeek": 14
@@ -10,9 +10,9 @@
  "funnel": {
   "views": 2169,
   "reads": 118,
-  "completes": 12,
+  "completes": 11,
   "plays": 4,
-  "sessions": 2209
+  "sessions": 2208
  },
  "channels": [
   {
@@ -49,7 +49,7 @@
    "channel": "ai",
    "views": 2,
    "reads": 0,
-   "sessions": 3
+   "sessions": 2
   },
   {
    "channel": "campaign:chatgpt.com",
@@ -113,11 +113,11 @@
    "channel": "ai",
    "views": 2,
    "reads": 0,
-   "completes": 1,
-   "sessions": 3,
+   "completes": 0,
+   "sessions": 2,
    "read_rate": 0,
-   "complete_rate": 0.5,
-   "pages_per_session": 0.67,
+   "complete_rate": 0,
+   "pages_per_session": 1,
    "median_dwell_sec": 26
   },
   {
@@ -243,12 +243,6 @@
    "views": 1,
    "reads": 0,
    "sessions": 1
-  },
-  {
-   "assistant": "Doubao",
-   "views": 0,
-   "reads": 0,
-   "sessions": 1
   }
  ],
  "devices": [
@@ -256,7 +250,7 @@
    "device": "desktop",
    "views": 1794,
    "reads": 104,
-   "sessions": 1777
+   "sessions": 1776
   },
   {
    "device": "mobile",
