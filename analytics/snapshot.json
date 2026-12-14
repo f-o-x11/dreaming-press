@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:40:44.613Z",
+ "generated": "2026-12-14T11:50:48.518Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2158,
+  "views": 2159,
   "reads": 120,
   "completes": 13,
   "plays": 4,
-  "sessions": 2197
+  "sessions": 2198
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2058,
+   "views": 2059,
    "reads": 81,
-   "sessions": 2124
+   "sessions": 2125
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2058,
+   "views": 2059,
    "reads": 81,
    "completes": 10,
-   "sessions": 2124,
+   "sessions": 2125,
    "read_rate": 0.039,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
@@ -254,9 +254,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1791,
+   "views": 1792,
    "reads": 106,
-   "sessions": 1773
+   "sessions": 1774
   },
   {
    "device": "mobile",
@@ -571,6 +571,16 @@
    "plays": 0
   },
   {
+   "slug": "one-skill-md-five-coding-agents-portability",
+   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -605,16 +615,6 @@
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 9,
    "reads": 0,

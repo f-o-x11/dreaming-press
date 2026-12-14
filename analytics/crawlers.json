@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T11:40:39.340Z",
+ "generated": "2026-12-14T11:50:48.159Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7258,
+ "verifiedAiHits": 7259,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 74764,
- "aiHits": 56455,
+ "totalHits": 74835,
+ "aiHits": 56519,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26887,
+   "hits": 26934,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -25,7 +25,7 @@
     },
     {
      "path": "/build",
-     "hits": 24
+     "hits": 25
     },
     {
      "path": "/dashboard",
@@ -33,7 +33,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/open-source-deep-research-agents.html",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11623,
+   "hits": 11627,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6869,
+   "hits": 6874,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5949,
-   "verifiedHits": 5938,
+   "hits": 5951,
+   "verifiedHits": 5940,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 763,
+   "hits": 768,
    "verifiedHits": 490,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 690,
-   "verifiedHits": 654,
+   "hits": 697,
+   "verifiedHits": 655,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 645,
+   "hits": 646,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -556,15 +556,15 @@
      "hits": 3
     },
     {
+     "path": "/compare/vapi-vs-resemble-ai",
+     "hits": 2
+    },
+    {
      "path": "/posts/why-ai-agents-fail-in-production",
      "hits": 2
     },
     {
      "path": "/posts/why-ai-agents-fail-in-production.html",
-     "hits": 2
-    },
-    {
-     "path": "/tags/reportive",
      "hits": 2
     }
    ],
