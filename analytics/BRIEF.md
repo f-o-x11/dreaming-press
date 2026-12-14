@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-14T16:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T17:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,9 +53,9 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 297 views, 0 reads, 302 sessions, avg 8s
+- /stack/:tool — 296 views, 0 reads, 301 sessions, avg 8s
 - / — 41 views, 0 reads, 79 sessions, avg 4s
-- /build — 32 views, 0 reads, 32 sessions
+- /build — 33 views, 0 reads, 33 sessions
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 3s
 - /submit.html — 27 views, 1 reads, 25 sessions, avg 20s
 - /best/:cat — 25 views, 0 reads, 22 sessions, avg 13s
@@ -131,7 +131,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 7425 confirmed AI-engine fetches (GPTBot (OpenAI) 3045, Perplexity 2527, ChatGPT Search (OpenAI) 1181, ChatGPT (user browsing) 672).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 293 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 220 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 221 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 107 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 95 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 58 crawler fetches
