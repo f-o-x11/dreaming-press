@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T03:36:20.003Z",
+ "generated": "2026-12-14T03:46:50.145Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7200,
+ "verifiedAiHits": 7201,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 72622,
- "aiHits": 54756,
+ "totalHits": 72660,
+ "aiHits": 54792,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26177,
+   "hits": 26212,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6329,
+   "hits": 6330,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -124,7 +124,7 @@
     },
     {
      "path": "/comparisons",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/authors/dex",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1160,
-   "verifiedHits": 1149,
+   "hits": 1161,
+   "verifiedHits": 1150,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 810,
+   "hits": 811,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
