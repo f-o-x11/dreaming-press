@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T00:09:29.980Z",
+ "generated": "2026-12-14T00:19:50.072Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7179,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 72025,
- "aiHits": 54372,
+ "totalHits": 72046,
+ "aiHits": 54389,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25885,
+   "hits": 25894,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -80,10 +80,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6692,
+   "hits": 6700,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/build",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5727,
-   "verifiedHits": 5716,
+   "hits": 5729,
+   "verifiedHits": 5718,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -278,10 +278,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1411,
+   "hits": 1413,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/posts/langgraph-node-timeouts-run-vs-idle-timeout.html",
