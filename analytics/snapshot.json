@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T16:02:20.367Z",
+ "generated": "2026-12-14T16:12:50.451Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 3,
   "todayReads": 2,
-  "avgTimeSec": 37,
+  "avgTimeSec": 36,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2169,
+  "views": 2171,
   "reads": 118,
   "completes": 11,
   "plays": 4,
-  "sessions": 2208
+  "sessions": 2211
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2070,
+   "views": 2072,
    "reads": 80,
-   "sessions": 2136
+   "sessions": 2139
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2070,
+   "views": 2072,
    "reads": 80,
    "completes": 9,
-   "sessions": 2136,
+   "sessions": 2139,
    "read_rate": 0.039,
    "complete_rate": 0.004,
    "pages_per_session": 0.97,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1794,
+   "views": 1796,
    "reads": 104,
-   "sessions": 1776
+   "sessions": 1778
   },
   {
    "device": "mobile",
    "views": 375,
    "reads": 14,
-   "sessions": 432
+   "sessions": 433
   }
  ],
  "topContent": [
@@ -620,8 +620,8 @@
    "path": "/stack/:tool",
    "views": 298,
    "reads": 0,
-   "sessions": 302,
-   "avg_dwell_sec": 7
+   "sessions": 303,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/",
@@ -695,9 +695,9 @@
   },
   {
    "path": "/topics/:topic",
-   "views": 6,
+   "views": 7,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 7,
    "avg_dwell_sec": 12
   },
   {
@@ -708,18 +708,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/priya",
+   "path": "/apps",
    "views": 4,
    "reads": 0,
    "sessions": 4,
    "avg_dwell_sec": null
   },
   {
-   "path": "/reports/:report",
+   "path": "/authors/priya",
    "views": 4,
    "reads": 0,
    "sessions": 4,
-   "avg_dwell_sec": 2
+   "avg_dwell_sec": null
   }
  ],
  "referrers": [

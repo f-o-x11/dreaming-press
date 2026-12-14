@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T16:02:20.062Z",
+ "generated": "2026-12-14T16:12:50.146Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7424,
  "logsScanned": 30,
  "windowStart": "2026-11-30",
  "windowEnd": "2026-12-14",
- "totalHits": 76043,
- "aiHits": 57574,
+ "totalHits": 76080,
+ "aiHits": 57597,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27361,
+   "hits": 27384,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6463,
+   "hits": 6468,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6026,
-   "verifiedHits": 6015,
+   "hits": 6027,
+   "verifiedHits": 6016,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
@@ -278,13 +278,17 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1508,
+   "hits": 1513,
    "verifiedHits": 0,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-14",
    "topPaths": [
     {
      "path": "/stack/bland",
+     "hits": 3
+    },
+    {
+     "path": "/posts/2026-09-07-founders-wire-anthropic-ipo-gimlet-agent-control-plane.html",
      "hits": 3
     },
     {
@@ -297,10 +301,6 @@
     },
     {
      "path": "/posts/programmatic-tool-calling-vs-classic-tool-loop.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/what-it-feels-like-to-have-stripe.html",
      "hits": 2
     }
    ],
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 487,
+   "hits": 490,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-14",
