@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:00:30.307Z",
+ "generated": "2026-12-14T10:10:50.304Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2147,
-  "reads": 121,
+  "views": 2144,
+  "reads": 120,
   "completes": 13,
   "plays": 4,
-  "sessions": 2185
+  "sessions": 2182
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2046,
+   "views": 2044,
    "reads": 81,
-   "sessions": 2111
+   "sessions": 2109
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 10,
-   "reads": 5,
-   "sessions": 8
+   "views": 9,
+   "reads": 4,
+   "sessions": 7
   },
   {
    "channel": "social",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2046,
+   "views": 2044,
    "reads": 81,
    "completes": 10,
-   "sessions": 2111,
+   "sessions": 2109,
    "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 10,
-   "reads": 5,
+   "views": 9,
+   "reads": 4,
    "completes": 1,
-   "sessions": 8,
-   "read_rate": 0.5,
-   "complete_rate": 0.1,
-   "pages_per_session": 1.25,
+   "sessions": 7,
+   "read_rate": 0.444,
+   "complete_rate": 0.111,
+   "pages_per_session": 1.29,
    "median_dwell_sec": null
   },
   {
@@ -254,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1781,
-   "reads": 108,
-   "sessions": 1763
+   "views": 1779,
+   "reads": 107,
+   "sessions": 1761
   },
   {
    "device": "mobile",
-   "views": 366,
+   "views": 365,
    "reads": 13,
-   "sessions": 422
+   "sessions": 421
   }
  ],
  "topContent": [
@@ -324,16 +324,6 @@
    "author": "dex",
    "views": 9,
    "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 3,
    "plays": 0
   },
   {
@@ -413,6 +403,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
+   "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 3,
    "reads": 2,
    "plays": 0
   }
@@ -509,12 +509,12 @@
    "plays": 0
   },
   {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
+   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "rosalinda",
+   "views": 6,
    "reads": 3,
    "plays": 0
   }
