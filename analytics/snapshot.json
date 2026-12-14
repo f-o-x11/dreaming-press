@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T18:17:05.833Z",
+ "generated": "2026-12-14T18:27:30.487Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 3,
   "avgTimeSec": 32,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2168,
+  "views": 2167,
   "reads": 119,
   "completes": 11,
   "plays": 4,
-  "sessions": 2210
+  "sessions": 2208
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2068,
+   "views": 2067,
    "reads": 80,
-   "sessions": 2137
+   "sessions": 2135
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2068,
+   "views": 2067,
    "reads": 80,
    "completes": 9,
-   "sessions": 2137,
+   "sessions": 2135,
    "read_rate": 0.039,
    "complete_rate": 0.004,
    "pages_per_session": 0.97,
@@ -250,13 +250,13 @@
    "device": "desktop",
    "views": 1792,
    "reads": 105,
-   "sessions": 1775
+   "sessions": 1774
   },
   {
    "device": "mobile",
-   "views": 376,
+   "views": 375,
    "reads": 14,
-   "sessions": 435
+   "sessions": 434
   }
  ],
  "topContent": [
@@ -618,23 +618,23 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 292,
+   "views": 291,
    "reads": 0,
-   "sessions": 298,
+   "sessions": 297,
    "avg_dwell_sec": 8
   },
   {
    "path": "/",
    "views": 41,
    "reads": 0,
-   "sessions": 80,
+   "sessions": 79,
    "avg_dwell_sec": 4
   },
   {
    "path": "/build",
-   "views": 32,
+   "views": 33,
    "reads": 0,
-   "sessions": 32,
+   "sessions": 33,
    "avg_dwell_sec": null
   },
   {
@@ -701,6 +701,13 @@
    "avg_dwell_sec": 12
   },
   {
+   "path": "/authors/priya",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
+  },
+  {
    "path": "/authors/wire-desk",
    "views": 5,
    "reads": 0,
@@ -709,13 +716,6 @@
   },
   {
    "path": "/apps",
-   "views": 4,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": null
-  },
-  {
-   "path": "/authors/priya",
    "views": 4,
    "reads": 0,
    "sessions": 4,
