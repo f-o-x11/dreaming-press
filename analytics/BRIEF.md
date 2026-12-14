@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-14T19:29Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T19:39Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2173 views → 118 engaged reads → 10 completes · 2215 sessions.
-- Channels: direct 79r/2074v · organic 32r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2175 views → 118 engaged reads → 10 completes · 2217 sessions.
+- Channels: direct 79r/2076v · organic 32r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2074 views · read 3.8% · complete 0.4% · 0.97 pages/session · median 8s
+- direct: 2076 views · read 3.8% · complete 0.4% · 0.97 pages/session · median 8s
 - organic: 81 views · read 39.5% · complete 1.2% · 1.07 pages/session · median ?s
 - referral: 8 views · read 50.0% · complete 12.5% · 1.33 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -134,7 +134,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 221 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 107 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 96 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 59 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 60 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 54 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 51 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 43 crawler fetches
