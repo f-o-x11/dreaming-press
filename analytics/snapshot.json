@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T10:42:20.404Z",
+ "generated": "2026-12-14T10:52:50.328Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 9,
-  "todayReads": 1,
-  "avgTimeSec": 45,
+  "readersNow": 7,
+  "todayReads": 2,
+  "avgTimeSec": 43,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2152,
-  "reads": 120,
+  "views": 2156,
+  "reads": 121,
   "completes": 13,
   "plays": 4,
-  "sessions": 2190
+  "sessions": 2194
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2052,
-   "reads": 81,
-   "sessions": 2117
+   "views": 2056,
+   "reads": 82,
+   "sessions": 2121
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2052,
-   "reads": 81,
+   "views": 2056,
+   "reads": 82,
    "completes": 10,
-   "sessions": 2117,
-   "read_rate": 0.039,
+   "sessions": 2121,
+   "read_rate": 0.04,
    "complete_rate": 0.005,
    "pages_per_session": 0.97,
    "median_dwell_sec": 7
@@ -254,15 +254,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1787,
+   "views": 1789,
    "reads": 107,
-   "sessions": 1769
+   "sessions": 1771
   },
   {
    "device": "mobile",
-   "views": 365,
-   "reads": 13,
-   "sessions": 421
+   "views": 367,
+   "reads": 14,
+   "sessions": 423
   }
  ],
  "topContent": [
@@ -561,6 +561,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -591,16 +601,6 @@
    "plays": 0
   },
   {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -624,9 +624,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 293,
+   "views": 294,
    "reads": 0,
-   "sessions": 297,
+   "sessions": 298,
    "avg_dwell_sec": 7
   },
   {
