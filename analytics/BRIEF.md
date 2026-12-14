@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-14T23:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T23:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -90,7 +90,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (2878 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×20 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×16
-- OAI-SearchBot (1202 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×104 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×34 · /tools ×31
+- OAI-SearchBot (1203 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×104 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×34 · /tools ×31
 - ChatGPT-User (681 verified): / ×487 · /about.html ×12 · /agents.html ×10
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 453 phrases have NO post, 11h ago)
+## Uncovered search demand (238 of 453 phrases have NO post, 12h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -128,10 +128,10 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7820 confirmed AI-engine fetches (GPTBot (OpenAI) 3059, Perplexity 2878, ChatGPT Search (OpenAI) 1202, ChatGPT (user browsing) 681).
+The real answer engines are crawling us — IP-verified: 7821 confirmed AI-engine fetches (GPTBot (OpenAI) 3059, Perplexity 2878, ChatGPT Search (OpenAI) 1203, ChatGPT (user browsing) 681).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 296 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 226 crawler fetches
+- /build  — 297 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 227 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 108 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 98 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 61 crawler fetches
