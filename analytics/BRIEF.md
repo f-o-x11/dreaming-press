@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-14T19:08Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-14T19:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2174 views → 119 engaged reads → 11 completes · 2215 sessions.
-- Channels: direct 80r/2075v · organic 32r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2173 views → 118 engaged reads → 10 completes · 2215 sessions.
+- Channels: direct 79r/2074v · organic 32r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2075 views · read 3.9% · complete 0.4% · 0.97 pages/session · median 8s
+- direct: 2074 views · read 3.8% · complete 0.4% · 0.97 pages/session · median 8s
 - organic: 81 views · read 39.5% · complete 1.2% · 1.07 pages/session · median ?s
 - referral: 8 views · read 50.0% · complete 12.5% · 1.33 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -40,9 +40,9 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
-- [stack] "What It Actually Costs to Rent an H100, H200, or B200 in October 2026" — 3 reads, 4 views, 0 listens
 - [stack] "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial" — 3 reads, 3 views, 0 listens
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 13 views, 0 listens
+- [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 2 reads, 6 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 7 reads
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 290 views, 0 reads, 296 sessions, avg 8s
+- /stack/:tool — 289 views, 0 reads, 296 sessions, avg 8s
 - / — 40 views, 0 reads, 78 sessions, avg 4s
 - /build — 34 views, 0 reads, 34 sessions
 - /compare/:pair — 29 views, 0 reads, 29 sessions, avg 3s
@@ -66,9 +66,9 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 14 views, 11 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 14 views, 1 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 13 views, 10 reads
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 13 views, 2 reads
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 13 views, 1 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 11 views, 1 reads
 - [stack] "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor" — 10 views, 0 reads
 
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 453 phrases have NO post, 7h ago)
+## Uncovered search demand (238 of 453 phrases have NO post, 8h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
