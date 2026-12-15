@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-15T01:30Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-15T01:40Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2183 views → 116 engaged reads → 10 completes · 2229 sessions.
+- Funnel: 2183 views → 116 engaged reads → 10 completes · 2230 sessions.
 - Channels: direct 77r/2084v · organic 32r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 295 views, 0 reads, 303 sessions, avg 8s
+- /stack/:tool — 293 views, 0 reads, 302 sessions, avg 8s
 - / — 43 views, 0 reads, 81 sessions, avg 4s
 - /build — 34 views, 0 reads, 34 sessions
 - /compare/:pair — 30 views, 0 reads, 30 sessions, avg 3s
@@ -133,7 +133,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 234 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 210 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 101 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 79 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 80 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 62 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 58 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 50 crawler fetches
