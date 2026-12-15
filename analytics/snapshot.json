@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-15T05:28:50.231Z",
+ "generated": "2026-12-15T05:39:20.483Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
-  "todayReads": 1,
+  "readersNow": 7,
+  "todayReads": 2,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2209,
+  "views": 2212,
   "reads": 117,
   "completes": 10,
   "plays": 4,
-  "sessions": 2260
+  "sessions": 2263
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2110,
-   "reads": 78,
-   "sessions": 2188
+   "views": 2114,
+   "reads": 79,
+   "sessions": 2192
   },
   {
    "channel": "organic",
-   "views": 81,
-   "reads": 32,
-   "sessions": 76
+   "views": 80,
+   "reads": 31,
+   "sessions": 75
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2110,
-   "reads": 78,
+   "views": 2114,
+   "reads": 79,
    "completes": 8,
-   "sessions": 2188,
+   "sessions": 2192,
    "read_rate": 0.037,
    "complete_rate": 0.004,
    "pages_per_session": 0.96,
@@ -78,12 +78,12 @@
   },
   {
    "channel": "organic",
-   "views": 81,
-   "reads": 32,
+   "views": 80,
+   "reads": 31,
    "completes": 1,
-   "sessions": 76,
-   "read_rate": 0.395,
-   "complete_rate": 0.012,
+   "sessions": 75,
+   "read_rate": 0.388,
+   "complete_rate": 0.013,
    "pages_per_session": 1.07,
    "median_dwell_sec": null
   },
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1833,
+   "views": 1836,
    "reads": 103,
-   "sessions": 1816
+   "sessions": 1819
   },
   {
    "device": "mobile",
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 310,
+   "views": 311,
    "reads": 0,
-   "sessions": 322,
+   "sessions": 323,
    "avg_dwell_sec": 9
   },
   {
@@ -646,9 +646,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 28,
+   "views": 29,
    "reads": 0,
-   "sessions": 25,
+   "sessions": 26,
    "avg_dwell_sec": 13
   },
   {
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 43,
-   "sessions": 21
+   "hits": 41,
+   "sessions": 20
   },
   {
    "ref": "https://www.google.com/",
