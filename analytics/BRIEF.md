@@ -1,33 +1,33 @@
-# Analytics brief — auto-exported 2026-12-15T13:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-15T13:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2253 views → 112 engaged reads → 8 completes · 2309 sessions.
-- Channels: direct 74r/2153v · organic 31r/82v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2248 views → 107 engaged reads → 7 completes · 2312 sessions.
+- Channels: direct 69r/2149v · organic 31r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
-- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
-- Engaged-read winners by section: wire=4, stack=11.
+- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, legal-links, f-cols, dash-range.
+- Engaged-read winners by section: wire=3, stack=12.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
-- f-cols: 4 clicks from 3 sessions
 - legal-links: 3 clicks from 1 sessions
+- f-cols: 3 clicks from 2 sessions
 - dash-range: 3 clicks from 1 sessions
 - article-body: 3 clicks from 1 sessions
-- wire-row: 2 clicks from 2 sessions
-- dg-title: 2 clicks from 1 sessions
 - btn-stats: 2 clicks from 2 sessions
 - breadcrumb: 2 clicks from 1 sessions
+- brand: 2 clicks from 2 sessions
+- wire-row: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2153 views · read 3.4% · complete 0.3% · 0.96 pages/session · median 10s
-- organic: 82 views · read 37.8% · complete 1.2% · 1.08 pages/session · median ?s
+- direct: 2149 views · read 3.2% · complete 0.2% · 0.96 pages/session · median 9s
+- organic: 81 views · read 38.3% · complete 1.2% · 1.08 pages/session · median ?s
 - referral: 8 views · read 50.0% · complete 12.5% · 1.33 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: referral converts 15x better per view than direct, which is 96% of all views.
+INSIGHT: referral converts 16x better per view than direct, which is 96% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -38,7 +38,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 9 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
-- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 4 reads, 9 views, 0 listens
+- [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 3 reads, 8 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
 - [stack] "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial" — 3 reads, 3 views, 0 listens
 - [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 13 views, 0 listens
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 336 views, 0 reads, 355 sessions, avg 10s
+- /stack/:tool — 337 views, 0 reads, 356 sessions, avg 10s
 - / — 43 views, 0 reads, 82 sessions, avg 4s
 - /build — 40 views, 0 reads, 40 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 1h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 2h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
