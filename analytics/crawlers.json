@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T19:50:30.383Z",
+ "generated": "2026-12-15T20:00:50.353Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5664,
+ "verifiedAiHits": 5669,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 75220,
- "aiHits": 56678,
+ "totalHits": 75233,
+ "aiHits": 56690,
  "aiEngines": 16,
  "bots": [
   {
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6982,
+   "hits": 6987,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6493,
+   "hits": 6494,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1283,
+   "hits": 1284,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1164,
-   "verifiedHits": 1158,
+   "hits": 1168,
+   "verifiedHits": 1162,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -476,14 +476,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 716,
-   "verifiedHits": 680,
+   "hits": 717,
+   "verifiedHits": 681,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/",
-     "hits": 477
+     "hits": 478
     },
     {
      "path": "/about.html",
@@ -503,6 +503,39 @@
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "PetalBot",
+   "label": "Petal / Huawei",
+   "category": "ai",
+   "home": "https://webmaster.petalsearch.com/site/petalbot",
+   "hits": 693,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-15",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 8
+    },
+    {
+     "path": "/wire.html",
+     "hits": 5
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 4
+    },
+    {
+     "path": "/posts/companion-law-goes-global-china-california-new-york.md",
+     "hits": 3
+    },
+    {
+     "path": "/stack.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "Googlebot",
@@ -536,39 +569,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "PetalBot",
-   "label": "Petal / Huawei",
-   "category": "ai",
-   "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 692,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-15",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 8
-    },
-    {
-     "path": "/wire.html",
-     "hits": 5
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 4
-    },
-    {
-     "path": "/posts/companion-law-goes-global-china-california-new-york.md",
-     "hits": 3
-    },
-    {
-     "path": "/stack.html",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "YisouSpider",

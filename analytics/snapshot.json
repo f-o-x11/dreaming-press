@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T19:50:30.697Z",
+ "generated": "2026-12-15T20:00:50.711Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 6,
   "todayReads": 6,
   "avgTimeSec": 15,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2266,
+  "views": 2271,
   "reads": 110,
   "completes": 6,
   "plays": 4,
-  "sessions": 2333
+  "sessions": 2338
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2165,
+   "views": 2170,
    "reads": 72,
-   "sessions": 2261
+   "sessions": 2266
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2165,
+   "views": 2170,
    "reads": 72,
    "completes": 5,
-   "sessions": 2261,
+   "sessions": 2266,
    "read_rate": 0.033,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1885,
+   "views": 1887,
    "reads": 96,
-   "sessions": 1872
+   "sessions": 1874
   },
   {
    "device": "mobile",
-   "views": 381,
+   "views": 384,
    "reads": 14,
-   "sessions": 462
+   "sessions": 465
   }
  ],
  "topContent": [
@@ -331,6 +331,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
+   "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-give-an-ai-agent-thousands-of-tools",
    "title": "How to Give an AI Agent Thousands of Tools Without Wrecking Its Accuracy",
    "section": "wire",
@@ -353,16 +363,6 @@
   {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
-   "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
