@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T00:49:29.943Z",
+ "generated": "2026-12-15T00:59:49.975Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5361,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 70565,
- "aiHits": 53044,
+ "totalHits": 70629,
+ "aiHits": 53090,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25821,
+   "hits": 25853,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6669,
+   "hits": 6673,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6121,
+   "hits": 6122,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5664,
-   "verifiedHits": 5659,
+   "hits": 5668,
+   "verifiedHits": 5663,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -212,10 +212,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 2279,
+   "hits": 2287,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/build",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1391,
+   "hits": 1392,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1185,
+   "hits": 1188,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -289,7 +289,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 77
+     "hits": 79
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,14 +344,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 926,
+   "hits": 933,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 27
+     "hits": 30
     },
     {
      "path": "/dispatches.html",
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 550,
+   "hits": 554,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-15",
@@ -593,11 +593,11 @@
      "hits": 4
     },
     {
-     "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
      "hits": 2
     },
     {
-     "path": "/posts/how-to-cancel-a-running-ai-agent.html",
+     "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
      "hits": 2
     }
    ],
