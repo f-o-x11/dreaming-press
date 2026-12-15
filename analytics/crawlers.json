@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T11:36:29.702Z",
+ "generated": "2026-12-15T11:42:20.206Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5541,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 72863,
- "aiHits": 54682,
+ "totalHits": 72894,
+ "aiHits": 54706,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,18 +14,18 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26961,
+   "hits": 26984,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
-     "path": "/build",
-     "hits": 22
+     "path": "/",
+     "hits": 23
     },
     {
-     "path": "/",
-     "hits": 21
+     "path": "/build",
+     "hits": 22
     },
     {
      "path": "/dashboard",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6368,
+   "hits": 6371,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5863,
-   "verifiedHits": 5858,
+   "hits": 5867,
+   "verifiedHits": 5862,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 958,
+   "hits": 959,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
