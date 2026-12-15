@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-15T17:56Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-15T18:06Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 349 views, 0 reads, 369 sessions, avg 10s
+- /stack/:tool — 350 views, 0 reads, 370 sessions, avg 10s
 - / — 42 views, 0 reads, 81 sessions, avg 4s
 - /build — 40 views, 0 reads, 40 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 6h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 7h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
