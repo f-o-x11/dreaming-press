@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T06:41:20.167Z",
+ "generated": "2026-12-15T06:51:50.242Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5501,
+ "verifiedAiHits": 5502,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 71853,
- "aiHits": 53962,
+ "totalHits": 71891,
+ "aiHits": 53984,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26430,
+   "hits": 26450,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6268,
+   "hits": 6271,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5760,
-   "verifiedHits": 5755,
+   "hits": 5766,
+   "verifiedHits": 5761,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -169,7 +169,7 @@
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 28
+     "hits": 29
     }
    ],
    "verifiable": true
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1213,
+   "hits": 1214,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 201
+     "hits": 202
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1136,
-   "verifiedHits": 1130,
+   "hits": 1137,
+   "verifiedHits": 1131,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 855,
+   "hits": 856,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 596,
+   "hits": 602,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-15",
