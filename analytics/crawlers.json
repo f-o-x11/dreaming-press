@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T00:07:50.129Z",
+ "generated": "2026-12-15T00:18:20.265Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5350,
+ "verifiedAiHits": 5352,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 70305,
- "aiHits": 52823,
+ "totalHits": 70349,
+ "aiHits": 52858,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25767,
+   "hits": 25781,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,10 +80,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6655,
+   "hits": 6660,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/build",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5656,
-   "verifiedHits": 5651,
+   "hits": 5658,
+   "verifiedHits": 5653,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -179,10 +179,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2817,
-   "verifiedHits": 2816,
+   "hits": 2819,
+   "verifiedHits": 2818,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -245,10 +245,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1384,
+   "hits": 1389,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/stack/bland",
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 838,
+   "hits": 840,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -406,6 +406,39 @@
    "verifiable": false
   },
   {
+   "name": "ClaudeBot",
+   "label": "ClaudeBot (Anthropic)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 800,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-15",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 24
+    },
+    {
+     "path": "/dispatches.html",
+     "hits": 3
+    },
+    {
+     "path": "/fabrications.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/manual-loop-vs-tool-runner-vs-managed-agents-claude.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "GPTBot",
    "label": "GPTBot (OpenAI)",
    "category": "ai",
@@ -437,39 +470,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "ClaudeBot",
-   "label": "ClaudeBot (Anthropic)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 786,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-15",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 24
-    },
-    {
-     "path": "/fabrications.html",
-     "hits": 2
-    },
-    {
-     "path": "/dispatches.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/manual-loop-vs-tool-runner-vs-managed-agents-claude.html",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "Googlebot",
