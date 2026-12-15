@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T01:20:05.788Z",
+ "generated": "2026-12-15T01:30:29.985Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5363,
+ "verifiedAiHits": 5364,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 70702,
- "aiHits": 53140,
+ "totalHits": 70741,
+ "aiHits": 53169,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25895,
+   "hits": 25919,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -33,7 +33,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/open-source-deep-research-agents.html",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6677,
+   "hits": 6681,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5685,
-   "verifiedHits": 5680,
+   "hits": 5687,
+   "verifiedHits": 5682,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1393,
+   "hits": 1394,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1120,
-   "verifiedHits": 1114,
+   "hits": 1121,
+   "verifiedHits": 1115,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -326,7 +326,7 @@
     },
     {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
-     "hits": 28
+     "hits": 29
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 557,
+   "hits": 564,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-15",
@@ -597,7 +597,7 @@
      "hits": 2
     },
     {
-     "path": "/posts/2026-06-23-kv-cache-quantization-fp8-vs-int8-vs-int4.html",
+     "path": "/posts/how-to-choose-reranker-top-k-and-score-threshold.html",
      "hits": 2
     }
    ],
