@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-15T07:43Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-15T07:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2245 views → 117 engaged reads → 10 completes · 2298 sessions.
-- Channels: direct 79r/2147v · organic 31r/80v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2249 views → 117 engaged reads → 10 completes · 2303 sessions.
+- Channels: direct 79r/2150v · organic 31r/81v · referral 4r/8v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, l.meta.ai, qwant.com, m.baidu.com, f-cols, legal-links, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2147 views · read 3.7% · complete 0.4% · 0.96 pages/session · median 10s
-- organic: 80 views · read 38.8% · complete 1.3% · 1.07 pages/session · median ?s
+- direct: 2150 views · read 3.7% · complete 0.4% · 0.96 pages/session · median 10s
+- organic: 81 views · read 38.3% · complete 1.2% · 1.07 pages/session · median ?s
 - referral: 8 views · read 50.0% · complete 12.5% · 1.33 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: referral converts 14x better per view than direct, which is 96% of all views.
@@ -53,14 +53,14 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 331 views, 0 reads, 345 sessions, avg 9s
+- /stack/:tool — 334 views, 0 reads, 349 sessions, avg 10s
 - / — 42 views, 0 reads, 80 sessions, avg 4s
 - /build — 40 views, 0 reads, 40 sessions
 - /best/:cat — 32 views, 0 reads, 29 sessions, avg 13s
 - /compare/:pair — 31 views, 0 reads, 31 sessions, avg 3s
 - /submit.html — 26 views, 0 reads, 24 sessions, avg 12s
 - /agents.html — 17 views, 0 reads, 17 sessions, avg 19s
-- /alternatives/:tool — 12 views, 1 reads, 15 sessions, avg 22s
+- /alternatives/:tool — 13 views, 1 reads, 16 sessions, avg 22s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
@@ -134,7 +134,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 102 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 81 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 62 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 63 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 58 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 50 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 41 crawler fetches
