@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T08:04:50.317Z",
+ "generated": "2026-12-15T08:15:05.843Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 12,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2250,
-  "reads": 117,
+  "views": 2248,
+  "reads": 115,
   "completes": 10,
   "plays": 4,
   "sessions": 2304
@@ -17,8 +17,8 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2151,
-   "reads": 79,
+   "views": 2149,
+   "reads": 77,
    "sessions": 2232
   },
   {
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2151,
-   "reads": 79,
+   "views": 2149,
+   "reads": 77,
    "completes": 8,
    "sessions": 2232,
-   "read_rate": 0.037,
+   "read_rate": 0.036,
    "complete_rate": 0.004,
    "pages_per_session": 0.96,
    "median_dwell_sec": 10
@@ -248,8 +248,8 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1872,
-   "reads": 103,
+   "views": 1870,
+   "reads": 101,
    "sessions": 1856
   },
   {
@@ -361,16 +361,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-implement-contextual-retrieval-hybrid-bm25-rerank",
-   "title": "How to Implement Contextual Retrieval, End to End: Contextualized Chunks + Hybrid BM25/Dense + Rerank",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
@@ -403,6 +393,16 @@
   {
    "slug": "ai-agent-frameworks-whats-changed-fall-2026",
    "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "gpu-rental-price-october-2026",
+   "title": "What It Actually Costs to Rent an H100, H200, or B200 in October 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
