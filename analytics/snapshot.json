@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-15T18:17:05.882Z",
+ "generated": "2026-12-15T18:27:20.470Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 3,
-  "avgTimeSec": 12,
+  "readersNow": 2,
+  "todayReads": 4,
+  "avgTimeSec": 15,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2260,
-  "reads": 107,
+  "views": 2261,
+  "reads": 108,
   "completes": 7,
   "plays": 4,
-  "sessions": 2326
+  "sessions": 2327
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2160,
    "reads": 70,
-   "sessions": 2254
+   "sessions": 2255
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 31,
-   "sessions": 77
+   "views": 84,
+   "reads": 32,
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -70,7 +70,7 @@
    "views": 2160,
    "reads": 70,
    "completes": 5,
-   "sessions": 2254,
+   "sessions": 2255,
    "read_rate": 0.032,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 83,
-   "reads": 31,
+   "views": 84,
+   "reads": 32,
    "completes": 1,
-   "sessions": 77,
-   "read_rate": 0.373,
+   "sessions": 78,
+   "read_rate": 0.381,
    "complete_rate": 0.012,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1880,
-   "reads": 93,
-   "sessions": 1867
+   "views": 1881,
+   "reads": 94,
+   "sessions": 1868
   },
   {
    "device": "mobile",
@@ -720,8 +720,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 10,
-   "sessions": 6
+   "hits": 12,
+   "sessions": 7
   },
   {
    "ref": "https://l.meta.ai/",
