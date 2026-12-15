@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T21:55:30.143Z",
+ "generated": "2026-12-15T22:05:50.141Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5707,
+ "verifiedAiHits": 5709,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 75476,
- "aiHits": 56848,
+ "totalHits": 75503,
+ "aiHits": 56873,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27609,
+   "hits": 27626,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 7010,
+   "hits": 7014,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6036,
-   "verifiedHits": 6031,
+   "hits": 6038,
+   "verifiedHits": 6033,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1297,
+   "hits": 1298,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 214
+     "hits": 215
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1175,
-   "verifiedHits": 1169,
+   "hits": 1177,
+   "verifiedHits": 1171,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 701,
+   "hits": 702,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
