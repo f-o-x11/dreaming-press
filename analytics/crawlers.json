@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T13:15:50.025Z",
+ "generated": "2026-12-15T13:26:20.127Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5579,
+ "verifiedAiHits": 5580,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 73663,
- "aiHits": 55418,
+ "totalHits": 73672,
+ "aiHits": 55420,
  "aiEngines": 16,
  "bots": [
   {
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6385,
+   "hits": 6389,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5892,
-   "verifiedHits": 5887,
+   "hits": 5895,
+   "verifiedHits": 5890,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2942,
-   "verifiedHits": 2941,
+   "hits": 2943,
+   "verifiedHits": 2942,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1248,
+   "hits": 1249,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 67
+     "hits": 68
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
