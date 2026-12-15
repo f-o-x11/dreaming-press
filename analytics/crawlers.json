@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T13:57:50.251Z",
+ "generated": "2026-12-15T14:08:20.079Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5583,
+ "verifiedAiHits": 5585,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 74333,
- "aiHits": 56059,
+ "totalHits": 74360,
+ "aiHits": 56083,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27158,
+   "hits": 27175,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6884,
+   "hits": 6889,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6391,
+   "hits": 6392,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5907,
-   "verifiedHits": 5902,
+   "hits": 5909,
+   "verifiedHits": 5904,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -476,18 +476,18 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 704,
-   "verifiedHits": 668,
+   "hits": 706,
+   "verifiedHits": 670,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/",
-     "hits": 469
+     "hits": 470
     },
     {
      "path": "/about.html",
-     "hits": 12
+     "hits": 13
     },
     {
      "path": "/agents.html",
