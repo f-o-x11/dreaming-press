@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T03:24:19.861Z",
+ "generated": "2026-12-15T03:34:49.906Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5374,
+ "verifiedAiHits": 5375,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 71118,
- "aiHits": 53432,
+ "totalHits": 71159,
+ "aiHits": 53463,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26128,
+   "hits": 26158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6180,
+   "hits": 6181,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5710,
-   "verifiedHits": 5705,
+   "hits": 5717,
+   "verifiedHits": 5712,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -472,6 +472,39 @@
    "verifiable": true
   },
   {
+   "name": "ChatGPT-User",
+   "label": "ChatGPT (user browsing)",
+   "category": "ai",
+   "home": "https://openai.com/bot",
+   "hits": 676,
+   "verifiedHits": 640,
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-15",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 454
+    },
+    {
+     "path": "/about.html",
+     "hits": 11
+    },
+    {
+     "path": "/agents.html",
+     "hits": 10
+    },
+    {
+     "path": "/submit.html",
+     "hits": 6
+    },
+    {
+     "path": "/posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html",
+     "hits": 5
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "Googlebot",
    "label": "Googlebot",
    "category": "search",
@@ -500,39 +533,6 @@
     {
      "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
      "hits": 2
-    }
-   ],
-   "verifiable": true
-  },
-  {
-   "name": "ChatGPT-User",
-   "label": "ChatGPT (user browsing)",
-   "category": "ai",
-   "home": "https://openai.com/bot",
-   "hits": 675,
-   "verifiedHits": 639,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-15",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 454
-    },
-    {
-     "path": "/about.html",
-     "hits": 11
-    },
-    {
-     "path": "/agents.html",
-     "hits": 10
-    },
-    {
-     "path": "/submit.html",
-     "hits": 6
-    },
-    {
-     "path": "/posts/runpod-vs-modal-vs-baseten-serverless-gpu-cost-august-2026.html",
-     "hits": 5
     }
    ],
    "verifiable": true
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 580,
+   "hits": 582,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-15",
