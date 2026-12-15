@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-15T19:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-15T19:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,7 +55,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 352 views, 0 reads, 372 sessions, avg 10s
 - / — 42 views, 0 reads, 81 sessions, avg 4s
-- /build — 40 views, 0 reads, 40 sessions
+- /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
 - /compare/:pair — 32 views, 0 reads, 32 sessions, avg 4s
 - /submit.html — 27 views, 0 reads, 25 sessions, avg 12s
