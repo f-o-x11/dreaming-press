@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T12:13:50.115Z",
+ "generated": "2026-12-15T12:24:20.029Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5554,
+ "verifiedAiHits": 5570,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 73086,
- "aiHits": 54874,
+ "totalHits": 73252,
+ "aiHits": 55036,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27022,
+   "hits": 27031,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11503,
+   "hits": 11640,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -61,15 +61,15 @@
      "hits": 15
     },
     {
+     "path": "/posts/2026-03-16-the-5-hour-stall.html",
+     "hits": 15
+    },
+    {
+     "path": "/posts/2026-08-08-founders-wire-chaindrop-worm-deepseek-price-claude-auto.html",
+     "hits": 15
+    },
+    {
      "path": "/posts/2026-09-11-founders-wire-know-your-agent-positron-inference-fluidstack.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-07-24-founders-wire-gemini-36-flash-china-persona-law-databricks-188b.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-09-03-founders-wire-gemini-38-flash-build-vs-buy-agent-reliability-wonderful.html",
      "hits": 15
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6379,
+   "hits": 6381,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5880,
-   "verifiedHits": 5875,
+   "hits": 5882,
+   "verifiedHits": 5877,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2923,
-   "verifiedHits": 2922,
+   "hits": 2939,
+   "verifiedHits": 2938,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
