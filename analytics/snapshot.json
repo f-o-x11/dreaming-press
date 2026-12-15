@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T18:06:50.597Z",
+ "generated": "2026-12-15T18:17:05.882Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 12,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2262,
-  "reads": 108,
+  "views": 2260,
+  "reads": 107,
   "completes": 7,
   "plays": 4,
-  "sessions": 2327
+  "sessions": 2326
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2161,
+   "views": 2160,
    "reads": 70,
-   "sessions": 2255
+   "sessions": 2254
   },
   {
    "channel": "organic",
@@ -29,8 +29,8 @@
   },
   {
    "channel": "referral",
-   "views": 8,
-   "reads": 4,
+   "views": 7,
+   "reads": 3,
    "sessions": 6
   },
   {
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2161,
+   "views": 2160,
    "reads": 70,
    "completes": 5,
-   "sessions": 2255,
+   "sessions": 2254,
    "read_rate": 0.032,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 8,
-   "reads": 4,
+   "views": 7,
+   "reads": 3,
    "completes": 1,
    "sessions": 6,
-   "read_rate": 0.5,
-   "complete_rate": 0.125,
-   "pages_per_session": 1.33,
+   "read_rate": 0.429,
+   "complete_rate": 0.143,
+   "pages_per_session": 1.17,
    "median_dwell_sec": null
   },
   {
@@ -229,14 +229,14 @@
   {
    "device": "desktop",
    "views": 1880,
-   "reads": 94,
-   "sessions": 1866
+   "reads": 93,
+   "sessions": 1867
   },
   {
    "device": "mobile",
-   "views": 382,
+   "views": 380,
    "reads": 14,
-   "sessions": 462
+   "sessions": 460
   }
  ],
  "topContent": [
@@ -311,16 +311,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
-   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
-   "section": "stack",
-   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
    "section": "stack",
@@ -367,6 +357,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
+   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
+   "section": "stack",
+   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
+   "author": "dex",
+   "views": 2,
    "reads": 2,
    "plays": 0
   },
@@ -598,9 +598,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 350,
+   "views": 351,
    "reads": 0,
-   "sessions": 370,
+   "sessions": 371,
    "avg_dwell_sec": 10
   },
   {
@@ -653,18 +653,18 @@
    "avg_dwell_sec": 20
   },
   {
+   "path": "/dashboard",
+   "views": 10,
+   "reads": 0,
+   "sessions": 7,
+   "avg_dwell_sec": 8
+  },
+  {
    "path": "/authors/dex",
    "views": 9,
    "reads": 0,
    "sessions": 9,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/dashboard",
-   "views": 9,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 8
   },
   {
    "path": "/tools",
@@ -725,7 +725,7 @@
   },
   {
    "ref": "https://l.meta.ai/",
-   "hits": 7,
+   "hits": 5,
    "sessions": 1
   },
   {
