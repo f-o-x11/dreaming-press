@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T10:50:50.532Z",
+ "generated": "2026-12-15T11:01:20.455Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 12,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2251,
-  "reads": 114,
-  "completes": 9,
+  "views": 2249,
+  "reads": 113,
+  "completes": 8,
   "plays": 4,
-  "sessions": 2304
+  "sessions": 2302
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2151,
-   "reads": 76,
-   "sessions": 2232
+   "views": 2149,
+   "reads": 75,
+   "sessions": 2230
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2151,
-   "reads": 76,
-   "completes": 7,
-   "sessions": 2232,
+   "views": 2149,
+   "reads": 75,
+   "completes": 6,
+   "sessions": 2230,
    "read_rate": 0.035,
    "complete_rate": 0.003,
    "pages_per_session": 0.96,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1874,
-   "reads": 100,
-   "sessions": 1852
+   "views": 1871,
+   "reads": 99,
+   "sessions": 1849
   },
   {
    "device": "mobile",
-   "views": 377,
+   "views": 378,
    "reads": 14,
-   "sessions": 453
+   "sessions": 454
   }
  ],
  "topContent": [
@@ -371,6 +371,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-give-an-ai-agent-thousands-of-tools",
+   "title": "How to Give an AI Agent Thousands of Tools Without Wrecking Its Accuracy",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "2026-11-23-founders-wire-ai-worst-week-since-2020-nvidia-governance-gemini-agentic-free",
    "title": "The Founder's Wire, November 23: AI Stocks Had Their Worst Week Since 2020, the Thing That Broke Nvidia Was Governance Not Demand, and Google Made Agentic AI Free",
    "section": "wire",
@@ -396,16 +406,6 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-give-an-ai-agent-thousands-of-tools",
-   "title": "How to Give an AI Agent Thousands of Tools Without Wrecking Its Accuracy",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
    "views": 3,
    "reads": 2,
    "plays": 0
@@ -438,7 +438,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 2,
+   "views": 1,
    "reads": 1,
    "plays": 1
   },
