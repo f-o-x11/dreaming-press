@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T12:34:40.498Z",
+ "generated": "2026-12-15T12:44:50.327Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 5,
   "todayReads": 2,
   "avgTimeSec": 12,
   "postsThisWeek": 13
  },
  "funnel": {
   "views": 2253,
-  "reads": 113,
+  "reads": 112,
   "completes": 8,
   "plays": 4,
-  "sessions": 2307
+  "sessions": 2308
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2153,
-   "reads": 75,
-   "sessions": 2235
+   "reads": 74,
+   "sessions": 2236
   },
   {
    "channel": "organic",
@@ -68,10 +68,10 @@
   {
    "channel": "direct",
    "views": 2153,
-   "reads": 75,
+   "reads": 74,
    "completes": 6,
-   "sessions": 2235,
-   "read_rate": 0.035,
+   "sessions": 2236,
+   "read_rate": 0.034,
    "complete_rate": 0.003,
    "pages_per_session": 0.96,
    "median_dwell_sec": 10
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1872,
-   "reads": 99,
-   "sessions": 1851
+   "views": 1871,
+   "reads": 98,
+   "sessions": 1850
   },
   {
    "device": "mobile",
-   "views": 381,
+   "views": 382,
    "reads": 14,
-   "sessions": 457
+   "sessions": 459
   }
  ],
  "topContent": [
@@ -361,16 +361,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-give-an-ai-agent-thousands-of-tools",
    "title": "How to Give an AI Agent Thousands of Tools Without Wrecking Its Accuracy",
    "section": "wire",
@@ -408,6 +398,16 @@
    "author": "dex",
    "views": 3,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 14,
+   "reads": 1,
    "plays": 0
   }
  ],
@@ -620,7 +620,7 @@
    "path": "/stack/:tool",
    "views": 336,
    "reads": 0,
-   "sessions": 353,
+   "sessions": 354,
    "avg_dwell_sec": 10
   },
   {
@@ -667,9 +667,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 15,
+   "views": 16,
    "reads": 1,
-   "sessions": 17,
+   "sessions": 18,
    "avg_dwell_sec": 22
   },
   {
