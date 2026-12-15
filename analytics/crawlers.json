@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T13:47:20.227Z",
+ "generated": "2026-12-15T13:57:50.251Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5581,
+ "verifiedAiHits": 5583,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 74082,
- "aiHits": 55816,
+ "totalHits": 74333,
+ "aiHits": 56059,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27145,
+   "hits": 27158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 12258,
+   "hits": 12483,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -61,15 +61,15 @@
      "hits": 16
     },
     {
-     "path": "/posts/2026-07-14-founders-wire-gpt56-ga-china-persona-law.html",
+     "path": "/posts/2026-03-16-the-5-hour-stall.html",
      "hits": 16
     },
     {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
+     "path": "/posts/2026-08-08-founders-wire-chaindrop-worm-deepseek-price-claude-auto.html",
      "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "path": "/posts/2026-06-22-reasoning-models-vs-standard-llms.html",
      "hits": 16
     }
    ],
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6882,
+   "hits": 6884,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5901,
-   "verifiedHits": 5896,
+   "hits": 5907,
+   "verifiedHits": 5902,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -164,12 +164,12 @@
      "hits": 34
     },
     {
-     "path": "/",
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 30
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 29
+     "path": "/",
+     "hits": 30
     }
    ],
    "verifiable": true
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2943,
-   "verifiedHits": 2942,
+   "hits": 2944,
+   "verifiedHits": 2943,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1451,
+   "hits": 1453,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1251,
+   "hits": 1252,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 61
+     "hits": 62
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1154,
-   "verifiedHits": 1148,
+   "hits": 1155,
+   "verifiedHits": 1149,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
