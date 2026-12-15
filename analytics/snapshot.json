@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T21:03:50.332Z",
+ "generated": "2026-12-15T21:14:20.389Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 6,
-  "avgTimeSec": 15,
+  "readersNow": 3,
+  "todayReads": 7,
+  "avgTimeSec": 14,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2271,
-  "reads": 110,
+  "views": 2277,
+  "reads": 111,
   "completes": 6,
   "plays": 4,
-  "sessions": 2339
+  "sessions": 2342
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2170,
-   "reads": 72,
-   "sessions": 2267
+   "views": 2176,
+   "reads": 73,
+   "sessions": 2270
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2170,
-   "reads": 72,
+   "views": 2176,
+   "reads": 73,
    "completes": 5,
-   "sessions": 2267,
-   "read_rate": 0.033,
+   "sessions": 2270,
+   "read_rate": 0.034,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
    "median_dwell_sec": 10
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1887,
-   "reads": 96,
-   "sessions": 1874
+   "views": 1893,
+   "reads": 97,
+   "sessions": 1877
   },
   {
    "device": "mobile",
@@ -545,6 +545,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "one-skill-md-five-coding-agents-portability",
    "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
@@ -575,16 +585,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -598,9 +598,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 355,
+   "views": 356,
    "reads": 0,
-   "sessions": 375,
+   "sessions": 376,
    "avg_dwell_sec": 10
   },
   {
@@ -633,10 +633,10 @@
   },
   {
    "path": "/submit.html",
-   "views": 27,
+   "views": 30,
    "reads": 0,
-   "sessions": 25,
-   "avg_dwell_sec": 12
+   "sessions": 26,
+   "avg_dwell_sec": 11
   },
   {
    "path": "/agents.html",
@@ -668,10 +668,10 @@
   },
   {
    "path": "/tools",
-   "views": 7,
+   "views": 8,
    "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 7
+   "sessions": 8,
+   "avg_dwell_sec": 4
   },
   {
    "path": "/authors/priya",
