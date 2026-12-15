@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T19:29:50.035Z",
+ "generated": "2026-12-15T19:40:06.138Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5657,
+ "verifiedAiHits": 5661,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 75192,
- "aiHits": 56661,
+ "totalHits": 75198,
+ "aiHits": 56666,
  "aiEngines": 16,
  "bots": [
   {
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5995,
-   "verifiedHits": 5990,
+   "hits": 5996,
+   "verifiedHits": 5991,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1160,
-   "verifiedHits": 1154,
+   "hits": 1163,
+   "verifiedHits": 1157,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -333,8 +333,8 @@
      "hits": 30
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 29
+     "path": "/posts/gpu-rental-price-september-2026-b200-floor-under-4.html",
+     "hits": 30
     }
    ],
    "verifiable": true
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 715,
-   "verifiedHits": 679,
+   "hits": 716,
+   "verifiedHits": 680,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 690,
+   "hits": 691,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -552,11 +552,11 @@
      "hits": 8
     },
     {
-     "path": "/tags/opinionated",
-     "hits": 4
+     "path": "/wire.html",
+     "hits": 5
     },
     {
-     "path": "/wire.html",
+     "path": "/tags/opinionated",
      "hits": 4
     },
     {
