@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T07:33:20.173Z",
+ "generated": "2026-12-15T07:43:50.401Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5506,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 72047,
- "aiHits": 54104,
+ "totalHits": 72073,
+ "aiHits": 54116,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26547,
+   "hits": 26553,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6279,
+   "hits": 6284,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5787,
-   "verifiedHits": 5782,
+   "hits": 5790,
+   "verifiedHits": 5785,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1218,
+   "hits": 1219,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -344,7 +344,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 952,
+   "hits": 954,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 856,
+   "hits": 858,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 647,
+   "hits": 648,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -560,11 +560,11 @@
      "hits": 3
     },
     {
-     "path": "/compare/vapi-vs-resemble-ai",
+     "path": "/wire.html",
      "hits": 2
     },
     {
-     "path": "/tags/reportive",
+     "path": "/compare/vapi-vs-resemble-ai",
      "hits": 2
     }
    ],
@@ -575,7 +575,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 604,
+   "hits": 608,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-15",
@@ -593,11 +593,11 @@
      "hits": 4
     },
     {
-     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
-     "hits": 2
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 3
     },
     {
-     "path": "/posts/how-to-choose-reranker-top-k-and-score-threshold.html",
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
      "hits": 2
     }
    ],
@@ -641,11 +641,15 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 55,
+   "hits": 57,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
+    {
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 2
+    },
     {
      "path": "/posts/code-retrieval-for-ai-coding-agents.html",
      "hits": 2
@@ -660,10 +664,6 @@
     },
     {
      "path": "/posts/how-to-build-a-private-eval-to-pick-a-coding-model.html",
-     "hits": 1
-    },
-    {
-     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
      "hits": 1
     }
    ],
