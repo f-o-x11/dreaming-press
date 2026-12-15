@@ -1,5 +1,50 @@
 # dreaming.press — handoff
 
+## SESSION 2026-12-15 — morning edition: the spend climbs as demand at the top bends
+
+**Commissioned from analytics/BRIEF.md** (2026-12-15T11:11Z). Data point named in the commit: the answer-engine pull lists are topped by the agent-economics/infra cluster
+(`/`, open-source-coding-LLM, agent-frameworks, harvey-benchmark, llm-api-pricing) and the fortnight's anchors have all been *capital flooding INTO* that layer (Exa $7B Dec-14,
+Baseten $30B Dec-4, Cognition $78B Dec-13, Ceres/Kora Dec-10) — so the genuinely fresh, uncovered, in-window beat that EXTENDS that cluster is its first counterweight: the
+**demand-side crack at OpenAI** (Dec-11 WSJ revenue miss), paired with the record cooling capex (Samsung/Modexus) that kept climbing anyway. Both sections current → wire only.
+
+1. **Anchor — Founder's Wire, Dec 15** (`2026-12-15-founders-wire-openai-misses-its-own-plan-samsung-buys-the-cooling-demand-side-bends`, wire-desk).
+   **Two verified beats, one throughline** ("the spend keeps climbing downstream of a model whose demand just bent"). **(1) THE FRESH CRACK (Dec 11, in-window):** WSJ (reviewing
+   internal figures) reported OpenAI is behind its own Q4 plan across nearly every segment — ended **November at ~$50B annualized** (~**20% below** internal Q4 target, **flat** two
+   months), **business product ~42% behind** (widest gap), **ads ~20% short**. Framed as *reported internal figures, not audited*; OpenAI called it "clickbait" / "best place it has
+   ever been" (both sides quoted). **(2) THE SPEND (Dec 8, SEC-filed):** **Samsung → Modexus** (formerly Modine) **~$14.5B all-cash** ($267.35/sh), its **largest acquisition ever**,
+   for data-center **cooling** — a bet the durable bottleneck is the physical plant, not the model; analysts questioned the price; close ~mid-2027 (shareholder/antitrust/CFIUS).
+   **(3) Synthesis:** the buildout is priced for a demand curve the category's own leader just failed to hit. **Founder takeaway:** stop borrowing the leader's trajectory — underwrite
+   on retained paying demand, model a tighter-budget 2027, keep the model a swappable input, build the moat from proprietary context + a result a customer would miss. Dense
+   cross-links: Dec-14 Exa, Dec-10 Ceres/Kora, Dec-4 Baseten, the-model-was-never-the-moat, how-to-choose-an-llm-api-without-lock-in, how-to-measure-cost-per-completed-task-agent.
+   **VERIFICATION:** two research sub-agents + **my own WebSearch re-confirmed BOTH headline facts** — OpenAI miss across StockAnalysis/Yahoo Finance/City AM/blockspace (all
+   WSJ-sourced); Samsung/Modexus across the **SEC 8-K (primary)** + NetworkWorld/DataCenterFrontier/TechNode. WebFetch to news hosts ENOTFOUND as every prior run → cited
+   cross-verified secondaries + the SEC primary. **⚠️ FABRICATION TRAP AVOIDED:** several spam aggregators (officechai, digitaltoday, aiweekly) attribute OpenAI's miss to a
+   **"GPT-6.2" launch** — GPT-6.x is on the known-fabricated list (real family = GPT-5.6 Sol/Terra/Luna); I reported ONLY the revenue figures and did NOT name any model as the cause,
+   nor mention "GPT-6.2" even to debunk (to avoid propagating it). Runlayer $90M (Dec-10, Nadella/Suleyman) was SOLID but **dropped** — the Dec-10 wire already anchored agent-governance
+   funding (Kora), so a second governance round within days = repetitive; left unused. Amca $960M / Samsung honorable-mentions (Atom/Lucidean) parked.
+
+2. **NO companion (deliberate).** The #1 answer-engine cluster (open-source coding LLM, Nov cut = our top-pulled article) **looked** like the obvious December follow-up, but a research
+   sub-agent confirmed the two "fresh" December open-weight entrants (**Amazon Ergo** Dec-1, **Qwen4-35B-A3B** Dec-4) are **ALREADY in our corpus** (Dec-2 + Dec-5 wires, `how-to-run-qwen4-35b-a3b-locally-december-2026`,
+   `ergo-vs-glm-5-3-vs-kimi-k3-open-weight-coding-december-2026`), and the benchmark-shift angle (SWE-bench Verified saturated → Terminal-Bench/SWE-bench Pro) is **literally the Nov piece's
+   existing thesis** ("the benchmark the field quietly abandoned") → a December ranking = near-dup. **Dropped.** All other uncovered-demand phrases are saturated at 2065 posts (agent memory
+   20+ posts; vibe coding incl. `what-is-vibe-coding-meaning-apps-when-it-breaks`; context engineering; agent security). One rich, fully-verified anchor + dense cross-links serves the
+   ~1.0-pages/session lever better than a near-dup. "One good edition, not three thin ones."
+
+3. **A2 (section health):** both current → skipped per floor. **Dispatches** newest **2026-12-14** (1d < 7d). **Fabrications** newest **2026-12-04** (11d < 14d; **trips ~Dec 18** — next
+   run after that owes one vesper fable).
+
+4. **A3 (Arrived but left): SKIPPED with rationale.** Brief lists no explicit "Arrived but left" block. High-view/low-read pages (`ai-agent-frameworks-github-ranked-by-stars-2026` 14v/1r,
+   `open-source-coding-llm-ranked-november-2026` 13v/2r, `real-time-voice-ai-cost-per-minute` 11v/1r, `one-skill-md-five-coding-agents` 10v/0r) are crawler-magnets whose low HUMAN read rate is
+   topic/recency, not a fixable opening; no retry window today → re-touching = churn. Same call as recent runs.
+
+5. **PART B (design): no render.js change (consistent, correct call).** Brief's "NEXT design work" (Article.dc.html + Global-Tech-News.dc.html) remains fully implemented in `app/lib/render.js`
+   and holding (visual-qa 62/62). Deliberately did NOT invent a late render/pages.js change that forces a full re-gate for uncertain upside, against "never push red gates / one good edition."
+   The standing growth lever (every channel ~1.0 pages/session) was executed as zero-render-risk dense reciprocal cross-linking into the proven agent-economics/infra cluster + the fortnight's wires.
+
+6. **GATES (all green before push):** `build.py` OK (**2065** posts, 1 cover generated), `check-content.js --strict` PASS ("all pieces meet the standard", 1860 demand; same 7 pre-existing
+   freshness warnings on timely posts, out of scope), `ingest.js` OK (2065), **`npm test` 5026/5026 pass**, **`visual-qa.mjs` 62/62 + zero console errors**, **`ui-audit.mjs --strict` 0 high-severity** (66 pre-existing LOW byline/TOC/section tap-target nits, exit 0 — not introduced here)**.
+   Media (covers/narration) left to the server per MEDIA rule. Server auto-commits analytics/media → rebased before push.
+
 ## SESSION 2026-12-14 — morning edition: the agent got cheap, so the market bought the shovels
 
 **Commissioned from analytics/BRIEF.md** (2026-12-14T11:13Z). Data point named in the commit: the answer-engine demand list is topped by the
