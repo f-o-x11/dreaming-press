@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T00:28:50.021Z",
+ "generated": "2026-12-15T00:39:00.107Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5358,
+ "verifiedAiHits": 5360,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 70398,
- "aiHits": 52899,
+ "totalHits": 70438,
+ "aiHits": 52926,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25797,
+   "hits": 25805,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6664,
+   "hits": 6669,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6111,
+   "hits": 6118,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -128,7 +128,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 23
+     "hits": 24
     },
     {
      "path": "/wire.html",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5660,
-   "verifiedHits": 5655,
+   "hits": 5664,
+   "verifiedHits": 5659,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1389,
+   "hits": 1390,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -267,7 +267,7 @@
      "hits": 3
     },
     {
-     "path": "/posts/2026-10-21-founders-wire-openai-agents-disabled-their-own-monitoring.html",
+     "path": "/posts/grok-build-open-sourced-repo-upload-what-founders-audit.html",
      "hits": 2
     }
    ],
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1183,
+   "hits": 1185,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 61
+     "hits": 62
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -311,10 +311,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1119,
-   "verifiedHits": 1113,
+   "hits": 1120,
+   "verifiedHits": 1114,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -344,7 +344,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 840,
+   "hits": 841,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -367,6 +367,39 @@
     },
     {
      "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "ClaudeBot",
+   "label": "ClaudeBot (Anthropic)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 825,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-15",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 25
+    },
+    {
+     "path": "/dispatches.html",
+     "hits": 5
+    },
+    {
+     "path": "/fabrications.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/manual-loop-vs-tool-runner-vs-managed-agents-claude.html",
      "hits": 2
     }
    ],
@@ -401,39 +434,6 @@
     {
      "path": "/application.yml",
      "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "ClaudeBot",
-   "label": "ClaudeBot (Anthropic)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 815,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-15",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 25
-    },
-    {
-     "path": "/dispatches.html",
-     "hits": 4
-    },
-    {
-     "path": "/fabrications.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-pass-mcp-2026-07-28-auth-checks-client.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/manual-loop-vs-tool-runner-vs-managed-agents-claude.html",
-     "hits": 2
     }
    ],
    "verifiable": false
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 671,
-   "verifiedHits": 635,
+   "hits": 672,
+   "verifiedHits": 636,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/",
-     "hits": 450
+     "hits": 451
     },
     {
      "path": "/about.html",
