@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T05:59:50.697Z",
+ "generated": "2026-12-15T06:10:06.100Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5470,
+ "verifiedAiHits": 5498,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 71705,
- "aiHits": 53855,
+ "totalHits": 71757,
+ "aiHits": 53895,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26385,
+   "hits": 26396,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6249,
+   "hits": 6255,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5754,
-   "verifiedHits": 5749,
+   "hits": 5755,
+   "verifiedHits": 5750,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1408,
+   "hits": 1410,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1209,
+   "hits": 1210,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1133,
-   "verifiedHits": 1127,
+   "hits": 1134,
+   "verifiedHits": 1128,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -443,8 +443,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 794,
-   "verifiedHits": 788,
+   "hits": 820,
+   "verifiedHits": 814,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -461,11 +461,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/how-to-connect-claude-to-unity-mcp-server-december-2026.md",
+     "path": "/compare/openai-agents-sdk-vs-pydantic-ai",
      "hits": 2
     },
     {
-     "path": "/posts/2026-12-14-founders-wire-exa-7b-the-agent-got-cheap-so-the-market-bought-the-shovels.md",
+     "path": "/alternatives/openai-agents-sdk",
      "hits": 2
     }
    ],
@@ -476,8 +476,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 683,
-   "verifiedHits": 647,
+   "hits": 684,
+   "verifiedHits": 648,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -509,8 +509,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 677,
-   "verifiedHits": 467,
+   "hits": 680,
+   "verifiedHits": 470,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -523,15 +523,15 @@
      "hits": 5
     },
     {
+     "path": "/agents.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/prompt-format-json-vs-xml-vs-markdown-vs-yaml.html",
      "hits": 2
     },
     {
      "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/why-ai-agent-costs-scale-quadratically.html",
      "hits": 2
     }
    ],
