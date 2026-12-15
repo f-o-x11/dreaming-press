@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T11:21:40.107Z",
+ "generated": "2026-12-15T11:36:29.702Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5540,
+ "verifiedAiHits": 5541,
  "logsScanned": 30,
  "windowStart": "2026-12-01",
  "windowEnd": "2026-12-15",
- "totalHits": 72820,
- "aiHits": 54655,
+ "totalHits": 72863,
+ "aiHits": 54682,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26941,
+   "hits": 26961,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6836,
+   "hits": 6840,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6365,
+   "hits": 6368,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -128,7 +128,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/wire.html",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5856,
-   "verifiedHits": 5851,
+   "hits": 5863,
+   "verifiedHits": 5858,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -157,7 +157,7 @@
     },
     {
      "path": "/build",
-     "hits": 40
+     "hits": 41
     },
     {
      "path": "/posts/ai-agent-security-jobs.html",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1438,
+   "hits": 1444,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1239,
+   "hits": 1240,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 204
+     "hits": 205
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1145,
-   "verifiedHits": 1139,
+   "hits": 1146,
+   "verifiedHits": 1140,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 664,
+   "hits": 665,
    "verifiedHits": 0,
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-15",
@@ -557,7 +557,7 @@
     },
     {
      "path": "/wire.html",
-     "hits": 3
+     "hits": 4
     },
     {
      "path": "/posts/companion-law-goes-global-china-california-new-york.md",

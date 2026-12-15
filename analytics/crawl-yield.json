@@ -1,58 +1,58 @@
 {
- "generated": "2026-12-14T11:40:39.452Z",
+ "generated": "2026-12-15T11:36:29.813Z",
  "window_days": 14,
- "log_window": "2026-11-30 → 2026-12-14",
+ "log_window": "2026-12-01 → 2026-12-15",
  "totals": {
-  "verified_fetches": 7258,
-  "retrieval_fetches": 4232,
-  "index_fetches": 3026,
+  "verified_fetches": 5541,
+  "retrieval_fetches": 4726,
+  "index_fetches": 815,
   "referred_sessions": 0,
-  "retrieval_fetches_per_session": 4232,
+  "retrieval_fetches_per_session": 4726,
   "click_through_pct": 0
  },
  "engines": [
   {
-   "engine": "ChatGPT",
-   "verified_fetches": 4848,
-   "retrieval_fetches": 1822,
-   "index_fetches": 3026,
+   "engine": "Perplexity",
+   "verified_fetches": 2921,
+   "retrieval_fetches": 2921,
+   "index_fetches": 0,
    "referred_sessions": 0,
    "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 1822,
+   "fetches_per_session": 2921,
    "click_through_pct": 0,
    "bots": [
     {
-     "name": "GPTBot",
-     "verified": 3026,
-     "retrieval": false
-    },
-    {
-     "name": "OAI-SearchBot",
-     "verified": 1168,
-     "retrieval": true
-    },
-    {
-     "name": "ChatGPT-User",
-     "verified": 654,
+     "name": "PerplexityBot",
+     "verified": 2921,
      "retrieval": true
     }
    ]
   },
   {
-   "engine": "Perplexity",
-   "verified_fetches": 2410,
-   "retrieval_fetches": 2410,
-   "index_fetches": 0,
+   "engine": "ChatGPT",
+   "verified_fetches": 2620,
+   "retrieval_fetches": 1805,
+   "index_fetches": 815,
    "referred_sessions": 0,
    "referred_views": 0,
    "referred_reads": 0,
-   "fetches_per_session": 2410,
+   "fetches_per_session": 1805,
    "click_through_pct": 0,
    "bots": [
     {
-     "name": "PerplexityBot",
-     "verified": 2410,
+     "name": "OAI-SearchBot",
+     "verified": 1140,
+     "retrieval": true
+    },
+    {
+     "name": "GPTBot",
+     "verified": 815,
+     "retrieval": false
+    },
+    {
+     "name": "ChatGPT-User",
+     "verified": 665,
      "retrieval": true
     }
    ]
