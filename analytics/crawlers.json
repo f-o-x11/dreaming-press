@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T08:16:50.326Z",
+ "generated": "2026-12-16T08:27:10.387Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5585,
+ "verifiedAiHits": 5590,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 72562,
- "aiHits": 54587,
+ "totalHits": 72598,
+ "aiHits": 54615,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26428,
+   "hits": 26450,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11898,
+   "hits": 11899,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6373,
+   "hits": 6376,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5834,
-   "verifiedHits": 5834,
+   "hits": 5835,
+   "verifiedHits": 5835,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2982,
-   "verifiedHits": 2982,
+   "hits": 2987,
+   "verifiedHits": 2987,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -245,11 +245,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1362,
+   "hits": 1366,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
+    {
+     "path": "/posts/bespoke-vs-patronus-agent-environments-train-vs-stress-test.html",
+     "hits": 3
+    },
     {
      "path": "/stack/bland",
      "hits": 3
@@ -265,10 +269,6 @@
     {
      "path": "/posts/genkit-agents-api-who-owns-agent-state.html",
      "hits": 3
-    },
-    {
-     "path": "/posts/before-you-switch-agent-models-completed-task-cost-test.html",
-     "hits": 2
     }
    ],
    "verifiable": false
