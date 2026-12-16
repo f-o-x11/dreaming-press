@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-16T16:03Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-16T16:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,9 +52,9 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 362 views, 0 reads, 384 sessions, avg 13s
+- /stack/:tool — 363 views, 0 reads, 385 sessions, avg 13s
 - /compare/:pair — 48 views, 0 reads, 51 sessions, avg 6s
-- / — 44 views, 0 reads, 80 sessions, avg 4s
+- / — 43 views, 0 reads, 79 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
 - /submit.html — 29 views, 0 reads, 25 sessions, avg 11s
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 4h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 5h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -132,7 +132,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 239 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 224 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 96 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 87 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 88 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 73 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 72 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 48 crawler fetches
