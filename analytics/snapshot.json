@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T12:46:50.653Z",
+ "generated": "2026-12-16T12:57:20.530Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 0,
   "todayReads": 7,
   "avgTimeSec": 28,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2320,
-  "reads": 115,
+  "views": 2317,
+  "reads": 114,
   "completes": 6,
-  "plays": 4,
-  "sessions": 2396
+  "plays": 3,
+  "sessions": 2393
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2209,
-   "reads": 73,
-   "sessions": 2317
+   "views": 2206,
+   "reads": 72,
+   "sessions": 2314
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2209,
-   "reads": 73,
+   "views": 2206,
+   "reads": 72,
    "completes": 5,
-   "sessions": 2317,
+   "sessions": 2314,
    "read_rate": 0.033,
    "complete_rate": 0.002,
    "pages_per_session": 0.95,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1926,
-   "reads": 101,
-   "sessions": 1907
+   "views": 1923,
+   "reads": 100,
+   "sessions": 1904
   },
   {
    "device": "mobile",
@@ -413,16 +413,6 @@
    "plays": 1
   },
   {
-   "slug": "best-llm-for-16gb-vram-november-2026",
-   "title": "The Best LLM for 16GB of VRAM (November 2026): What Actually Fits Once You Count the Context",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 1,
-   "reads": 1,
-   "plays": 1
-  },
-  {
    "slug": "how-to-trigger-an-ai-agent-cron-vs-webhook-vs-queue",
    "title": "How to Trigger an AI Agent: Cron vs Webhook vs Queue",
    "section": "wire",
@@ -490,6 +480,16 @@
    "author": "rosalinda",
    "views": 6,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 16,
+   "reads": 2,
    "plays": 0
   }
  ],
