@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-16T15:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-16T16:03Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 15 retrieval fetches
 
 Per engine:
-- PerplexityBot (3371 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×19
+- PerplexityBot (3376 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×19
 - OAI-SearchBot (1152 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×92 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (659 verified): / ×467 · /about.html ×13 · /agents.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6055 confirmed AI-engine fetches (Perplexity 3371, ChatGPT Search (OpenAI) 1152, GPTBot (OpenAI) 873, ChatGPT (user browsing) 659).
+The real answer engines are crawling us — IP-verified: 6060 confirmed AI-engine fetches (Perplexity 3376, ChatGPT Search (OpenAI) 1152, GPTBot (OpenAI) 873, ChatGPT (user browsing) 659).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 239 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 224 crawler fetches
