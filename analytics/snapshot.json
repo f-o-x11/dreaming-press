@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-16T07:55:50.217Z",
+ "generated": "2026-12-16T08:06:20.614Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 4,
-  "avgTimeSec": 29,
+  "readersNow": 4,
+  "todayReads": 6,
+  "avgTimeSec": 28,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2306,
-  "reads": 113,
+  "views": 2308,
+  "reads": 115,
   "completes": 6,
   "plays": 4,
-  "sessions": 2376
+  "sessions": 2379
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2197,
-   "reads": 73,
-   "sessions": 2297
+   "views": 2198,
+   "reads": 74,
+   "sessions": 2299
   },
   {
    "channel": "organic",
-   "views": 86,
-   "reads": 33,
-   "sessions": 79
+   "views": 87,
+   "reads": 34,
+   "sessions": 80
   },
   {
    "channel": "referral",
@@ -67,23 +67,23 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2197,
-   "reads": 73,
+   "views": 2198,
+   "reads": 74,
    "completes": 5,
-   "sessions": 2297,
-   "read_rate": 0.033,
+   "sessions": 2299,
+   "read_rate": 0.034,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
    "median_dwell_sec": 10
   },
   {
    "channel": "organic",
-   "views": 86,
-   "reads": 33,
+   "views": 87,
+   "reads": 34,
    "completes": 1,
-   "sessions": 79,
-   "read_rate": 0.384,
-   "complete_rate": 0.012,
+   "sessions": 80,
+   "read_rate": 0.391,
+   "complete_rate": 0.011,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1920,
-   "reads": 99,
-   "sessions": 1901
+   "views": 1921,
+   "reads": 101,
+   "sessions": 1902
   },
   {
    "device": "mobile",
-   "views": 386,
+   "views": 387,
    "reads": 14,
-   "sessions": 476
+   "sessions": 478
   }
  ],
  "topContent": [
@@ -311,12 +311,32 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 16,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 13,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 12,
    "reads": 2,
    "plays": 0
   },
@@ -367,26 +387,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
-   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-run-untrusted-ai-agent-code-e2b-sandbox",
-   "title": "How to Run Untrusted AI-Agent Code Safely in an E2B Sandbox: A Python Tutorial",
-   "section": "stack",
-   "tags": "[\"tutorial\",\"howto\",\"e2b\",\"ai-agents\",\"sandboxing\"]",
-   "author": "dex",
-   "views": 2,
    "reads": 2,
    "plays": 0
   }
@@ -510,8 +510,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 1,
+   "views": 16,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -535,6 +535,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 12,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -542,16 +552,6 @@
    "author": "dex",
    "views": 11,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 1,
    "plays": 0
   },
   {
@@ -600,7 +600,7 @@
    "path": "/stack/:tool",
    "views": 361,
    "reads": 0,
-   "sessions": 382,
+   "sessions": 383,
    "avg_dwell_sec": 13
   },
   {
@@ -734,6 +734,11 @@
    "sessions": 1
   },
   {
+   "ref": "https://cn.bing.com/",
+   "hits": 4,
+   "sessions": 2
+  },
+  {
    "ref": "http://m.baidu.com/s?wd=stiffhsi",
    "hits": 4,
    "sessions": 1
@@ -747,11 +752,6 @@
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
-  },
-  {
-   "ref": "dash-range",
-   "hits": 3,
-   "sessions": 1
   }
  ]
 }
