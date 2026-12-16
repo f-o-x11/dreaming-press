@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T04:29:26.369Z",
+ "generated": "2026-12-16T04:39:50.062Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5554,
+ "verifiedAiHits": 5555,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 71935,
- "aiHits": 54128,
+ "totalHits": 71959,
+ "aiHits": 54147,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26082,
+   "hits": 26099,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5763,
-   "verifiedHits": 5763,
+   "hits": 5766,
+   "verifiedHits": 5766,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 885,
+   "hits": 887,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 694,
+   "hits": 695,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 661,
-   "verifiedHits": 632,
+   "hits": 662,
+   "verifiedHits": 633,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -552,11 +552,11 @@
      "hits": 446
     },
     {
-     "path": "/about.html",
-     "hits": 12
+     "path": "/agents.html",
+     "hits": 13
     },
     {
-     "path": "/agents.html",
+     "path": "/about.html",
      "hits": 12
     },
     {
