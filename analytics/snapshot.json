@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T03:27:30.384Z",
+ "generated": "2026-12-16T03:37:50.533Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2279,
+  "views": 2278,
   "reads": 111,
   "completes": 6,
   "plays": 4,
-  "sessions": 2348
+  "sessions": 2347
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2176,
+   "views": 2175,
    "reads": 72,
-   "sessions": 2275
+   "sessions": 2274
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2176,
+   "views": 2175,
    "reads": 72,
    "completes": 5,
-   "sessions": 2275,
+   "sessions": 2274,
    "read_rate": 0.033,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1891,
+   "views": 1890,
    "reads": 98,
-   "sessions": 1873
+   "sessions": 1872
   },
   {
    "device": "mobile",
@@ -674,13 +674,6 @@
    "avg_dwell_sec": 2
   },
   {
-   "path": "/authors/priya",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/authors/wire-desk",
    "views": 6,
    "reads": 0,
@@ -700,6 +693,13 @@
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": 3
+  },
+  {
+   "path": "/authors/priya",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
   }
  ],
  "referrers": [
