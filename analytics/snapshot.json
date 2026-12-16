@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-16T21:03:20.583Z",
+ "generated": "2026-12-16T21:13:50.512Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 11,
   "todayReads": 10,
-  "avgTimeSec": 21,
+  "avgTimeSec": 20,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2331,
-  "reads": 114,
+  "views": 2335,
+  "reads": 113,
   "completes": 7,
   "plays": 3,
-  "sessions": 2419
+  "sessions": 2425
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2219,
-   "reads": 73,
-   "sessions": 2339
+   "views": 2222,
+   "reads": 72,
+   "sessions": 2345
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 91,
    "reads": 35,
-   "sessions": 83
+   "sessions": 84
   },
   {
    "channel": "referral",
@@ -67,22 +67,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2219,
-   "reads": 73,
+   "views": 2222,
+   "reads": 72,
    "completes": 6,
-   "sessions": 2339,
-   "read_rate": 0.033,
+   "sessions": 2345,
+   "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.95,
    "median_dwell_sec": 11
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 91,
    "reads": 35,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.389,
+   "sessions": 84,
+   "read_rate": 0.385,
    "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1941,
-   "reads": 100,
-   "sessions": 1925
+   "views": 1942,
+   "reads": 99,
+   "sessions": 1927
   },
   {
    "device": "mobile",
-   "views": 390,
+   "views": 393,
    "reads": 14,
-   "sessions": 495
+   "sessions": 499
   }
  ],
  "topContent": [
@@ -331,16 +331,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-coding-llm-ranked-november-2026",
-   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -385,6 +375,16 @@
    "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "ai-agent-frameworks-whats-changed-fall-2026",
+   "title": "AI Agent Frameworks: What Actually Changed This Fall (October 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 3,
    "reads": 2,
@@ -525,16 +525,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-coding-llm-ranked-november-2026",
-   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -552,6 +542,16 @@
    "author": "dex",
    "views": 12,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-coding-llm-ranked-november-2026",
+   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 12,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -598,9 +598,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 371,
+   "views": 372,
    "reads": 0,
-   "sessions": 393,
+   "sessions": 394,
    "avg_dwell_sec": 13
   },
   {
@@ -710,8 +710,8 @@
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 35,
-   "sessions": 35
+   "hits": 36,
+   "sessions": 36
   },
   {
    "ref": "https://duckduckgo.com/",
