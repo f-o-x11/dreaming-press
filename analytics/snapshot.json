@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T18:07:30.549Z",
+ "generated": "2026-12-16T18:17:50.657Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
   "todayReads": 9,
-  "avgTimeSec": 24,
+  "avgTimeSec": 23,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2318,
-  "reads": 115,
+  "views": 2317,
+  "reads": 114,
   "completes": 6,
   "plays": 3,
   "sessions": 2401
@@ -29,8 +29,8 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 4,
+   "views": 12,
+   "reads": 3,
    "sessions": 12
   },
   {
@@ -89,13 +89,13 @@
   },
   {
    "channel": "referral",
-   "views": 13,
-   "reads": 4,
+   "views": 12,
+   "reads": 3,
    "completes": 0,
    "sessions": 12,
-   "read_rate": 0.308,
+   "read_rate": 0.25,
    "complete_rate": 0,
-   "pages_per_session": 1.08,
+   "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1924,
-   "reads": 101,
-   "sessions": 1906
+   "views": 1925,
+   "reads": 100,
+   "sessions": 1908
   },
   {
    "device": "mobile",
-   "views": 394,
+   "views": 392,
    "reads": 14,
-   "sessions": 496
+   "sessions": 494
   }
  ],
  "topContent": [
@@ -598,9 +598,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 362,
+   "views": 363,
    "reads": 0,
-   "sessions": 384,
+   "sessions": 385,
    "avg_dwell_sec": 13
   },
   {
@@ -729,11 +729,6 @@
    "sessions": 2
   },
   {
-   "ref": "https://l.meta.ai/",
-   "hits": 4,
-   "sessions": 1
-  },
-  {
    "ref": "https://cn.bing.com/",
    "hits": 4,
    "sessions": 2
@@ -752,6 +747,11 @@
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
+  },
+  {
+   "ref": "dash-range",
+   "hits": 3,
+   "sessions": 1
   }
  ]
 }
