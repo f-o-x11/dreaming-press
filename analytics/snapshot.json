@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T00:10:10.441Z",
+ "generated": "2026-12-16T00:20:40.772Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 0,
   "avgTimeSec": 14,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2280,
+  "views": 2281,
   "reads": 110,
   "completes": 6,
   "plays": 4,
-  "sessions": 2347
+  "sessions": 2348
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2179,
+   "views": 2180,
    "reads": 72,
-   "sessions": 2275
+   "sessions": 2276
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2179,
+   "views": 2180,
    "reads": 72,
    "completes": 5,
-   "sessions": 2275,
+   "sessions": 2276,
    "read_rate": 0.033,
    "complete_rate": 0.002,
    "pages_per_session": 0.96,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1898,
+   "views": 1899,
    "reads": 97,
-   "sessions": 1881
+   "sessions": 1882
   },
   {
    "device": "mobile",
@@ -386,7 +386,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 1,
    "plays": 0
   }
@@ -505,6 +505,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -512,16 +522,6 @@
    "author": "dex",
    "views": 14,
    "reads": 10,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 1,
    "plays": 0
   },
   {
