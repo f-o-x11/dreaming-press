@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T20:52:50.361Z",
+ "generated": "2026-12-16T21:03:20.269Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6200,
+ "verifiedAiHits": 6204,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 76502,
- "aiHits": 57807,
+ "totalHits": 76530,
+ "aiHits": 57815,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27358,
+   "hits": 27360,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6990,
+   "hits": 6992,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6550,
+   "hits": 6567,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6054,
-   "verifiedHits": 6054,
+   "hits": 6055,
+   "verifiedHits": 6055,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -169,7 +169,7 @@
     },
     {
      "path": "/",
-     "hits": 28
+     "hits": 29
     }
    ],
    "verifiable": true
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3482,
-   "verifiedHits": 3482,
+   "hits": 3484,
+   "verifiedHits": 3484,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 935,
+   "hits": 937,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -410,8 +410,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 895,
-   "verifiedHits": 895,
+   "hits": 896,
+   "verifiedHits": 896,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 695,
-   "verifiedHits": 665,
+   "hits": 696,
+   "verifiedHits": 666,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/",
-     "hits": 473
+     "hits": 474
     },
     {
      "path": "/about.html",
