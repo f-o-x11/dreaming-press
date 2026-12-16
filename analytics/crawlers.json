@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T16:24:20.312Z",
+ "generated": "2026-12-16T16:34:50.495Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6060,
+ "verifiedAiHits": 6061,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 75758,
- "aiHits": 57280,
+ "totalHits": 75775,
+ "aiHits": 57290,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27166,
+   "hits": 27175,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6502,
+   "hits": 6504,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5985,
-   "verifiedHits": 5985,
+   "hits": 5986,
+   "verifiedHits": 5986,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1438,
+   "hits": 1439,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 920,
+   "hits": 923,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 689,
-   "verifiedHits": 659,
+   "hits": 690,
+   "verifiedHits": 660,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/",
-     "hits": 467
+     "hits": 468
     },
     {
      "path": "/about.html",
