@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-16T20:31Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-16T20:42Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -42,7 +42,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 3 reads, 15 views, 0 listens
 - [stack] "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship" — 3 reads, 6 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 2 reads, 17 views, 0 listens
-- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 13 views, 0 listens
+- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 2 reads, 14 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 1 listens, 7 reads
@@ -54,7 +54,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 371 views, 0 reads, 393 sessions, avg 13s
 - /compare/:pair — 47 views, 0 reads, 50 sessions, avg 6s
-- / — 43 views, 0 reads, 80 sessions, avg 4s
+- / — 44 views, 0 reads, 81 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 34 views, 0 reads, 31 sessions, avg 13s
 - /submit.html — 27 views, 0 reads, 24 sessions, avg 10s
@@ -67,8 +67,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 17 views, 2 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 15 views, 11 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 15 views, 3 reads
+- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 14 views, 2 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 13 views, 9 reads
-- [stack] "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned" — 13 views, 2 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 12 views, 2 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 15 retrieval fetches
 
 Per engine:
-- PerplexityBot (3479 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
+- PerplexityBot (3480 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
 - OAI-SearchBot (1158 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×92 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (665 verified): / ×473 · /about.html ×13 · /agents.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6196 confirmed AI-engine fetches (Perplexity 3479, ChatGPT Search (OpenAI) 1158, GPTBot (OpenAI) 894, ChatGPT (user browsing) 665).
+The real answer engines are crawling us — IP-verified: 6197 confirmed AI-engine fetches (Perplexity 3480, ChatGPT Search (OpenAI) 1158, GPTBot (OpenAI) 894, ChatGPT (user browsing) 665).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 247 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 227 crawler fetches
