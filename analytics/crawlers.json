@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T10:10:30.192Z",
+ "generated": "2026-12-16T10:20:50.424Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5607,
+ "verifiedAiHits": 5610,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 72988,
- "aiHits": 54844,
+ "totalHits": 73191,
+ "aiHits": 55032,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26609,
+   "hits": 26618,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 11900,
+   "hits": 12074,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -57,20 +57,20 @@
      "hits": 32
     },
     {
-     "path": "/posts/2026-09-14-founders-wire-salesforce-job-ready-agents-anthropic-2-trillion-ipo-qualcomm-amazon.html",
-     "hits": 15
+     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-16-the-5-hour-stall.html",
-     "hits": 15
+     "path": "/posts/2026-03-08-delegation-is-a-skill.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-08-08-founders-wire-chaindrop-worm-deepseek-price-claude-auto.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-reasoning-models-vs-standard-llms.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6407,
+   "hits": 6411,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5870,
-   "verifiedHits": 5870,
+   "hits": 5881,
+   "verifiedHits": 5881,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1262,
+   "hits": 1263,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1123,
-   "verifiedHits": 1123,
+   "hits": 1124,
+   "verifiedHits": 1124,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 719,
+   "hits": 720,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 675,
-   "verifiedHits": 646,
+   "hits": 677,
+   "verifiedHits": 648,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/",
-     "hits": 456
+     "hits": 458
     },
     {
      "path": "/agents.html",
