@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-16T20:21:40.541Z",
+ "generated": "2026-12-16T20:31:50.616Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 5,
   "todayReads": 10,
   "avgTimeSec": 21,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2325,
+  "views": 2327,
   "reads": 114,
   "completes": 7,
   "plays": 3,
-  "sessions": 2413
+  "sessions": 2415
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2213,
+   "views": 2216,
    "reads": 73,
-   "sessions": 2333
+   "sessions": 2336
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 89,
    "reads": 35,
-   "sessions": 83
+   "sessions": 82
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2213,
+   "views": 2216,
    "reads": 73,
    "completes": 6,
-   "sessions": 2333,
+   "sessions": 2336,
    "read_rate": 0.033,
    "complete_rate": 0.003,
    "pages_per_session": 0.95,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 89,
    "reads": 35,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.389,
+   "sessions": 82,
+   "read_rate": 0.393,
    "complete_rate": 0.011,
-   "pages_per_session": 1.08,
+   "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
   {
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1933,
+   "views": 1935,
    "reads": 100,
-   "sessions": 1917
+   "sessions": 1919
   },
   {
    "device": "mobile",
@@ -598,16 +598,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 370,
+   "views": 371,
    "reads": 0,
-   "sessions": 392,
+   "sessions": 393,
    "avg_dwell_sec": 13
   },
   {
    "path": "/compare/:pair",
-   "views": 48,
+   "views": 47,
    "reads": 0,
-   "sessions": 51,
+   "sessions": 50,
    "avg_dwell_sec": 6
   },
   {
@@ -705,8 +705,8 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 44,
-   "sessions": 21
+   "hits": 43,
+   "sessions": 20
   },
   {
    "ref": "https://www.google.com/",
