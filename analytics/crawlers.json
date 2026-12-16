@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T11:42:20.854Z",
+ "generated": "2026-12-16T11:44:24.639Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5648,
+ "verifiedAiHits": 5661,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 73850,
- "aiHits": 55626,
+ "totalHits": 73863,
+ "aiHits": 55639,
  "aiEngines": 16,
  "bots": [
   {
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 2995,
-   "verifiedHits": 2995,
+   "hits": 3007,
+   "verifiedHits": 3007,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -201,7 +201,7 @@
      "hits": 14
     },
     {
-     "path": "/newsroom",
+     "path": "/authors/dex",
      "hits": 13
     }
    ],
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1137,
-   "verifiedHits": 1137,
+   "hits": 1138,
+   "verifiedHits": 1138,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
