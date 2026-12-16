@@ -1,22 +1,9 @@
 {
- "fetched_at": "2026-12-15T11:36:34.821Z",
+ "fetched_at": "2026-12-16T11:42:25.951Z",
  "seeds": 25,
  "phrases": 456,
  "gaps": 238,
  "top_gaps": [
-  {
-   "phrase": "ai agent security beyondtrust",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent security"
-   ],
-   "score": 7,
-   "covered": null
-  },
   {
    "phrase": "ai agent security summit",
    "engines": [
@@ -491,6 +478,18 @@
    ],
    "score": 5,
    "covered": null
+  },
+  {
+   "phrase": "deploy local llm",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "how to deploy llm"
+   ],
+   "score": 5,
+   "covered": null
   }
  ],
  "covered_sample": [
@@ -591,6 +590,22 @@
    }
   },
   {
+   "phrase": "ai agent security beyondtrust",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai agent security"
+   ],
+   "score": 7,
+   "covered": {
+    "slug": "ai-agent-security-beyondtrust-scope-the-credential-not-the-prompt",
+    "title": "AI Agent Security: What BeyondTrust (and the Identity Layer) Actually Lock Down — and the One Rule That Outlives Any Vendor"
+   }
+  },
+  {
    "phrase": "ai agent security risks",
    "engines": [
     "google",
@@ -636,22 +651,6 @@
    "covered": {
     "slug": "best-ai-coding-tools-2026",
     "title": "The Best AI Coding Tools in 2026: A Founder's Ranked Buyer's Guide, by Job"
-   }
-  },
-  {
-   "phrase": "ai agent vs bot",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent vs"
-   ],
-   "score": 7,
-   "covered": {
-    "slug": "web-bot-auth-sign-your-agent-skip-captcha",
-    "title": "Sign Your Agent's Requests With Web Bot Auth So Its Form-Fills Skip the CAPTCHA"
    }
   }
  ]
