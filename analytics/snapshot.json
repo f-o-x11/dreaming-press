@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T22:05:20.724Z",
+ "generated": "2026-12-16T22:15:50.645Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 5,
   "todayReads": 10,
-  "avgTimeSec": 20,
+  "avgTimeSec": 19,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2337,
+  "views": 2339,
   "reads": 112,
   "completes": 7,
   "plays": 3,
-  "sessions": 2429
+  "sessions": 2433
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2224,
+   "views": 2226,
    "reads": 71,
-   "sessions": 2349
+   "sessions": 2353
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2224,
+   "views": 2226,
    "reads": 71,
    "completes": 6,
-   "sessions": 2349,
+   "sessions": 2353,
    "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.95,
@@ -230,13 +230,13 @@
    "device": "desktop",
    "views": 1944,
    "reads": 98,
-   "sessions": 1930
+   "sessions": 1931
   },
   {
    "device": "mobile",
-   "views": 393,
+   "views": 395,
    "reads": 14,
-   "sessions": 500
+   "sessions": 503
   }
  ],
  "topContent": [
@@ -276,7 +276,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 9,
+   "views": 10,
    "reads": 6,
    "plays": 0
   },
@@ -448,7 +448,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 9,
+   "views": 10,
    "reads": 6,
    "plays": 0
   },
@@ -545,6 +545,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "one-skill-md-five-coding-agents-portability",
    "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
@@ -573,16 +583,6 @@
    "views": 9,
    "reads": 7,
    "plays": 1
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 6,
-   "plays": 0
   },
   {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
@@ -614,7 +614,7 @@
    "path": "/",
    "views": 44,
    "reads": 0,
-   "sessions": 81,
+   "sessions": 82,
    "avg_dwell_sec": 4
   },
   {
