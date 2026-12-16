@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T21:13:50.512Z",
+ "generated": "2026-12-16T21:24:20.585Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 11,
+  "readersNow": 3,
   "todayReads": 10,
   "avgTimeSec": 20,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2335,
-  "reads": 113,
+  "views": 2336,
+  "reads": 112,
   "completes": 7,
   "plays": 3,
-  "sessions": 2425
+  "sessions": 2427
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2222,
-   "reads": 72,
-   "sessions": 2345
+   "views": 2223,
+   "reads": 71,
+   "sessions": 2347
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2222,
-   "reads": 72,
+   "views": 2223,
+   "reads": 71,
    "completes": 6,
-   "sessions": 2345,
+   "sessions": 2347,
    "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.95,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1942,
-   "reads": 99,
-   "sessions": 1927
+   "views": 1943,
+   "reads": 98,
+   "sessions": 1929
   },
   {
    "device": "mobile",
@@ -545,20 +545,20 @@
    "plays": 0
   },
   {
-   "slug": "open-source-coding-llm-ranked-november-2026",
-   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "one-skill-md-five-coding-agents-portability",
    "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-coding-llm-ranked-november-2026",
+   "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 10,
    "reads": 0,
