@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T21:34:40.722Z",
+ "generated": "2026-12-16T21:44:50.646Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 10,
   "avgTimeSec": 20,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2336,
+  "views": 2338,
   "reads": 112,
   "completes": 7,
   "plays": 3,
-  "sessions": 2427
+  "sessions": 2429
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2223,
+   "views": 2225,
    "reads": 71,
-   "sessions": 2347
+   "sessions": 2349
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2223,
+   "views": 2225,
    "reads": 71,
    "completes": 6,
-   "sessions": 2347,
+   "sessions": 2349,
    "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.95,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1943,
+   "views": 1945,
    "reads": 98,
-   "sessions": 1929
+   "sessions": 1931
   },
   {
    "device": "mobile",
@@ -585,10 +585,10 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
    "reads": 1,
