@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T00:41:20.174Z",
+ "generated": "2026-12-16T00:51:50.265Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 5510,
+ "verifiedAiHits": 5511,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 71236,
- "aiHits": 53596,
+ "totalHits": 71267,
+ "aiHits": 53621,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,14 +14,14 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25672,
+   "hits": 25694,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/",
-     "hits": 21
+     "hits": 23
     },
     {
      "path": "/build",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5685,
-   "verifiedHits": 5685,
+   "hits": 5689,
+   "verifiedHits": 5689,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -245,10 +245,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1328,
+   "hits": 1330,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/stack/bland",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1226,
+   "hits": 1227,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 200
+     "hits": 201
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -410,10 +410,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 841,
-   "verifiedHits": 841,
+   "hits": 842,
+   "verifiedHits": 842,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/build",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 677,
+   "hits": 678,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
