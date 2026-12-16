@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-16T14:30:05.991Z",
+ "generated": "2026-12-16T14:40:06.232Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
-  "todayReads": 7,
+  "readersNow": 6,
+  "todayReads": 9,
   "avgTimeSec": 24,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2317,
-  "reads": 114,
+  "views": 2320,
+  "reads": 116,
   "completes": 6,
   "plays": 3,
-  "sessions": 2395
+  "sessions": 2397
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2205,
-   "reads": 72,
-   "sessions": 2315
+   "views": 2207,
+   "reads": 73,
+   "sessions": 2316
   },
   {
    "channel": "organic",
-   "views": 89,
-   "reads": 35,
-   "sessions": 82
+   "views": 90,
+   "reads": 36,
+   "sessions": 83
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2205,
-   "reads": 72,
+   "views": 2207,
+   "reads": 73,
    "completes": 5,
-   "sessions": 2315,
+   "sessions": 2316,
    "read_rate": 0.033,
    "complete_rate": 0.002,
    "pages_per_session": 0.95,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 89,
-   "reads": 35,
+   "views": 90,
+   "reads": 36,
    "completes": 1,
-   "sessions": 82,
-   "read_rate": 0.393,
+   "sessions": 83,
+   "read_rate": 0.4,
    "complete_rate": 0.011,
-   "pages_per_session": 1.09,
+   "pages_per_session": 1.08,
    "median_dwell_sec": null
   },
   {
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1925,
-   "reads": 100,
-   "sessions": 1906
+   "views": 1930,
+   "reads": 102,
+   "sessions": 1910
   },
   {
    "device": "mobile",
-   "views": 392,
+   "views": 390,
    "reads": 14,
-   "sessions": 490
+   "sessions": 488
   }
  ],
  "topContent": [
@@ -301,6 +301,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -323,16 +333,6 @@
   {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
@@ -473,6 +473,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
    "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
    "section": "stack",
@@ -480,16 +490,6 @@
    "author": "rosalinda",
    "views": 6,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 16,
-   "reads": 2,
    "plays": 0
   }
  ],
@@ -515,6 +515,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -527,16 +537,6 @@
   {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
