@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-16T00:00Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-16T00:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,8 +53,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 359 views, 0 reads, 380 sessions, avg 13s
-- / — 43 views, 0 reads, 82 sessions, avg 4s
+- /stack/:tool — 360 views, 0 reads, 381 sessions, avg 13s
+- / — 43 views, 0 reads, 81 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
 - /compare/:pair — 32 views, 0 reads, 32 sessions, avg 4s
@@ -77,21 +77,21 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 461 retrieval fetches
+- /  — 462 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 91 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 28 retrieval fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 28 retrieval fetches
-- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 18 retrieval fetches
+- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 15 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 14 retrieval fetches
 - /newsroom  — 13 retrieval fetches
 
 Per engine:
-- PerplexityBot (2943 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×18 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
+- PerplexityBot (2945 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
 - OAI-SearchBot (1094 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×91 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/local-llm-for-coding-on-your-own-machine.html ×28
-- ChatGPT-User (627 verified): / ×443 · /agents.html ×12 · /about.html ×11
+- ChatGPT-User (628 verified): / ×444 · /agents.html ×12 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 12h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 13h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -128,7 +128,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 5505 confirmed AI-engine fetches (Perplexity 2943, ChatGPT Search (OpenAI) 1094, GPTBot (OpenAI) 841, ChatGPT (user browsing) 627).
+The real answer engines are crawling us — IP-verified: 5508 confirmed AI-engine fetches (Perplexity 2945, ChatGPT Search (OpenAI) 1094, GPTBot (OpenAI) 841, ChatGPT (user browsing) 628).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 235 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 214 crawler fetches
@@ -137,7 +137,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 71 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 69 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 48 crawler fetches
-- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 42 crawler fetches
+- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 43 crawler fetches
 - /posts/ai-agent-security-jobs.html  — 33 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 32 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 32 crawler fetches
