@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T01:33:19.979Z",
+ "generated": "2026-12-16T01:43:50.203Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 5530,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 71404,
- "aiHits": 53731,
+ "totalHits": 71427,
+ "aiHits": 53748,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25766,
+   "hits": 25782,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6283,
+   "hits": 6285,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -124,7 +124,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/comparisons",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5703,
-   "verifiedHits": 5703,
+   "hits": 5704,
+   "verifiedHits": 5704,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1331,
+   "hits": 1333,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1230,
+   "hits": 1231,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 201
+     "hits": 202
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 881,
+   "hits": 882,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
