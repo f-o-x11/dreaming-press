@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-16T01:43Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-16T01:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2285 views → 111 engaged reads → 6 completes · 2352 sessions.
+- Funnel: 2285 views → 111 engaged reads → 6 completes · 2353 sessions.
 - Channels: direct 72r/2183v · organic 33r/85v · referral 3r/7v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, qwant.com, l.meta.ai, m.baidu.com, legal-links, f-cols, dash-range.
@@ -57,7 +57,7 @@ so what these earn from humans is the other half of the picture.
 - / — 43 views, 0 reads, 81 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
-- /compare/:pair — 32 views, 0 reads, 33 sessions, avg 5s
+- /compare/:pair — 32 views, 0 reads, 34 sessions, avg 5s
 - /submit.html — 30 views, 0 reads, 26 sessions, avg 11s
 - /agents.html — 21 views, 0 reads, 20 sessions, avg 13s
 - /alternatives/:tool — 19 views, 1 reads, 22 sessions, avg 19s
@@ -89,7 +89,7 @@ sample size dwarfs the engaged-read counts below.
 - /newsroom  — 13 retrieval fetches
 
 Per engine:
-- PerplexityBot (2963 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
+- PerplexityBot (2966 verified): /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×18 · /posts/how-to-connect-claude-to-blender-mcp-server.html ×15
 - OAI-SearchBot (1096 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×91 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
 - ChatGPT-User (629 verified): / ×444 · /agents.html ×12 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -128,7 +128,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 5530 confirmed AI-engine fetches (Perplexity 2963, ChatGPT Search (OpenAI) 1096, GPTBot (OpenAI) 842, ChatGPT (user browsing) 629).
+The real answer engines are crawling us — IP-verified: 5533 confirmed AI-engine fetches (Perplexity 2966, ChatGPT Search (OpenAI) 1096, GPTBot (OpenAI) 842, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 236 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 217 crawler fetches
