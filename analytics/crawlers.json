@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T16:13:50.380Z",
+ "generated": "2026-12-16T16:24:20.312Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6060,
  "logsScanned": 30,
  "windowStart": "2026-12-02",
  "windowEnd": "2026-12-16",
- "totalHits": 75724,
- "aiHits": 57260,
+ "totalHits": 75758,
+ "aiHits": 57280,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 27147,
+   "hits": 27166,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6499,
+   "hits": 6502,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5983,
-   "verifiedHits": 5983,
+   "hits": 5985,
+   "verifiedHits": 5985,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 793,
+   "hits": 796,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-16",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 745,
+   "hits": 746,
    "verifiedHits": 0,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 659,
-   "verifiedHits": 452,
+   "hits": 665,
+   "verifiedHits": 458,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-16",
    "topPaths": [
@@ -589,15 +589,15 @@
      "hits": 5
     },
     {
+     "path": "/posts/sqlite-vec-vs-lancedb-vs-chroma-embedded-vector-store-solo-builder.html",
+     "hits": 2
+    },
+    {
      "path": "/agents.html",
      "hits": 2
     },
     {
      "path": "/posts/prompt-format-json-vs-xml-vs-markdown-vs-yaml.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
      "hits": 2
     }
    ],
