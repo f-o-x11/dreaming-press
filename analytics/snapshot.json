@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T17:26:00.873Z",
+ "generated": "2026-12-16T17:36:30.466Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 9,
-  "avgTimeSec": 23,
+  "avgTimeSec": 24,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2316,
-  "reads": 116,
+  "views": 2315,
+  "reads": 115,
   "completes": 6,
   "plays": 3,
   "sessions": 2398
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2203,
-   "reads": 73,
+   "views": 2201,
+   "reads": 72,
    "sessions": 2317
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 91,
    "reads": 36,
-   "sessions": 83
+   "sessions": 84
   },
   {
    "channel": "referral",
@@ -67,8 +67,8 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2203,
-   "reads": 73,
+   "views": 2201,
+   "reads": 72,
    "completes": 5,
    "sessions": 2317,
    "read_rate": 0.033,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 90,
+   "views": 91,
    "reads": 36,
    "completes": 1,
-   "sessions": 83,
-   "read_rate": 0.4,
+   "sessions": 84,
+   "read_rate": 0.396,
    "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1924,
-   "reads": 102,
-   "sessions": 1906
+   "views": 1923,
+   "reads": 101,
+   "sessions": 1905
   },
   {
    "device": "mobile",
    "views": 392,
    "reads": 14,
-   "sessions": 493
+   "sessions": 494
   }
  ],
  "topContent": [
@@ -256,8 +256,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 10,
+   "views": 13,
+   "reads": 9,
    "plays": 0
   },
   {
@@ -438,8 +438,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 10,
+   "views": 13,
+   "reads": 9,
    "plays": 0
   },
   {
@@ -530,8 +530,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 10,
+   "views": 13,
+   "reads": 9,
    "plays": 0
   },
   {
@@ -598,9 +598,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 362,
+   "views": 361,
    "reads": 0,
-   "sessions": 384,
+   "sessions": 383,
    "avg_dwell_sec": 13
   },
   {
@@ -705,8 +705,8 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 45,
-   "sessions": 21
+   "hits": 46,
+   "sessions": 22
   },
   {
    "ref": "https://www.google.com/",
