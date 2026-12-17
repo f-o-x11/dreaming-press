@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T02:25:10.354Z",
+ "generated": "2026-12-17T02:35:40.550Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6080,
+ "verifiedAiHits": 6082,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72746,
- "aiHits": 55133,
+ "totalHits": 72786,
+ "aiHits": 55166,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25800,
+   "hits": 25826,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6660,
+   "hits": 6664,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6130,
+   "hits": 6132,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5719,
-   "verifiedHits": 5719,
+   "hits": 5721,
+   "verifiedHits": 5721,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1088,
-   "verifiedHits": 1088,
+   "hits": 1089,
+   "verifiedHits": 1089,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 736,
+   "hits": 737,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 671,
-   "verifiedHits": 635,
+   "hits": 672,
+   "verifiedHits": 636,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/",
-     "hits": 451
+     "hits": 452
     },
     {
      "path": "/about.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 637,
-   "verifiedHits": 430,
+   "hits": 640,
+   "verifiedHits": 433,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -589,15 +589,15 @@
      "hits": 3
     },
     {
+     "path": "/posts/2026-06-23-mcp-tools-vs-resources-vs-prompts.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/sqlite-vec-vs-lancedb-vs-chroma-embedded-vector-store-solo-builder.html",
      "hits": 2
     },
     {
      "path": "/posts/2026-06-23-fp8-vs-int8-vs-int4-quantization.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/prompt-format-json-vs-xml-vs-markdown-vs-yaml.html",
      "hits": 2
     }
    ],
