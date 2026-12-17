@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T06:23:50.517Z",
+ "generated": "2026-12-17T06:34:21.216Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6437,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73690,
- "aiHits": 55914,
+ "totalHits": 73717,
+ "aiHits": 55932,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26140,
+   "hits": 26153,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6715,
+   "hits": 6719,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6175,
+   "hits": 6176,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5749,
-   "verifiedHits": 5749,
+   "hits": 5755,
+   "verifiedHits": 5755,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -160,12 +160,12 @@
      "hits": 38
     },
     {
-     "path": "/posts/ai-agent-security-jobs.html",
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 32
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 31
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 32
     },
     {
      "path": "/",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 931,
+   "hits": 932,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 747,
+   "hits": 748,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 664,
-   "verifiedHits": 454,
+   "hits": 665,
+   "verifiedHits": 455,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
