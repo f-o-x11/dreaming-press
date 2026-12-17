@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T11:43:50.415Z",
+ "generated": "2026-12-17T11:54:20.494Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6490,
+ "verifiedAiHits": 6492,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 75767,
- "aiHits": 57628,
+ "totalHits": 75796,
+ "aiHits": 57644,
  "aiEngines": 16,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13493,
+   "hits": 13503,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6819,
+   "hits": 6823,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6309,
+   "hits": 6313,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5859,
-   "verifiedHits": 5859,
+   "hits": 5867,
+   "verifiedHits": 5867,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1360,
+   "hits": 1361,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1122,
-   "verifiedHits": 1122,
+   "hits": 1123,
+   "verifiedHits": 1123,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 697,
-   "verifiedHits": 661,
+   "hits": 698,
+   "verifiedHits": 662,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/",
-     "hits": 469
+     "hits": 470
     },
     {
      "path": "/about.html",
