@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T04:50:30.353Z",
+ "generated": "2026-12-17T05:00:50.504Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6417,
+ "verifiedAiHits": 6421,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73474,
- "aiHits": 55744,
+ "totalHits": 73502,
+ "aiHits": 55769,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26016,
+   "hits": 26033,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6702,
+   "hits": 6706,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -102,8 +102,8 @@
      "hits": 18
     },
     {
-     "path": "/wire.html",
-     "hits": 12
+     "path": "/dashboard",
+     "hits": 13
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6165,
+   "hits": 6167,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -124,7 +124,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/comparisons",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3472,
-   "verifiedHits": 3472,
+   "hits": 3476,
+   "verifiedHits": 3476,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 656,
-   "verifiedHits": 446,
+   "hits": 657,
+   "verifiedHits": 447,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
