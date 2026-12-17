@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T02:04:50.414Z",
+ "generated": "2026-12-17T02:15:05.540Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6075,
+ "verifiedAiHits": 6078,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72700,
- "aiHits": 55107,
+ "totalHits": 72724,
+ "aiHits": 55117,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25782,
+   "hits": 25787,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6127,
+   "hits": 6130,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5714,
-   "verifiedHits": 5714,
+   "hits": 5717,
+   "verifiedHits": 5717,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -212,10 +212,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1970,
+   "hits": 1978,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/build",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1271,
+   "hits": 1272,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1084,
-   "verifiedHits": 1084,
+   "hits": 1087,
+   "verifiedHits": 1087,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -329,11 +329,11 @@
      "hits": 29
     },
     {
-     "path": "/posts/gpu-rental-price-september-2026-b200-floor-under-4.html",
-     "hits": 28
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 29
     },
     {
-     "path": "/posts/2026-09-26-founders-wire-nscale-ema-island-agent-control.html",
+     "path": "/posts/gpu-rental-price-september-2026-b200-floor-under-4.html",
      "hits": 28
     }
    ],
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 735,
+   "hits": 736,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -520,7 +520,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 7
+     "hits": 8
     },
     {
      "path": "/build",
