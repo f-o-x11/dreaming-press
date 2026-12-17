@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T18:47:21.121Z",
+ "generated": "2026-12-17T18:57:50.961Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 11,
+  "readersNow": 5,
   "todayReads": 6,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2360,
-  "reads": 108,
+  "views": 2361,
+  "reads": 107,
   "completes": 6,
   "plays": 3,
-  "sessions": 2484
+  "sessions": 2486
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2246,
-   "reads": 66,
-   "sessions": 2402
+   "views": 2247,
+   "reads": 65,
+   "sessions": 2404
   },
   {
    "channel": "organic",
@@ -67,13 +67,13 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2246,
-   "reads": 66,
+   "views": 2247,
+   "reads": 65,
    "completes": 5,
-   "sessions": 2402,
+   "sessions": 2404,
    "read_rate": 0.029,
    "complete_rate": 0.002,
-   "pages_per_session": 0.94,
+   "pages_per_session": 0.93,
    "median_dwell_sec": 11
   },
   {
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1977,
-   "reads": 93,
-   "sessions": 1967
+   "views": 1979,
+   "reads": 92,
+   "sessions": 1970
   },
   {
    "device": "mobile",
-   "views": 383,
+   "views": 382,
    "reads": 15,
-   "sessions": 518
+   "sessions": 517
   }
  ],
  "topContent": [
@@ -262,8 +262,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 9,
+   "views": 14,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -444,8 +444,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 9,
+   "views": 14,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -521,16 +521,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 9,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -538,6 +528,16 @@
    "author": "dex",
    "views": 15,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 14,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -604,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 389,
+   "views": 390,
    "reads": 0,
-   "sessions": 414,
+   "sessions": 415,
    "avg_dwell_sec": 12
   },
   {
@@ -666,18 +666,18 @@
    "avg_dwell_sec": 9
   },
   {
+   "path": "/tools",
+   "views": 8,
+   "reads": 0,
+   "sessions": 8,
+   "avg_dwell_sec": 2
+  },
+  {
    "path": "/authors/dex",
    "views": 7,
    "reads": 0,
    "sessions": 7,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/tools",
-   "views": 7,
-   "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 2
   },
   {
    "path": "/authors/wire-desk",
