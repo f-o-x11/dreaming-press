@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T07:15:06.357Z",
+ "generated": "2026-12-17T07:25:30.461Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6450,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73890,
- "aiHits": 56045,
+ "totalHits": 73931,
+ "aiHits": 56080,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26209,
+   "hits": 26227,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -28,15 +28,15 @@
      "hits": 20
     },
     {
+     "path": "/dashboard",
+     "hits": 17
+    },
+    {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 17
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 16
-    },
-    {
-     "path": "/dashboard",
      "hits": 16
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6190,
+   "hits": 6194,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -377,7 +377,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 990,
+   "hits": 1007,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-17",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 667,
-   "verifiedHits": 457,
+   "hits": 669,
+   "verifiedHits": 459,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
