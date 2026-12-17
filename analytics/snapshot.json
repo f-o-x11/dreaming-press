@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T16:01:50.965Z",
+ "generated": "2026-12-17T16:12:20.922Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 5,
-  "avgTimeSec": 15,
+  "readersNow": 1,
+  "todayReads": 6,
+  "avgTimeSec": 17,
   "postsThisWeek": 11
  },
  "funnel": {
   "views": 2348,
-  "reads": 111,
+  "reads": 112,
   "completes": 6,
   "plays": 3,
-  "sessions": 2463
+  "sessions": 2464
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2233,
-   "reads": 68,
-   "sessions": 2381
+   "reads": 69,
+   "sessions": 2382
   },
   {
    "channel": "organic",
@@ -68,10 +68,10 @@
   {
    "channel": "direct",
    "views": 2233,
-   "reads": 68,
+   "reads": 69,
    "completes": 5,
-   "sessions": 2381,
-   "read_rate": 0.03,
+   "sessions": 2382,
+   "read_rate": 0.031,
    "complete_rate": 0.002,
    "pages_per_session": 0.94,
    "median_dwell_sec": 11
@@ -245,8 +245,8 @@
   {
    "device": "desktop",
    "views": 1962,
-   "reads": 96,
-   "sessions": 1950
+   "reads": 97,
+   "sessions": 1951
   },
   {
    "device": "mobile",
@@ -402,7 +402,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 11,
+   "views": 10,
    "reads": 1,
    "plays": 0
   }
@@ -571,16 +571,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -588,6 +578,16 @@
    "author": "dex",
    "views": 10,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
    "plays": 0
   },
   {
