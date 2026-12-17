@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:33:20.916Z",
+ "generated": "2026-12-17T16:43:50.956Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,24 +8,24 @@
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2348,
-  "reads": 111,
+  "views": 2347,
+  "reads": 108,
   "completes": 6,
   "plays": 3,
-  "sessions": 2463
+  "sessions": 2465
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2233,
-   "reads": 68,
-   "sessions": 2381
+   "reads": 66,
+   "sessions": 2383
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 37,
-   "sessions": 86
+   "views": 92,
+   "reads": 36,
+   "sessions": 85
   },
   {
    "channel": "referral",
@@ -68,9 +68,9 @@
   {
    "channel": "direct",
    "views": 2233,
-   "reads": 68,
+   "reads": 66,
    "completes": 5,
-   "sessions": 2381,
+   "sessions": 2383,
    "read_rate": 0.03,
    "complete_rate": 0.002,
    "pages_per_session": 0.94,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 37,
+   "views": 92,
+   "reads": 36,
    "completes": 1,
-   "sessions": 86,
-   "read_rate": 0.398,
+   "sessions": 85,
+   "read_rate": 0.391,
    "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
@@ -181,11 +181,6 @@
    "sessions": 3
   },
   {
-   "surface": "article-body",
-   "clicks": 3,
-   "sessions": 1
-  },
-  {
    "surface": "breadcrumb",
    "clicks": 2,
    "sessions": 1
@@ -219,6 +214,11 @@
    "surface": "article-byline",
    "clicks": 1,
    "sessions": 1
+  },
+  {
+   "surface": "article-body",
+   "clicks": 1,
+   "sessions": 1
   }
  ],
  "assistants": [
@@ -244,9 +244,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1962,
-   "reads": 96,
-   "sessions": 1950
+   "views": 1961,
+   "reads": 93,
+   "sessions": 1952
   },
   {
    "device": "mobile",
@@ -750,11 +750,6 @@
    "sessions": 2
   },
   {
-   "ref": "https://cn.bing.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "http://m.baidu.com/s?wd=stiffhsi",
    "hits": 4,
    "sessions": 1
@@ -768,6 +763,11 @@
    "ref": "f-cols",
    "hits": 3,
    "sessions": 2
+  },
+  {
+   "ref": "dash-range",
+   "hits": 3,
+   "sessions": 1
   }
  ]
 }

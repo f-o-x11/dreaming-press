@@ -1,12 +1,12 @@
-# Analytics brief — auto-exported 2026-12-17T16:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T16:43Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2348 views → 111 engaged reads → 6 completes · 2463 sessions.
-- Channels: direct 68r/2233v · organic 37r/93v · referral 3r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2347 views → 108 engaged reads → 6 completes · 2465 sessions.
+- Channels: direct 66r/2233v · organic 36r/92v · referral 3r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
-- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, brand, f-cols.
+- Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, m.baidu.com, brand, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
@@ -15,16 +15,16 @@ The mission is visitors + time-on-site: make MORE of what already earns reads an
 - f-cols: 3 clicks from 2 sessions
 - dash-range: 3 clicks from 1 sessions
 - btn-stats: 3 clicks from 3 sessions
-- article-body: 3 clicks from 1 sessions
 - breadcrumb: 2 clicks from 1 sessions
 - wire-row: 1 clicks from 1 sessions
+- mtabbar: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
 - direct: 2233 views · read 3.0% · complete 0.2% · 0.94 pages/session · median 11s
-- organic: 93 views · read 39.8% · complete 1.1% · 1.08 pages/session · median ?s
+- organic: 92 views · read 39.1% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 11 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 13x better per view than direct, which is 95% of all views.
