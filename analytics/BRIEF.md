@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-17T08:06Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T08:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -57,7 +57,7 @@ so what these earn from humans is the other half of the picture.
 - / — 44 views, 0 reads, 84 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 32 views, 0 reads, 29 sessions, avg 13s
-- /submit.html — 25 views, 0 reads, 23 sessions, avg 10s
+- /submit.html — 24 views, 0 reads, 22 sessions, avg 10s
 - /agents.html — 21 views, 0 reads, 20 sessions, avg 13s
 - /alternatives/:tool — 19 views, 1 reads, 22 sessions, avg 19s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -76,7 +76,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 482 retrieval fetches
+- /  — 483 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 85 retrieval fetches
 - /authors/dex  — 37 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 37 retrieval fetches
@@ -88,9 +88,9 @@ sample size dwarfs the engaged-read counts below.
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (3486 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
+- PerplexityBot (3487 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
 - OAI-SearchBot (1110 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×85 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
-- ChatGPT-User (649 verified): / ×462 · /about.html ×13 · /agents.html ×13
+- ChatGPT-User (650 verified): / ×463 · /about.html ×13 · /agents.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 20h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 21h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6454 confirmed AI-engine fetches (Perplexity 3486, GPTBot (OpenAI) 1209, ChatGPT Search (OpenAI) 1110, ChatGPT (user browsing) 649).
+The real answer engines are crawling us — IP-verified: 6456 confirmed AI-engine fetches (Perplexity 3487, GPTBot (OpenAI) 1209, ChatGPT Search (OpenAI) 1110, ChatGPT (user browsing) 650).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 252 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 220 crawler fetches
