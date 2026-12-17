@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:25:30.749Z",
+ "generated": "2026-12-17T07:35:50.686Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2321,
+  "views": 2319,
   "reads": 116,
   "completes": 7,
   "plays": 3,
-  "sessions": 2430
+  "sessions": 2428
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2206,
+   "views": 2204,
    "reads": 73,
-   "sessions": 2349
+   "sessions": 2347
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2206,
+   "views": 2204,
    "reads": 73,
    "completes": 6,
-   "sessions": 2349,
+   "sessions": 2347,
    "read_rate": 0.033,
    "complete_rate": 0.003,
    "pages_per_session": 0.94,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1937,
+   "views": 1935,
    "reads": 101,
-   "sessions": 1927
+   "sessions": 1925
   },
   {
    "device": "mobile",
@@ -565,16 +565,6 @@
    "plays": 0
   },
   {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "open-source-coding-llm-ranked-november-2026",
    "title": "The Best Open-Source LLM for Coding (November 2026): What Changed Since September — and the Benchmark the Field Quietly Abandoned",
    "section": "stack",
@@ -593,14 +583,24 @@
    "views": 9,
    "reads": 7,
    "plays": 1
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 368,
+   "views": 367,
    "reads": 0,
-   "sessions": 392,
+   "sessions": 391,
    "avg_dwell_sec": 13
   },
   {
