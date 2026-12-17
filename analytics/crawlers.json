@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T14:28:50.484Z",
+ "generated": "2026-12-17T14:39:20.830Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6556,
+ "verifiedAiHits": 6557,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 76438,
- "aiHits": 58172,
+ "totalHits": 76461,
+ "aiHits": 58189,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26873,
+   "hits": 26886,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6329,
+   "hits": 6330,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5913,
-   "verifiedHits": 5913,
+   "hits": 5917,
+   "verifiedHits": 5917,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -157,7 +157,7 @@
     },
     {
      "path": "/build",
-     "hits": 41
+     "hits": 42
     },
     {
      "path": "/posts/ai-agent-security-jobs.html",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1320,
+   "hits": 1321,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1134,
-   "verifiedHits": 1134,
+   "hits": 1135,
+   "verifiedHits": 1135,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -358,15 +358,15 @@
      "hits": 33
     },
     {
+     "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
+     "hits": 30
+    },
+    {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 30
     },
     {
      "path": "/posts/gpu-rental-price-september-2026-b200-floor-under-4.html",
-     "hits": 29
-    },
-    {
-     "path": "/posts/2026-09-26-founders-wire-nscale-ema-island-agent-control.html",
      "hits": 29
     }
    ],
@@ -377,7 +377,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1082,
+   "hits": 1083,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-17",
@@ -443,11 +443,15 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 947,
+   "hits": 948,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
+    {
+     "path": "/authors/dex",
+     "hits": 4
+    },
     {
      "path": "/authors/priya",
      "hits": 4
@@ -458,10 +462,6 @@
     },
     {
      "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
-     "path": "/authors/dex",
      "hits": 3
     },
     {
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 772,
+   "hits": 773,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
