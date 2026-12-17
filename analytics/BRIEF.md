@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-17T15:20Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T15:31Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2351 views → 111 engaged reads → 6 completes · 2466 sessions.
-- Channels: direct 68r/2236v · organic 37r/93v · referral 3r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2350 views → 111 engaged reads → 6 completes · 2465 sessions.
+- Channels: direct 68r/2235v · organic 37r/93v · referral 3r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, brand, f-cols.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2236 views · read 3.0% · complete 0.2% · 0.94 pages/session · median 11s
+- direct: 2235 views · read 3.0% · complete 0.2% · 0.94 pages/session · median 11s
 - organic: 93 views · read 39.8% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 11 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -52,14 +52,14 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 376 views, 0 reads, 400 sessions, avg 13s
+- /stack/:tool — 377 views, 0 reads, 401 sessions, avg 13s
 - /compare/:pair — 52 views, 0 reads, 58 sessions, avg 8s
 - / — 47 views, 0 reads, 88 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
 - /submit.html — 24 views, 0 reads, 22 sessions, avg 10s
-- /agents.html — 21 views, 0 reads, 20 sessions, avg 13s
 - /alternatives/:tool — 21 views, 1 reads, 24 sessions, avg 19s
+- /agents.html — 19 views, 0 reads, 18 sessions, avg 13s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
