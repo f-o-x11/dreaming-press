@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T05:32:20.350Z",
+ "generated": "2026-12-17T05:42:50.515Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6424,
+ "verifiedAiHits": 6426,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73560,
- "aiHits": 55811,
+ "totalHits": 73589,
+ "aiHits": 55838,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26067,
+   "hits": 26087,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6707,
+   "hits": 6711,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -344,8 +344,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1098,
-   "verifiedHits": 1098,
+   "hits": 1100,
+   "verifiedHits": 1100,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -406,6 +406,39 @@
    "verifiable": false
   },
   {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 930,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-17",
+   "topPaths": [
+    {
+     "path": "/authors/priya",
+     "hits": 4
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/authors/rosalinda",
+     "hits": 3
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 3
+    },
+    {
+     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.md",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "YisouSpider",
    "label": "Yisou",
    "category": "search",
@@ -433,39 +466,6 @@
     },
     {
      "path": "/stack/langtrace",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 929,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17",
-   "topPaths": [
-    {
-     "path": "/authors/priya",
-     "hits": 4
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.md",
      "hits": 2
     }
    ],
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 744,
+   "hits": 745,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 660,
-   "verifiedHits": 450,
+   "hits": 661,
+   "verifiedHits": 451,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
