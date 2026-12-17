@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-17T01:23Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T01:33Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -80,16 +80,16 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 83 retrieval fetches
 - /authors/dex  — 37 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 31 retrieval fetches
+- /posts/gpu-rental-price-september-2026-b200-floor-under-4.html  — 28 retrieval fetches
+- /posts/2026-09-26-founders-wire-nscale-ema-island-agent-control.html  — 28 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 28 retrieval fetches
-- /posts/stripe-usage-based-billing-with-meters.html  — 27 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 20 retrieval fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 16 retrieval fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 16 retrieval fetches
 
 Per engine:
 - PerplexityBot (3472 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
-- OAI-SearchBot (1071 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×83 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×31 · /posts/local-llm-for-coding-on-your-own-machine.html ×28
+- OAI-SearchBot (1076 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×83 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×31 · /posts/gpu-rental-price-september-2026-b200-floor-under-4.html ×28
 - ChatGPT-User (633 verified): / ×449 · /about.html ×13 · /agents.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6060 confirmed AI-engine fetches (Perplexity 3472, ChatGPT Search (OpenAI) 1071, GPTBot (OpenAI) 884, ChatGPT (user browsing) 633).
+The real answer engines are crawling us — IP-verified: 6066 confirmed AI-engine fetches (Perplexity 3472, ChatGPT Search (OpenAI) 1076, GPTBot (OpenAI) 885, ChatGPT (user browsing) 633).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 237 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
