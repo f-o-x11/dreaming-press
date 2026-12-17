@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-17T11:12Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T11:22Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2344 views → 113 engaged reads → 7 completes · 2450 sessions.
+- Funnel: 2344 views → 113 engaged reads → 7 completes · 2451 sessions.
 - Channels: direct 70r/2229v · organic 37r/93v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, brand, f-cols.
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 16 retrieval fetches
 
 Per engine:
-- PerplexityBot (3492 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
+- PerplexityBot (3493 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20 · / ×20
 - OAI-SearchBot (1119 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×85 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/open-source-llm-for-coding-september-2026.html ×30
 - ChatGPT-User (660 verified): / ×468 · /about.html ×13 · /agents.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 23h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 24h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6485 confirmed AI-engine fetches (Perplexity 3492, GPTBot (OpenAI) 1214, ChatGPT Search (OpenAI) 1119, ChatGPT (user browsing) 660).
+The real answer engines are crawling us — IP-verified: 6486 confirmed AI-engine fetches (Perplexity 3493, GPTBot (OpenAI) 1214, ChatGPT Search (OpenAI) 1119, ChatGPT (user browsing) 660).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 254 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 222 crawler fetches
@@ -138,9 +138,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 46 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 46 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 37 crawler fetches
+- /posts/ai-agent-security-jobs.html  — 33 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 32 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
-- /posts/ai-agent-security-jobs.html  — 32 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
