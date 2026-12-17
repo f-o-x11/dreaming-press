@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T05:42:50.515Z",
+ "generated": "2026-12-17T05:53:20.659Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6426,
+ "verifiedAiHits": 6427,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73589,
- "aiHits": 55838,
+ "totalHits": 73614,
+ "aiHits": 55853,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26087,
+   "hits": 26100,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6169,
+   "hits": 6170,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5743,
-   "verifiedHits": 5743,
+   "hits": 5746,
+   "verifiedHits": 5746,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -157,7 +157,7 @@
     },
     {
      "path": "/build",
-     "hits": 37
+     "hits": 38
     },
     {
      "path": "/posts/ai-agent-security-jobs.html",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1338,
+   "hits": 1340,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1284,
+   "hits": 1285,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 65
+     "hits": 66
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
@@ -406,44 +406,11 @@
    "verifiable": false
   },
   {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 930,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17",
-   "topPaths": [
-    {
-     "path": "/authors/priya",
-     "hits": 4
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.md",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "YisouSpider",
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 930,
+   "hits": 932,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-17",
@@ -466,6 +433,39 @@
     },
     {
      "path": "/stack/langtrace",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 931,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-17",
+   "topPaths": [
+    {
+     "path": "/authors/priya",
+     "hits": 4
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/authors/rosalinda",
+     "hits": 3
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 3
+    },
+    {
+     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.md",
      "hits": 2
     }
    ],
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 678,
-   "verifiedHits": 642,
+   "hits": 679,
+   "verifiedHits": 643,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/",
-     "hits": 457
+     "hits": 458
     },
     {
      "path": "/about.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 661,
-   "verifiedHits": 451,
+   "hits": 662,
+   "verifiedHits": 452,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
