@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T00:41:20.315Z",
+ "generated": "2026-12-17T00:51:50.437Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6056,
+ "verifiedAiHits": 6058,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72452,
- "aiHits": 54954,
+ "totalHits": 72513,
+ "aiHits": 54982,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25677,
+   "hits": 25698,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6643,
+   "hits": 6647,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6088,
+   "hits": 6112,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5705,
-   "verifiedHits": 5705,
+   "hits": 5706,
+   "verifiedHits": 5706,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1309,
+   "hits": 1310,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -311,10 +311,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1069,
-   "verifiedHits": 1069,
+   "hits": 1070,
+   "verifiedHits": 1070,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 909,
+   "hits": 913,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -406,44 +406,11 @@
    "verifiable": false
   },
   {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 883,
-   "verifiedHits": 883,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
-   "topPaths": [
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-agent-security-beyondtrust-scope-the-credential-not-the-prompt.md",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.md",
-     "hits": 2
-    },
-    {
-     "path": "/alternatives/langfuse",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "YisouSpider",
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 882,
+   "hits": 885,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-17",
@@ -470,6 +437,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 884,
+   "verifiedHits": 884,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-17",
+   "topPaths": [
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 2
+    },
+    {
+     "path": "/posts/ai-agent-security-beyondtrust-scope-the-credential-not-the-prompt.md",
+     "hits": 2
+    },
+    {
+     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.md",
+     "hits": 2
+    },
+    {
+     "path": "/alternatives/langfuse",
+     "hits": 2
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "CCBot",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 730,
+   "hits": 731,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
