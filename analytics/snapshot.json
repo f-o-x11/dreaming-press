@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-16T23:50:00.635Z",
+ "generated": "2026-12-17T00:00:06.183Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
-  "todayReads": 10,
-  "avgTimeSec": 18,
-  "postsThisWeek": 13
+  "todayReads": 0,
+  "avgTimeSec": 0,
+  "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2335,
+  "views": 2334,
   "reads": 112,
   "completes": 7,
   "plays": 3,
-  "sessions": 2433
+  "sessions": 2432
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2222,
+   "views": 2221,
    "reads": 71,
-   "sessions": 2353
+   "sessions": 2352
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2222,
+   "views": 2221,
    "reads": 71,
    "completes": 6,
-   "sessions": 2353,
+   "sessions": 2352,
    "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.94,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1941,
+   "views": 1940,
    "reads": 98,
-   "sessions": 1929
+   "sessions": 1928
   },
   {
    "device": "mobile",
@@ -681,13 +681,6 @@
    "avg_dwell_sec": 4
   },
   {
-   "path": "/authors/wire-desk",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/topics/:topic",
    "views": 6,
    "reads": 0,
@@ -696,6 +689,13 @@
   },
   {
    "path": "/authors/priya",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/wire-desk",
    "views": 5,
    "reads": 0,
    "sessions": 5,
