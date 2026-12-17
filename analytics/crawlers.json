@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T03:17:05.802Z",
+ "generated": "2026-12-17T03:27:30.536Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6089,
+ "verifiedAiHits": 6300,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72916,
- "aiHits": 55247,
+ "totalHits": 73163,
+ "aiHits": 55492,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25888,
+   "hits": 25916,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6669,
+   "hits": 6675,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6154,
+   "hits": 6156,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -307,6 +307,39 @@
    "verifiable": false
   },
   {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 1096,
+   "verifiedHits": 1096,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-17",
+   "topPaths": [
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 2
+    },
+    {
+     "path": "/alternatives/google-adk",
+     "hits": 2
+    },
+    {
+     "path": "/compare/google-adk-vs-openai-agents-sdk",
+     "hits": 2
+    },
+    {
+     "path": "/compare/google-adk-vs-cloudflare-agents",
+     "hits": 2
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "OAI-SearchBot",
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
@@ -437,39 +470,6 @@
     }
    ],
    "verifiable": false
-  },
-  {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 885,
-   "verifiedHits": 885,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17",
-   "topPaths": [
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-agent-security-beyondtrust-scope-the-credential-not-the-prompt.md",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.md",
-     "hits": 2
-    },
-    {
-     "path": "/alternatives/langfuse",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
   },
   {
    "name": "CCBot",
