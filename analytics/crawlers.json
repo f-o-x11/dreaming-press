@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T01:12:50.436Z",
+ "generated": "2026-12-17T01:23:10.410Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6058,
+ "verifiedAiHits": 6060,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72568,
- "aiHits": 55018,
+ "totalHits": 72600,
+ "aiHits": 55039,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25728,
+   "hits": 25743,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6651,
+   "hits": 6655,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6118,
+   "hits": 6120,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3471,
-   "verifiedHits": 3471,
+   "hits": 3472,
+   "verifiedHits": 3472,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1313,
+   "hits": 1317,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -311,8 +311,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1070,
-   "verifiedHits": 1070,
+   "hits": 1071,
+   "verifiedHits": 1071,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -333,7 +333,7 @@
      "hits": 28
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "path": "/posts/stripe-usage-based-billing-with-meters.html",
      "hits": 27
     }
    ],
@@ -410,7 +410,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 891,
+   "hits": 896,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-17",
