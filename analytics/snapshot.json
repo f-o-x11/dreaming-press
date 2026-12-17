@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T16:43:50.956Z",
+ "generated": "2026-12-17T16:54:10.842Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 6,
   "avgTimeSec": 17,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2347,
+  "views": 2346,
   "reads": 108,
   "completes": 6,
   "plays": 3,
-  "sessions": 2465
+  "sessions": 2464
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2233,
+   "views": 2232,
    "reads": 66,
-   "sessions": 2383
+   "sessions": 2382
   },
   {
    "channel": "organic",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 8
+   "sessions": 7
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2233,
+   "views": 2232,
    "reads": 66,
    "completes": 5,
-   "sessions": 2383,
+   "sessions": 2382,
    "read_rate": 0.03,
    "complete_rate": 0.002,
    "pages_per_session": 0.94,
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 8,
+   "sessions": 7,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -206,17 +206,7 @@
    "sessions": 1
   },
   {
-   "surface": "auto-link",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
    "surface": "article-byline",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "article-body",
    "clicks": 1,
    "sessions": 1
   }
@@ -244,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1961,
+   "views": 1962,
    "reads": 93,
-   "sessions": 1952
+   "sessions": 1953
   },
   {
    "device": "mobile",
-   "views": 386,
+   "views": 384,
    "reads": 15,
-   "sessions": 514
+   "sessions": 512
   }
  ],
  "topContent": [
@@ -614,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 376,
+   "views": 377,
    "reads": 0,
-   "sessions": 400,
+   "sessions": 401,
    "avg_dwell_sec": 13
   },
   {
@@ -628,9 +618,9 @@
   },
   {
    "path": "/",
-   "views": 47,
+   "views": 48,
    "reads": 0,
-   "sessions": 88,
+   "sessions": 89,
    "avg_dwell_sec": 4
   },
   {
