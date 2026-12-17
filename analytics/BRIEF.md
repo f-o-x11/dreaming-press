@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-17T09:08Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T09:19Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2333 views → 115 engaged reads → 7 completes · 2437 sessions.
-- Channels: direct 72r/2218v · organic 37r/93v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2334 views → 115 engaged reads → 7 completes · 2438 sessions.
+- Channels: direct 72r/2219v · organic 37r/93v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, brand, f-cols.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2218 views · read 3.2% · complete 0.3% · 0.94 pages/session · median 11s
+- direct: 2219 views · read 3.2% · complete 0.3% · 0.94 pages/session · median 11s
 - organic: 93 views · read 39.8% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 12 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -52,13 +52,13 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 368 views, 0 reads, 392 sessions, avg 13s
+- /stack/:tool — 370 views, 0 reads, 394 sessions, avg 13s
 - /compare/:pair — 47 views, 0 reads, 53 sessions, avg 7s
 - / — 46 views, 0 reads, 85 sessions, avg 4s
 - /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 32 views, 0 reads, 29 sessions, avg 13s
 - /submit.html — 24 views, 0 reads, 22 sessions, avg 10s
-- /agents.html — 21 views, 0 reads, 20 sessions, avg 13s
+- /agents.html — 20 views, 0 reads, 19 sessions, avg 13s
 - /alternatives/:tool — 19 views, 1 reads, 22 sessions, avg 19s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 21h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 22h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
