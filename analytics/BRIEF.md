@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-17T21:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T21:43Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2367 views → 106 engaged reads → 6 completes · 2493 sessions.
-- Channels: direct 65r/2254v · organic 36r/92v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2368 views → 105 engaged reads → 6 completes · 2494 sessions.
+- Channels: direct 64r/2255v · organic 36r/92v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, m.baidu.com, brand, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,18 +23,18 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2254 views · read 2.9% · complete 0.2% · 0.93 pages/session · median 11s
+- direct: 2255 views · read 2.8% · complete 0.2% · 0.93 pages/session · median 11s
 - organic: 92 views · read 39.1% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 10 views · read 20.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: organic converts 13x better per view than direct, which is 95% of all views.
+INSIGHT: organic converts 14x better per view than direct, which is 95% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 12 reads, 16 views, 0 listens
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 8 reads, 14 views, 0 listens
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 7 reads, 13 views, 0 listens
 - [stack] "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy" — 7 reads, 9 views, 1 listens
 - [stack] "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy" — 6 reads, 10 views, 0 listens
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
@@ -67,8 +67,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 19 views, 3 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 16 views, 12 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 15 views, 3 reads
-- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 8 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 14 views, 3 reads
+- [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 13 views, 7 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 11 views, 2 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
@@ -135,9 +135,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 89 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 85 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 69 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 65 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 46 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 46 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 38 crawler fetches
 - /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 33 crawler fetches
 - /posts/ai-agent-security-jobs.html  — 33 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches

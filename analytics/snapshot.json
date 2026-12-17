@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:33:00.931Z",
+ "generated": "2026-12-17T21:43:30.823Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2367,
-  "reads": 106,
+  "views": 2368,
+  "reads": 105,
   "completes": 6,
   "plays": 3,
-  "sessions": 2493
+  "sessions": 2494
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2254,
-   "reads": 65,
-   "sessions": 2412
+   "views": 2255,
+   "reads": 64,
+   "sessions": 2413
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2254,
-   "reads": 65,
+   "views": 2255,
+   "reads": 64,
    "completes": 5,
-   "sessions": 2412,
-   "read_rate": 0.029,
+   "sessions": 2413,
+   "read_rate": 0.028,
    "complete_rate": 0.002,
    "pages_per_session": 0.93,
    "median_dwell_sec": 11
@@ -235,14 +235,14 @@
   {
    "device": "desktop",
    "views": 1984,
-   "reads": 91,
+   "reads": 90,
    "sessions": 1975
   },
   {
    "device": "mobile",
-   "views": 383,
+   "views": 384,
    "reads": 15,
-   "sessions": 519
+   "sessions": 520
   }
  ],
  "topContent": [
@@ -262,8 +262,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 8,
+   "views": 13,
+   "reads": 7,
    "plays": 0
   },
   {
@@ -444,8 +444,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 8,
+   "views": 13,
+   "reads": 7,
    "plays": 0
   },
   {
@@ -531,16 +531,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 8,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -548,6 +538,16 @@
    "author": "dex",
    "views": 14,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 7,
    "plays": 0
   },
   {
