@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T02:45:50.561Z",
+ "generated": "2026-12-17T02:56:20.387Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6086,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 72814,
- "aiHits": 55190,
+ "totalHits": 72843,
+ "aiHits": 55199,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25844,
+   "hits": 25852,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6133,
+   "hits": 6139,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -132,7 +132,7 @@
     },
     {
      "path": "/wire.html",
-     "hits": 22
+     "hits": 23
     },
     {
      "path": "/tools",
@@ -245,7 +245,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1319,
+   "hits": 1321,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 921,
+   "hits": 922,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -410,7 +410,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 910,
+   "hits": 915,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-17",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 738,
+   "hits": 739,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 640,
-   "verifiedHits": 433,
+   "hits": 646,
+   "verifiedHits": 439,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -593,11 +593,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/sqlite-vec-vs-lancedb-vs-chroma-embedded-vector-store-solo-builder.html",
+     "path": "/posts/xcode-27-mcpbridge-mcp-host.html",
      "hits": 2
     },
     {
-     "path": "/posts/2026-06-23-fp8-vs-int8-vs-int4-quantization.html",
+     "path": "/posts/sqlite-vec-vs-lancedb-vs-chroma-embedded-vector-store-solo-builder.html",
      "hits": 2
     }
    ],
