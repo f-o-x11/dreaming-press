@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T06:34:21.505Z",
+ "generated": "2026-12-17T06:44:30.804Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 2,
+  "readersNow": 1,
+  "todayReads": 3,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2321,
-  "reads": 114,
+  "views": 2320,
+  "reads": 115,
   "completes": 7,
   "plays": 3,
-  "sessions": 2430
+  "sessions": 2429
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2206,
-   "reads": 71,
-   "sessions": 2349
+   "views": 2205,
+   "reads": 72,
+   "sessions": 2348
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2206,
-   "reads": 71,
+   "views": 2205,
+   "reads": 72,
    "completes": 6,
-   "sessions": 2349,
-   "read_rate": 0.032,
+   "sessions": 2348,
+   "read_rate": 0.033,
    "complete_rate": 0.003,
    "pages_per_session": 0.94,
    "median_dwell_sec": 11
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1935,
-   "reads": 99,
-   "sessions": 1925
+   "views": 1934,
+   "reads": 100,
+   "sessions": 1924
   },
   {
    "device": "mobile",
@@ -301,6 +301,16 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 18,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -328,16 +338,6 @@
    "author": "rosalinda",
    "views": 6,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 17,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -473,22 +473,22 @@
    "plays": 0
   },
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 18,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 15,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
    "reads": 3,
    "plays": 0
   }
@@ -500,8 +500,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
-   "reads": 2,
+   "views": 18,
+   "reads": 3,
    "plays": 0
   },
   {
