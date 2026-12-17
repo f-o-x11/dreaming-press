@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T09:29:30.455Z",
+ "generated": "2026-12-17T09:39:40.448Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6465,
+ "verifiedAiHits": 6466,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 74411,
- "aiHits": 56408,
+ "totalHits": 74831,
+ "aiHits": 56813,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26410,
+   "hits": 26430,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 12576,
+   "hits": 12958,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/build",
      "hits": 44
     },
     {
-     "path": "/posts/2026-03-18-anti-stall-protocol-field-report.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-mcp-authorization-oauth.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-08-delegation-is-a-skill.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-mlx-vs-llama-cpp.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-tensor-parallelism-vs-pipeline-parallelism.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-temporal-vs-inngest-vs-restate-durable-agents.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6777,
+   "hits": 6778,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6255,
+   "hits": 6257,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5822,
-   "verifiedHits": 5822,
+   "hits": 5825,
+   "verifiedHits": 5825,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 979,
+   "hits": 983,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-17",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 938,
+   "hits": 939,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 757,
+   "hits": 758,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -520,7 +520,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 8
+     "hits": 9
     },
     {
      "path": "/build",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 690,
-   "verifiedHits": 654,
+   "hits": 691,
+   "verifiedHits": 655,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
     {
      "path": "/",
-     "hits": 465
+     "hits": 466
     },
     {
      "path": "/about.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 669,
-   "verifiedHits": 459,
+   "hits": 674,
+   "verifiedHits": 464,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -597,7 +597,7 @@
      "hits": 2
     },
     {
-     "path": "/posts/sqlite-vec-vs-lancedb-vs-chroma-embedded-vector-store-solo-builder.html",
+     "path": "/posts/haiku-5-5-vs-gpt-6-luna-cost-per-task.html",
      "hits": 2
     }
    ],
