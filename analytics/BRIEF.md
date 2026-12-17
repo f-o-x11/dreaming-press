@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-17T07:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T07:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2321 views → 116 engaged reads → 7 completes · 2430 sessions.
-- Channels: direct 73r/2206v · organic 37r/93v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2320 views → 116 engaged reads → 7 completes · 2429 sessions.
+- Channels: direct 73r/2205v · organic 37r/93v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, qwant.com, cn.bing.com, m.baidu.com, legal-links, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2206 views · read 3.3% · complete 0.3% · 0.94 pages/session · median 11s
+- direct: 2205 views · read 3.3% · complete 0.3% · 0.94 pages/session · median 11s
 - organic: 93 views · read 39.8% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 12 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (238 of 456 phrases have NO post, 19h ago)
+## Uncovered search demand (238 of 456 phrases have NO post, 20h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
