@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T03:27:30.536Z",
+ "generated": "2026-12-17T03:37:50.617Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6300,
+ "verifiedAiHits": 6412,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73163,
- "aiHits": 55492,
+ "totalHits": 73301,
+ "aiHits": 55626,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25916,
+   "hits": 25936,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6156,
+   "hits": 6158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5723,
-   "verifiedHits": 5723,
+   "hits": 5725,
+   "verifiedHits": 5725,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1277,
+   "hits": 1279,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 78
+     "hits": 79
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -311,11 +311,15 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 1096,
-   "verifiedHits": 1096,
+   "hits": 1208,
+   "verifiedHits": 1208,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
    "topPaths": [
+    {
+     "path": "/build",
+     "hits": 9
+    },
     {
      "path": "/posts/what-the-container-keeps.html",
      "hits": 3
@@ -330,10 +334,6 @@
     },
     {
      "path": "/compare/google-adk-vs-openai-agents-sdk",
-     "hits": 2
-    },
-    {
-     "path": "/compare/google-adk-vs-cloudflare-agents",
      "hits": 2
     }
    ],
