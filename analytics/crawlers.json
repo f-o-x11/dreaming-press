@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T04:40:05.594Z",
+ "generated": "2026-12-17T04:50:30.353Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6417,
  "logsScanned": 30,
  "windowStart": "2026-12-03",
  "windowEnd": "2026-12-17",
- "totalHits": 73464,
- "aiHits": 55738,
+ "totalHits": 73474,
+ "aiHits": 55744,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26015,
+   "hits": 26016,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6698,
+   "hits": 6702,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6164,
+   "hits": 6165,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
@@ -406,6 +406,39 @@
    "verifiable": false
   },
   {
+   "name": "YisouSpider",
+   "label": "Yisou",
+   "category": "search",
+   "home": "https://www.yisou.com",
+   "hits": 930,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-17",
+   "topPaths": [
+    {
+     "path": "/alternatives/cloudflare-agents",
+     "hits": 6
+    },
+    {
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 3
+    },
+    {
+     "path": "/stack/langtrace",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
@@ -433,39 +466,6 @@
     },
     {
      "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.md",
-     "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "YisouSpider",
-   "label": "Yisou",
-   "category": "search",
-   "home": "https://www.yisou.com",
-   "hits": 927,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17",
-   "topPaths": [
-    {
-     "path": "/alternatives/cloudflare-agents",
-     "hits": 6
-    },
-    {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
-     "hits": 3
-    },
-    {
-     "path": "/stack/langtrace",
      "hits": 2
     }
    ],
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 741,
+   "hits": 742,
    "verifiedHits": 0,
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-17",
