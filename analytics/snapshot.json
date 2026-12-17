@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T11:33:21.119Z",
+ "generated": "2026-12-17T11:43:50.703Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 4,
   "avgTimeSec": 13,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2345,
-  "reads": 113,
-  "completes": 7,
+  "views": 2346,
+  "reads": 112,
+  "completes": 6,
   "plays": 3,
-  "sessions": 2452
+  "sessions": 2453
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2230,
-   "reads": 70,
-   "sessions": 2371
+   "views": 2231,
+   "reads": 69,
+   "sessions": 2372
   },
   {
    "channel": "organic",
@@ -67,12 +67,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2230,
-   "reads": 70,
-   "completes": 6,
-   "sessions": 2371,
+   "views": 2231,
+   "reads": 69,
+   "completes": 5,
+   "sessions": 2372,
    "read_rate": 0.031,
-   "complete_rate": 0.003,
+   "complete_rate": 0.002,
    "pages_per_session": 0.94,
    "median_dwell_sec": 11
   },
@@ -238,9 +238,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1955,
-   "reads": 98,
-   "sessions": 1939
+   "views": 1956,
+   "reads": 97,
+   "sessions": 1940
   },
   {
    "device": "mobile",
@@ -351,16 +351,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-build-document-ingestion-pipeline-docling-2026",
-   "title": "How to Build a Document Ingestion Pipeline with Docling in 2026: Tables, Layout, and Code You Can Ship",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "rosalinda",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
    "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
@@ -398,6 +388,16 @@
    "author": "dex",
    "views": 3,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 1,
    "plays": 0
   }
  ],
@@ -614,18 +614,18 @@
    "avg_dwell_sec": 13
   },
   {
+   "path": "/compare/:pair",
+   "views": 48,
+   "reads": 0,
+   "sessions": 54,
+   "avg_dwell_sec": 8
+  },
+  {
    "path": "/",
    "views": 47,
    "reads": 0,
    "sessions": 86,
    "avg_dwell_sec": 4
-  },
-  {
-   "path": "/compare/:pair",
-   "views": 47,
-   "reads": 0,
-   "sessions": 53,
-   "avg_dwell_sec": 7
   },
   {
    "path": "/build",
@@ -657,9 +657,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 19,
+   "views": 20,
    "reads": 1,
-   "sessions": 22,
+   "sessions": 23,
    "avg_dwell_sec": 19
   },
   {
