@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-17T06:03:22.001Z",
+ "generated": "2026-12-17T06:13:40.755Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 2,
-  "avgTimeSec": 17,
+  "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2321,
+  "views": 2322,
   "reads": 114,
   "completes": 7,
   "plays": 3,
-  "sessions": 2428
+  "sessions": 2430
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2206,
+   "views": 2207,
    "reads": 71,
-   "sessions": 2347
+   "sessions": 2349
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2206,
+   "views": 2207,
    "reads": 71,
    "completes": 6,
-   "sessions": 2347,
+   "sessions": 2349,
    "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.94,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1935,
+   "views": 1936,
    "reads": 99,
-   "sessions": 1924
+   "sessions": 1926
   },
   {
    "device": "mobile",
@@ -545,6 +545,16 @@
    "plays": 0
   },
   {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 1,
+   "plays": 0
+  },
+  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -552,16 +562,6 @@
    "author": "dex",
    "views": 10,
    "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 1,
    "plays": 0
   },
   {
@@ -614,7 +614,7 @@
    "path": "/",
    "views": 44,
    "reads": 0,
-   "sessions": 83,
+   "sessions": 84,
    "avg_dwell_sec": 4
   },
   {
