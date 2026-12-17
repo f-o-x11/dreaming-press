@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-17T04:29Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-17T04:40Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2325 views → 113 engaged reads → 7 completes · 2432 sessions.
-- Channels: direct 71r/2211v · organic 36r/92v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
+- Funnel: 2327 views → 113 engaged reads → 7 completes · 2434 sessions.
+- Channels: direct 71r/2213v · organic 36r/92v · referral 3r/12v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, qwant.com, cn.bing.com, m.baidu.com, legal-links, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2211 views · read 3.2% · complete 0.3% · 0.94 pages/session · median 11s
+- direct: 2213 views · read 3.2% · complete 0.3% · 0.94 pages/session · median 11s
 - organic: 92 views · read 39.1% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 12 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -135,7 +135,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 89 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 81 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 65 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 46 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 45 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 36 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 33 crawler fetches
