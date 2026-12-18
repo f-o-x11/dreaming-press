@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-18T16:50Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T17:01Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 376 views, 0 reads, 402 sessions, avg 12s
+- /stack/:tool — 375 views, 0 reads, 401 sessions, avg 12s
 - / — 52 views, 0 reads, 97 sessions, avg 4s
 - /compare/:pair — 46 views, 0 reads, 52 sessions, avg 8s
 - /build — 39 views, 0 reads, 39 sessions
@@ -127,7 +127,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11452 confirmed AI-engine fetches (GPTBot (OpenAI) 5995, Perplexity 3652, ChatGPT Search (OpenAI) 1144, ChatGPT (user browsing) 661).
+The real answer engines are crawling us — IP-verified: 11453 confirmed AI-engine fetches (GPTBot (OpenAI) 5996, Perplexity 3652, ChatGPT Search (OpenAI) 1144, ChatGPT (user browsing) 661).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 286 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 214 crawler fetches
