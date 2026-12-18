@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T19:15:50.925Z",
+ "generated": "2026-12-18T19:26:20.846Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11491,
+ "verifiedAiHits": 11495,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 82347,
- "aiHits": 63815,
+ "totalHits": 82380,
+ "aiHits": 63835,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26871,
+   "hits": 26879,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6920,
+   "hits": 6928,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6236,
+   "hits": 6243,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6108,
-   "verifiedHits": 6108,
+   "hits": 6111,
+   "verifiedHits": 6111,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,14 +212,14 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3659,
-   "verifiedHits": 3659,
+   "hits": 3663,
+   "verifiedHits": 3663,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/authors/dex",
-     "hits": 37
+     "hits": 38
     },
     {
      "path": "/",
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1284,
+   "hits": 1287,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
