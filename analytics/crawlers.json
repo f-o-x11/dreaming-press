@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T21:00:06.752Z",
+ "generated": "2026-12-18T21:10:10.771Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11510,
+ "verifiedAiHits": 11512,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 82580,
- "aiHits": 63962,
+ "totalHits": 82594,
+ "aiHits": 63969,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26958,
+   "hits": 26959,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6950,
+   "hits": 6954,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6256,
+   "hits": 6258,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6146,
-   "verifiedHits": 6146,
+   "hits": 6148,
+   "verifiedHits": 6148,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6021,
-   "verifiedHits": 6021,
+   "hits": 6022,
+   "verifiedHits": 6022,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3671,
-   "verifiedHits": 3671,
+   "hits": 3672,
+   "verifiedHits": 3672,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1293,
+   "hits": 1295,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
@@ -575,7 +575,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 660,
+   "hits": 661,
    "verifiedHits": 465,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -583,6 +583,10 @@
     {
      "path": "/",
      "hits": 35
+    },
+    {
+     "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
+     "hits": 3
     },
     {
      "path": "/alternatives/novita-ai",
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/xcode-27-mcpbridge-mcp-host.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/haiku-5-5-vs-gpt-6-luna-cost-per-task.html",
      "hits": 2
     }
    ],
