@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T04:56:30.586Z",
+ "generated": "2026-12-18T05:06:50.784Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11289,
+ "verifiedAiHits": 11291,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 78858,
- "aiHits": 61023,
+ "totalHits": 78871,
+ "aiHits": 61030,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25795,
+   "hits": 25796,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6686,
+   "hits": 6690,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6052,
+   "hits": 6053,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5957,
-   "verifiedHits": 5957,
+   "hits": 5958,
+   "verifiedHits": 5958,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5829,
-   "verifiedHits": 5829,
+   "hits": 5834,
+   "verifiedHits": 5834,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -193,16 +193,16 @@
      "hits": 45
     },
     {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 30
+    },
+    {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 30
     },
     {
      "path": "/posts/ai-agent-security-jobs.html",
      "hits": 30
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 29
     }
    ],
    "verifiable": true
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 669,
-   "verifiedHits": 635,
+   "hits": 670,
+   "verifiedHits": 636,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
-     "hits": 460
+     "hits": 461
     },
     {
      "path": "/agents.html",
