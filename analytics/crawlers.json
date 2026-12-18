@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T13:13:20.577Z",
+ "generated": "2026-12-18T13:23:30.733Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11423,
+ "verifiedAiHits": 11425,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 81428,
- "aiHits": 63196,
+ "totalHits": 81439,
+ "aiHits": 63200,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26482,
+   "hits": 26483,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5990,
-   "verifiedHits": 5990,
+   "hits": 5991,
+   "verifiedHits": 5991,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3646,
-   "verifiedHits": 3646,
+   "hits": 3647,
+   "verifiedHits": 3647,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1271,
+   "hits": 1277,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1134,
-   "verifiedHits": 1134,
+   "hits": 1135,
+   "verifiedHits": 1135,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -472,6 +472,39 @@
    "verifiable": false
   },
   {
+   "name": "PetalBot",
+   "label": "Petal / Huawei",
+   "category": "ai",
+   "home": "https://webmaster.petalsearch.com/site/petalbot",
+   "hits": 814,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 11
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 9
+    },
+    {
+     "path": "/build",
+     "hits": 7
+    },
+    {
+     "path": "/tags/reportive",
+     "hits": 6
+    },
+    {
+     "path": "/stack.html",
+     "hits": 5
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "CCBot",
    "label": "Common Crawl (feeds many LLMs)",
    "category": "ai",
@@ -500,39 +533,6 @@
     {
      "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.md",
      "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "PetalBot",
-   "label": "Petal / Huawei",
-   "category": "ai",
-   "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 813,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-18",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 11
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 9
-    },
-    {
-     "path": "/build",
-     "hits": 7
-    },
-    {
-     "path": "/tags/reportive",
-     "hits": 6
-    },
-    {
-     "path": "/stack.html",
-     "hits": 5
     }
    ],
    "verifiable": false
