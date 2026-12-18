@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T00:59:30.632Z",
+ "generated": "2026-12-18T01:09:50.562Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6783,
+ "verifiedAiHits": 7994,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 73709,
- "aiHits": 56079,
+ "totalHits": 74945,
+ "aiHits": 57314,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25435,
+   "hits": 25458,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5775,
-   "verifiedHits": 5775,
+   "hits": 5776,
+   "verifiedHits": 5776,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3352,
-   "verifiedHits": 3352,
+   "hits": 3353,
+   "verifiedHits": 3353,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -203,6 +203,39 @@
     {
      "path": "/dashboard",
      "hits": 14
+    }
+   ],
+   "verifiable": true
+  },
+  {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 2932,
+   "verifiedHits": 2932,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 12
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 2
+    },
+    {
+     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.md",
+     "hits": 2
     }
    ],
    "verifiable": true
@@ -239,39 +272,6 @@
     }
    ],
    "verifiable": false
-  },
-  {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 1722,
-   "verifiedHits": 1722,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-18",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 10
-    },
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 2
-    },
-    {
-     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.md",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
   },
   {
    "name": "Claude-User",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 777,
+   "hits": 778,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
