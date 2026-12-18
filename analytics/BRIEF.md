@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-17T23:57Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T00:07Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,12 +52,12 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 391 views, 0 reads, 416 sessions, avg 12s
+- /stack/:tool — 392 views, 0 reads, 417 sessions, avg 12s
 - /compare/:pair — 52 views, 0 reads, 58 sessions, avg 8s
 - / — 50 views, 0 reads, 90 sessions, avg 4s
 - /build — 40 views, 0 reads, 40 sessions
 - /best/:cat — 33 views, 0 reads, 30 sessions, avg 13s
-- /submit.html — 24 views, 0 reads, 22 sessions, avg 10s
+- /submit.html — 23 views, 0 reads, 21 sessions, avg 10s
 - /alternatives/:tool — 21 views, 1 reads, 24 sessions, avg 19s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 13s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -76,21 +76,21 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 508 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 86 retrieval fetches
-- /authors/dex  — 39 retrieval fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 39 retrieval fetches
-- /posts/gpu-rental-price-september-2026-b200-floor-under-4.html  — 30 retrieval fetches
-- /posts/2026-09-26-founders-wire-nscale-ema-island-agent-control.html  — 30 retrieval fetches
-- /posts/local-llm-for-coding-on-your-own-machine.html  — 30 retrieval fetches
-- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 21 retrieval fetches
-- /newsroom  — 17 retrieval fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 16 retrieval fetches
+- /  — 474 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 76 retrieval fetches
+- /authors/dex  — 37 retrieval fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 37 retrieval fetches
+- /posts/gpu-rental-price-september-2026-b200-floor-under-4.html  — 28 retrieval fetches
+- /posts/2026-09-26-founders-wire-nscale-ema-island-agent-control.html  — 28 retrieval fetches
+- /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
+- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 retrieval fetches
+- /newsroom  — 15 retrieval fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 14 retrieval fetches
 
 Per engine:
-- PerplexityBot (3651 verified): /authors/dex ×39 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×21
-- OAI-SearchBot (1164 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×86 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×34 · /posts/gpu-rental-price-september-2026-b200-floor-under-4.html ×30
-- ChatGPT-User (681 verified): / ×487 · /about.html ×13 · /agents.html ×13
+- PerplexityBot (3344 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×19
+- OAI-SearchBot (1077 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×76 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/gpu-rental-price-september-2026-b200-floor-under-4.html ×28
+- ChatGPT-User (629 verified): / ×455 · /agents.html ×13 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -127,20 +127,20 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6752 confirmed AI-engine fetches (Perplexity 3651, GPTBot (OpenAI) 1256, ChatGPT Search (OpenAI) 1164, ChatGPT (user browsing) 681).
+The real answer engines are crawling us — IP-verified: 6299 confirmed AI-engine fetches (Perplexity 3344, GPTBot (OpenAI) 1249, ChatGPT Search (OpenAI) 1077, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 264 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 212 crawler fetches
+- /build  — 254 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 193 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 104 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 90 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 85 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 69 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 67 crawler fetches
-- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 46 crawler fetches
-- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 46 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 33 crawler fetches
-- /posts/ai-agent-security-jobs.html  — 33 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 80 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 65 crawler fetches
+- /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
+- /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
+- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 45 crawler fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 30 crawler fetches
+- /posts/ai-agent-security-jobs.html  — 30 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
