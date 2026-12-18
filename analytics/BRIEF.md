@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-18T03:44Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T03:55Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -77,7 +77,7 @@ human just asked a question. Not index crawlers, which enumerate everything and 
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
 - /  — 479 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 76 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 77 retrieval fetches
 - /authors/dex  — 37 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 37 retrieval fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 retrieval fetches
@@ -89,8 +89,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (3604 verified): /authors/dex ×37 · / ×20 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19
-- OAI-SearchBot (1085 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×76 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
-- ChatGPT-User (633 verified): / ×459 · /agents.html ×13 · /about.html ×13
+- OAI-SearchBot (1086 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×77 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/local-llm-for-coding-on-your-own-machine.html ×29
+- ChatGPT-User (634 verified): / ×459 · /agents.html ×13 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -127,13 +127,13 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11279 confirmed AI-engine fetches (GPTBot (OpenAI) 5957, Perplexity 3604, ChatGPT Search (OpenAI) 1085, ChatGPT (user browsing) 633).
+The real answer engines are crawling us — IP-verified: 11281 confirmed AI-engine fetches (GPTBot (OpenAI) 5957, Perplexity 3604, ChatGPT Search (OpenAI) 1086, ChatGPT (user browsing) 634).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 274 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 208 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 108 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 89 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 80 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 81 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 68 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
