@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T04:05:30.730Z",
+ "generated": "2026-12-18T04:15:40.674Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11284,
+ "verifiedAiHits": 11285,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 78708,
- "aiHits": 60934,
+ "totalHits": 78756,
+ "aiHits": 60958,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25730,
+   "hits": 25748,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6674,
+   "hits": 6678,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5822,
-   "verifiedHits": 5822,
+   "hits": 5823,
+   "verifiedHits": 5823,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1916,
+   "hits": 1932,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1285,
+   "hits": 1286,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 193
+     "hits": 194
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -311,11 +311,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1249,
+   "hits": 1252,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
+    {
+     "path": "/stacks",
+     "hits": 3
+    },
     {
      "path": "/posts/bespoke-vs-patronus-agent-environments-train-vs-stress-test.html",
      "hits": 3
@@ -330,10 +334,6 @@
     },
     {
      "path": "/stack/groq",
-     "hits": 3
-    },
-    {
-     "path": "/posts/langgraph-per-node-timeouts-how-to.html",
      "hits": 3
     }
    ],
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1087,
-   "verifiedHits": 1087,
+   "hits": 1088,
+   "verifiedHits": 1088,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -575,14 +575,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 646,
-   "verifiedHits": 452,
+   "hits": 650,
+   "verifiedHits": 456,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
-     "hits": 32
+     "hits": 33
     },
     {
      "path": "/alternatives/novita-ai",
