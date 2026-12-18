@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T10:48:20.847Z",
+ "generated": "2026-12-18T10:58:50.677Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11393,
+ "verifiedAiHits": 11395,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 80628,
- "aiHits": 62487,
+ "totalHits": 80658,
+ "aiHits": 62507,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26355,
+   "hits": 26360,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6782,
+   "hits": 6786,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5959,
-   "verifiedHits": 5959,
+   "hits": 5962,
+   "verifiedHits": 5962,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3643,
-   "verifiedHits": 3643,
+   "hits": 3644,
+   "verifiedHits": 3644,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1313,
+   "hits": 1314,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 195
+     "hits": 196
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1222,
+   "hits": 1229,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
@@ -362,12 +362,12 @@
      "hits": 4
     },
     {
-     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "path": "/posts/pin-your-agent-stack-july-2026-openai-mcp-sdk-breaks.html",
      "hits": 3
     },
     {
-     "path": "/posts/qwen3-embedding-vs-embeddinggemma-vs-bge-m3.html",
-     "hits": 2
+     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -377,14 +377,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1168,
+   "hits": 1173,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 36
+     "hits": 38
     },
     {
      "path": "/tags/opinionated",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 807,
+   "hits": 808,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 682,
-   "verifiedHits": 647,
+   "hits": 683,
+   "verifiedHits": 648,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 64,
+   "hits": 66,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -655,16 +655,16 @@
      "hits": 3
     },
     {
+     "path": "/posts/lm-studio-bionic-local-agent-open-models.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/what-graphrag-actually-costs-indexing-bill-query-bill-cap-each.html",
      "hits": 2
     },
     {
      "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
      "hits": 2
-    },
-    {
-     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
-     "hits": 1
     }
    ],
    "verifiable": false
