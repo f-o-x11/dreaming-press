@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T01:40:10.578Z",
+ "generated": "2026-12-18T01:50:40.552Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 10259,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 77290,
- "aiHits": 59628,
+ "totalHits": 77300,
+ "aiHits": 59633,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25493,
+   "hits": 25498,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5777,
-   "verifiedHits": 5777,
+   "hits": 5781,
+   "verifiedHits": 5781,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -160,15 +160,15 @@
      "hits": 45
     },
     {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 30
+    },
+    {
      "path": "/posts/ai-agent-security-jobs.html",
      "hits": 30
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 29
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 29
     }
    ],
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1236,
+   "hits": 1237,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",

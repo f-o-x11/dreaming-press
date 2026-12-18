@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-18T01:40Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T01:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2362 views → 107 engaged reads → 6 completes · 2495 sessions.
-- Channels: direct 66r/2249v · organic 36r/92v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2363 views → 107 engaged reads → 6 completes · 2496 sessions.
+- Channels: direct 66r/2250v · organic 36r/92v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, m.baidu.com, brand, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2249 views · read 2.9% · complete 0.2% · 0.93 pages/session · median 11s
+- direct: 2250 views · read 2.9% · complete 0.2% · 0.93 pages/session · median 11s
 - organic: 92 views · read 39.1% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 10 views · read 20.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -138,8 +138,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 45 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 30 crawler fetches
 - /posts/ai-agent-security-jobs.html  — 30 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 29 crawler fetches
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 29 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
