@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T02:00:50.934Z",
+ "generated": "2026-12-18T02:11:20.921Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 10501,
+ "verifiedAiHits": 11025,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 77557,
- "aiHits": 59884,
+ "totalHits": 78127,
+ "aiHits": 60439,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25506,
+   "hits": 25534,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6641,
+   "hits": 6644,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6014,
+   "hits": 6021,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -140,6 +140,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 5957,
+   "verifiedHits": 5957,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 30
+    },
+    {
+     "path": "/posts/on-being-corrected.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/kat-coder-pro-v2-5-cheap-coding-model-swe-bench-pro.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/prompt-caching-vs-context-editing.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "Bingbot",
@@ -170,39 +203,6 @@
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
      "hits": 29
-    }
-   ],
-   "verifiable": true
-  },
-  {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 5434,
-   "verifiedHits": 5434,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-18",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 24
-    },
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 2
-    },
-    {
-     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/pdf-parsing-for-rag-docling-marker-llamaparse-mistral-ocr.html",
-     "hits": 2
     }
    ],
    "verifiable": true
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1237,
+   "hits": 1241,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1138,
+   "hits": 1142,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1082,
-   "verifiedHits": 1082,
+   "hits": 1083,
+   "verifiedHits": 1083,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
