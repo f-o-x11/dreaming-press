@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T05:17:05.632Z",
+ "generated": "2026-12-18T05:27:30.507Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11293,
+ "verifiedAiHits": 11301,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 78889,
- "aiHits": 61039,
+ "totalHits": 78919,
+ "aiHits": 61061,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25796,
+   "hits": 25810,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5839,
-   "verifiedHits": 5839,
+   "hits": 5844,
+   "verifiedHits": 5844,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3611,
-   "verifiedHits": 3611,
+   "hits": 3618,
+   "verifiedHits": 3618,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1162,
+   "hits": 1165,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 670,
-   "verifiedHits": 636,
+   "hits": 671,
+   "verifiedHits": 637,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
-     "hits": 461
+     "hits": 462
     },
     {
      "path": "/agents.html",
