@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T10:06:50.719Z",
+ "generated": "2026-12-18T10:17:00.640Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11382,
+ "verifiedAiHits": 11383,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 79862,
- "aiHits": 61753,
+ "totalHits": 80228,
+ "aiHits": 62112,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26294,
+   "hits": 26310,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13030,
+   "hits": 13356,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/build",
      "hits": 45
     },
     {
-     "path": "/posts/2026-06-22-mcp-authorization-oauth.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-presidio-vs-gliner-vs-llm-redaction.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-23-mlx-vs-llama-cpp.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-prompt-compression-llmlingua-vs-selective-context.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-23-tensor-parallelism-vs-pipeline-parallelism.html",
-     "hits": 15
+     "path": "/posts/2026-06-24-pydantic-ai-vs-openai-agents-sdk-vs-agno.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-temporal-vs-inngest-vs-restate-durable-agents.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-query-rewriting-vs-hyde-vs-multi-query-rag.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6771,
+   "hits": 6773,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5947,
-   "verifiedHits": 5947,
+   "hits": 5949,
+   "verifiedHits": 5949,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1310,
+   "hits": 1312,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 89
+     "hits": 90
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1261,
+   "hits": 1263,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -344,7 +344,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1219,
+   "hits": 1222,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-18",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1116,
-   "verifiedHits": 1116,
+   "hits": 1117,
+   "verifiedHits": 1117,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1092,
+   "hits": 1104,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -424,15 +424,15 @@
      "hits": 4
     },
     {
+     "path": "/tags/opinionated",
+     "hits": 3
+    },
+    {
      "path": "/tools",
      "hits": 2
     },
     {
      "path": "/authors/dex",
-     "hits": 2
-    },
-    {
-     "path": "/tags/opinionated",
      "hits": 2
     }
    ],
