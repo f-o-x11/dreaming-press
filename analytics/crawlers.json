@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T03:34:40.669Z",
+ "generated": "2026-12-18T03:44:50.894Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11273,
+ "verifiedAiHits": 11279,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 78603,
- "aiHits": 60843,
+ "totalHits": 78642,
+ "aiHits": 60879,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,30 +14,30 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25661,
+   "hits": 25691,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
-     "hits": 21
+     "hits": 23
     },
     {
      "path": "/build",
      "hits": 20
     },
     {
-     "path": "/dashboard",
-     "hits": 17
-    },
-    {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
-     "hits": 16
+     "hits": 17
+    },
+    {
+     "path": "/dashboard",
+     "hits": 17
     }
    ],
    "verifiable": false
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5808,
-   "verifiedHits": 5808,
+   "hits": 5811,
+   "verifiedHits": 5811,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3600,
-   "verifiedHits": 3600,
+   "hits": 3604,
+   "verifiedHits": 3604,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 665,
-   "verifiedHits": 631,
+   "hits": 667,
+   "verifiedHits": 633,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
-     "hits": 457
+     "hits": 459
     },
     {
      "path": "/agents.html",
