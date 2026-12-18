@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T00:07:50.549Z",
+ "generated": "2026-12-18T00:18:00.650Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6299,
+ "verifiedAiHits": 6303,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 73086,
- "aiHits": 55509,
+ "totalHits": 73104,
+ "aiHits": 55522,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25377,
+   "hits": 25378,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,10 +80,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6621,
+   "hits": 6629,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/build",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5761,
-   "verifiedHits": 5761,
+   "hits": 5762,
+   "verifiedHits": 5762,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -179,10 +179,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3344,
-   "verifiedHits": 3344,
+   "hits": 3348,
+   "verifiedHits": 3348,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -344,10 +344,10 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1119,
+   "hits": 1121,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/alternatives/cloudflare-agents",
@@ -575,10 +575,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 643,
+   "hits": 645,
    "verifiedHits": 452,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/",
