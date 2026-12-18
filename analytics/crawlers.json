@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T15:37:50.474Z",
+ "generated": "2026-12-18T15:48:20.595Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11441,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 81808,
- "aiHits": 63442,
+ "totalHits": 81835,
+ "aiHits": 63461,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26656,
+   "hits": 26670,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6861,
+   "hits": 6862,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6191,
+   "hits": 6194,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6040,
-   "verifiedHits": 6040,
+   "hits": 6043,
+   "verifiedHits": 6043,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1335,
+   "hits": 1338,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 197
+     "hits": 198
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 94
+     "hits": 95
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 978,
+   "hits": 980,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 821,
+   "hits": 822,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
