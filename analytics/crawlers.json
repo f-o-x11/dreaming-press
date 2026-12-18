@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T00:18:00.650Z",
+ "generated": "2026-12-18T00:28:30.750Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6303,
+ "verifiedAiHits": 6307,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 73104,
- "aiHits": 55522,
+ "totalHits": 73131,
+ "aiHits": 55544,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25378,
+   "hits": 25394,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,10 +113,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5976,
+   "hits": 5977,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/wire.html",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5762,
-   "verifiedHits": 5762,
+   "hits": 5764,
+   "verifiedHits": 5764,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3348,
-   "verifiedHits": 3348,
+   "hits": 3352,
+   "verifiedHits": 3352,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -189,11 +189,11 @@
      "hits": 37
     },
     {
-     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
-     "hits": 19
+     "path": "/",
+     "hits": 20
     },
     {
-     "path": "/",
+     "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
      "hits": 19
     },
     {
@@ -201,7 +201,7 @@
      "hits": 15
     },
     {
-     "path": "/posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html",
+     "path": "/dashboard",
      "hits": 14
     }
    ],
@@ -245,10 +245,10 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1270,
+   "hits": 1272,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -256,11 +256,11 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 99
+     "hits": 100
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 83
+     "hits": 84
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 938,
+   "hits": 939,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -575,7 +575,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 645,
+   "hits": 646,
    "verifiedHits": 452,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",

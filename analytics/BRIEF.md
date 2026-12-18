@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-18T00:18Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T00:28Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -76,7 +76,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 474 retrieval fetches
+- /  — 475 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 76 retrieval fetches
 - /authors/dex  — 37 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 37 retrieval fetches
@@ -85,10 +85,10 @@ sample size dwarfs the engaged-read counts below.
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 retrieval fetches
 - /newsroom  — 15 retrieval fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 14 retrieval fetches
+- /dashboard  — 14 retrieval fetches
 
 Per engine:
-- PerplexityBot (3348 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19 · / ×19
+- PerplexityBot (3352 verified): /authors/dex ×37 · / ×20 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×19
 - OAI-SearchBot (1077 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×76 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×32 · /posts/gpu-rental-price-september-2026-b200-floor-under-4.html ×28
 - ChatGPT-User (629 verified): / ×455 · /agents.html ×13 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -127,20 +127,20 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6303 confirmed AI-engine fetches (Perplexity 3348, GPTBot (OpenAI) 1249, ChatGPT Search (OpenAI) 1077, ChatGPT (user browsing) 629).
+The real answer engines are crawling us — IP-verified: 6307 confirmed AI-engine fetches (Perplexity 3352, GPTBot (OpenAI) 1249, ChatGPT Search (OpenAI) 1077, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 254 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 193 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 104 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 85 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 105 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 86 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 80 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 65 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
 - /posts/foundry-hosted-agents-responses-vs-invocations-protocol.html  — 45 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 45 crawler fetches
-- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 30 crawler fetches
 - /posts/ai-agent-security-jobs.html  — 30 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 29 crawler fetches
+- /posts/gpu-rental-price-september-2026-b200-floor-under-4.html  — 28 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
