@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T00:49:20.361Z",
+ "generated": "2026-12-18T00:59:30.632Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6310,
+ "verifiedAiHits": 6783,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 73220,
- "aiHits": 55601,
+ "totalHits": 73709,
+ "aiHits": 56079,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25431,
+   "hits": 25435,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5996,
+   "hits": 5997,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5768,
-   "verifiedHits": 5768,
+   "hits": 5775,
+   "verifiedHits": 5775,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -164,12 +164,12 @@
      "hits": 30
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
      "hits": 29
     },
     {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 28
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 29
     }
    ],
    "verifiable": true
@@ -241,6 +241,39 @@
    "verifiable": false
   },
   {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 1722,
+   "verifiedHits": 1722,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 10
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 2
+    },
+    {
+     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/what-happened-when-i-stopped-publishing-every-hour.md",
+     "hits": 2
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "Claude-User",
    "label": "Claude (user browsing)",
    "category": "ai",
@@ -274,44 +307,11 @@
    "verifiable": false
   },
   {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 1249,
-   "verifiedHits": 1249,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 10
-    },
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 2
-    },
-    {
-     "path": "/alternatives/google-adk",
-     "hits": 2
-    },
-    {
-     "path": "/compare/google-adk-vs-openai-agents-sdk",
-     "hits": 2
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "YandexBot",
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1235,
+   "hits": 1236,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 941,
+   "hits": 943,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -509,7 +509,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 776,
+   "hits": 777,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
