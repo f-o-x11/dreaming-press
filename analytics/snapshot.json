@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-18T18:45:06.330Z",
+ "generated": "2026-12-18T18:55:31.021Z",
  "windowDays": 14,
  "site": {
   "readersNow": 5,
-  "todayReads": 5,
+  "todayReads": 6,
   "avgTimeSec": 32,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2336,
-  "reads": 109,
+  "views": 2332,
+  "reads": 110,
   "completes": 7,
   "plays": 3,
-  "sessions": 2484
+  "sessions": 2480
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2222,
-   "reads": 67,
-   "sessions": 2404
+   "views": 2218,
+   "reads": 68,
+   "sessions": 2400
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2222,
-   "reads": 67,
+   "views": 2218,
+   "reads": 68,
    "completes": 6,
-   "sessions": 2404,
-   "read_rate": 0.03,
+   "sessions": 2400,
+   "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.92,
    "median_dwell_sec": 11
@@ -234,9 +234,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1962,
-   "reads": 94,
-   "sessions": 1955
+   "views": 1958,
+   "reads": 95,
+   "sessions": 1951
   },
   {
    "device": "mobile",
@@ -357,6 +357,16 @@
    "plays": 0
   },
   {
+   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
+   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "agno-vs-langgraph-vs-crewai",
    "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
    "section": "stack",
@@ -384,16 +394,6 @@
    "author": "dex",
    "views": 3,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 1,
    "plays": 0
   }
  ],
