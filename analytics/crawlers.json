@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T17:53:20.924Z",
+ "generated": "2026-12-18T18:03:50.670Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11481,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 82183,
- "aiHits": 63700,
+ "totalHits": 82208,
+ "aiHits": 63713,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26799,
+   "hits": 26806,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6898,
+   "hits": 6902,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6222,
+   "hits": 6226,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6087,
-   "verifiedHits": 6087,
+   "hits": 6095,
+   "verifiedHits": 6095,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -377,14 +377,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1217,
+   "hits": 1218,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 39
+     "hits": 40
     },
     {
      "path": "/tags/opinionated",
@@ -476,14 +476,14 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 832,
+   "hits": 833,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
     {
      "path": "/wire.html",
-     "hits": 11
+     "hits": 12
     },
     {
      "path": "/tags/opinionated",
