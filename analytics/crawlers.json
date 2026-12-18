@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T20:18:30.874Z",
+ "generated": "2026-12-18T20:28:50.835Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11504,
+ "verifiedAiHits": 11505,
  "logsScanned": 30,
  "windowStart": "2026-12-04",
  "windowEnd": "2026-12-18",
- "totalHits": 82495,
- "aiHits": 63905,
+ "totalHits": 82509,
+ "aiHits": 63916,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26926,
+   "hits": 26930,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6937,
+   "hits": 6941,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6128,
-   "verifiedHits": 6128,
+   "hits": 6129,
+   "verifiedHits": 6129,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3670,
-   "verifiedHits": 3670,
+   "hits": 3671,
+   "verifiedHits": 3671,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 657,
-   "verifiedHits": 462,
+   "hits": 659,
+   "verifiedHits": 464,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
    "topPaths": [
@@ -641,7 +641,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 74,
+   "hits": 76,
    "verifiedHits": 0,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-18",
@@ -655,15 +655,15 @@
      "hits": 3
     },
     {
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/lm-studio-bionic-local-agent-open-models.html",
      "hits": 2
     },
     {
      "path": "/posts/what-graphrag-actually-costs-indexing-bill-query-bill-cap-each.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
      "hits": 2
     }
    ],

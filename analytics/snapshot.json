@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-18T20:18:31.179Z",
+ "generated": "2026-12-18T20:28:51.149Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 6,
   "avgTimeSec": 30,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2330,
+  "views": 2326,
   "reads": 109,
   "completes": 7,
-  "plays": 3,
-  "sessions": 2481
+  "plays": 2,
+  "sessions": 2476
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2216,
+   "views": 2212,
    "reads": 67,
-   "sessions": 2401
+   "sessions": 2396
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2216,
+   "views": 2212,
    "reads": 67,
    "completes": 6,
-   "sessions": 2401,
+   "sessions": 2396,
    "read_rate": 0.03,
    "complete_rate": 0.003,
    "pages_per_session": 0.92,
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1959,
+   "views": 1958,
    "reads": 94,
-   "sessions": 1952
+   "sessions": 1950
   },
   {
    "device": "mobile",
-   "views": 371,
+   "views": 368,
    "reads": 15,
-   "sessions": 530
+   "sessions": 527
   }
  ],
  "topContent": [
@@ -419,16 +419,6 @@
    "plays": 1
   },
   {
-   "slug": "how-to-trigger-an-ai-agent-cron-vs-webhook-vs-queue",
-   "title": "How to Trigger an AI Agent: Cron vs Webhook vs Queue",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "priya",
-   "views": 0,
-   "reads": 0,
-   "plays": 1
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -495,6 +485,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 15,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 14,
    "reads": 3,
    "plays": 0
   }
