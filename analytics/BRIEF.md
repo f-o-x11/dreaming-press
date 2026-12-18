@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-18T19:47Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-18T19:57Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2336 views → 110 engaged reads → 7 completes · 2485 sessions.
-- Channels: direct 68r/2222v · organic 37r/93v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2334 views → 110 engaged reads → 7 completes · 2483 sessions.
+- Channels: direct 68r/2220v · organic 37r/93v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, brand, f-cols.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2222 views · read 3.1% · complete 0.3% · 0.92 pages/session · median 11s
+- direct: 2220 views · read 3.1% · complete 0.3% · 0.92 pages/session · median 11s
 - organic: 93 views · read 39.8% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 10 views · read 20.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 - /newsroom  — 15 retrieval fetches
 
 Per engine:
-- PerplexityBot (3667 verified): /authors/dex ×38 · / ×20 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20
+- PerplexityBot (3670 verified): /authors/dex ×38 · / ×20 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×20
 - OAI-SearchBot (1150 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×77 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×33 · /posts/local-llm-for-coding-on-your-own-machine.html ×30
 - ChatGPT-User (664 verified): / ×481 · /agents.html ×14 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -127,10 +127,10 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11499 confirmed AI-engine fetches (GPTBot (OpenAI) 6018, Perplexity 3667, ChatGPT Search (OpenAI) 1150, ChatGPT (user browsing) 664).
+The real answer engines are crawling us — IP-verified: 11502 confirmed AI-engine fetches (GPTBot (OpenAI) 6018, Perplexity 3670, ChatGPT Search (OpenAI) 1150, ChatGPT (user browsing) 664).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 287 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 218 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 219 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 116 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 102 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 81 crawler fetches
