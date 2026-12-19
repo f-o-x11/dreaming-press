@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T18:27:40.664Z",
+ "generated": "2026-12-19T18:37:50.377Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11825,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 82679,
- "aiHits": 64098,
+ "totalHits": 82710,
+ "aiHits": 64106,
  "aiEngines": 16,
  "bots": [
   {
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6906,
+   "hits": 6910,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -109,44 +109,11 @@
    "verifiable": false
   },
   {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6156,
-   "verifiedHits": 6156,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 46
-    },
-    {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 42
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 38
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 34
-    },
-    {
-     "path": "/posts/ai-agent-security-jobs.html",
-     "hits": 28
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6145,
+   "hits": 6158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -173,6 +140,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6158,
+   "verifiedHits": 6158,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-19",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 46
+    },
+    {
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
+     "hits": 42
+    },
+    {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 38
+    },
+    {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 34
+    },
+    {
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 28
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "GPTBot",
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1488,
+   "hits": 1495,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -344,22 +344,22 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1386,
+   "hits": 1390,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 197
+     "hits": 198
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 122
+     "hits": 123
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 116
+     "hits": 117
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1049,
+   "hits": 1050,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
