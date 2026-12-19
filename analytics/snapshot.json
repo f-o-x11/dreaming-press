@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-19T18:06:50.827Z",
+ "generated": "2026-12-19T18:17:06.487Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 13,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2366,
+  "views": 2364,
   "reads": 111,
   "completes": 7,
   "plays": 2,
-  "sessions": 2551
+  "sessions": 2549
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2248,
+   "views": 2247,
    "reads": 69,
-   "sessions": 2468
+   "sessions": 2467
   },
   {
    "channel": "organic",
-   "views": 96,
+   "views": 95,
    "reads": 38,
-   "sessions": 89
+   "sessions": 88
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2248,
+   "views": 2247,
    "reads": 69,
    "completes": 6,
-   "sessions": 2468,
+   "sessions": 2467,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -72,12 +72,12 @@
   },
   {
    "channel": "organic",
-   "views": 96,
+   "views": 95,
    "reads": 38,
    "completes": 1,
-   "sessions": 89,
-   "read_rate": 0.396,
-   "complete_rate": 0.01,
+   "sessions": 88,
+   "read_rate": 0.4,
+   "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
   },
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1998,
+   "views": 1996,
    "reads": 96,
-   "sessions": 1983
+   "sessions": 1981
   },
   {
    "device": "mobile",
@@ -704,8 +704,8 @@
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 38,
-   "sessions": 38
+   "hits": 37,
+   "sessions": 37
   },
   {
    "ref": "https://duckduckgo.com/",
