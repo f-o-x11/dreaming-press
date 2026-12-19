@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:08:50.392Z",
+ "generated": "2026-12-19T01:19:20.422Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11475,
+ "verifiedAiHits": 11476,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 78520,
- "aiHits": 60931,
+ "totalHits": 78552,
+ "aiHits": 60957,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24966,
+   "hits": 24973,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6626,
+   "hits": 6635,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5843,
+   "hits": 5846,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5829,
-   "verifiedHits": 5829,
+   "hits": 5830,
+   "verifiedHits": 5830,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3760,
-   "verifiedHits": 3760,
+   "hits": 3761,
+   "verifiedHits": 3761,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1312,
+   "hits": 1313,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 191
+     "hits": 192
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1095,
+   "hits": 1097,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -674,11 +674,15 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 40,
+   "hits": 48,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
+    {
+     "path": "/posts/pi-minimal-coding-agent-harness.html",
+     "hits": 2
+    },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
      "hits": 2
@@ -693,10 +697,6 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-read-an-agent-memory-benchmark.html",
      "hits": 2
     }
    ],
