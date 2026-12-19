@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-19T02:51:40.951Z",
+ "generated": "2026-12-19T03:01:50.681Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 0,
+  "readersNow": 3,
+  "todayReads": 1,
   "avgTimeSec": 10,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2335,
-  "reads": 111,
+  "views": 2337,
+  "reads": 112,
   "completes": 7,
   "plays": 2,
-  "sessions": 2494
+  "sessions": 2496
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2221,
+   "views": 2222,
    "reads": 69,
-   "sessions": 2414
+   "sessions": 2415
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 37,
-   "sessions": 86
+   "views": 94,
+   "reads": 38,
+   "sessions": 87
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2221,
+   "views": 2222,
    "reads": 69,
    "completes": 6,
-   "sessions": 2414,
+   "sessions": 2415,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.92,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 93,
-   "reads": 37,
+   "views": 94,
+   "reads": 38,
    "completes": 1,
-   "sessions": 86,
-   "read_rate": 0.398,
+   "sessions": 87,
+   "read_rate": 0.404,
    "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
@@ -234,9 +234,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1977,
-   "reads": 96,
-   "sessions": 1967
+   "views": 1979,
+   "reads": 97,
+   "sessions": 1969
   },
   {
    "device": "mobile",
@@ -347,6 +347,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-24gb-vram-december-2026",
+   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "open-source-llm-leaderboard-september-2026-run-locally",
    "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
@@ -382,16 +392,6 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-give-an-ai-agent-thousands-of-tools",
-   "title": "How to Give an AI Agent Thousands of Tools Without Wrecking Its Accuracy",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
    "views": 4,
    "reads": 2,
    "plays": 0
@@ -604,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 378,
+   "views": 377,
    "reads": 0,
-   "sessions": 406,
+   "sessions": 405,
    "avg_dwell_sec": 12
   },
   {
@@ -726,8 +726,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 14,
-   "sessions": 8
+   "hits": 16,
+   "sessions": 9
   },
   {
    "ref": "legal-links",
