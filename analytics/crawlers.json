@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T09:25:50.418Z",
+ "generated": "2026-12-19T09:36:20.580Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11576,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 79923,
- "aiHits": 61887,
+ "totalHits": 79982,
+ "aiHits": 61935,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25630,
+   "hits": 25645,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13411,
+   "hits": 13441,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 28
+    },
+    {
+     "path": "/posts/2026-06-27-pass-at-k-vs-pass-hat-k-agent-reliability-evals.html",
+     "hits": 15
     },
     {
      "path": "/posts/2026-06-22-presidio-vs-gliner-vs-llm-redaction.html",
@@ -67,10 +71,6 @@
     {
      "path": "/posts/2026-06-24-pydantic-ai-vs-openai-agents-sdk-vs-agno.html",
      "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-23-query-rewriting-vs-hyde-vs-multi-query-rag.html",
-     "hits": 15
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6745,
+   "hits": 6748,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5992,
+   "hits": 5994,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5974,
-   "verifiedHits": 5974,
+   "hits": 5976,
+   "verifiedHits": 5976,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1400,
+   "hits": 1403,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1116,
+   "hits": 1118,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 648,
-   "verifiedHits": 454,
+   "hits": 650,
+   "verifiedHits": 456,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
