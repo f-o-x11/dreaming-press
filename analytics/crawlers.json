@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T20:43:50.630Z",
+ "generated": "2026-12-19T20:54:40.552Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11851,
+ "verifiedAiHits": 11852,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 83051,
- "aiHits": 64326,
+ "totalHits": 83075,
+ "aiHits": 64346,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26357,
+   "hits": 26363,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6948,
+   "hits": 6957,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -104,6 +104,39 @@
     {
      "path": "/dashboard",
      "hits": 13
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 6196,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-19",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 27
+    },
+    {
+     "path": "/comparisons",
+     "hits": 26
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 24
+    },
+    {
+     "path": "/build",
+     "hits": 19
+    },
+    {
+     "path": "/tools",
+     "hits": 17
     }
    ],
    "verifiable": false
@@ -142,45 +175,12 @@
    "verifiable": true
   },
   {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 6193,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 27
-    },
-    {
-     "path": "/comparisons",
-     "hits": 26
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 24
-    },
-    {
-     "path": "/build",
-     "hits": 19
-    },
-    {
-     "path": "/tools",
-     "hits": 17
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "GPTBot",
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6095,
-   "verifiedHits": 6095,
+   "hits": 6096,
+   "verifiedHits": 6096,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1530,
+   "hits": 1531,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1419,
+   "hits": 1420,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 872,
+   "hits": 873,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 106,
+   "hits": 108,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
