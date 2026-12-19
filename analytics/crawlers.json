@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T00:06:20.729Z",
+ "generated": "2026-12-19T00:16:50.378Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11424,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 78282,
- "aiHits": 60767,
+ "totalHits": 78325,
+ "aiHits": 60789,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24938,
+   "hits": 24949,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -80,10 +80,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6612,
+   "hits": 6619,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/build",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5826,
+   "hits": 5832,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,10 +179,10 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5809,
-   "verifiedHits": 5809,
+   "hits": 5814,
+   "verifiedHits": 5814,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/build",
@@ -278,10 +278,10 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1312,
+   "hits": 1315,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/alternatives/cloudflare-agents",
@@ -311,10 +311,10 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1304,
+   "hits": 1306,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -326,7 +326,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 103
+     "hits": 104
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -334,7 +334,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 43
+     "hits": 44
     }
    ],
    "verifiable": false
@@ -377,10 +377,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1092,
+   "hits": 1094,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/stacks",
@@ -443,10 +443,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 961,
+   "hits": 962,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -461,11 +461,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/the-reader-who-is-a-machine.html",
+     "path": "/posts/how-to-connect-claude-to-a-browser-playwright-mcp-server.md",
      "hits": 2
     },
     {
-     "path": "/posts/minimax-m4-cheapest-frontier-api-december-2026.md",
+     "path": "/posts/the-reader-who-is-a-machine.html",
      "hits": 2
     }
    ],
@@ -575,14 +575,18 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 622,
-   "verifiedHits": 433,
+   "hits": 626,
+   "verifiedHits": 437,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/",
      "hits": 34
+    },
+    {
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 2
     },
     {
      "path": "/posts/2026-06-21-firecrawl-vs-crawl4ai-vs-jina-reader.html",
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/serverless-inference-api-groq-fireworks-together-deepinfra-baseten.html",
      "hits": 2
     }
    ],
@@ -641,14 +641,18 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 79,
+   "hits": 81,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 3
+    },
+    {
+     "path": "/posts/code-retrieval-for-ai-coding-agents.html",
+     "hits": 2
     },
     {
      "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
@@ -660,10 +664,6 @@
     },
     {
      "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
      "hits": 2
     }
    ],
