@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T02:00:06.524Z",
+ "generated": "2026-12-19T02:10:30.933Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11477,
+ "verifiedAiHits": 11479,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 78696,
- "aiHits": 61060,
+ "totalHits": 78744,
+ "aiHits": 61094,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25062,
+   "hits": 25094,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5865,
+   "hits": 5878,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5837,
-   "verifiedHits": 5837,
+   "hits": 5838,
+   "verifiedHits": 5838,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -193,11 +193,11 @@
      "hits": 42
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 34
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 35
     },
     {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 34
     },
     {
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3761,
-   "verifiedHits": 3761,
+   "hits": 3762,
+   "verifiedHits": 3762,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 659,
-   "verifiedHits": 625,
+   "hits": 660,
+   "verifiedHits": 626,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
