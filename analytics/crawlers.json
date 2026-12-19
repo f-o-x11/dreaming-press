@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T03:22:50.232Z",
+ "generated": "2026-12-19T03:33:00.355Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11488,
+ "verifiedAiHits": 11491,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 78941,
- "aiHits": 61233,
+ "totalHits": 78974,
+ "aiHits": 61258,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25201,
+   "hits": 25221,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5890,
+   "hits": 5893,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5860,
-   "verifiedHits": 5860,
+   "hits": 5862,
+   "verifiedHits": 5862,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3767,
-   "verifiedHits": 3767,
+   "hits": 3770,
+   "verifiedHits": 3770,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1105,
+   "hits": 1106,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 975,
+   "hits": 977,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 814,
+   "hits": 815,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -604,6 +604,39 @@
    "verifiable": true
   },
   {
+   "name": "DuckAssistBot",
+   "label": "DuckDuckGo AI",
+   "category": "ai",
+   "home": "https://duckduckgo.com/duckassistbot",
+   "hits": 87,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-19",
+   "topPaths": [
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/code-retrieval-for-ai-coding-agents.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/coding-agent-edit-formats-diff-vs-whole-file.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/2026-06-21-n8n-vs-flowise-vs-langflow.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "YouBot",
    "label": "You.com",
    "category": "ai",
@@ -632,39 +665,6 @@
     {
      "path": "/posts/voyage-vs-openai-vs-cohere-vs-gemini-embeddings.html",
      "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "DuckAssistBot",
-   "label": "DuckDuckGo AI",
-   "category": "ai",
-   "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 86,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/code-retrieval-for-ai-coding-agents.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/coding-agent-edit-formats-diff-vs-whole-file.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-06-21-n8n-vs-flowise-vs-langflow.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
-     "hits": 2
     }
    ],
    "verifiable": false
