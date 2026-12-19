@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T13:45:06.112Z",
+ "generated": "2026-12-19T13:55:40.380Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11671,
+ "verifiedAiHits": 11673,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 81722,
- "aiHits": 63424,
+ "totalHits": 81763,
+ "aiHits": 63457,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25926,
+   "hits": 25928,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6816,
+   "hits": 6817,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6060,
+   "hits": 6062,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3884,
-   "verifiedHits": 3884,
+   "hits": 3886,
+   "verifiedHits": 3886,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1437,
+   "hits": 1442,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -307,44 +307,11 @@
    "verifiable": false
   },
   {
-   "name": "Claude-User",
-   "label": "Claude (user browsing)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 1360,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 195
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 117
-    },
-    {
-     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 112
-    },
-    {
-     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 64
-    },
-    {
-     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 46
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "ClaudeBot",
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1345,
+   "hits": 1370,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -368,6 +335,39 @@
     {
      "path": "/tools",
      "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Claude-User",
+   "label": "Claude (user browsing)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 1361,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-19",
+   "topPaths": [
+    {
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 195
+    },
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 118
+    },
+    {
+     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
+     "hits": 112
+    },
+    {
+     "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
+     "hits": 64
+    },
+    {
+     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
+     "hits": 46
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1013,
+   "hits": 1014,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 843,
+   "hits": 844,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 97,
+   "hits": 98,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
