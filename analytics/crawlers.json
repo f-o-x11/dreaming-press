@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T23:41:30.502Z",
+ "generated": "2026-12-19T23:51:50.438Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11906,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 83513,
- "aiHits": 64689,
+ "totalHits": 83543,
+ "aiHits": 64705,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26572,
+   "hits": 26581,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6242,
-   "verifiedHits": 6242,
+   "hits": 6249,
+   "verifiedHits": 6249,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -128,7 +128,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 39
+     "hits": 40
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6223,
+   "hits": 6224,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1433,
+   "hits": 1439,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1189,
+   "hits": 1192,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1060,
+   "hits": 1063,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -457,15 +457,15 @@
      "hits": 4
     },
     {
+     "path": "/build",
+     "hits": 3
+    },
+    {
      "path": "/authors/wire-desk",
      "hits": 3
     },
     {
      "path": "/posts/how-to-connect-claude-to-a-browser-playwright-mcp-server.md",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-12-02-founders-wire-aws-reinvent-amazon-ergo-open-weight-bedrock-gateway-agent-governance.html",
      "hits": 2
     }
    ],
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 883,
+   "hits": 884,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
