@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T11:09:40.405Z",
+ "generated": "2026-12-19T11:19:50.399Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11591,
+ "verifiedAiHits": 11597,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 80922,
- "aiHits": 62798,
+ "totalHits": 80949,
+ "aiHits": 62822,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25703,
+   "hits": 25716,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14130,
+   "hits": 14135,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6025,
+   "hits": 6026,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6001,
-   "verifiedHits": 6001,
+   "hits": 6002,
+   "verifiedHits": 6002,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1130,
+   "hits": 1131,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1090,
-   "verifiedHits": 1090,
+   "hits": 1096,
+   "verifiedHits": 1096,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -424,16 +424,16 @@
      "hits": 31
     },
     {
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 28
+    },
+    {
      "path": "/posts/local-llm-for-coding-on-your-own-machine.html",
      "hits": 28
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 28
-    },
-    {
-     "path": "/tools",
-     "hits": 27
     }
    ],
    "verifiable": true
