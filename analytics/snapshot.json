@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-19T09:57:20.924Z",
+ "generated": "2026-12-19T10:07:50.719Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 2,
-  "avgTimeSec": 12,
+  "readersNow": 2,
+  "todayReads": 3,
+  "avgTimeSec": 13,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2349,
-  "reads": 113,
+  "views": 2352,
+  "reads": 114,
   "completes": 7,
   "plays": 2,
-  "sessions": 2526
+  "sessions": 2527
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2234,
-   "reads": 70,
-   "sessions": 2445
+   "views": 2237,
+   "reads": 71,
+   "sessions": 2446
   },
   {
    "channel": "organic",
@@ -61,17 +61,17 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 6
+   "sessions": 7
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2234,
-   "reads": 70,
+   "views": 2237,
+   "reads": 71,
    "completes": 6,
-   "sessions": 2445,
-   "read_rate": 0.031,
+   "sessions": 2446,
+   "read_rate": 0.032,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
    "median_dwell_sec": 11
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 6,
+   "sessions": 7,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -181,13 +181,13 @@
    "sessions": 2
   },
   {
-   "surface": "breadcrumb",
+   "surface": "wire-row",
    "clicks": 2,
-   "sessions": 1
+   "sessions": 2
   },
   {
-   "surface": "wire-row",
-   "clicks": 1,
+   "surface": "breadcrumb",
+   "clicks": 2,
    "sessions": 1
   },
   {
@@ -202,6 +202,11 @@
   },
   {
    "surface": "cited-list",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "auto-link",
    "clicks": 1,
    "sessions": 1
   },
@@ -234,9 +239,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 1991,
-   "reads": 98,
-   "sessions": 1980
+   "views": 1994,
+   "reads": 99,
+   "sessions": 1981
   },
   {
    "device": "mobile",
@@ -673,6 +678,13 @@
    "avg_dwell_sec": 10
   },
   {
+   "path": "/topics/:topic",
+   "views": 7,
+   "reads": 0,
+   "sessions": 7,
+   "avg_dwell_sec": 3
+  },
+  {
    "path": "/authors/dex",
    "views": 6,
    "reads": 0,
@@ -685,13 +697,6 @@
    "reads": 0,
    "sessions": 6,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/topics/:topic",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 2
   },
   {
    "path": "/apps",
