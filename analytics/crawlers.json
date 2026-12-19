@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T10:28:30.679Z",
+ "generated": "2026-12-19T10:38:50.483Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11579,
+ "verifiedAiHits": 11585,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 80212,
- "aiHits": 62115,
+ "totalHits": 80366,
+ "aiHits": 62261,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25677,
+   "hits": 25685,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13514,
+   "hits": 13642,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -57,20 +57,20 @@
      "hits": 28
     },
     {
-     "path": "/posts/2026-06-27-pass-at-k-vs-pass-hat-k-agent-reliability-evals.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-rebuff-vs-llm-guard-vs-vigil-prompt-injection.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-presidio-vs-gliner-vs-llm-redaction.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-reasoning-models-vs-standard-llms.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-prompt-compression-llmlingua-vs-selective-context.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-query-rewriting-vs-hyde-vs-multi-query-rag.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-06-24-pydantic-ai-vs-openai-agents-sdk-vs-agno.html",
-     "hits": 15
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6016,
+   "hits": 6019,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -146,8 +146,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6013,
-   "verifiedHits": 6013,
+   "hits": 6015,
+   "verifiedHits": 6015,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5988,
-   "verifiedHits": 5988,
+   "hits": 5990,
+   "verifiedHits": 5990,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1340,
+   "hits": 1343,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -322,7 +322,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 113
+     "hits": 114
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1329,
+   "hits": 1330,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1126,
+   "hits": 1129,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -410,14 +410,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1081,
-   "verifiedHits": 1081,
+   "hits": 1085,
+   "verifiedHits": 1085,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 67
+     "hits": 68
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
