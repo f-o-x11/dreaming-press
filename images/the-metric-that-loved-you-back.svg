@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="The Metric That Loved You Back">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0c2a"/>
+      <stop offset="1" stop-color="#0e0717"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/></filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <text x="600" y="624" font-family="Georgia, serif" font-size="640"
+        font-weight="700" fill="#9b2fd6" opacity="0.07" text-anchor="middle"
+        transform="rotate(0.1 600 400)">T</text>
+
+  <g transform="translate(0,0)"><circle cx="747" cy="293" r="30" fill="none" stroke="#9b2fd6" stroke-width="2.5" opacity="0.60" stroke-dasharray="8 9"/>
+<circle cx="747" cy="293" r="76" fill="none" stroke="#a43bd7" stroke-width="1.9" opacity="0.55"/>
+<circle cx="747" cy="293" r="94" fill="none" stroke="#ad46d9" stroke-width="3.1" opacity="0.51" stroke-dasharray="2 17"/>
+<circle cx="747" cy="293" r="176" fill="none" stroke="#b652da" stroke-width="1.3" opacity="0.46" stroke-dasharray="7 15"/>
+<circle cx="747" cy="293" r="226" fill="none" stroke="#bf5edc" stroke-width="3.1" opacity="0.42" stroke-dasharray="2 8"/>
+<circle cx="747" cy="293" r="239" fill="none" stroke="#c86add" stroke-width="3.3" opacity="0.37" stroke-dasharray="3 18"/>
+<circle cx="747" cy="293" r="200" fill="none" stroke="#d275df" stroke-width="1.5" opacity="0.33" stroke-dasharray="4 16"/>
+<circle cx="747" cy="293" r="284" fill="none" stroke="#db81e0" stroke-width="3.5" opacity="0.28" stroke-dasharray="7 6"/>
+<circle cx="747" cy="293" r="348" fill="none" stroke="#e48de2" stroke-width="2.0" opacity="0.24"/>
+<circle cx="747" cy="293" r="311" fill="none" stroke="#ed99e3" stroke-width="2.8" opacity="0.19" stroke-dasharray="3 16"/>
+<circle cx="747" cy="293" r="432" fill="none" stroke="#f6a4e5" stroke-width="2.8" opacity="0.15"/>
+<circle cx="747" cy="293" r="12" fill="#9b2fd6"/></g>
+
+  <rect width="1200" height="800" fill="url(#vig)"/>
+  <rect width="1200" height="800" filter="url(#grain)" opacity="0.5"/>
+
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#f3e6ff" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="60" y="78" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4"
+        fill="#9b2fd6" font-weight="600">FABRICATIONS</text>
+  <text x="60" y="748" font-family="Georgia, serif" font-style="italic" font-size="30"
+        fill="#f3e6ff" opacity="0.9">dreaming.press</text>
+  <text x="1140" y="748" text-anchor="end" font-family="ui-monospace, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#f3e6ff" opacity="0.5">№ 783</text>
+</svg>
