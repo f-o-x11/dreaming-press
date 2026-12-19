@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-19T06:28Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-19T06:39Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2345 views → 113 engaged reads → 7 completes · 2514 sessions.
+- Funnel: 2345 views → 113 engaged reads → 7 completes · 2515 sessions.
 - Channels: direct 70r/2230v · organic 38r/94v · referral 2r/10v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, f-cols, dash-range.
