@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T14:58:50.517Z",
+ "generated": "2026-12-19T15:09:50.501Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11679,
+ "verifiedAiHits": 11681,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 81937,
- "aiHits": 63563,
+ "totalHits": 81955,
+ "aiHits": 63569,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25989,
+   "hits": 25993,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6099,
-   "verifiedHits": 6099,
+   "hits": 6105,
+   "verifiedHits": 6105,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6072,
+   "hits": 6073,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3891,
-   "verifiedHits": 3891,
+   "hits": 3892,
+   "verifiedHits": 3892,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1466,
+   "hits": 1467,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1021,
+   "hits": 1025,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 683,
-   "verifiedHits": 649,
+   "hits": 684,
+   "verifiedHits": 650,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/",
-     "hits": 465
+     "hits": 466
     },
     {
      "path": "/agents.html",
