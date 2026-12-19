@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T12:11:35.400Z",
+ "generated": "2026-12-19T12:21:54.860Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11624,
+ "verifiedAiHits": 11626,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 81236,
- "aiHits": 63016,
+ "totalHits": 81287,
+ "aiHits": 63054,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25782,
+   "hits": 25787,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14213,
+   "hits": 14234,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6788,
+   "hits": 6792,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -107,6 +107,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6051,
+   "verifiedHits": 6051,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-19",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 45
+    },
+    {
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
+     "hits": 42
+    },
+    {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 38
+    },
+    {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 34
+    },
+    {
+     "path": "/posts/ai-agent-security-jobs.html",
+     "hits": 28
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "Baiduspider",
@@ -140,39 +173,6 @@
     }
    ],
    "verifiable": false
-  },
-  {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6044,
-   "verifiedHits": 6044,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 45
-    },
-    {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 42
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 38
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 34
-    },
-    {
-     "path": "/posts/ai-agent-security-jobs.html",
-     "hits": 28
-    }
-   ],
-   "verifiable": true
   },
   {
    "name": "GPTBot",
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1415,
+   "hits": 1421,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-19",
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1350,
+   "hits": 1351,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 194
+     "hits": 195
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1333,
+   "hits": 1336,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1112,
-   "verifiedHits": 1112,
+   "hits": 1114,
+   "verifiedHits": 1114,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 95,
+   "hits": 97,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
