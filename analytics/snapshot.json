@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-19T18:37:50.641Z",
+ "generated": "2026-12-19T18:48:40.907Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 3,
+  "readersNow": 5,
+  "todayReads": 4,
   "avgTimeSec": 13,
   "postsThisWeek": 13
  },
  "funnel": {
   "views": 2363,
-  "reads": 111,
+  "reads": 112,
   "completes": 7,
   "plays": 2,
-  "sessions": 2549
+  "sessions": 2552
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2246,
-   "reads": 69,
-   "sessions": 2467
+   "reads": 70,
+   "sessions": 2470
   },
   {
    "channel": "organic",
@@ -62,9 +62,9 @@
   {
    "channel": "direct",
    "views": 2246,
-   "reads": 69,
+   "reads": 70,
    "completes": 6,
-   "sessions": 2467,
+   "sessions": 2470,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -223,14 +223,14 @@
   {
    "device": "desktop",
    "views": 1996,
-   "reads": 96,
+   "reads": 97,
    "sessions": 1981
   },
   {
    "device": "mobile",
    "views": 367,
    "reads": 15,
-   "sessions": 569
+   "sessions": 572
   }
  ],
  "topContent": [
@@ -285,6 +285,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 16,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
@@ -301,16 +311,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 22,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 15,
    "reads": 3,
    "plays": 0
   },
@@ -447,6 +447,16 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 16,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
@@ -463,16 +473,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 22,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 15,
    "reads": 3,
    "plays": 0
   },
@@ -514,8 +514,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 3,
+   "views": 16,
+   "reads": 4,
    "plays": 0
   },
   {
@@ -594,7 +594,7 @@
    "path": "/stack/:tool",
    "views": 377,
    "reads": 0,
-   "sessions": 410,
+   "sessions": 411,
    "avg_dwell_sec": 12
   },
   {
