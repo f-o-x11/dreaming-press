@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T23:30:50.418Z",
+ "generated": "2026-12-19T23:41:30.502Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11905,
+ "verifiedAiHits": 11906,
  "logsScanned": 30,
  "windowStart": "2026-12-05",
  "windowEnd": "2026-12-19",
- "totalHits": 83476,
- "aiHits": 64657,
+ "totalHits": 83513,
+ "aiHits": 64689,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26546,
+   "hits": 26572,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6240,
-   "verifiedHits": 6240,
+   "hits": 6242,
+   "verifiedHits": 6242,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6221,
+   "hits": 6223,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1431,
+   "hits": 1433,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1409,
+   "hits": 1411,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -367,7 +367,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 50
+     "hits": 51
     }
    ],
    "verifiable": false
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1188,
-   "verifiedHits": 1188,
+   "hits": 1189,
+   "verifiedHits": 1189,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1059,
+   "hits": 1060,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 882,
+   "hits": 883,
    "verifiedHits": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-19",
