@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T11:42:25.951Z",
+ "fetched_at": "2026-12-19T11:36:26.953Z",
  "seeds": 25,
- "phrases": 456,
- "gaps": 238,
+ "phrases": 449,
+ "gaps": 227,
  "top_gaps": [
   {
    "phrase": "ai agent security summit",
@@ -13,6 +13,19 @@
    ],
    "seeds": [
     "ai agent security"
+   ],
+   "score": 7,
+   "covered": null
+  },
+  {
+   "phrase": "ai coding agents comparison",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai coding agent"
    ],
    "score": 7,
    "covered": null
@@ -132,6 +145,18 @@
    "covered": null
   },
   {
+   "phrase": "ai agent framework release update",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "ai agent framework"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
    "phrase": "ai agent security incident breach 2026",
    "engines": [
     "bing",
@@ -151,18 +176,6 @@
    ],
    "seeds": [
     "ai agent security"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai coding agent hacked",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai coding agent"
    ],
    "score": 5,
    "covered": null
@@ -228,6 +241,18 @@
    "covered": null
   },
   {
+   "phrase": "best ai agent for personal assistant",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "best ai agent"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
    "phrase": "best ai agent for stock trading",
    "engines": [
     "google",
@@ -241,18 +266,6 @@
   },
   {
    "phrase": "best ai coding apps",
-   "engines": [
-    "google",
-    "bing"
-   ],
-   "seeds": [
-    "best ai coding"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "best ai coding subscription",
    "engines": [
     "google",
     "bing"
@@ -312,7 +325,7 @@
    "covered": null
   },
   {
-   "phrase": "best llm for data analysis",
+   "phrase": "best llm for local use",
    "engines": [
     "bing",
     "ddg"
@@ -360,6 +373,18 @@
    "covered": null
   },
   {
+   "phrase": "best llm for roleplay",
+   "engines": [
+    "google",
+    "bing"
+   ],
+   "seeds": [
+    "best llm for"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
    "phrase": "best vector database comparison",
    "engines": [
     "bing",
@@ -396,34 +421,10 @@
    "covered": null
   },
   {
-   "phrase": "cheapest gpu provider",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "cheapest gpu"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
    "phrase": "cheapest gpu vps",
    "engines": [
     "bing",
     "ddg"
-   ],
-   "seeds": [
-    "cheapest gpu"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "cheapest gpu with 24gb vram",
-   "engines": [
-    "google",
-    "bing"
    ],
    "seeds": [
     "cheapest gpu"
@@ -558,6 +559,22 @@
    }
   },
   {
+   "phrase": "agent memory mcp",
+   "engines": [
+    "google",
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "agent memory"
+   ],
+   "score": 7,
+   "covered": {
+    "slug": "tool-highlight-atlaso-one-mcp-memory-across-coding-agents",
+    "title": "Tool Highlight: Atlaso — One MCP Memory That Follows You Across Claude Code, Cursor, and Codex"
+   }
+  },
+  {
    "phrase": "ai agent framework microsoft",
    "engines": [
     "google",
@@ -635,22 +652,6 @@
    "covered": {
     "slug": "deepseek-kimi-glm-coding-model-routing-november-2026",
     "title": "DeepSeek V4.1 Flash vs Kimi K3 vs GLM-5.3: The Open-Weight Coding Model to Actually Point Your Agent At (November 2026)"
-   }
-  },
-  {
-   "phrase": "ai agent vs ai assistant",
-   "engines": [
-    "google",
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent vs"
-   ],
-   "score": 7,
-   "covered": {
-    "slug": "best-ai-coding-tools-2026",
-    "title": "The Best AI Coding Tools in 2026: A Founder's Ranked Buyer's Guide, by Job"
    }
   }
  ]
