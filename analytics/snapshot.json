@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-19T21:04:50.787Z",
+ "generated": "2026-12-19T21:15:05.992Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 13,
   "postsThisWeek": 13
  },
  "funnel": {
-  "views": 2367,
-  "reads": 112,
+  "views": 2365,
+  "reads": 111,
   "completes": 7,
   "plays": 2,
-  "sessions": 2559
+  "sessions": 2558
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2248,
+   "views": 2247,
    "reads": 70,
    "sessions": 2476
   },
   {
    "channel": "organic",
-   "views": 96,
-   "reads": 38,
-   "sessions": 89
+   "views": 95,
+   "reads": 37,
+   "sessions": 88
   },
   {
    "channel": "referral",
@@ -61,7 +61,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2248,
+   "views": 2247,
    "reads": 70,
    "completes": 6,
    "sessions": 2476,
@@ -72,12 +72,12 @@
   },
   {
    "channel": "organic",
-   "views": 96,
-   "reads": 38,
+   "views": 95,
+   "reads": 37,
    "completes": 1,
-   "sessions": 89,
-   "read_rate": 0.396,
-   "complete_rate": 0.01,
+   "sessions": 88,
+   "read_rate": 0.389,
+   "complete_rate": 0.011,
    "pages_per_session": 1.08,
    "median_dwell_sec": null
   },
@@ -227,15 +227,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2001,
-   "reads": 97,
-   "sessions": 1984
+   "views": 1999,
+   "reads": 96,
+   "sessions": 1982
   },
   {
    "device": "mobile",
    "views": 366,
    "reads": 15,
-   "sessions": 576
+   "sessions": 577
   }
  ],
  "topContent": [
@@ -245,8 +245,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 18,
-   "reads": 14,
+   "views": 17,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -417,8 +417,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 18,
-   "reads": 14,
+   "views": 17,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -509,8 +509,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 18,
-   "reads": 14,
+   "views": 17,
+   "reads": 13,
    "plays": 0
   },
   {
@@ -714,8 +714,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 19,
-   "sessions": 10
+   "hits": 17,
+   "sessions": 9
   },
   {
    "ref": "https://search.brave.com/",
