@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-19T15:09Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-19T15:20Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2365 views → 113 engaged reads → 7 completes · 2546 sessions.
-- Channels: direct 70r/2248v · organic 38r/95v · referral 2r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2363 views → 113 engaged reads → 7 completes · 2544 sessions.
+- Channels: direct 70r/2246v · organic 38r/95v · referral 2r/11v · social 2r/6v · campaign:openbot 1r/1v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, f-cols, dash-range.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2248 views · read 3.1% · complete 0.3% · 0.91 pages/session · median 11s
+- direct: 2246 views · read 3.1% · complete 0.3% · 0.91 pages/session · median 11s
 - organic: 95 views · read 40.0% · complete 1.1% · 1.08 pages/session · median ?s
 - referral: 11 views · read 18.2% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 377 views, 0 reads, 409 sessions, avg 12s
 - / — 51 views, 0 reads, 95 sessions, avg 4s
 - /compare/:pair — 46 views, 0 reads, 64 sessions, avg 9s
-- /build — 42 views, 0 reads, 42 sessions
+- /build — 41 views, 0 reads, 41 sessions
 - /best/:cat — 33 views, 0 reads, 32 sessions, avg 14s
 - /submit.html — 27 views, 0 reads, 25 sessions, avg 9s
 - /agents.html — 21 views, 0 reads, 20 sessions, avg 13s
@@ -84,10 +84,10 @@ sample size dwarfs the engaged-read counts below.
 - /posts/local-llm-for-coding-on-your-own-machine.html  — 28 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 21 retrieval fetches
 - /newsroom  — 17 retrieval fetches
-- /dashboard  — 15 retrieval fetches
+- /posts/llm-api-pricing-november-2026-frontier-mid-tier-converged-two-ten.html  — 15 retrieval fetches
 
 Per engine:
-- PerplexityBot (3892 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×20
+- PerplexityBot (3900 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×20
 - OAI-SearchBot (1114 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×69 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×31 · /tools ×28
 - ChatGPT-User (650 verified): / ×466 · /agents.html ×14 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -126,7 +126,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11681 confirmed AI-engine fetches (GPTBot (OpenAI) 6025, Perplexity 3892, ChatGPT Search (OpenAI) 1114, ChatGPT (user browsing) 650).
+The real answer engines are crawling us — IP-verified: 11689 confirmed AI-engine fetches (GPTBot (OpenAI) 6025, Perplexity 3900, ChatGPT Search (OpenAI) 1114, ChatGPT (user browsing) 650).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 276 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 196 crawler fetches
