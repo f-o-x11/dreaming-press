@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-20T20:30:06.565Z",
+ "generated": "2026-12-20T20:40:20.984Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 8,
   "todayReads": 4,
-  "avgTimeSec": 13,
+  "avgTimeSec": 14,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2414,
+  "views": 2420,
   "reads": 111,
   "completes": 7,
   "plays": 1,
-  "sessions": 2616
+  "sessions": 2622
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2308,
+   "views": 2314,
    "reads": 72,
-   "sessions": 2545
+   "sessions": 2551
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2308,
+   "views": 2314,
    "reads": 72,
    "completes": 6,
-   "sessions": 2545,
+   "sessions": 2551,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -227,15 +227,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2062,
+   "views": 2067,
    "reads": 96,
-   "sessions": 2042
+   "sessions": 2047
   },
   {
    "device": "mobile",
-   "views": 352,
+   "views": 353,
    "reads": 15,
-   "sessions": 575
+   "sessions": 576
   }
  ],
  "topContent": [
@@ -325,7 +325,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 3,
    "plays": 0
   },
@@ -477,7 +477,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 3,
    "plays": 0
   },
@@ -524,6 +524,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -531,16 +541,6 @@
    "author": "dex",
    "views": 14,
    "reads": 8,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 3,
    "plays": 0
   },
   {
@@ -597,9 +597,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 385,
+   "views": 386,
    "reads": 1,
-   "sessions": 421,
+   "sessions": 422,
    "avg_dwell_sec": 13
   },
   {
