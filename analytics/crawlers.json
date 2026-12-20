@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T22:24:20.547Z",
+ "generated": "2026-12-20T22:34:50.631Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12276,
+ "verifiedAiHits": 12280,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 84701,
- "aiHits": 65939,
+ "totalHits": 84721,
+ "aiHits": 65949,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26513,
+   "hits": 26515,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6895,
+   "hits": 6899,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6247,
-   "verifiedHits": 6247,
+   "hits": 6254,
+   "verifiedHits": 6254,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4185,
-   "verifiedHits": 4185,
+   "hits": 4188,
+   "verifiedHits": 4188,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1204,
-   "verifiedHits": 1204,
+   "hits": 1205,
+   "verifiedHits": 1205,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1102,
+   "hits": 1104,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -428,12 +428,12 @@
      "hits": 4
     },
     {
-     "path": "/authors/wire-desk",
+     "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
      "hits": 3
     },
     {
-     "path": "/posts/ai-coding-agent-ranking-2026.html",
-     "hits": 2
+     "path": "/authors/wire-desk",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1073,
+   "hits": 1074,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
