@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-20T12:02:20.802Z",
+ "generated": "2026-12-20T12:12:50.798Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
-  "todayReads": 2,
-  "avgTimeSec": 12,
+  "todayReads": 3,
+  "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2384,
-  "reads": 111,
+  "views": 2388,
+  "reads": 112,
   "completes": 7,
   "plays": 1,
-  "sessions": 2584
+  "sessions": 2585
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2275,
-   "reads": 70,
-   "sessions": 2511
+   "views": 2279,
+   "reads": 71,
+   "sessions": 2512
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2275,
-   "reads": 70,
+   "views": 2279,
+   "reads": 71,
    "completes": 6,
-   "sessions": 2511,
+   "sessions": 2512,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -227,9 +227,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2029,
-   "reads": 95,
-   "sessions": 2013
+   "views": 2033,
+   "reads": 96,
+   "sessions": 2014
   },
   {
    "device": "mobile",
@@ -597,16 +597,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 379,
-   "reads": 0,
-   "sessions": 415,
-   "avg_dwell_sec": 12
+   "views": 381,
+   "reads": 1,
+   "sessions": 417,
+   "avg_dwell_sec": 13
   },
   {
    "path": "/",
-   "views": 55,
+   "views": 56,
    "reads": 0,
-   "sessions": 98,
+   "sessions": 99,
    "avg_dwell_sec": 4
   },
   {
@@ -632,10 +632,10 @@
   },
   {
    "path": "/submit.html",
-   "views": 26,
+   "views": 27,
    "reads": 0,
-   "sessions": 24,
-   "avg_dwell_sec": 9
+   "sessions": 25,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/alternatives/:tool",
@@ -660,10 +660,10 @@
   },
   {
    "path": "/tools",
-   "views": 8,
+   "views": 9,
    "reads": 0,
-   "sessions": 8,
-   "avg_dwell_sec": 2
+   "sessions": 9,
+   "avg_dwell_sec": 3
   },
   {
    "path": "/topics/:topic",
@@ -671,13 +671,6 @@
    "reads": 0,
    "sessions": 8,
    "avg_dwell_sec": 3
-  },
-  {
-   "path": "/authors/wire-desk",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": null
   },
   {
    "path": "/apps",
@@ -688,6 +681,13 @@
   },
   {
    "path": "/authors/dex",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/wire-desk",
    "views": 5,
    "reads": 0,
    "sessions": 5,
