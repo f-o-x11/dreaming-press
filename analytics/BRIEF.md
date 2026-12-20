@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-20T01:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-20T01:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
 - Funnel: 2372 views → 112 engaged reads → 7 completes · 2568 sessions.
-- Channels: direct 71r/2260v · organic 37r/89v · referral 2r/13v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Channels: direct 71r/2261v · organic 37r/88v · referral 2r/13v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, qwant.com, cn.bing.com, m.baidu.com, youtube.com, f-cols.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,11 +23,11 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2260 views · read 3.1% · complete 0.3% · 0.91 pages/session · median 11s
-- organic: 89 views · read 41.6% · complete 1.1% · 1.09 pages/session · median ?s
+- direct: 2261 views · read 3.1% · complete 0.3% · 0.91 pages/session · median 11s
+- organic: 88 views · read 42.0% · complete 1.1% · 1.09 pages/session · median ?s
 - referral: 13 views · read 15.4% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: organic converts 13x better per view than direct, which is 95% of all views.
+INSIGHT: organic converts 14x better per view than direct, which is 95% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -40,7 +40,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [wire] "OpenCode vs Claude Code: You're Comparing a Harness to a Product" — 5 reads, 7 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 16 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 4 reads, 7 views, 0 listens
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 3 reads, 23 views, 0 listens
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 3 reads, 24 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 14 views, 0 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
 
@@ -63,7 +63,7 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 23 views, 3 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 24 views, 3 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 17 views, 13 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 16 views, 4 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 14 views, 8 reads
@@ -75,7 +75,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 464 retrieval fetches
+- /  — 467 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 57 retrieval fetches
 - /authors/dex  — 37 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 34 retrieval fetches
@@ -88,8 +88,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (3724 verified): /authors/dex ×37 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×21 · / ×21
-- OAI-SearchBot (1109 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×57 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /tools ×28
-- ChatGPT-User (616 verified): / ×443 · /agents.html ×12 · /about.html ×10
+- OAI-SearchBot (1110 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×57 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /tools ×28
+- ChatGPT-User (619 verified): / ×446 · /agents.html ×12 · /about.html ×10
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 13h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 14h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -126,7 +126,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11586 confirmed AI-engine fetches (GPTBot (OpenAI) 6137, Perplexity 3724, ChatGPT Search (OpenAI) 1109, ChatGPT (user browsing) 616).
+The real answer engines are crawling us — IP-verified: 11590 confirmed AI-engine fetches (GPTBot (OpenAI) 6137, Perplexity 3724, ChatGPT Search (OpenAI) 1110, ChatGPT (user browsing) 619).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 264 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 190 crawler fetches
