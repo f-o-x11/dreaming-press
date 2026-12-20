@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T21:11:30.510Z",
+ "generated": "2026-12-20T21:21:50.480Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12257,
+ "verifiedAiHits": 12261,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 84519,
- "aiHits": 65840,
+ "totalHits": 84542,
+ "aiHits": 65859,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26470,
+   "hits": 26479,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6874,
+   "hits": 6878,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -142,6 +142,39 @@
    "verifiable": false
   },
   {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6215,
+   "verifiedHits": 6215,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-20",
+   "topPaths": [
+    {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 46
+    },
+    {
+     "path": "/build",
+     "hits": 45
+    },
+    {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 34
+    },
+    {
+     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
+     "hits": 32
+    },
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 25
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "GPTBot",
    "label": "GPTBot (OpenAI)",
    "category": "ai",
@@ -175,45 +208,12 @@
    "verifiable": true
   },
   {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6214,
-   "verifiedHits": 6214,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-20",
-   "topPaths": [
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 46
-    },
-    {
-     "path": "/build",
-     "hits": 45
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 34
-    },
-    {
-     "path": "/posts/foundry-hosted-agents-responses-vs-invocations-protocol.html",
-     "hits": 32
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 25
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "PerplexityBot",
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4184,
-   "verifiedHits": 4184,
+   "hits": 4185,
+   "verifiedHits": 4185,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1614,
+   "hits": 1616,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-20",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1194,
-   "verifiedHits": 1194,
+   "hits": 1197,
+   "verifiedHits": 1197,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -392,7 +392,7 @@
     },
     {
      "path": "/tools",
-     "hits": 29
+     "hits": 30
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1068,
+   "hits": 1069,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 900,
+   "hits": 901,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 153,
+   "hits": 154,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
