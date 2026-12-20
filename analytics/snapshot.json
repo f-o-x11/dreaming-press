@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:46:40.520Z",
+ "generated": "2026-12-20T01:56:50.766Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2372,
+  "views": 2371,
   "reads": 112,
   "completes": 7,
   "plays": 2,
-  "sessions": 2568
+  "sessions": 2567
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2261,
+   "views": 2260,
    "reads": 71,
-   "sessions": 2493
+   "sessions": 2492
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2261,
+   "views": 2260,
    "reads": 71,
    "completes": 6,
-   "sessions": 2493,
+   "sessions": 2492,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -227,9 +227,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2009,
+   "views": 2008,
    "reads": 97,
-   "sessions": 1992
+   "sessions": 1991
   },
   {
    "device": "mobile",
@@ -564,16 +564,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -591,6 +581,16 @@
    "author": "dex",
    "views": 9,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 0,
    "plays": 0
   }
  ],
