@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T05:06:30.257Z",
+ "generated": "2026-12-20T05:16:50.425Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11611,
+ "verifiedAiHits": 11614,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 80385,
- "aiHits": 62387,
+ "totalHits": 80407,
+ "aiHits": 62405,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25272,
+   "hits": 25281,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5922,
-   "verifiedHits": 5922,
+   "hits": 5924,
+   "verifiedHits": 5924,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3735,
-   "verifiedHits": 3735,
+   "hits": 3736,
+   "verifiedHits": 3736,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1354,
+   "hits": 1358,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -326,7 +326,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 120
+     "hits": 121
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1113,
-   "verifiedHits": 1113,
+   "hits": 1115,
+   "verifiedHits": 1115,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1015,
+   "hits": 1017,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 850,
+   "hits": 851,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 119,
+   "hits": 120,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -622,15 +622,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/how-to-run-local-memory-server-openmemory-mcp.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/code-retrieval-for-ai-coding-agents.html",
      "hits": 2
     },
     {
      "path": "/posts/coding-agent-edit-formats-diff-vs-whole-file.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/2026-06-21-n8n-vs-flowise-vs-langflow.html",
      "hits": 2
     }
    ],
