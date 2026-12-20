@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T09:27:20.415Z",
+ "generated": "2026-12-20T09:37:50.392Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11844,
+ "verifiedAiHits": 11846,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 81336,
- "aiHits": 63175,
+ "totalHits": 81604,
+ "aiHits": 63437,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25556,
+   "hits": 25560,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14475,
+   "hits": 14639,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6124,
+   "hits": 6129,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -307,6 +307,39 @@
    "verifiable": false
   },
   {
+   "name": "ClaudeBot",
+   "label": "ClaudeBot (Anthropic)",
+   "category": "ai",
+   "home": "https://www.anthropic.com",
+   "hits": 1400,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-20",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 38
+    },
+    {
+     "path": "/authors/rosalinda",
+     "hits": 5
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 4
+    },
+    {
+     "path": "/dispatches.html",
+     "hits": 4
+    },
+    {
+     "path": "/tags/cynical",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Claude-User",
    "label": "Claude (user browsing)",
    "category": "ai",
@@ -335,39 +368,6 @@
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
      "hits": 53
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "ClaudeBot",
-   "label": "ClaudeBot (Anthropic)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 1308,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-20",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 38
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 4
-    },
-    {
-     "path": "/dispatches.html",
-     "hits": 4
-    },
-    {
-     "path": "/authors/rosalinda",
-     "hits": 3
-    },
-    {
-     "path": "/tags/cynical",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1026,
+   "hits": 1027,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 666,
-   "verifiedHits": 633,
+   "hits": 668,
+   "verifiedHits": 635,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/",
-     "hits": 453
+     "hits": 455
     },
     {
      "path": "/agents.html",
