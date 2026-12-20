@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T11:10:09.633Z",
+ "generated": "2026-12-20T11:20:30.527Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11855,
+ "verifiedAiHits": 11858,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 82148,
- "aiHits": 63914,
+ "totalHits": 82230,
+ "aiHits": 63983,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25677,
+   "hits": 25737,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -24,11 +24,11 @@
      "hits": 21
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 18
+     "path": "/",
+     "hits": 19
     },
     {
-     "path": "/",
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 18
     },
     {
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6690,
+   "hits": 6695,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6155,
+   "hits": 6158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6033,
-   "verifiedHits": 6033,
+   "hits": 6041,
+   "verifiedHits": 6041,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3951,
-   "verifiedHits": 3951,
+   "hits": 3952,
+   "verifiedHits": 3952,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1122,
-   "verifiedHits": 1122,
+   "hits": 1124,
+   "verifiedHits": 1124,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1059,
+   "hits": 1060,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1030,
+   "hits": 1031,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -608,7 +608,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 135,
+   "hits": 136,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
