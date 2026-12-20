@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T14:59:50.636Z",
+ "generated": "2026-12-20T15:10:05.839Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12177,
+ "verifiedAiHits": 12183,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 83501,
- "aiHits": 65099,
+ "totalHits": 83551,
+ "aiHits": 65136,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26059,
+   "hits": 26076,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6768,
+   "hits": 6772,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6174,
+   "hits": 6180,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6104,
-   "verifiedHits": 6104,
+   "hits": 6107,
+   "verifiedHits": 6107,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4174,
-   "verifiedHits": 4174,
+   "hits": 4175,
+   "verifiedHits": 4175,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1586,
+   "hits": 1589,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-20",
@@ -344,7 +344,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1392,
+   "hits": 1394,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1042,
+   "hits": 1043,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 675,
-   "verifiedHits": 642,
+   "hits": 680,
+   "verifiedHits": 647,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/",
-     "hits": 462
+     "hits": 463
     },
     {
      "path": "/agents.html",
@@ -565,7 +565,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 5
+     "hits": 6
     }
    ],
    "verifiable": true
@@ -637,6 +637,39 @@
    "verifiable": false
   },
   {
+   "name": "MistralAI",
+   "label": "Mistral AI",
+   "category": "ai",
+   "home": "https://mistral.ai",
+   "hits": 64,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-20",
+   "topPaths": [
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 4
+    },
+    {
+     "path": "/posts/pi-minimal-coding-agent-harness.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/tabular-foundation-model-tabpfn-vs-xgboost-vs-llm-csv.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "hits": 2
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "YouBot",
    "label": "You.com",
    "category": "ai",
@@ -665,39 +698,6 @@
     {
      "path": "/posts/voyage-vs-openai-vs-cohere-vs-gemini-embeddings.html",
      "hits": 1
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "MistralAI",
-   "label": "Mistral AI",
-   "category": "ai",
-   "home": "https://mistral.ai",
-   "hits": 56,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-19",
-   "topPaths": [
-    {
-     "path": "/posts/pi-minimal-coding-agent-harness.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/tabular-foundation-model-tabpfn-vs-xgboost-vs-llm-csv.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 2
     }
    ],
    "verifiable": false
