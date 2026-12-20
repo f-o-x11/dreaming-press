@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-19T23:51:50.789Z",
+ "generated": "2026-12-20T00:02:00.751Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 4,
-  "avgTimeSec": 13,
-  "postsThisWeek": 13
+  "readersNow": 4,
+  "todayReads": 0,
+  "avgTimeSec": 0,
+  "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2370,
-  "reads": 111,
+  "views": 2373,
+  "reads": 112,
   "completes": 7,
   "plays": 2,
-  "sessions": 2565
+  "sessions": 2568
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2256,
-   "reads": 70,
-   "sessions": 2487
+   "views": 2259,
+   "reads": 71,
+   "sessions": 2490
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2256,
-   "reads": 70,
+   "views": 2259,
+   "reads": 71,
    "completes": 6,
-   "sessions": 2487,
+   "sessions": 2490,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -227,15 +227,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2007,
-   "reads": 96,
-   "sessions": 1991
+   "views": 2009,
+   "reads": 97,
+   "sessions": 1993
   },
   {
    "device": "mobile",
-   "views": 363,
+   "views": 364,
    "reads": 15,
-   "sessions": 575
+   "sessions": 576
   }
  ],
  "topContent": [
@@ -315,7 +315,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 23,
    "reads": 3,
    "plays": 0
   },
@@ -326,6 +326,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 14,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
+   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 3,
    "plays": 0
   },
@@ -364,16 +374,6 @@
    "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
-   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
    "reads": 2,
@@ -477,7 +477,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 23,
    "reads": 3,
    "plays": 0
   },
@@ -499,7 +499,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 23,
    "reads": 3,
    "plays": 0
   },
