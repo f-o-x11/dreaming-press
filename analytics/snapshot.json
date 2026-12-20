@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-20T09:58:40.592Z",
+ "generated": "2026-12-20T10:08:50.729Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 1,
+  "todayReads": 2,
   "avgTimeSec": 11,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2373,
-  "reads": 111,
+  "views": 2372,
+  "reads": 112,
   "completes": 7,
   "plays": 1,
-  "sessions": 2573
+  "sessions": 2572
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 36,
-   "sessions": 80
+   "views": 88,
+   "reads": 37,
+   "sessions": 81
   },
   {
    "channel": "referral",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "social",
-   "views": 6,
+   "views": 4,
    "reads": 2,
-   "sessions": 6
+   "sessions": 4
   },
   {
    "channel": "ai",
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 36,
+   "views": 88,
+   "reads": 37,
    "completes": 1,
-   "sessions": 80,
-   "read_rate": 0.414,
+   "sessions": 81,
+   "read_rate": 0.42,
    "complete_rate": 0.011,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -94,11 +94,11 @@
   },
   {
    "channel": "social",
-   "views": 6,
+   "views": 4,
    "reads": 2,
    "completes": 0,
-   "sessions": 6,
-   "read_rate": 0.333,
+   "sessions": 4,
+   "read_rate": 0.5,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -227,14 +227,14 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2020,
+   "views": 2019,
    "reads": 96,
-   "sessions": 2004
+   "sessions": 2003
   },
   {
    "device": "mobile",
    "views": 353,
-   "reads": 15,
+   "reads": 16,
    "sessions": 570
   }
  ],
@@ -604,9 +604,9 @@
   },
   {
    "path": "/",
-   "views": 57,
+   "views": 55,
    "reads": 0,
-   "sessions": 100,
+   "sessions": 98,
    "avg_dwell_sec": 4
   },
   {
@@ -673,13 +673,6 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/authors/dex",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/authors/wire-desk",
    "views": 6,
    "reads": 0,
@@ -692,6 +685,13 @@
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": 4
+  },
+  {
+   "path": "/authors/dex",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
   },
   {
    "path": "/stack.html",
@@ -714,8 +714,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 17,
-   "sessions": 9
+   "hits": 19,
+   "sessions": 10
   },
   {
    "ref": "https://search.brave.com/",
