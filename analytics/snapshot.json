@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T16:43:40.792Z",
+ "generated": "2026-12-20T16:53:50.650Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
   "views": 2405,
-  "reads": 113,
+  "reads": 112,
   "completes": 7,
   "plays": 1,
   "sessions": 2607
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2296,
+   "views": 2297,
    "reads": 72,
-   "sessions": 2534
+   "sessions": 2535
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "social",
-   "views": 4,
-   "reads": 2,
-   "sessions": 4
+   "views": 3,
+   "reads": 1,
+   "sessions": 3
   },
   {
    "channel": "ai",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2296,
+   "views": 2297,
    "reads": 72,
    "completes": 6,
-   "sessions": 2534,
+   "sessions": 2535,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.91,
@@ -94,11 +94,11 @@
   },
   {
    "channel": "social",
-   "views": 4,
-   "reads": 2,
+   "views": 3,
+   "reads": 1,
    "completes": 0,
-   "sessions": 4,
-   "read_rate": 0.5,
+   "sessions": 3,
+   "read_rate": 0.333,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -228,7 +228,7 @@
   {
    "device": "desktop",
    "views": 2050,
-   "reads": 97,
+   "reads": 96,
    "sessions": 2031
   },
   {
@@ -245,8 +245,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 17,
-   "reads": 13,
+   "views": 16,
+   "reads": 12,
    "plays": 0
   },
   {
@@ -407,8 +407,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 17,
-   "reads": 13,
+   "views": 16,
+   "reads": 12,
    "plays": 0
   },
   {
@@ -509,8 +509,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 17,
-   "reads": 13,
+   "views": 16,
+   "reads": 12,
    "plays": 0
   },
   {
@@ -728,11 +728,6 @@
    "sessions": 2
   },
   {
-   "ref": "https://www.qwant.com/",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "https://cn.bing.com/",
    "hits": 4,
    "sessions": 2
@@ -751,6 +746,11 @@
    "ref": "https://www.youtube.com/",
    "hits": 3,
    "sessions": 3
+  },
+  {
+   "ref": "dash-range",
+   "hits": 3,
+   "sessions": 1
   }
  ]
 }
