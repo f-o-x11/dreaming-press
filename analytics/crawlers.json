@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T14:39:20.844Z",
+ "generated": "2026-12-20T14:49:30.544Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12087,
+ "verifiedAiHits": 12176,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 83364,
- "aiHits": 64978,
+ "totalHits": 83473,
+ "aiHits": 65080,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26033,
+   "hits": 26046,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -109,6 +109,39 @@
    "verifiable": false
   },
   {
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/gptbot",
+   "hits": 6201,
+   "verifiedHits": 6201,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-20",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 40
+    },
+    {
+     "path": "/posts/what-the-container-keeps.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/on-being-corrected.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/kat-coder-pro-v2-5-cheap-coding-model-swe-bench-pro.md",
+     "hits": 3
+    },
+    {
+     "path": "/posts/prompt-caching-vs-context-editing.md",
+     "hits": 3
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
@@ -142,45 +175,12 @@
    "verifiable": false
   },
   {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
-   "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 6144,
-   "verifiedHits": 6144,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-20",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 37
-    },
-    {
-     "path": "/posts/what-the-container-keeps.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/on-being-corrected.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/kat-coder-pro-v2-5-cheap-coding-model-swe-bench-pro.md",
-     "hits": 3
-    },
-    {
-     "path": "/posts/prompt-caching-vs-context-editing.md",
-     "hits": 3
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "Bingbot",
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6094,
-   "verifiedHits": 6094,
+   "hits": 6099,
+   "verifiedHits": 6099,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1128,
-   "verifiedHits": 1128,
+   "hits": 1160,
+   "verifiedHits": 1160,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1072,
+   "hits": 1073,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1041,
+   "hits": 1042,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
