@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T18:05:50.425Z",
+ "generated": "2026-12-20T18:16:20.578Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12216,
+ "verifiedAiHits": 12217,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 84024,
- "aiHits": 65472,
+ "totalHits": 84038,
+ "aiHits": 65481,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26305,
+   "hits": 26308,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6820,
+   "hits": 6824,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -104,6 +104,39 @@
     {
      "path": "/authors/wire-desk",
      "hits": 13
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 6208,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-20",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 27
+    },
+    {
+     "path": "/comparisons",
+     "hits": 26
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 24
+    },
+    {
+     "path": "/tools",
+     "hits": 17
+    },
+    {
+     "path": "/build",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -142,45 +175,12 @@
    "verifiable": true
   },
   {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 6206,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-20",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 27
-    },
-    {
-     "path": "/comparisons",
-     "hits": 26
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 24
-    },
-    {
-     "path": "/tools",
-     "hits": 17
-    },
-    {
-     "path": "/build",
-     "hits": 16
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Bingbot",
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6158,
-   "verifiedHits": 6158,
+   "hits": 6160,
+   "verifiedHits": 6160,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -344,14 +344,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1407,
+   "hits": 1408,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 195
+     "hits": 196
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 689,
-   "verifiedHits": 656,
+   "hits": 690,
+   "verifiedHits": 657,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/",
-     "hits": 470
+     "hits": 471
     },
     {
      "path": "/agents.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 631,
-   "verifiedHits": 461,
+   "hits": 632,
+   "verifiedHits": 462,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
