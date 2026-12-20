@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T09:16:50.462Z",
+ "generated": "2026-12-20T09:27:20.415Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11834,
+ "verifiedAiHits": 11844,
  "logsScanned": 30,
  "windowStart": "2026-12-06",
  "windowEnd": "2026-12-20",
- "totalHits": 81164,
- "aiHits": 63010,
+ "totalHits": 81336,
+ "aiHits": 63175,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,14 +14,14 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25547,
+   "hits": 25556,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 19
+     "hits": 20
     },
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14347,
+   "hits": 14475,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "topPaths": [
     {
      "path": "/build",
      "hits": 26
     },
     {
-     "path": "/posts/2026-06-27-pass-at-k-vs-pass-hat-k-agent-reliability-evals.html",
-     "hits": 16
+     "path": "/posts/2026-09-03-founders-wire-gemini-38-flash-build-vs-buy-agent-reliability-wonderful.html",
+     "hits": 17
     },
     {
-     "path": "/posts/2026-06-22-rebuff-vs-llm-guard-vs-vigil-prompt-injection.html",
-     "hits": 16
+     "path": "/posts/2026-08-04-founders-wire-anthropic-price-ladder-perception-preview-agent-funding.html",
+     "hits": 17
     },
     {
-     "path": "/posts/2026-06-22-reasoning-models-vs-standard-llms.html",
-     "hits": 16
+     "path": "/posts/2026-08-29-founders-wire-anthropic-pentagon-win-gemini-transcribe-nvidia-huggingface.html",
+     "hits": 17
     },
     {
-     "path": "/posts/2026-06-23-query-rewriting-vs-hyde-vs-multi-query-rag.html",
-     "hits": 16
+     "path": "/posts/2026-07-14-founders-wire-gpt56-ga-china-persona-law.html",
+     "hits": 17
     }
    ],
    "verifiable": false
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6653,
+   "hits": 6658,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -113,8 +113,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6139,
-   "verifiedHits": 6139,
+   "hits": 6143,
+   "verifiedHits": 6143,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6122,
+   "hits": 6124,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5995,
-   "verifiedHits": 5995,
+   "hits": 6000,
+   "verifiedHits": 6000,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 3946,
-   "verifiedHits": 3946,
+   "hits": 3947,
+   "verifiedHits": 3947,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1295,
+   "hits": 1308,
    "verifiedHits": 0,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
@@ -362,12 +362,12 @@
      "hits": 4
     },
     {
-     "path": "/tags/cynical",
+     "path": "/authors/rosalinda",
      "hits": 3
     },
     {
-     "path": "/tools",
-     "hits": 2
+     "path": "/tags/cynical",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -377,8 +377,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1116,
-   "verifiedHits": 1116,
+   "hits": 1121,
+   "verifiedHits": 1121,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-20",
    "topPaths": [
