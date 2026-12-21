@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:36:51.035Z",
+ "generated": "2026-12-21T20:47:21.546Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,24 +8,24 @@
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2474,
-  "reads": 111,
+  "views": 2471,
+  "reads": 110,
   "completes": 7,
   "plays": 3,
-  "sessions": 2697
+  "sessions": 2694
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2369,
+   "views": 2367,
    "reads": 73,
-   "sessions": 2628
+   "sessions": 2626
   },
   {
    "channel": "organic",
-   "views": 85,
-   "reads": 35,
-   "sessions": 78
+   "views": 84,
+   "reads": 34,
+   "sessions": 77
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2369,
+   "views": 2367,
    "reads": 73,
    "completes": 6,
-   "sessions": 2628,
+   "sessions": 2626,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 85,
-   "reads": 35,
+   "views": 84,
+   "reads": 34,
    "completes": 1,
-   "sessions": 78,
-   "read_rate": 0.412,
+   "sessions": 77,
+   "read_rate": 0.405,
    "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2113,
-   "reads": 97,
-   "sessions": 2095
+   "views": 2110,
+   "reads": 96,
+   "sessions": 2092
   },
   {
    "device": "mobile",
@@ -240,8 +240,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 11,
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -412,8 +412,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 15,
-   "reads": 11,
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -509,16 +509,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 11,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -526,6 +516,16 @@
    "author": "dex",
    "views": 15,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 14,
+   "reads": 10,
    "plays": 0
   },
   {
@@ -699,8 +699,8 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 38,
-   "sessions": 17
+   "hits": 36,
+   "sessions": 16
   },
   {
    "ref": "https://www.google.com/",
