@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T01:40:50.816Z",
+ "generated": "2026-12-21T01:51:00.889Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12166,
+ "verifiedAiHits": 12169,
  "logsScanned": 30,
  "windowStart": "2026-12-07",
  "windowEnd": "2026-12-21",
- "totalHits": 81024,
- "aiHits": 63262,
+ "totalHits": 81033,
+ "aiHits": 63267,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24803,
+   "hits": 24805,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -113,14 +113,14 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6218,
-   "verifiedHits": 6218,
+   "hits": 6221,
+   "verifiedHits": 6221,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 41
+     "hits": 42
     },
     {
      "path": "/posts/what-the-container-keeps.html",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5914,
-   "verifiedHits": 5914,
+   "hits": 5917,
+   "verifiedHits": 5917,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1075,
+   "hits": 1076,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
