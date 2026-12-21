@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-21T23:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-21T23:12Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 59h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 60h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -126,7 +126,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12884 confirmed AI-engine fetches (GPTBot (OpenAI) 6288, Perplexity 4683, ChatGPT Search (OpenAI) 1227, ChatGPT (user browsing) 686).
+The real answer engines are crawling us — IP-verified: 12885 confirmed AI-engine fetches (GPTBot (OpenAI) 6289, Perplexity 4683, ChatGPT Search (OpenAI) 1227, ChatGPT (user browsing) 686).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 272 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 192 crawler fetches
