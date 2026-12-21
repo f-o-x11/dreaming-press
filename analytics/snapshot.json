@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-21T06:50:31.124Z",
+ "generated": "2026-12-21T07:00:51.713Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 1,
-  "avgTimeSec": 14,
+  "readersNow": 4,
+  "todayReads": 2,
+  "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2495,
-  "reads": 111,
+  "views": 2497,
+  "reads": 112,
   "completes": 7,
-  "plays": 2,
-  "sessions": 2712
+  "plays": 3,
+  "sessions": 2713
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2388,
-   "reads": 73,
-   "sessions": 2641
+   "views": 2390,
+   "reads": 74,
+   "sessions": 2642
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2388,
-   "reads": 73,
+   "views": 2390,
+   "reads": 74,
    "completes": 6,
-   "sessions": 2641,
+   "sessions": 2642,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -227,9 +227,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2143,
-   "reads": 98,
-   "sessions": 2127
+   "views": 2145,
+   "reads": 99,
+   "sessions": 2128
   },
   {
    "device": "mobile",
@@ -285,9 +285,9 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 26,
-   "reads": 4,
-   "plays": 1
+   "views": 27,
+   "reads": 5,
+   "plays": 2
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -392,6 +392,16 @@
  ],
  "topListens": [
   {
+   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
+   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 27,
+   "reads": 5,
+   "plays": 2
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -399,16 +409,6 @@
    "author": "dex",
    "views": 9,
    "reads": 7,
-   "plays": 1
-  },
-  {
-   "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
-   "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 26,
-   "reads": 4,
    "plays": 1
   },
   {
@@ -499,9 +499,9 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 26,
-   "reads": 4,
-   "plays": 1
+   "views": 27,
+   "reads": 5,
+   "plays": 2
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -597,9 +597,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 423,
+   "views": 422,
    "reads": 1,
-   "sessions": 460,
+   "sessions": 459,
    "avg_dwell_sec": 13
   },
   {
