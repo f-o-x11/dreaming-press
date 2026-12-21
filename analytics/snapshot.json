@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-21T20:05:41.481Z",
+ "generated": "2026-12-21T20:15:50.936Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 3,
-  "avgTimeSec": 14,
+  "readersNow": 4,
+  "todayReads": 4,
+  "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2479,
-  "reads": 110,
+  "views": 2480,
+  "reads": 111,
   "completes": 7,
   "plays": 3,
-  "sessions": 2699
+  "sessions": 2702
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2375,
    "reads": 73,
-   "sessions": 2630
+   "sessions": 2633
   },
   {
    "channel": "organic",
-   "views": 84,
-   "reads": 34,
-   "sessions": 77
+   "views": 85,
+   "reads": 35,
+   "sessions": 78
   },
   {
    "channel": "referral",
@@ -64,7 +64,7 @@
    "views": 2375,
    "reads": 73,
    "completes": 6,
-   "sessions": 2630,
+   "sessions": 2633,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 84,
-   "reads": 34,
+   "views": 85,
+   "reads": 35,
    "completes": 1,
-   "sessions": 77,
-   "read_rate": 0.405,
+   "sessions": 78,
+   "read_rate": 0.412,
    "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -222,15 +222,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2117,
+   "views": 2115,
    "reads": 97,
    "sessions": 2097
   },
   {
    "device": "mobile",
-   "views": 362,
-   "reads": 13,
-   "sessions": 603
+   "views": 365,
+   "reads": 14,
+   "sessions": 606
   }
  ],
  "topContent": [
@@ -365,22 +365,22 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
    "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "agno-vs-langgraph-vs-crewai",
-   "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -599,16 +599,16 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 63,
+   "views": 62,
    "reads": 0,
-   "sessions": 86,
+   "sessions": 85,
    "avg_dwell_sec": 10
   },
   {
    "path": "/",
-   "views": 58,
+   "views": 57,
    "reads": 0,
-   "sessions": 105,
+   "sessions": 104,
    "avg_dwell_sec": 4
   },
   {
@@ -627,7 +627,7 @@
   },
   {
    "path": "/best/:cat",
-   "views": 33,
+   "views": 32,
    "reads": 0,
    "sessions": 36,
    "avg_dwell_sec": 12
@@ -709,8 +709,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 16,
-   "sessions": 10
+   "hits": 18,
+   "sessions": 11
   },
   {
    "ref": "https://duckduckgo.com/",
