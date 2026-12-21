@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T09:56:31.122Z",
+ "generated": "2026-12-21T10:06:50.740Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12278,
+ "verifiedAiHits": 12296,
  "logsScanned": 30,
  "windowStart": "2026-12-07",
  "windowEnd": "2026-12-21",
- "totalHits": 83163,
- "aiHits": 64970,
+ "totalHits": 83232,
+ "aiHits": 65027,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25618,
+   "hits": 25657,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6192,
+   "hits": 6196,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6062,
-   "verifiedHits": 6062,
+   "hits": 6070,
+   "verifiedHits": 6070,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4212,
-   "verifiedHits": 4212,
+   "hits": 4230,
+   "verifiedHits": 4230,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
@@ -227,7 +227,7 @@
     },
     {
      "path": "/",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/newsroom",
@@ -235,7 +235,7 @@
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 16
+     "hits": 17
     }
    ],
    "verifiable": true
