@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-21T01:51:01.188Z",
+ "generated": "2026-12-21T02:01:31.034Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 0,
   "avgTimeSec": 17,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2414,
+  "views": 2410,
   "reads": 111,
   "completes": 7,
   "plays": 1,
-  "sessions": 2624
+  "sessions": 2621
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2308,
+   "views": 2304,
    "reads": 72,
-   "sessions": 2552
+   "sessions": 2549
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2308,
+   "views": 2304,
    "reads": 72,
    "completes": 6,
-   "sessions": 2552,
+   "sessions": 2549,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -227,15 +227,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2066,
+   "views": 2062,
    "reads": 97,
-   "sessions": 2047
+   "sessions": 2043
   },
   {
    "device": "mobile",
    "views": 348,
    "reads": 14,
-   "sessions": 578
+   "sessions": 579
   }
  ],
  "topContent": [
@@ -355,7 +355,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 9,
+   "views": 10,
    "reads": 2,
    "plays": 0
   },
@@ -564,6 +564,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-24gb-vram-december-2026",
+   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -572,16 +582,6 @@
    "views": 9,
    "reads": 7,
    "plays": 1
-  },
-  {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 2,
-   "plays": 0
   },
   {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
@@ -597,9 +597,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 386,
+   "views": 384,
    "reads": 1,
-   "sessions": 422,
+   "sessions": 420,
    "avg_dwell_sec": 13
   },
   {
