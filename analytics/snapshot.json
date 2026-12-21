@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-21T08:03:00.903Z",
+ "generated": "2026-12-21T08:13:30.863Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2506,
-  "reads": 111,
+  "views": 2504,
+  "reads": 110,
   "completes": 7,
   "plays": 3,
-  "sessions": 2723
+  "sessions": 2722
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2400,
-   "reads": 74,
-   "sessions": 2652
+   "views": 2398,
+   "reads": 73,
+   "sessions": 2651
   },
   {
    "channel": "organic",
@@ -55,17 +55,17 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 10
+   "sessions": 9
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2400,
-   "reads": 74,
+   "views": 2398,
+   "reads": 73,
    "completes": 6,
-   "sessions": 2652,
-   "read_rate": 0.031,
+   "sessions": 2651,
+   "read_rate": 0.03,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
    "median_dwell_sec": 11
@@ -130,7 +130,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 10,
+   "sessions": 9,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -159,11 +159,6 @@
    "sessions": 3
   },
   {
-   "surface": "brand",
-   "clicks": 3,
-   "sessions": 2
-  },
-  {
    "surface": "wire-row",
    "clicks": 2,
    "sessions": 2
@@ -184,12 +179,12 @@
    "sessions": 1
   },
   {
-   "surface": "dg-title",
-   "clicks": 1,
+   "surface": "brand",
+   "clicks": 2,
    "sessions": 1
   },
   {
-   "surface": "cited-list",
+   "surface": "dg-title",
    "clicks": 1,
    "sessions": 1
   },
@@ -227,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2151,
-   "reads": 98,
-   "sessions": 2135
+   "views": 2149,
+   "reads": 97,
+   "sessions": 2134
   },
   {
    "device": "mobile",
@@ -604,9 +599,9 @@
   },
   {
    "path": "/",
-   "views": 59,
+   "views": 58,
    "reads": 0,
-   "sessions": 107,
+   "sessions": 106,
    "avg_dwell_sec": 4
   },
   {
