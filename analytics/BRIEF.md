@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-21T05:38Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-21T05:48Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2453 views → 110 engaged reads → 7 completes · 2668 sessions.
-- Channels: direct 72r/2347v · organic 35r/86v · referral 2r/13v · social 1r/3v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2468 views → 110 engaged reads → 7 completes · 2684 sessions.
+- Channels: direct 72r/2362v · organic 35r/86v · referral 2r/13v · social 1r/3v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
 - Engaged-read winners by section: wire=2, stack=13.
@@ -23,11 +23,11 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2347 views · read 3.1% · complete 0.3% · 0.9 pages/session · median 11s
+- direct: 2362 views · read 3.0% · complete 0.3% · 0.9 pages/session · median 11s
 - organic: 86 views · read 40.7% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 13 views · read 15.4% · complete 0.0% · 1 pages/session · median ?s
 - social: 3 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: organic converts 13x better per view than direct, which is 96% of all views.
+INSIGHT: organic converts 14x better per view than direct, which is 96% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -50,11 +50,11 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 398 views, 1 reads, 435 sessions, avg 13s
-- / — 58 views, 0 reads, 104 sessions, avg 4s
+- /stack/:tool — 408 views, 1 reads, 445 sessions, avg 13s
+- / — 58 views, 0 reads, 105 sessions, avg 4s
 - /compare/:pair — 45 views, 0 reads, 68 sessions, avg 10s
 - /build — 43 views, 0 reads, 43 sessions
-- /best/:cat — 38 views, 0 reads, 38 sessions, avg 13s
+- /best/:cat — 39 views, 0 reads, 39 sessions, avg 13s
 - /submit.html — 31 views, 0 reads, 29 sessions, avg 8s
 - /alternatives/:tool — 26 views, 1 reads, 29 sessions, avg 17s
 - /agents.html — 20 views, 0 reads, 19 sessions, avg 11s
