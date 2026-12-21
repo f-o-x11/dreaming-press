@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-21T07:52:51.014Z",
+ "generated": "2026-12-21T08:03:00.903Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 4,
   "todayReads": 2,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2504,
-  "reads": 112,
+  "views": 2506,
+  "reads": 111,
   "completes": 7,
   "plays": 3,
-  "sessions": 2720
+  "sessions": 2723
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2397,
+   "views": 2400,
    "reads": 74,
-   "sessions": 2649
+   "sessions": 2652
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 35,
-   "sessions": 80
+   "views": 86,
+   "reads": 34,
+   "sessions": 79
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2397,
+   "views": 2400,
    "reads": 74,
    "completes": 6,
-   "sessions": 2649,
+   "sessions": 2652,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,12 +72,12 @@
   },
   {
    "channel": "organic",
-   "views": 87,
-   "reads": 35,
+   "views": 86,
+   "reads": 34,
    "completes": 1,
-   "sessions": 80,
-   "read_rate": 0.402,
-   "complete_rate": 0.011,
+   "sessions": 79,
+   "read_rate": 0.395,
+   "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
@@ -227,15 +227,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2152,
-   "reads": 99,
+   "views": 2151,
+   "reads": 98,
    "sessions": 2135
   },
   {
    "device": "mobile",
-   "views": 352,
+   "views": 355,
    "reads": 13,
-   "sessions": 586
+   "sessions": 589
   }
  ],
  "topContent": [
@@ -597,9 +597,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 422,
+   "views": 421,
    "reads": 1,
-   "sessions": 459,
+   "sessions": 458,
    "avg_dwell_sec": 13
   },
   {
@@ -674,9 +674,9 @@
   },
   {
    "path": "/apps",
-   "views": 5,
+   "views": 6,
    "reads": 0,
-   "sessions": 5,
+   "sessions": 6,
    "avg_dwell_sec": 4
   },
   {
@@ -713,14 +713,14 @@
    "sessions": 31
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 17,
-   "sessions": 9
-  },
-  {
    "ref": "https://search.brave.com/",
    "hits": 16,
    "sessions": 10
+  },
+  {
+   "ref": "https://duckduckgo.com/",
+   "hits": 15,
+   "sessions": 8
   },
   {
    "ref": "legal-links",
