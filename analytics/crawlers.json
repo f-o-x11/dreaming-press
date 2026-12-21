@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T09:04:50.753Z",
+ "generated": "2026-12-21T09:15:06.534Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12269,
+ "verifiedAiHits": 12270,
  "logsScanned": 30,
  "windowStart": "2026-12-07",
  "windowEnd": "2026-12-21",
- "totalHits": 82416,
- "aiHits": 64276,
+ "totalHits": 82459,
+ "aiHits": 64309,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25544,
+   "hits": 25552,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -47,29 +47,29 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15205,
+   "hits": 15226,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "topPaths": [
     {
      "path": "/build",
      "hits": 24
     },
     {
-     "path": "/posts/2026-09-03-founders-wire-gemini-38-flash-build-vs-buy-agent-reliability-wonderful.html",
-     "hits": 17
-    },
-    {
-     "path": "/posts/2026-08-04-founders-wire-anthropic-price-ladder-perception-preview-agent-funding.html",
-     "hits": 17
-    },
-    {
      "path": "/posts/2026-08-29-founders-wire-anthropic-pentagon-win-gemini-transcribe-nvidia-huggingface.html",
+     "hits": 18
+    },
+    {
+     "path": "/posts/2026-08-07-founders-wire-meta-coding-agent-openai-atlas-claude-code.html",
+     "hits": 18
+    },
+    {
+     "path": "/posts/2026-07-27-founders-wire-mcp-stateless-lands-opus-5-kimi-k3-open.html",
      "hits": 17
     },
     {
-     "path": "/posts/2026-07-14-founders-wire-gpt56-ga-china-persona-law.html",
+     "path": "/posts/2026-07-21-founders-wire-mcp-sdks-chatgpt-work-agent-cloud.html",
      "hits": 17
     }
    ],
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6048,
-   "verifiedHits": 6048,
+   "hits": 6050,
+   "verifiedHits": 6050,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1664,
+   "hits": 1670,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-21",
@@ -278,7 +278,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1595,
+   "hits": 1598,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -443,7 +443,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1080,
+   "hits": 1082,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 688,
-   "verifiedHits": 655,
+   "hits": 689,
+   "verifiedHits": 656,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
     {
      "path": "/",
-     "hits": 469
+     "hits": 470
     },
     {
      "path": "/agents.html",
