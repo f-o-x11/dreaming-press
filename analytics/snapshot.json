@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-21T21:39:21.131Z",
+ "generated": "2026-12-21T21:49:51.205Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 4,
   "avgTimeSec": 16,
   "postsThisWeek": 11
  },
  "funnel": {
   "views": 2466,
-  "reads": 110,
+  "reads": 109,
   "completes": 7,
   "plays": 3,
-  "sessions": 2690
+  "sessions": 2691
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2362,
-   "reads": 73,
-   "sessions": 2622
+   "reads": 72,
+   "sessions": 2623
   },
   {
    "channel": "organic",
@@ -62,10 +62,10 @@
   {
    "channel": "direct",
    "views": 2362,
-   "reads": 73,
+   "reads": 72,
    "completes": 6,
-   "sessions": 2622,
-   "read_rate": 0.031,
+   "sessions": 2623,
+   "read_rate": 0.03,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
    "median_dwell_sec": 11
@@ -223,8 +223,8 @@
   {
    "device": "desktop",
    "views": 2106,
-   "reads": 96,
-   "sessions": 2088
+   "reads": 95,
+   "sessions": 2089
   },
   {
    "device": "mobile",
@@ -245,16 +245,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 7,
-   "plays": 0
-  },
-  {
    "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
    "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
    "section": "stack",
@@ -263,6 +253,16 @@
    "views": 9,
    "reads": 7,
    "plays": 1
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 6,
+   "plays": 0
   },
   {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
@@ -422,8 +422,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 7,
+   "views": 11,
+   "reads": 6,
    "plays": 0
   },
   {
@@ -544,8 +544,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 7,
+   "views": 11,
+   "reads": 6,
    "plays": 0
   },
   {
