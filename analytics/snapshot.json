@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-21T02:22:21.022Z",
+ "generated": "2026-12-21T02:32:31.089Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 0,
   "avgTimeSec": 17,
   "postsThisWeek": 11
  },
  "funnel": {
-  "views": 2410,
+  "views": 2409,
   "reads": 111,
   "completes": 7,
   "plays": 1,
-  "sessions": 2621
+  "sessions": 2620
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2304,
+   "views": 2302,
    "reads": 72,
-   "sessions": 2549
+   "sessions": 2548
   },
   {
    "channel": "organic",
-   "views": 86,
+   "views": 87,
    "reads": 36,
-   "sessions": 79
+   "sessions": 80
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2304,
+   "views": 2302,
    "reads": 72,
    "completes": 6,
-   "sessions": 2549,
+   "sessions": 2548,
    "read_rate": 0.031,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,12 +72,12 @@
   },
   {
    "channel": "organic",
-   "views": 86,
+   "views": 87,
    "reads": 36,
    "completes": 1,
-   "sessions": 79,
-   "read_rate": 0.419,
-   "complete_rate": 0.012,
+   "sessions": 80,
+   "read_rate": 0.414,
+   "complete_rate": 0.011,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
@@ -227,9 +227,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2062,
+   "views": 2061,
    "reads": 97,
-   "sessions": 2043
+   "sessions": 2042
   },
   {
    "device": "mobile",
@@ -597,9 +597,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 382,
+   "views": 380,
    "reads": 1,
-   "sessions": 418,
+   "sessions": 416,
    "avg_dwell_sec": 13
   },
   {
@@ -625,9 +625,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 36,
+   "views": 35,
    "reads": 0,
-   "sessions": 36,
+   "sessions": 35,
    "avg_dwell_sec": 13
   },
   {
@@ -639,9 +639,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 25,
+   "views": 26,
    "reads": 1,
-   "sessions": 28,
+   "sessions": 29,
    "avg_dwell_sec": 17
   },
   {
@@ -719,8 +719,8 @@
   },
   {
    "ref": "https://search.brave.com/",
-   "hits": 15,
-   "sessions": 9
+   "hits": 16,
+   "sessions": 10
   },
   {
    "ref": "legal-links",
