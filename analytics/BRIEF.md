@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-21T18:43Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-21T18:53Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4674 verified): /authors/dex ×39 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×22
-- OAI-SearchBot (1206 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×49 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /tools ×28
+- OAI-SearchBot (1209 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×49 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×29 · /tools ×28
 - ChatGPT-User (675 verified): / ×483 · /agents.html ×13 · /about.html ×10
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -126,7 +126,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12824 confirmed AI-engine fetches (GPTBot (OpenAI) 6269, Perplexity 4674, ChatGPT Search (OpenAI) 1206, ChatGPT (user browsing) 675).
+The real answer engines are crawling us — IP-verified: 12833 confirmed AI-engine fetches (GPTBot (OpenAI) 6275, Perplexity 4674, ChatGPT Search (OpenAI) 1209, ChatGPT (user browsing) 675).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 270 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 191 crawler fetches
