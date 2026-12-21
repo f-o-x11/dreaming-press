@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-21T00:49Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-21T00:59Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2420 views → 112 engaged reads → 7 completes · 2628 sessions.
+- Funnel: 2420 views → 112 engaged reads → 7 completes · 2630 sessions.
 - Channels: direct 72r/2313v · organic 37r/87v · referral 2r/13v · social 1r/3v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, duckduckgo.com, search.brave.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
@@ -125,13 +125,13 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12154 confirmed AI-engine fetches (GPTBot (OpenAI) 6213, Perplexity 4168, ChatGPT Search (OpenAI) 1134, ChatGPT (user browsing) 639).
+The real answer engines are crawling us — IP-verified: 12158 confirmed AI-engine fetches (GPTBot (OpenAI) 6217, Perplexity 4168, ChatGPT Search (OpenAI) 1134, ChatGPT (user browsing) 639).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 258 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 188 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 164 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 145 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 84 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 100 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 60 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 55 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 52 crawler fetches
