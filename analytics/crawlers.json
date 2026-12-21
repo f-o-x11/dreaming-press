@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T02:32:30.783Z",
+ "generated": "2026-12-21T02:42:40.526Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12181,
  "logsScanned": 30,
  "windowStart": "2026-12-07",
  "windowEnd": "2026-12-21",
- "totalHits": 81187,
- "aiHits": 63372,
+ "totalHits": 81223,
+ "aiHits": 63397,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24882,
+   "hits": 24903,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -146,11 +146,15 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6091,
+   "hits": 6098,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
+    {
+     "path": "/authors/dex",
+     "hits": 28
+    },
     {
      "path": "/wire.html",
      "hits": 27
@@ -158,10 +162,6 @@
     {
      "path": "/comparisons",
      "hits": 26
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 24
     },
     {
      "path": "/tools",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5931,
-   "verifiedHits": 5931,
+   "hits": 5933,
+   "verifiedHits": 5933,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1581,
+   "hits": 1584,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 870,
+   "hits": 871,
    "verifiedHits": 0,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
@@ -542,8 +542,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 545,
-   "verifiedHits": 421,
+   "hits": 547,
+   "verifiedHits": 423,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-21",
    "topPaths": [
