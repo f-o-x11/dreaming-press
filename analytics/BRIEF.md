@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T02:30Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T02:40Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2484 views → 106 engaged reads → 7 completes · 2709 sessions.
-- Channels: direct 70r/2378v · organic 33r/86v · referral 2r/13v · social 1r/3v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2485 views → 106 engaged reads → 7 completes · 2710 sessions.
+- Channels: direct 70r/2379v · organic 33r/86v · referral 2r/13v · social 1r/3v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/1v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2378 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 11s
+- direct: 2379 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 11s
 - organic: 86 views · read 38.4% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 13 views · read 15.4% · complete 0.0% · 1 pages/session · median ?s
 - social: 3 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -129,7 +129,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 12778 confirmed AI-engine fetches (GPTBot (OpenAI) 6285, Perplexity 4679, ChatGPT Search (OpenAI) 1156, ChatGPT (user browsing) 658).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 256 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 180 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 181 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 179 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 163 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 93 crawler fetches
