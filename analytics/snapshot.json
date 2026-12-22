@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T15:18:51.426Z",
+ "generated": "2026-12-22T15:29:21.449Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 2,
-  "avgTimeSec": 16,
+  "avgTimeSec": 23,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2474,
-  "reads": 98,
+  "views": 2468,
+  "reads": 94,
   "completes": 6,
   "plays": 3,
-  "sessions": 2707
+  "sessions": 2704
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2373,
-   "reads": 63,
-   "sessions": 2645
+   "views": 2367,
+   "reads": 59,
+   "sessions": 2643
   },
   {
    "channel": "organic",
@@ -55,17 +55,17 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 10
+   "sessions": 9
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2373,
-   "reads": 63,
+   "views": 2367,
+   "reads": 59,
    "completes": 5,
-   "sessions": 2645,
-   "read_rate": 0.027,
+   "sessions": 2643,
+   "read_rate": 0.025,
    "complete_rate": 0.002,
    "pages_per_session": 0.9,
    "median_dwell_sec": 12
@@ -130,7 +130,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 10,
+   "sessions": 9,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -139,24 +139,14 @@
  ],
  "navSurfaces": [
   {
-   "surface": "legal-links",
-   "clicks": 4,
-   "sessions": 2
-  },
-  {
    "surface": "f-cols",
-   "clicks": 4,
-   "sessions": 3
+   "clicks": 3,
+   "sessions": 2
   },
   {
    "surface": "dash-range",
    "clicks": 3,
    "sessions": 1
-  },
-  {
-   "surface": "btn-stats",
-   "clicks": 3,
-   "sessions": 3
   },
   {
    "surface": "nr-head",
@@ -174,12 +164,22 @@
    "sessions": 2
   },
   {
+   "surface": "btn-stats",
+   "clicks": 2,
+   "sessions": 2
+  },
+  {
    "surface": "brand",
    "clicks": 2,
    "sessions": 1
   },
   {
    "surface": "wire-row",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "legal-links",
    "clicks": 1,
    "sessions": 1
   },
@@ -217,9 +217,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2112,
-   "reads": 86,
-   "sessions": 2097
+   "views": 2106,
+   "reads": 82,
+   "sessions": 2094
   },
   {
    "device": "mobile",
@@ -280,26 +280,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -310,12 +290,32 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 3,
    "plays": 0
   },
@@ -442,26 +442,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 4,
-   "plays": 0
-  },
-  {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -472,12 +452,32 @@
    "plays": 0
   },
   {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 3,
    "plays": 0
   }
@@ -636,10 +636,10 @@
   },
   {
    "path": "/agents.html",
-   "views": 24,
+   "views": 23,
    "reads": 0,
-   "sessions": 23,
-   "avg_dwell_sec": 11
+   "sessions": 22,
+   "avg_dwell_sec": 10
   },
   {
    "path": "/tools",
@@ -650,9 +650,9 @@
   },
   {
    "path": "/dashboard",
-   "views": 9,
+   "views": 8,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 5,
    "avg_dwell_sec": 10
   },
   {
@@ -713,11 +713,6 @@
    "sessions": 7
   },
   {
-   "ref": "legal-links",
-   "hits": 4,
-   "sessions": 2
-  },
-  {
    "ref": "https://cn.bing.com/",
    "hits": 4,
    "sessions": 2
@@ -728,18 +723,23 @@
    "sessions": 1
   },
   {
-   "ref": "f-cols",
-   "hits": 4,
-   "sessions": 3
-  },
-  {
    "ref": "https://www.youtube.com/",
    "hits": 3,
    "sessions": 3
   },
   {
+   "ref": "f-cols",
+   "hits": 3,
+   "sessions": 2
+  },
+  {
    "ref": "dash-range",
    "hits": 3,
+   "sessions": 1
+  },
+  {
+   "ref": "nr-head",
+   "hits": 2,
    "sessions": 1
   }
  ]
