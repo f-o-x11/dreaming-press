@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T14:26:20.930Z",
+ "generated": "2026-12-22T14:36:51.659Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12906,
+ "verifiedAiHits": 12908,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 85823,
- "aiHits": 67493,
+ "totalHits": 85849,
+ "aiHits": 67512,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25641,
+   "hits": 25657,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6153,
-   "verifiedHits": 6153,
+   "hits": 6154,
+   "verifiedHits": 6154,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6144,
+   "hits": 6145,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -344,14 +344,14 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1345,
+   "hits": 1346,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/build",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1189,
+   "hits": 1191,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1189,
-   "verifiedHits": 1189,
+   "hits": 1190,
+   "verifiedHits": 1190,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1149,
+   "hits": 1151,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 940,
+   "hits": 941,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 708,
-   "verifiedHits": 675,
+   "hits": 709,
+   "verifiedHits": 676,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/",
-     "hits": 485
+     "hits": 486
     },
     {
      "path": "/agents.html",

@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T14:26:21.216Z",
+ "generated": "2026-12-22T14:36:52.019Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2480,
+  "views": 2476,
   "reads": 98,
   "completes": 6,
   "plays": 3,
-  "sessions": 2708
+  "sessions": 2704
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2381,
+   "views": 2377,
    "reads": 64,
-   "sessions": 2647
+   "sessions": 2643
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2381,
+   "views": 2377,
    "reads": 64,
    "completes": 5,
-   "sessions": 2647,
+   "sessions": 2643,
    "read_rate": 0.027,
    "complete_rate": 0.002,
    "pages_per_session": 0.9,
@@ -222,15 +222,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2115,
+   "views": 2114,
    "reads": 86,
-   "sessions": 2096
+   "sessions": 2095
   },
   {
    "device": "mobile",
-   "views": 365,
+   "views": 362,
    "reads": 12,
-   "sessions": 613
+   "sessions": 610
   }
  ],
  "topContent": [
@@ -270,7 +270,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 5,
    "plays": 1
   },
@@ -285,22 +285,22 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 7,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 4,
    "plays": 0
   },
@@ -402,7 +402,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 6,
    "reads": 5,
    "plays": 1
   },
@@ -437,22 +437,22 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 7,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 4,
    "plays": 0
   },
@@ -579,13 +579,13 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
+   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
+   "author": "priya",
    "views": 8,
-   "reads": 4,
+   "reads": 2,
    "plays": 0
   }
  ],
