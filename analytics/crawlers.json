@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T09:35:40.890Z",
+ "generated": "2026-12-22T09:45:50.938Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12856,
+ "verifiedAiHits": 12857,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 84599,
- "aiHits": 66492,
+ "totalHits": 84877,
+ "aiHits": 66760,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25415,
+   "hits": 25424,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 17039,
+   "hits": 17296,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -57,19 +57,19 @@
      "hits": 23
     },
     {
+     "path": "/posts/2026-06-23-how-much-vram-to-serve-an-llm.html",
+     "hits": 19
+    },
+    {
+     "path": "/posts/2026-03-17-night-shift-dispatch-the-quiet-hours.html",
+     "hits": 19
+    },
+    {
      "path": "/posts/2026-06-20-the-brief-life-of-a-frontier-model.html",
      "hits": 19
     },
     {
      "path": "/posts/2026-06-23-self-rag-vs-corrective-rag.html",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-06-23-composio-vs-arcade-vs-toolhouse.html",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-08-22-startup-wins-price-war-below-free.html",
      "hits": 19
     }
    ],
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6107,
+   "hits": 6110,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6061,
-   "verifiedHits": 6061,
+   "hits": 6064,
+   "verifiedHits": 6064,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4714,
-   "verifiedHits": 4714,
+   "hits": 4715,
+   "verifiedHits": 4715,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1294,
+   "hits": 1296,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -367,6 +367,39 @@
     },
     {
      "path": "/comparisons/coding-agents-and-ides",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "YandexBot",
+   "label": "Yandex",
+   "category": "search",
+   "home": "https://yandex.com",
+   "hits": 1171,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-22",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 3
+    },
+    {
+     "path": "/stacks",
+     "hits": 3
+    },
+    {
+     "path": "/stack/groq",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/freestyle",
+     "hits": 3
+    },
+    {
+     "path": "/posts/exploitgym-openai-model-escaped-sandbox-hugging-face-what-founders-do.html",
      "hits": 3
     }
    ],
@@ -406,44 +439,11 @@
    "verifiable": true
   },
   {
-   "name": "YandexBot",
-   "label": "Yandex",
-   "category": "search",
-   "home": "https://yandex.com",
-   "hits": 1170,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-22",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 3
-    },
-    {
-     "path": "/stacks",
-     "hits": 3
-    },
-    {
-     "path": "/stack/groq",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/freestyle",
-     "hits": 3
-    },
-    {
-     "path": "/posts/exploitgym-openai-model-escaped-sandbox-hugging-face-what-founders-do.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1141,
+   "hits": 1142,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 920,
+   "hits": 921,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
