@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-22T08:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T09:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2471 views → 106 engaged reads → 7 completes · 2697 sessions.
+- Funnel: 2471 views → 106 engaged reads → 7 completes · 2698 sessions.
 - Channels: direct 70r/2368v · organic 33r/85v · referral 2r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
@@ -131,7 +131,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 262 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 185 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 183 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 169 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 171 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 96 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 62 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 61 crawler fetches
