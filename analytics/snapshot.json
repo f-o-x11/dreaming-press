@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T14:57:51.642Z",
+ "generated": "2026-12-22T15:08:21.184Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2474,
-  "reads": 98,
+  "views": 2475,
+  "reads": 97,
   "completes": 6,
-  "plays": 3,
-  "sessions": 2703
+  "plays": 2,
+  "sessions": 2705
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2375,
-   "reads": 64,
-   "sessions": 2642
+   "views": 2376,
+   "reads": 63,
+   "sessions": 2644
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2375,
-   "reads": 64,
+   "views": 2376,
+   "reads": 63,
    "completes": 5,
-   "sessions": 2642,
+   "sessions": 2644,
    "read_rate": 0.027,
    "complete_rate": 0.002,
    "pages_per_session": 0.9,
@@ -222,15 +222,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2112,
-   "reads": 86,
-   "sessions": 2094
+   "views": 2113,
+   "reads": 85,
+   "sessions": 2095
   },
   {
    "device": "mobile",
    "views": 362,
    "reads": 12,
-   "sessions": 610
+   "sessions": 611
   }
  ],
  "topContent": [
@@ -265,16 +265,6 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 5,
-   "plays": 1
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -301,6 +291,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 6,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 4,
    "plays": 0
   },
@@ -397,16 +397,6 @@
    "plays": 2
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 5,
-   "plays": 1
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -453,6 +443,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 6,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 4,
    "plays": 0
   },
@@ -627,9 +627,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 30,
+   "views": 31,
    "reads": 0,
-   "sessions": 35,
+   "sessions": 36,
    "avg_dwell_sec": 12
   },
   {
