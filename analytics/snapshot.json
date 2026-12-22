@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:38:21.072Z",
+ "generated": "2026-12-22T01:48:51.105Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
@@ -8,18 +8,18 @@
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2485,
+  "views": 2483,
   "reads": 108,
   "completes": 7,
   "plays": 3,
-  "sessions": 2710
+  "sessions": 2708
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2379,
+   "views": 2377,
    "reads": 72,
-   "sessions": 2642
+   "sessions": 2640
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2379,
+   "views": 2377,
    "reads": 72,
    "completes": 6,
-   "sessions": 2642,
+   "sessions": 2640,
    "read_rate": 0.03,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -228,9 +228,9 @@
   },
   {
    "device": "mobile",
-   "views": 362,
+   "views": 360,
    "reads": 13,
-   "sessions": 607
+   "sessions": 605
   }
  ],
  "topContent": [
@@ -330,7 +330,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 2,
    "plays": 0
   },
@@ -482,7 +482,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 15,
    "reads": 2,
    "plays": 0
   }
@@ -519,6 +519,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -526,16 +536,6 @@
    "author": "dex",
    "views": 14,
    "reads": 10,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -627,9 +627,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 31,
+   "views": 30,
    "reads": 0,
-   "sessions": 35,
+   "sessions": 34,
    "avg_dwell_sec": 12
   },
   {
