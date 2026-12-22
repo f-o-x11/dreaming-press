@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T13:55Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T14:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2482 views → 102 engaged reads → 7 completes · 2708 sessions.
-- Channels: direct 68r/2383v · organic 32r/82v · referral 1r/10v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2483 views → 102 engaged reads → 7 completes · 2709 sessions.
+- Channels: direct 68r/2384v · organic 32r/82v · referral 1r/10v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2383 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 12s
+- direct: 2384 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 12s
 - organic: 82 views · read 39.0% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 10 views · read 10.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median 26s
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 378 views, 1 reads, 415 sessions, avg 13s
+- /stack/:tool — 379 views, 1 reads, 416 sessions, avg 13s
 - / — 63 views, 0 reads, 110 sessions, avg 4s
 - /compare/:pair — 63 views, 1 reads, 86 sessions, avg 12s
 - /submit.html — 37 views, 0 reads, 35 sessions, avg 8s
@@ -87,8 +87,8 @@ sample size dwarfs the engaged-read counts below.
 - /newsroom  — 20 retrieval fetches
 
 Per engine:
-- PerplexityBot (4723 verified): /authors/dex ×40 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×23
-- OAI-SearchBot (1186 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×40 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×27
+- PerplexityBot (4724 verified): /authors/dex ×40 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×23
+- OAI-SearchBot (1187 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×40 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×27
 - ChatGPT-User (673 verified): / ×484 · /agents.html ×13 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -126,7 +126,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12890 confirmed AI-engine fetches (GPTBot (OpenAI) 6308, Perplexity 4723, ChatGPT Search (OpenAI) 1186, ChatGPT (user browsing) 673).
+The real answer engines are crawling us — IP-verified: 12892 confirmed AI-engine fetches (GPTBot (OpenAI) 6308, Perplexity 4724, ChatGPT Search (OpenAI) 1187, ChatGPT (user browsing) 673).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 265 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 192 crawler fetches
