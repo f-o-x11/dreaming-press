@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T17:12Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T17:23Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2475 views → 92 engaged reads → 6 completes · 2709 sessions.
-- Channels: direct 58r/2376v · organic 32r/81v · referral 1r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2478 views → 92 engaged reads → 6 completes · 2713 sessions.
+- Channels: direct 58r/2379v · organic 32r/81v · referral 1r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, youtube.com, f-cols, dash-range, nr-head.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2376 views · read 2.4% · complete 0.2% · 0.9 pages/session · median 12s
+- direct: 2379 views · read 2.4% · complete 0.2% · 0.9 pages/session · median 12s
 - organic: 81 views · read 39.5% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 11 views · read 9.1% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median 26s
@@ -136,7 +136,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 66 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 62 crawler fetches
 - /tools  — 50 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 44 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 48 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 35 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 27 crawler fetches
 - /posts/berkeley-function-calling-leaderboard-bfcl-v4.html  — 25 crawler fetches
