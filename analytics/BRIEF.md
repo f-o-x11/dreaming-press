@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T09:56Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T10:06Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2477 views → 106 engaged reads → 7 completes · 2704 sessions.
-- Channels: direct 70r/2375v · organic 33r/84v · referral 2r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2480 views → 107 engaged reads → 7 completes · 2707 sessions.
+- Channels: direct 70r/2377v · organic 34r/85v · referral 2r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2375 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 12s
-- organic: 84 views · read 39.3% · complete 1.2% · 1.09 pages/session · median ?s
+- direct: 2377 views · read 2.9% · complete 0.3% · 0.9 pages/session · median 12s
+- organic: 85 views · read 40.0% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 11 views · read 18.2% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median 26s
 INSIGHT: organic converts 14x better per view than direct, which is 96% of all views.
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 383 views, 1 reads, 420 sessions, avg 13s
-- /compare/:pair — 61 views, 0 reads, 84 sessions, avg 10s
+- /compare/:pair — 62 views, 1 reads, 85 sessions, avg 12s
 - / — 60 views, 0 reads, 107 sessions, avg 4s
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
 - /build — 35 views, 0 reads, 35 sessions
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 70h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 71h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -133,7 +133,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 183 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 174 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 96 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 63 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 64 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 61 crawler fetches
 - /tools  — 50 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 44 crawler fetches
