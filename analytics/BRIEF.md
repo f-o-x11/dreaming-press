@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T16:00Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T16:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2469 views → 94 engaged reads → 6 completes · 2702 sessions.
-- Channels: direct 59r/2368v · organic 33r/84v · referral 1r/10v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2471 views → 93 engaged reads → 6 completes · 2704 sessions.
+- Channels: direct 58r/2369v · organic 33r/84v · referral 1r/11v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, youtube.com, f-cols, dash-range, nr-head.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -23,9 +23,9 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2368 views · read 2.5% · complete 0.2% · 0.9 pages/session · median 12s
+- direct: 2369 views · read 2.4% · complete 0.2% · 0.9 pages/session · median 12s
 - organic: 84 views · read 39.3% · complete 1.2% · 1.09 pages/session · median ?s
-- referral: 10 views · read 10.0% · complete 0.0% · 1 pages/session · median ?s
+- referral: 11 views · read 9.1% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median 26s
 INSIGHT: organic converts 16x better per view than direct, which is 96% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 76h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 77h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
