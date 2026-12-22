@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T00:35:51.016Z",
+ "generated": "2026-12-22T00:46:20.854Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12759,
+ "verifiedAiHits": 12760,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 82644,
- "aiHits": 64954,
+ "totalHits": 82662,
+ "aiHits": 64959,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24724,
+   "hits": 24725,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6022,
+   "hits": 6023,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5918,
-   "verifiedHits": 5918,
+   "hits": 5929,
+   "verifiedHits": 5929,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -278,10 +278,10 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1636,
+   "hits": 1638,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/build",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 895,
+   "hits": 896,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -509,10 +509,10 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 685,
-   "verifiedHits": 652,
+   "hits": 686,
+   "verifiedHits": 653,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/",
@@ -524,7 +524,7 @@
     },
     {
      "path": "/about.html",
-     "hits": 10
+     "hits": 11
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -542,7 +542,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 520,
+   "hits": 521,
    "verifiedHits": 415,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
