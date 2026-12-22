@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T14:15:51.242Z",
+ "generated": "2026-12-22T14:26:21.216Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2483,
-  "reads": 102,
-  "completes": 7,
+  "views": 2480,
+  "reads": 98,
+  "completes": 6,
   "plays": 3,
-  "sessions": 2709
+  "sessions": 2708
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2384,
-   "reads": 68,
-   "sessions": 2648
+   "views": 2381,
+   "reads": 64,
+   "sessions": 2647
   },
   {
    "channel": "organic",
@@ -61,12 +61,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2384,
-   "reads": 68,
-   "completes": 6,
-   "sessions": 2648,
-   "read_rate": 0.029,
-   "complete_rate": 0.003,
+   "views": 2381,
+   "reads": 64,
+   "completes": 5,
+   "sessions": 2647,
+   "read_rate": 0.027,
+   "complete_rate": 0.002,
    "pages_per_session": 0.9,
    "median_dwell_sec": 12
   },
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2118,
-   "reads": 90,
-   "sessions": 2097
+   "views": 2115,
+   "reads": 86,
+   "sessions": 2096
   },
   {
    "device": "mobile",
@@ -242,26 +242,6 @@
    "author": "dex",
    "views": 12,
    "reads": 8,
-   "plays": 0
-  },
-  {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 7,
-   "plays": 1
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
    "plays": 0
   },
   {
@@ -285,12 +265,32 @@
    "plays": 0
   },
   {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 5,
+   "plays": 1
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 17,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
    "reads": 4,
    "plays": 0
   },
@@ -402,8 +402,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 9,
-   "reads": 7,
+   "views": 7,
+   "reads": 5,
    "plays": 1
   },
   {
@@ -414,16 +414,6 @@
    "author": "dex",
    "views": 12,
    "reads": 8,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
    "plays": 0
   },
   {
@@ -443,6 +433,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 17,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
    "reads": 4,
    "plays": 0
   },
@@ -549,16 +549,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
-   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-24gb-vram-december-2026",
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
    "section": "stack",
@@ -579,22 +569,32 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 9,
-   "reads": 7,
-   "plays": 1
+   "reads": 5,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
+   "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 4,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 379,
+   "views": 380,
    "reads": 1,
-   "sessions": 416,
+   "sessions": 417,
    "avg_dwell_sec": 13
   },
   {
