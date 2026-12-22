@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-22T10:17:06.538Z",
+ "generated": "2026-12-22T10:27:21.409Z",
  "windowDays": 14,
  "site": {
   "readersNow": 5,
   "todayReads": 1,
-  "avgTimeSec": 17,
+  "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2482,
+  "views": 2484,
   "reads": 107,
   "completes": 7,
   "plays": 3,
-  "sessions": 2709
+  "sessions": 2711
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2379,
+   "views": 2382,
    "reads": 70,
-   "sessions": 2644
+   "sessions": 2647
   },
   {
    "channel": "organic",
-   "views": 85,
+   "views": 84,
    "reads": 34,
-   "sessions": 78
+   "sessions": 77
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2379,
+   "views": 2382,
    "reads": 70,
    "completes": 6,
-   "sessions": 2644,
+   "sessions": 2647,
    "read_rate": 0.029,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 85,
+   "views": 84,
    "reads": 34,
    "completes": 1,
-   "sessions": 78,
-   "read_rate": 0.4,
+   "sessions": 77,
+   "read_rate": 0.405,
    "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2119,
+   "views": 2121,
    "reads": 94,
-   "sessions": 2099
+   "sessions": 2101
   },
   {
    "device": "mobile",
@@ -569,8 +569,8 @@
    "plays": 0
   },
   {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
@@ -579,22 +579,22 @@
    "plays": 0
   },
   {
-   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
-   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "slug": "one-skill-md-five-coding-agents-portability",
+   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 9,
-   "reads": 7,
-   "plays": 1
+   "views": 10,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 383,
+   "views": 384,
    "reads": 1,
-   "sessions": 420,
+   "sessions": 421,
    "avg_dwell_sec": 13
   },
   {
@@ -634,9 +634,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 28,
+   "views": 29,
    "reads": 1,
-   "sessions": 31,
+   "sessions": 32,
    "avg_dwell_sec": 15
   },
   {
@@ -704,8 +704,8 @@
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 29,
-   "sessions": 29
+   "hits": 28,
+   "sessions": 28
   },
   {
    "ref": "https://search.brave.com/",
