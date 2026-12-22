@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-22T05:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T05:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,8 +55,8 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 381 views, 1 reads, 418 sessions, avg 13s
 - /compare/:pair — 61 views, 0 reads, 84 sessions, avg 10s
 - / — 59 views, 0 reads, 106 sessions, avg 4s
-- /build — 36 views, 0 reads, 36 sessions
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
+- /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 30 views, 0 reads, 34 sessions, avg 12s
 - /alternatives/:tool — 28 views, 1 reads, 31 sessions, avg 15s
 - /agents.html — 24 views, 0 reads, 23 sessions, avg 11s
@@ -104,7 +104,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 65h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 66h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -130,7 +130,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 12809 confirmed AI-engine fetches (GPTBot (OpenAI) 6292, Perplexity 4696, ChatGPT Search (OpenAI) 1160, ChatGPT (user browsing) 661).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 258 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 182 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 183 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 181 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 163 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 94 crawler fetches
