@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T11:50:51.343Z",
+ "generated": "2026-12-22T12:01:21.328Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2485,
+  "views": 2486,
   "reads": 107,
   "completes": 7,
   "plays": 3,
-  "sessions": 2712
+  "sessions": 2713
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2383,
+   "views": 2384,
    "reads": 70,
-   "sessions": 2648
+   "sessions": 2649
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2383,
+   "views": 2384,
    "reads": 70,
    "completes": 6,
-   "sessions": 2648,
+   "sessions": 2649,
    "read_rate": 0.029,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2120,
+   "views": 2121,
    "reads": 94,
-   "sessions": 2100
+   "sessions": 2101
   },
   {
    "device": "mobile",
@@ -549,6 +549,16 @@
    "plays": 0
   },
   {
+   "slug": "one-skill-md-five-coding-agents-portability",
+   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -577,31 +587,21 @@
    "views": 10,
    "reads": 0,
    "plays": 0
-  },
-  {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 382,
+   "views": 381,
    "reads": 1,
-   "sessions": 419,
+   "sessions": 418,
    "avg_dwell_sec": 13
   },
   {
    "path": "/compare/:pair",
-   "views": 62,
+   "views": 63,
    "reads": 1,
-   "sessions": 85,
+   "sessions": 86,
    "avg_dwell_sec": 12
   },
   {
