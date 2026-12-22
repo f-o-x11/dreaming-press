@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-22T00:25:41.211Z",
+ "generated": "2026-12-22T00:35:51.313Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 0,
-  "avgTimeSec": 2,
+  "avgTimeSec": 5,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2479,
-  "reads": 109,
+  "views": 2481,
+  "reads": 108,
   "completes": 7,
   "plays": 3,
-  "sessions": 2704
+  "sessions": 2706
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2374,
+   "views": 2377,
    "reads": 72,
-   "sessions": 2636
+   "sessions": 2639
   },
   {
    "channel": "organic",
-   "views": 85,
-   "reads": 34,
-   "sessions": 78
+   "views": 84,
+   "reads": 33,
+   "sessions": 77
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2374,
+   "views": 2377,
    "reads": 72,
    "completes": 6,
-   "sessions": 2636,
+   "sessions": 2639,
    "read_rate": 0.03,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 85,
-   "reads": 34,
+   "views": 84,
+   "reads": 33,
    "completes": 1,
-   "sessions": 78,
-   "read_rate": 0.4,
+   "sessions": 77,
+   "read_rate": 0.393,
    "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -222,15 +222,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2118,
+   "views": 2121,
    "reads": 95,
-   "sessions": 2099
+   "sessions": 2102
   },
   {
    "device": "mobile",
-   "views": 361,
-   "reads": 14,
-   "sessions": 606
+   "views": 360,
+   "reads": 13,
+   "sessions": 605
   }
  ],
  "topContent": [
@@ -325,16 +325,6 @@
    "plays": 0
   },
   {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -381,6 +371,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "agno-vs-langgraph-vs-crewai",
+   "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   }
@@ -477,13 +477,13 @@
    "plays": 0
   },
   {
-   "slug": "opencode-vs-claude-code",
-   "title": "OpenCode vs Claude Code: You're Comparing a Harness to a Product",
-   "section": "wire",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 4,
-   "reads": 3,
+   "views": 14,
+   "reads": 2,
    "plays": 0
   }
  ],
@@ -699,8 +699,8 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 37,
-   "sessions": 17
+   "hits": 35,
+   "sessions": 16
   },
   {
    "ref": "https://www.google.com/",
