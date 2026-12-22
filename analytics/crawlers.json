@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T21:42:50.948Z",
+ "generated": "2026-12-22T21:53:20.886Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12999,
+ "verifiedAiHits": 13002,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 86872,
- "aiHits": 68195,
+ "totalHits": 86924,
+ "aiHits": 68237,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 26025,
+   "hits": 26060,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6258,
-   "verifiedHits": 6258,
+   "hits": 6262,
+   "verifiedHits": 6262,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6232,
+   "hits": 6236,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4770,
-   "verifiedHits": 4770,
+   "hits": 4771,
+   "verifiedHits": 4771,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -311,18 +311,18 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1607,
+   "hits": 1609,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 190
+     "hits": 191
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 158
+     "hits": 159
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -377,7 +377,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1216,
+   "hits": 1218,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1213,
-   "verifiedHits": 1213,
+   "hits": 1214,
+   "verifiedHits": 1214,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 970,
+   "hits": 971,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 726,
-   "verifiedHits": 693,
+   "hits": 727,
+   "verifiedHits": 694,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/",
-     "hits": 497
+     "hits": 498
     },
     {
      "path": "/agents.html",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 276,
+   "hits": 277,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
