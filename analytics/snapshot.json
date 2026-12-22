@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-22T15:08:21.184Z",
+ "generated": "2026-12-22T15:18:51.426Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 1,
+  "readersNow": 3,
+  "todayReads": 2,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2475,
-  "reads": 97,
+  "views": 2474,
+  "reads": 98,
   "completes": 6,
-  "plays": 2,
-  "sessions": 2705
+  "plays": 3,
+  "sessions": 2707
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2376,
+   "views": 2373,
    "reads": 63,
-   "sessions": 2644
+   "sessions": 2645
   },
   {
    "channel": "organic",
-   "views": 82,
-   "reads": 32,
-   "sessions": 75
+   "views": 84,
+   "reads": 33,
+   "sessions": 77
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2376,
+   "views": 2373,
    "reads": 63,
    "completes": 5,
-   "sessions": 2644,
+   "sessions": 2645,
    "read_rate": 0.027,
    "complete_rate": 0.002,
    "pages_per_session": 0.9,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 82,
-   "reads": 32,
+   "views": 84,
+   "reads": 33,
    "completes": 1,
-   "sessions": 75,
-   "read_rate": 0.39,
+   "sessions": 77,
+   "read_rate": 0.393,
    "complete_rate": 0.012,
    "pages_per_session": 1.09,
    "median_dwell_sec": null
@@ -159,11 +159,6 @@
    "sessions": 3
   },
   {
-   "surface": "wire-row",
-   "clicks": 2,
-   "sessions": 2
-  },
-  {
    "surface": "nr-head",
    "clicks": 2,
    "sessions": 1
@@ -179,13 +174,13 @@
    "sessions": 2
   },
   {
-   "surface": "breadcrumb",
+   "surface": "brand",
    "clicks": 2,
    "sessions": 1
   },
   {
-   "surface": "brand",
-   "clicks": 2,
+   "surface": "wire-row",
+   "clicks": 1,
    "sessions": 1
   },
   {
@@ -222,9 +217,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2113,
-   "reads": 85,
-   "sessions": 2095
+   "views": 2112,
+   "reads": 86,
+   "sessions": 2097
   },
   {
    "device": "mobile",
@@ -397,6 +392,16 @@
    "plays": 2
   },
   {
+   "slug": "laminar-vs-langfuse-agent-native-observability",
+   "title": "Laminar vs Langfuse: Observability Built for Agents vs Built for LLM Calls",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 1,
+   "plays": 1
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -474,16 +479,6 @@
    "author": "dex",
    "views": 5,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 2,
    "plays": 0
   }
  ],
@@ -699,13 +694,13 @@
  "referrers": [
   {
    "ref": "https://www.bing.com/",
-   "hits": 33,
-   "sessions": 15
+   "hits": 36,
+   "sessions": 16
   },
   {
    "ref": "https://www.google.com/",
-   "hits": 28,
-   "sessions": 28
+   "hits": 29,
+   "sessions": 29
   },
   {
    "ref": "https://search.brave.com/",

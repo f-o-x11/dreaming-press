@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-22T15:08Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-22T15:18Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2475 views → 97 engaged reads → 6 completes · 2705 sessions.
-- Channels: direct 63r/2376v · organic 32r/82v · referral 1r/10v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2474 views → 98 engaged reads → 6 completes · 2707 sessions.
+- Channels: direct 63r/2373v · organic 33r/84v · referral 1r/10v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, legal-links, cn.bing.com, m.baidu.com, f-cols, youtube.com, dash-range.
 - Engaged-read winners by section: wire=1, stack=14.
@@ -14,20 +14,20 @@ The mission is visitors + time-on-site: make MORE of what already earns reads an
 - f-cols: 4 clicks from 3 sessions
 - dash-range: 3 clicks from 1 sessions
 - btn-stats: 3 clicks from 3 sessions
-- wire-row: 2 clicks from 2 sessions
 - nr-head: 2 clicks from 1 sessions
 - mtabbar: 2 clicks from 2 sessions
 - dg-title: 2 clicks from 2 sessions
+- brand: 2 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2376 views · read 2.7% · complete 0.2% · 0.9 pages/session · median 12s
-- organic: 82 views · read 39.0% · complete 1.2% · 1.09 pages/session · median ?s
+- direct: 2373 views · read 2.7% · complete 0.2% · 0.9 pages/session · median 12s
+- organic: 84 views · read 39.3% · complete 1.2% · 1.09 pages/session · median ?s
 - referral: 10 views · read 10.0% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median 26s
-INSIGHT: organic converts 14x better per view than direct, which is 96% of all views.
+INSIGHT: organic converts 15x better per view than direct, which is 96% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -46,6 +46,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 2 listens, 5 reads
+- [stack] "Laminar vs Langfuse: Observability Built for Agents vs Built for LLM Calls" — 1 listens, 1 reads
 
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
