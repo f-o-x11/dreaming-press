@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T18:04:50.921Z",
+ "generated": "2026-12-22T18:15:21.085Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12939,
+ "verifiedAiHits": 12947,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 86358,
- "aiHits": 67863,
+ "totalHits": 86379,
+ "aiHits": 67882,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25879,
+   "hits": 25883,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6208,
-   "verifiedHits": 6208,
+   "hits": 6209,
+   "verifiedHits": 6209,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -165,7 +165,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 32
+     "hits": 33
     },
     {
      "path": "/posts/berkeley-function-calling-leaderboard-bfcl-v4.html",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6174,
+   "hits": 6175,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4742,
-   "verifiedHits": 4742,
+   "hits": 4750,
+   "verifiedHits": 4750,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1568,
+   "hits": 1572,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -322,7 +322,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 157
+     "hits": 158
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -575,18 +575,22 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 258,
+   "hits": 261,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
     {
      "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
-     "hits": 8
+     "hits": 9
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 5
+    },
+    {
+     "path": "/posts/qwen3-embedding-vs-embeddinggemma-vs-bge-m3.html",
+     "hits": 4
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 4
-    },
-    {
-     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
      "hits": 4
     }
    ],
