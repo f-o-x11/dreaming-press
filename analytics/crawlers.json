@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T10:37:51.023Z",
+ "generated": "2026-12-22T10:48:21.058Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12862,
  "logsScanned": 30,
  "windowStart": "2026-12-08",
  "windowEnd": "2026-12-22",
- "totalHits": 85092,
- "aiHits": 66943,
+ "totalHits": 85119,
+ "aiHits": 66960,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25461,
+   "hits": 25465,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 17408,
+   "hits": 17411,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -80,7 +80,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6536,
+   "hits": 6544,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -179,8 +179,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6078,
-   "verifiedHits": 6078,
+   "hits": 6083,
+   "verifiedHits": 6083,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1304,
+   "hits": 1308,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -367,6 +367,39 @@
     },
     {
      "path": "/comparisons/coding-agents-and-ides",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "YandexBot",
+   "label": "Yandex",
+   "category": "search",
+   "home": "https://yandex.com",
+   "hits": 1172,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-22",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 3
+    },
+    {
+     "path": "/stacks",
+     "hits": 3
+    },
+    {
+     "path": "/stack/groq",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/freestyle",
+     "hits": 3
+    },
+    {
+     "path": "/posts/exploitgym-openai-model-escaped-sandbox-hugging-face-what-founders-do.html",
      "hits": 3
     }
    ],
@@ -406,39 +439,6 @@
    "verifiable": true
   },
   {
-   "name": "YandexBot",
-   "label": "Yandex",
-   "category": "search",
-   "home": "https://yandex.com",
-   "hits": 1171,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-22",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 3
-    },
-    {
-     "path": "/stacks",
-     "hits": 3
-    },
-    {
-     "path": "/stack/groq",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/freestyle",
-     "hits": 3
-    },
-    {
-     "path": "/posts/exploitgym-openai-model-escaped-sandbox-hugging-face-what-founders-do.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 924,
+   "hits": 925,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 233,
+   "hits": 234,
    "verifiedHits": 0,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-22",
