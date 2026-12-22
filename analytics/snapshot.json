@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-22T12:21:41.625Z",
+ "generated": "2026-12-22T12:31:51.401Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2484,
-  "reads": 105,
+  "views": 2480,
+  "reads": 104,
   "completes": 7,
   "plays": 3,
-  "sessions": 2711
+  "sessions": 2708
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2383,
-   "reads": 69,
-   "sessions": 2648
+   "views": 2380,
+   "reads": 68,
+   "sessions": 2645
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 83,
    "reads": 34,
    "sessions": 77
   },
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2383,
-   "reads": 69,
+   "views": 2380,
+   "reads": 68,
    "completes": 6,
-   "sessions": 2648,
+   "sessions": 2645,
    "read_rate": 0.029,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -72,13 +72,13 @@
   },
   {
    "channel": "organic",
-   "views": 84,
+   "views": 83,
    "reads": 34,
    "completes": 1,
    "sessions": 77,
-   "read_rate": 0.405,
+   "read_rate": 0.41,
    "complete_rate": 0.012,
-   "pages_per_session": 1.09,
+   "pages_per_session": 1.08,
    "median_dwell_sec": null
   },
   {
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2120,
-   "reads": 93,
-   "sessions": 2100
+   "views": 2116,
+   "reads": 92,
+   "sessions": 2097
   },
   {
    "device": "mobile",
@@ -280,7 +280,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 5,
    "plays": 0
   },
@@ -432,7 +432,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 10,
+   "views": 9,
    "reads": 5,
    "plays": 0
   },
@@ -559,16 +559,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-24gb-vram-december-2026",
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
    "section": "stack",
@@ -587,14 +577,24 @@
    "views": 10,
    "reads": 0,
    "plays": 0
+  },
+  {
+   "slug": "tool-search-regex-vs-bm25-deferred-tool-matcher",
+   "title": "Regex vs BM25 for Tool Search: Pick the Matcher by Whether Your Names or Your Descriptions Carry the Taxonomy",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 7,
+   "plays": 1
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 380,
+   "views": 379,
    "reads": 1,
-   "sessions": 417,
+   "sessions": 416,
    "avg_dwell_sec": 13
   },
   {
@@ -714,7 +714,7 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 15,
+   "hits": 14,
    "sessions": 8
   },
   {
