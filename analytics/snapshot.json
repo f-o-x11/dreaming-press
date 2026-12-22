@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-22T12:11:31.381Z",
+ "generated": "2026-12-22T12:21:41.625Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 8
  },
  "funnel": {
-  "views": 2485,
-  "reads": 106,
+  "views": 2484,
+  "reads": 105,
   "completes": 7,
   "plays": 3,
-  "sessions": 2712
+  "sessions": 2711
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2384,
-   "reads": 70,
-   "sessions": 2649
+   "views": 2383,
+   "reads": 69,
+   "sessions": 2648
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2384,
-   "reads": 70,
+   "views": 2383,
+   "reads": 69,
    "completes": 6,
-   "sessions": 2649,
+   "sessions": 2648,
    "read_rate": 0.029,
    "complete_rate": 0.003,
    "pages_per_session": 0.9,
@@ -222,9 +222,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2121,
-   "reads": 94,
-   "sessions": 2101
+   "views": 2120,
+   "reads": 93,
+   "sessions": 2100
   },
   {
    "device": "mobile",
@@ -255,16 +255,6 @@
    "plays": 1
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -283,6 +273,16 @@
    "views": 27,
    "reads": 5,
    "plays": 2
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
+   "plays": 0
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -417,16 +417,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "how-to-write-agent-tool-descriptions-that-cut-token-cost",
    "title": "How to Write Agent Tool Descriptions That Cut Token Cost Without Losing Accuracy",
    "section": "stack",
@@ -434,6 +424,16 @@
    "author": "dex",
    "views": 10,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -539,16 +539,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "one-skill-md-five-coding-agents-portability",
    "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
    "section": "stack",
@@ -566,6 +556,16 @@
    "author": "dex",
    "views": 10,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -592,9 +592,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 381,
+   "views": 380,
    "reads": 1,
-   "sessions": 418,
+   "sessions": 417,
    "avg_dwell_sec": 13
   },
   {
