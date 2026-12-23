@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T16:20:50.763Z",
+ "generated": "2026-12-23T16:31:20.821Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13371,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 86985,
- "aiHits": 68624,
+ "totalHits": 87007,
+ "aiHits": 68641,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25459,
+   "hits": 25472,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6277,
-   "verifiedHits": 6277,
+   "hits": 6278,
+   "verifiedHits": 6278,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2073,
+   "hits": 2076,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1708,
+   "hits": 1711,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 193
+     "hits": 194
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -330,7 +330,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 68
+     "hits": 69
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1294,
+   "hits": 1295,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
    "topPaths": [
+    {
+     "path": "/",
+     "hits": 3
+    },
     {
      "path": "/wire.html",
      "hits": 3
@@ -363,10 +367,6 @@
     },
     {
      "path": "/stack/groq",
-     "hits": 3
-    },
-    {
-     "path": "/posts/exploitgym-openai-model-escaped-sandbox-hugging-face-what-founders-do.html",
      "hits": 3
     }
    ],
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 993,
+   "hits": 994,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
