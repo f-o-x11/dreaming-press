@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:39:30.746Z",
+ "generated": "2026-12-23T10:49:50.907Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
@@ -621,18 +621,18 @@
    "avg_dwell_sec": null
   },
   {
+   "path": "/best/:cat",
+   "views": 31,
+   "reads": 0,
+   "sessions": 36,
+   "avg_dwell_sec": 12
+  },
+  {
    "path": "/alternatives/:tool",
    "views": 30,
    "reads": 1,
    "sessions": 36,
    "avg_dwell_sec": 15
-  },
-  {
-   "path": "/best/:cat",
-   "views": 30,
-   "reads": 0,
-   "sessions": 35,
-   "avg_dwell_sec": 12
   },
   {
    "path": "/agents.html",
@@ -656,18 +656,18 @@
    "avg_dwell_sec": 12
   },
   {
-   "path": "/apps",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 4
-  },
-  {
    "path": "/topics/:topic",
    "views": 6,
    "reads": 0,
    "sessions": 6,
    "avg_dwell_sec": 3
+  },
+  {
+   "path": "/apps",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": 4
   },
   {
    "path": "/authors/wire-desk",

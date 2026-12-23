@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-23T10:39Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T10:49Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,8 +55,8 @@ so what these earn from humans is the other half of the picture.
 - / — 64 views, 0 reads, 112 sessions, avg 4s
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
 - /build — 33 views, 0 reads, 33 sessions
+- /best/:cat — 31 views, 0 reads, 36 sessions, avg 12s
 - /alternatives/:tool — 30 views, 1 reads, 36 sessions, avg 15s
-- /best/:cat — 30 views, 0 reads, 35 sessions, avg 12s
 - /agents.html — 22 views, 0 reads, 21 sessions, avg 10s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /comparisons  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5110 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
+- PerplexityBot (5112 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
 - OAI-SearchBot (1172 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×23
 - ChatGPT-User (676 verified): / ×481 · /agents.html ×14 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -125,20 +125,20 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13296 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5110, ChatGPT Search (OpenAI) 1172, ChatGPT (user browsing) 676).
+The real answer engines are crawling us — IP-verified: 13298 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5112, ChatGPT Search (OpenAI) 1172, ChatGPT (user browsing) 676).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 244 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 217 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 187 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 173 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 175 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 114 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 67 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 68 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
 - /tools  — 46 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 44 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 27 crawler fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 26 crawler fetches
+- /posts/berkeley-function-calling-leaderboard-bfcl-v4.html  — 25 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
