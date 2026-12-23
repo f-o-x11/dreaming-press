@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-23T12:12Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T12:23Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -86,8 +86,8 @@ sample size dwarfs the engaged-read counts below.
 - /comparisons  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5122 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
-- OAI-SearchBot (1176 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×24
+- PerplexityBot (5124 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
+- OAI-SearchBot (1177 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×24
 - ChatGPT-User (678 verified): / ×483 · /agents.html ×14 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (97h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13314 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5122, ChatGPT Search (OpenAI) 1176, ChatGPT (user browsing) 678).
+The real answer engines are crawling us — IP-verified: 13317 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5124, ChatGPT Search (OpenAI) 1177, ChatGPT (user browsing) 678).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 246 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 219 crawler fetches
