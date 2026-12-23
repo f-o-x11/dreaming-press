@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T08:15:06.429Z",
+ "generated": "2026-12-23T08:25:30.641Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13255,
+ "verifiedAiHits": 13258,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 84995,
- "aiHits": 67182,
+ "totalHits": 85033,
+ "aiHits": 67203,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24969,
+   "hits": 24982,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6197,
+   "hits": 6201,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6102,
-   "verifiedHits": 6102,
+   "hits": 6111,
+   "verifiedHits": 6111,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1252,
+   "hits": 1253,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1148,
+   "hits": 1155,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 964,
+   "hits": 965,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -499,7 +499,7 @@
     },
     {
      "path": "/tags/howto",
-     "hits": 4
+     "hits": 5
     }
    ],
    "verifiable": false
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 701,
-   "verifiedHits": 669,
+   "hits": 704,
+   "verifiedHits": 672,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -520,11 +520,11 @@
     },
     {
      "path": "/about.html",
-     "hits": 12
+     "hits": 13
     },
     {
      "path": "/agents.html",
-     "hits": 12
+     "hits": 13
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
