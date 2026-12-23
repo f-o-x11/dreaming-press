@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T07:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T08:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2504 views → 86 engaged reads → 6 completes · 2767 sessions.
+- Funnel: 2504 views → 86 engaged reads → 6 completes · 2770 sessions.
 - Channels: direct 51r/2402v · organic 32r/83v · referral 2r/12v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 380 views, 1 reads, 418 sessions, avg 13s
+- /stack/:tool — 380 views, 1 reads, 420 sessions, avg 13s
 - /compare/:pair — 68 views, 1 reads, 91 sessions, avg 12s
 - / — 63 views, 0 reads, 110 sessions, avg 4s
 - /submit.html — 37 views, 0 reads, 35 sessions, avg 8s
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 - /comparisons  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5095 verified): /authors/dex ×40 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×24
+- PerplexityBot (5096 verified): /authors/dex ×40 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×24
 - OAI-SearchBot (1157 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×23
 - ChatGPT-User (668 verified): / ×478 · /about.html ×12 · /agents.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -126,9 +126,9 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13251 confirmed AI-engine fetches (GPTBot (OpenAI) 6331, Perplexity 5095, ChatGPT Search (OpenAI) 1157, ChatGPT (user browsing) 668).
+The real answer engines are crawling us — IP-verified: 13252 confirmed AI-engine fetches (GPTBot (OpenAI) 6331, Perplexity 5096, ChatGPT Search (OpenAI) 1157, ChatGPT (user browsing) 668).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 244 crawler fetches
+- /build  — 240 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 213 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 186 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 172 crawler fetches
