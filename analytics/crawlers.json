@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T10:18:50.498Z",
+ "generated": "2026-12-23T10:29:00.504Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13291,
+ "verifiedAiHits": 13292,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 85412,
- "aiHits": 67452,
+ "totalHits": 85434,
+ "aiHits": 67460,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25128,
+   "hits": 25133,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6141,
-   "verifiedHits": 6141,
+   "hits": 6144,
+   "verifiedHits": 6144,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -179,14 +179,14 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5684,
+   "hits": 5687,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/comparisons",
-     "hits": 27
+     "hits": 28
     },
     {
      "path": "/wire.html",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2002,
+   "hits": 2004,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1654,
+   "hits": 1655,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1262,
+   "hits": 1265,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1186,
+   "hits": 1189,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 710,
-   "verifiedHits": 675,
+   "hits": 711,
+   "verifiedHits": 676,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -519,11 +519,11 @@
      "hits": 481
     },
     {
-     "path": "/about.html",
-     "hits": 13
+     "path": "/agents.html",
+     "hits": 14
     },
     {
-     "path": "/agents.html",
+     "path": "/about.html",
      "hits": 13
     },
     {
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 324,
+   "hits": 325,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
