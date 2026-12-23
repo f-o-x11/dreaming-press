@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-23T23:36:50.837Z",
+ "generated": "2026-12-23T23:47:21.080Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 3,
   "todayReads": 3,
   "avgTimeSec": 13,
   "postsThisWeek": 7
  },
  "funnel": {
   "views": 2529,
-  "reads": 81,
+  "reads": 80,
   "completes": 7,
   "plays": 3,
-  "sessions": 2826
+  "sessions": 2827
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2437,
+   "views": 2438,
    "reads": 52,
-   "sessions": 2774
+   "sessions": 2776
   },
   {
    "channel": "organic",
-   "views": 75,
-   "reads": 26,
-   "sessions": 68
+   "views": 74,
+   "reads": 25,
+   "sessions": 67
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2437,
+   "views": 2438,
    "reads": 52,
    "completes": 6,
-   "sessions": 2774,
+   "sessions": 2776,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.88,
@@ -72,12 +72,12 @@
   },
   {
    "channel": "organic",
-   "views": 75,
-   "reads": 26,
+   "views": 74,
+   "reads": 25,
    "completes": 1,
-   "sessions": 68,
-   "read_rate": 0.347,
-   "complete_rate": 0.013,
+   "sessions": 67,
+   "read_rate": 0.338,
+   "complete_rate": 0.014,
    "pages_per_session": 1.1,
    "median_dwell_sec": null
   },
@@ -218,14 +218,14 @@
   {
    "device": "desktop",
    "views": 2185,
-   "reads": 71,
+   "reads": 70,
    "sessions": 2181
   },
   {
    "device": "mobile",
    "views": 344,
    "reads": 10,
-   "sessions": 646
+   "sessions": 647
   }
  ],
  "topContent": [
@@ -235,8 +235,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 8,
+   "views": 11,
+   "reads": 7,
    "plays": 0
   },
   {
@@ -407,8 +407,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 8,
+   "views": 11,
+   "reads": 7,
    "plays": 0
   },
   {
@@ -529,8 +529,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
-   "reads": 8,
+   "views": 11,
+   "reads": 7,
    "plays": 0
   },
   {
@@ -587,16 +587,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 384,
+   "views": 383,
    "reads": 1,
-   "sessions": 431,
+   "sessions": 430,
    "avg_dwell_sec": 12
   },
   {
    "path": "/compare/:pair",
-   "views": 73,
+   "views": 74,
    "reads": 1,
-   "sessions": 96,
+   "sessions": 97,
    "avg_dwell_sec": 12
   },
   {
@@ -709,8 +709,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 13,
-   "sessions": 7
+   "hits": 11,
+   "sessions": 6
   },
   {
    "ref": "https://cn.bing.com/",
