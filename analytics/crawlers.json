@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T11:51:50.592Z",
+ "generated": "2026-12-23T12:02:20.729Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13308,
+ "verifiedAiHits": 13310,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 85921,
- "aiHits": 67855,
+ "totalHits": 86161,
+ "aiHits": 68087,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25194,
+   "hits": 25202,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 17835,
+   "hits": 18054,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -61,15 +61,15 @@
      "hits": 19
     },
     {
+     "path": "/posts/2026-06-23-multi-lora-serving-lorax-vs-vllm-vs-sglang.html",
+     "hits": 19
+    },
+    {
+     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
+     "hits": 19
+    },
+    {
      "path": "/posts/2026-06-23-how-much-vram-to-serve-an-llm.html",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-03-17-night-shift-dispatch-the-quiet-hours.html",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-06-20-the-brief-life-of-a-frontier-model.html",
      "hits": 19
     }
    ],
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6172,
-   "verifiedHits": 6172,
+   "hits": 6177,
+   "verifiedHits": 6177,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5120,
-   "verifiedHits": 5120,
+   "hits": 5121,
+   "verifiedHits": 5121,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2018,
+   "hits": 2019,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1671,
+   "hits": 1673,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 187
+     "hits": 188
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1268,
+   "hits": 1269,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1195,
+   "hits": 1196,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1173,
-   "verifiedHits": 1173,
+   "hits": 1174,
+   "verifiedHits": 1174,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 333,
+   "hits": 334,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
