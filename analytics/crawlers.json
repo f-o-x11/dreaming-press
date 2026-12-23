@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T00:39:20.539Z",
+ "generated": "2026-12-23T00:49:50.510Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12874,
+ "verifiedAiHits": 12875,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 83074,
- "aiHits": 65720,
+ "totalHits": 83109,
+ "aiHits": 65746,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24465,
+   "hits": 24481,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6109,
+   "hits": 6116,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 5969,
-   "verifiedHits": 5969,
+   "hits": 5971,
+   "verifiedHits": 5971,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4745,
-   "verifiedHits": 4745,
+   "hits": 4746,
+   "verifiedHits": 4746,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,10 +245,10 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1844,
+   "hits": 1846,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/alternatives/cloudflare-agents",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1566,
+   "hits": 1567,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,10 +443,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1110,
+   "hits": 1114,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/build",
-     "hits": 11
+     "hits": 12
     },
     {
      "path": "/comparisons/coding-agents-and-ides",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 945,
+   "hits": 946,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -542,7 +542,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 476,
+   "hits": 477,
    "verifiedHits": 382,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
