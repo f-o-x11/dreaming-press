@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T22:24:20.915Z",
+ "generated": "2026-12-23T22:34:40.795Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13441,
+ "verifiedAiHits": 13442,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 88357,
- "aiHits": 69661,
+ "totalHits": 88373,
+ "aiHits": 69672,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25702,
+   "hits": 25703,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6399,
-   "verifiedHits": 6399,
+   "hits": 6400,
+   "verifiedHits": 6400,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1310,
+   "hits": 1311,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1255,
+   "hits": 1258,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1194,
-   "verifiedHits": 1194,
+   "hits": 1195,
+   "verifiedHits": 1195,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 379,
+   "hits": 380,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -589,15 +589,15 @@
      "hits": 9
     },
     {
+     "path": "/posts/north-mini-code-vs-devstral-small-2-vs-qwen3-coder-30b-one-gpu.html",
+     "hits": 6
+    },
+    {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
      "hits": 6
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 6
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 6
     }
    ],
@@ -641,7 +641,7 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 80,
+   "hits": 88,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-23",
@@ -652,7 +652,7 @@
     },
     {
      "path": "/posts/pi-minimal-coding-agent-harness.html",
-     "hits": 4
+     "hits": 6
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
