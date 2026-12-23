@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-23T16:51Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T17:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2500 views → 82 engaged reads → 6 completes · 2786 sessions.
-- Channels: direct 51r/2405v · organic 28r/78v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2501 views → 82 engaged reads → 6 completes · 2789 sessions.
+- Channels: direct 51r/2406v · organic 28r/78v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2405 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
+- direct: 2406 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
 - organic: 78 views · read 35.9% · complete 1.3% · 1.1 pages/session · median ?s
 - referral: 11 views · read 18.2% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 17x better per view than direct, which is 96% of all views.
@@ -56,7 +56,7 @@ so what these earn from humans is the other half of the picture.
 - /build — 33 views, 0 reads, 33 sessions
 - /submit.html — 33 views, 0 reads, 31 sessions, avg 8s
 - /best/:cat — 31 views, 0 reads, 36 sessions, avg 12s
-- /alternatives/:tool — 30 views, 1 reads, 38 sessions, avg 15s
+- /alternatives/:tool — 30 views, 1 reads, 40 sessions, avg 14s
 - /agents.html — 22 views, 0 reads, 21 sessions, avg 10s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
