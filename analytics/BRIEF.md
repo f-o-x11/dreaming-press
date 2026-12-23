@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T12:44Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T12:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2501 views → 84 engaged reads → 6 completes · 2777 sessions.
+- Funnel: 2501 views → 84 engaged reads → 6 completes · 2778 sessions.
 - Channels: direct 52r/2404v · organic 29r/79v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -52,7 +52,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 379 views, 1 reads, 420 sessions, avg 13s
 - /compare/:pair — 70 views, 1 reads, 93 sessions, avg 12s
-- / — 62 views, 0 reads, 110 sessions, avg 3s
+- / — 62 views, 0 reads, 111 sessions, avg 3s
 - /submit.html — 35 views, 0 reads, 33 sessions, avg 8s
 - /build — 33 views, 0 reads, 33 sessions
 - /best/:cat — 31 views, 0 reads, 36 sessions, avg 12s
@@ -107,9 +107,9 @@ hundreds — and from uncovered search demand below. This block returns on its o
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 13338 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5143, ChatGPT Search (OpenAI) 1178, ChatGPT (user browsing) 679).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 246 crawler fetches
+- /build  — 247 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 219 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 188 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 191 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 179 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 115 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 68 crawler fetches
@@ -118,7 +118,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 45 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 27 crawler fetches
-- /posts/berkeley-function-calling-leaderboard-bfcl-v4.html  — 25 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
