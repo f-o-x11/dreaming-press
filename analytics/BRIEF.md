@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T11:30Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T11:41Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2500 views → 84 engaged reads → 6 completes · 2771 sessions.
+- Funnel: 2500 views → 84 engaged reads → 6 completes · 2772 sessions.
 - Channels: direct 51r/2402v · organic 30r/80v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -56,7 +56,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
 - /build — 33 views, 0 reads, 33 sessions
 - /best/:cat — 31 views, 0 reads, 36 sessions, avg 12s
-- /alternatives/:tool — 29 views, 1 reads, 35 sessions, avg 15s
+- /alternatives/:tool — 30 views, 1 reads, 37 sessions, avg 15s
 - /agents.html — 22 views, 0 reads, 21 sessions, avg 10s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /comparisons  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5117 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
+- PerplexityBot (5118 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
 - OAI-SearchBot (1173 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×23
 - ChatGPT-User (677 verified): / ×482 · /agents.html ×14 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -102,35 +102,15 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 96h ago)
-Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
-confirmed by BOTH engines are listed first — two independent indexes agreeing is the
-closest thing to a volume signal we get without a paid keyword tool.
-- "ai agent security summit"  [google+bing+ddg]
-- "ai coding agents comparison"  [google+bing+ddg]
-- "cheapest gpu for gaming"  [google+bing+ddg]
-- "context engineering skill claude"  [google+bing+ddg]
-- "local llm reddit"  [google+bing+ddg]
-- "vibe coding meaning"  [google+bing+ddg]
-- "vibe coding meme"  [google+bing+ddg]
-- "vibe coding reddit"  [google+bing+ddg]
-- "agent memory databricks"  [google+bing]
-- "agent memory skill"  [bing+ddg]
-- "ai agent framework latest news"  [bing+ddg]
-- "ai agent framework release update"  [bing+ddg]
-- "ai agent security incident breach 2026"  [bing+ddg]
-- "ai agent security testing"  [bing+ddg]
-ACTION: these are titles waiting to be written. Pick one that also matches a winning
-format above (comparison / how-to / news) and answer it literally — the phrase IS the
-search intent, so put the answer in the first screen and use the phrasing in the H1.
+- Search-demand signal STALE (96h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13305 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5117, ChatGPT Search (OpenAI) 1173, ChatGPT (user browsing) 677).
+The real answer engines are crawling us — IP-verified: 13306 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5118, ChatGPT Search (OpenAI) 1173, ChatGPT (user browsing) 677).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 244 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 218 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 219 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 187 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 178 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 179 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 114 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 68 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
