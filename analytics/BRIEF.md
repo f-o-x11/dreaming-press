@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T18:15Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T18:25Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2510 views → 81 engaged reads → 6 completes · 2799 sessions.
+- Funnel: 2510 views → 81 engaged reads → 6 completes · 2798 sessions.
 - Channels: direct 51r/2416v · organic 27r/77v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 385 views, 1 reads, 429 sessions, avg 12s
+- /stack/:tool — 384 views, 1 reads, 428 sessions, avg 12s
 - /compare/:pair — 71 views, 1 reads, 94 sessions, avg 12s
 - / — 64 views, 0 reads, 114 sessions, avg 4s
 - /build — 33 views, 0 reads, 33 sessions
@@ -115,7 +115,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 71 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 63 crawler fetches
 - /tools  — 49 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 45 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 46 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 27 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches

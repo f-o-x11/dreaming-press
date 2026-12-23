@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T18:15:05.829Z",
+ "generated": "2026-12-23T18:25:30.635Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13382,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 87258,
- "aiHits": 68793,
+ "totalHits": 87275,
+ "aiHits": 68795,
  "aiEngines": 16,
  "bots": [
   {
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6306,
-   "verifiedHits": 6306,
+   "hits": 6316,
+   "verifiedHits": 6316,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2104,
+   "hits": 2106,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1301,
+   "hits": 1302,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -367,6 +367,39 @@
     },
     {
      "path": "/stack/groq",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Sogou",
+   "label": "Sogou",
+   "category": "search",
+   "home": "https://www.sogou.com",
+   "hits": 1233,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 17
+    },
+    {
+     "path": "/build",
+     "hits": 12
+    },
+    {
+     "path": "/topics/rag-retrieval",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 3
+    },
+    {
+     "path": "/comparisons/coding-agents-and-ides",
      "hits": 3
     }
    ],
@@ -400,39 +433,6 @@
     },
     {
      "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Sogou",
-   "label": "Sogou",
-   "category": "search",
-   "home": "https://www.sogou.com",
-   "hits": 1231,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 17
-    },
-    {
-     "path": "/build",
-     "hits": 12
-    },
-    {
-     "path": "/topics/rag-retrieval",
-     "hits": 3
-    },
-    {
-     "path": "/tools",
-     "hits": 3
-    },
-    {
-     "path": "/comparisons/coding-agents-and-ides",
      "hits": 3
     }
    ],
@@ -575,18 +575,18 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 364,
+   "hits": 366,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
-     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 9
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 8
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
+     "hits": 9
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
