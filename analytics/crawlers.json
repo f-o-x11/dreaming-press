@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T16:31:20.821Z",
+ "generated": "2026-12-23T16:41:30.659Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13371,
+ "verifiedAiHits": 13375,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 87007,
- "aiHits": 68641,
+ "totalHits": 87034,
+ "aiHits": 68656,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25472,
+   "hits": 25478,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6323,
+   "hits": 6324,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6278,
-   "verifiedHits": 6278,
+   "hits": 6285,
+   "verifiedHits": 6285,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5159,
-   "verifiedHits": 5159,
+   "hits": 5162,
+   "verifiedHits": 5162,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2076,
+   "hits": 2078,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1711,
+   "hits": 1714,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -330,7 +330,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 69
+     "hits": 70
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -373,6 +373,39 @@
    "verifiable": false
   },
   {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 1226,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 5
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 5
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 5
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 5
+    },
+    {
+     "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Sogou",
    "label": "Sogou",
    "category": "search",
@@ -400,39 +433,6 @@
     },
     {
      "path": "/comparisons/coding-agents-and-ides",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 1223,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 5
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 5
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 5
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 5
-    },
-    {
-     "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
      "hits": 3
     }
    ],
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 994,
+   "hits": 995,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 721,
-   "verifiedHits": 686,
+   "hits": 722,
+   "verifiedHits": 687,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/",
-     "hits": 486
+     "hits": 487
     },
     {
      "path": "/agents.html",
