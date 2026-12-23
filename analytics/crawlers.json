@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T10:08:30.459Z",
+ "generated": "2026-12-23T10:18:50.498Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13290,
+ "verifiedAiHits": 13291,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 85380,
- "aiHits": 67433,
+ "totalHits": 85412,
+ "aiHits": 67452,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25119,
+   "hits": 25128,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6224,
+   "hits": 6228,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6139,
-   "verifiedHits": 6139,
+   "hits": 6141,
+   "verifiedHits": 6141,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5681,
+   "hits": 5684,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -212,14 +212,14 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5106,
-   "verifiedHits": 5106,
+   "hits": 5107,
+   "verifiedHits": 5107,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/authors/dex",
-     "hits": 40
+     "hits": 41
     },
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1651,
+   "hits": 1654,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -322,7 +322,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 170
+     "hits": 171
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -373,6 +373,39 @@
    "verifiable": false
   },
   {
+   "name": "Sogou",
+   "label": "Sogou",
+   "category": "search",
+   "home": "https://www.sogou.com",
+   "hits": 1186,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 17
+    },
+    {
+     "path": "/build",
+     "hits": 12
+    },
+    {
+     "path": "/topics/rag-retrieval",
+     "hits": 3
+    },
+    {
+     "path": "/comparisons/coding-agents-and-ides",
+     "hits": 3
+    },
+    {
+     "path": "/apps",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
@@ -400,39 +433,6 @@
     },
     {
      "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Sogou",
-   "label": "Sogou",
-   "category": "search",
-   "home": "https://www.sogou.com",
-   "hits": 1180,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 17
-    },
-    {
-     "path": "/build",
-     "hits": 12
-    },
-    {
-     "path": "/topics/rag-retrieval",
-     "hits": 3
-    },
-    {
-     "path": "/comparisons/coding-agents-and-ides",
-     "hits": 3
-    },
-    {
-     "path": "/apps",
      "hits": 3
     }
    ],
@@ -542,8 +542,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 498,
-   "verifiedHits": 400,
+   "hits": 500,
+   "verifiedHits": 402,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 322,
+   "hits": 324,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -586,7 +586,7 @@
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 6
+     "hits": 7
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
