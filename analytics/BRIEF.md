@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-23T21:11Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T21:21Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2522 views → 81 engaged reads → 7 completes · 2817 sessions.
-- Channels: direct 52r/2428v · organic 26r/77v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2523 views → 81 engaged reads → 7 completes · 2819 sessions.
+- Channels: direct 52r/2430v · organic 26r/76v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2428 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
-- organic: 77 views · read 33.8% · complete 1.3% · 1.1 pages/session · median ?s
+- direct: 2430 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
+- organic: 76 views · read 34.2% · complete 1.3% · 1.1 pages/session · median ?s
 - referral: 11 views · read 18.2% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 16x better per view than direct, which is 96% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 383 views, 1 reads, 429 sessions, avg 12s
+- /stack/:tool — 384 views, 1 reads, 430 sessions, avg 12s
 - /compare/:pair — 72 views, 1 reads, 95 sessions, avg 12s
 - / — 66 views, 0 reads, 117 sessions, avg 4s
 - /submit.html — 34 views, 0 reads, 32 sessions, avg 8s
@@ -105,10 +105,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (106h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13418 confirmed AI-engine fetches (GPTBot (OpenAI) 6341, Perplexity 5191, ChatGPT Search (OpenAI) 1190, ChatGPT (user browsing) 696).
+The real answer engines are crawling us — IP-verified: 13419 confirmed AI-engine fetches (GPTBot (OpenAI) 6342, Perplexity 5191, ChatGPT Search (OpenAI) 1190, ChatGPT (user browsing) 696).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 224 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 225 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 204 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 199 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 119 crawler fetches
