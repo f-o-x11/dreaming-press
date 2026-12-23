@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T07:12:51.325Z",
+ "generated": "2026-12-23T07:23:20.604Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13250,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 84787,
- "aiHits": 67056,
+ "totalHits": 84817,
+ "aiHits": 67079,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24895,
+   "hits": 24899,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6182,
+   "hits": 6188,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1968,
+   "hits": 1970,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1622,
+   "hits": 1626,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1138,
+   "hits": 1143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 306,
+   "hits": 307,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -597,7 +597,7 @@
      "hits": 5
     },
     {
-     "path": "/posts/qwen3-embedding-vs-embeddinggemma-vs-bge-m3.html",
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
      "hits": 4
     }
    ],
@@ -641,7 +641,7 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 72,
+   "hits": 80,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-23",
@@ -651,15 +651,15 @@
      "hits": 6
     },
     {
+     "path": "/posts/pi-minimal-coding-agent-harness.html",
+     "hits": 4
+    },
+    {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
      "hits": 2
     },
     {
      "path": "/posts/how-to-read-an-agent-memory-benchmark.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/pi-minimal-coding-agent-harness.html",
      "hits": 2
     },
     {
