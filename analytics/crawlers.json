@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T23:26:20.790Z",
+ "generated": "2026-12-23T23:36:50.552Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13452,
+ "verifiedAiHits": 13454,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 88492,
- "aiHits": 69727,
+ "totalHits": 88532,
+ "aiHits": 69753,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25724,
+   "hits": 25736,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -76,44 +76,11 @@
    "verifiable": false
   },
   {
-   "name": "Bingbot",
-   "label": "Bingbot",
-   "category": "search",
-   "home": "https://www.bing.com/webmasters",
-   "hits": 6415,
-   "verifiedHits": 6415,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
-   "topPaths": [
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 69
-    },
-    {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 38
-    },
-    {
-     "path": "/build",
-     "hits": 38
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 36
-    },
-    {
-     "path": "/posts/berkeley-function-calling-leaderboard-bfcl-v4.html",
-     "hits": 26
-    }
-   ],
-   "verifiable": true
-  },
-  {
    "name": "Amazonbot",
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6415,
+   "hits": 6422,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -140,6 +107,39 @@
     }
    ],
    "verifiable": false
+  },
+  {
+   "name": "Bingbot",
+   "label": "Bingbot",
+   "category": "search",
+   "home": "https://www.bing.com/webmasters",
+   "hits": 6421,
+   "verifiedHits": 6421,
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23",
+   "topPaths": [
+    {
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
+     "hits": 69
+    },
+    {
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "hits": 38
+    },
+    {
+     "path": "/build",
+     "hits": 38
+    },
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 36
+    },
+    {
+     "path": "/posts/berkeley-function-calling-leaderboard-bfcl-v4.html",
+     "hits": 26
+    }
+   ],
+   "verifiable": true
   },
   {
    "name": "GPTBot",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5869,
+   "hits": 5873,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2143,
+   "hits": 2146,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1775,
+   "hits": 1777,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1269,
+   "hits": 1270,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1202,
-   "verifiedHits": 1202,
+   "hits": 1204,
+   "verifiedHits": 1204,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 383,
+   "hits": 386,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
