@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-23T16:10:31.042Z",
+ "generated": "2026-12-23T16:20:51.042Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 2,
   "avgTimeSec": 12,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2501,
+  "views": 2499,
   "reads": 82,
   "completes": 6,
   "plays": 3,
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2405,
+   "views": 2404,
    "reads": 51,
-   "sessions": 2730
+   "sessions": 2731
   },
   {
    "channel": "organic",
@@ -29,9 +29,9 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 2,
-   "sessions": 12
+   "sessions": 11
   },
   {
    "channel": "social",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2405,
+   "views": 2404,
    "reads": 51,
    "completes": 5,
-   "sessions": 2730,
+   "sessions": 2731,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.88,
@@ -83,11 +83,11 @@
   },
   {
    "channel": "referral",
-   "views": 12,
+   "views": 11,
    "reads": 2,
    "completes": 0,
-   "sessions": 12,
-   "read_rate": 0.167,
+   "sessions": 11,
+   "read_rate": 0.182,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -217,7 +217,7 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2153,
+   "views": 2151,
    "reads": 71,
    "sessions": 2148
   },
@@ -594,24 +594,17 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 70,
+   "views": 71,
    "reads": 1,
-   "sessions": 93,
+   "sessions": 94,
    "avg_dwell_sec": 12
   },
   {
    "path": "/",
    "views": 62,
    "reads": 0,
-   "sessions": 111,
+   "sessions": 112,
    "avg_dwell_sec": 3
-  },
-  {
-   "path": "/submit.html",
-   "views": 35,
-   "reads": 0,
-   "sessions": 33,
-   "avg_dwell_sec": 8
   },
   {
    "path": "/build",
@@ -619,6 +612,13 @@
    "reads": 0,
    "sessions": 33,
    "avg_dwell_sec": null
+  },
+  {
+   "path": "/submit.html",
+   "views": 33,
+   "reads": 0,
+   "sessions": 31,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/best/:cat",
