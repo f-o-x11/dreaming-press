@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T02:33Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T02:43Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2496 views → 94 engaged reads → 6 completes · 2742 sessions.
+- Funnel: 2496 views → 94 engaged reads → 6 completes · 2743 sessions.
 - Channels: direct 59r/2395v · organic 32r/82v · referral 2r/12v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -51,10 +51,10 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 382 views, 1 reads, 419 sessions, avg 13s
+- /stack/:tool — 381 views, 1 reads, 418 sessions, avg 13s
 - /compare/:pair — 63 views, 1 reads, 86 sessions, avg 12s
-- / — 62 views, 0 reads, 109 sessions, avg 4s
-- /submit.html — 37 views, 0 reads, 35 sessions, avg 8s
+- / — 62 views, 0 reads, 110 sessions, avg 4s
+- /submit.html — 38 views, 0 reads, 36 sessions, avg 8s
 - /build — 33 views, 0 reads, 33 sessions
 - /best/:cat — 31 views, 0 reads, 36 sessions, avg 12s
 - /alternatives/:tool — 29 views, 1 reads, 33 sessions, avg 15s
@@ -129,7 +129,7 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 12985 confirmed AI-engine fetches (GPTBot (OpenAI) 6330, Perplexity 4845, ChatGPT Search (OpenAI) 1150, ChatGPT (user browsing) 660).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 240 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 206 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 208 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 186 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 183 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 113 crawler fetches
