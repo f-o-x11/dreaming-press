@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T21:21:40.751Z",
+ "generated": "2026-12-23T21:31:50.728Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13419,
+ "verifiedAiHits": 13430,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 88224,
- "aiHits": 69582,
+ "totalHits": 88258,
+ "aiHits": 69612,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25670,
+   "hits": 25685,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6370,
-   "verifiedHits": 6370,
+   "hits": 6374,
+   "verifiedHits": 6374,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -123,12 +123,12 @@
      "hits": 69
     },
     {
-     "path": "/build",
+     "path": "/posts/gartner-ai-agent-spending-2026.html",
      "hits": 38
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 37
+     "path": "/build",
+     "hits": 38
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5191,
-   "verifiedHits": 5191,
+   "hits": 5202,
+   "verifiedHits": 5202,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1766,
+   "hits": 1767,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1009,
+   "hits": 1010,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -575,14 +575,14 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 372,
+   "hits": 374,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 9
+     "hits": 10
     },
     {
      "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",

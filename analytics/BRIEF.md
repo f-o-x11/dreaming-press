@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-23T21:21Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T21:31Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2523 views → 81 engaged reads → 7 completes · 2819 sessions.
-- Channels: direct 52r/2430v · organic 26r/76v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2522 views → 81 engaged reads → 7 completes · 2818 sessions.
+- Channels: direct 52r/2429v · organic 26r/76v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2430 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
+- direct: 2429 views · read 2.1% · complete 0.2% · 0.88 pages/session · median 12s
 - organic: 76 views · read 34.2% · complete 1.3% · 1.1 pages/session · median ?s
 - referral: 11 views · read 18.2% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 16x better per view than direct, which is 96% of all views.
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /newsroom  — 20 retrieval fetches
 
 Per engine:
-- PerplexityBot (5191 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
+- PerplexityBot (5202 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
 - OAI-SearchBot (1190 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×24
 - ChatGPT-User (696 verified): / ×493 · /agents.html ×15 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (106h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13419 confirmed AI-engine fetches (GPTBot (OpenAI) 6342, Perplexity 5191, ChatGPT Search (OpenAI) 1190, ChatGPT (user browsing) 696).
+The real answer engines are crawling us — IP-verified: 13430 confirmed AI-engine fetches (GPTBot (OpenAI) 6342, Perplexity 5202, ChatGPT Search (OpenAI) 1190, ChatGPT (user browsing) 696).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 225 crawler fetches
@@ -114,9 +114,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 119 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 72 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 64 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 47 crawler fetches
 - /tools  — 46 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 46 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 38 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 27 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
