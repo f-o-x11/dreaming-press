@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T23:05:20.561Z",
+ "generated": "2026-12-23T23:15:50.708Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13447,
+ "verifiedAiHits": 13449,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 88445,
- "aiHits": 69703,
+ "totalHits": 88470,
+ "aiHits": 69710,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25711,
+   "hits": 25715,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6407,
-   "verifiedHits": 6407,
+   "hits": 6411,
+   "verifiedHits": 6411,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5859,
+   "hits": 5868,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5204,
-   "verifiedHits": 5204,
+   "hits": 5205,
+   "verifiedHits": 5205,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1774,
+   "hits": 1775,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1264,
+   "hits": 1269,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -391,12 +391,12 @@
      "hits": 12
     },
     {
-     "path": "/apps",
+     "path": "/dispatches.html",
      "hits": 4
     },
     {
-     "path": "/dispatches.html",
-     "hits": 3
+     "path": "/apps",
+     "hits": 4
     },
     {
      "path": "/topics/rag-retrieval",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1198,
-   "verifiedHits": 1198,
+   "hits": 1199,
+   "verifiedHits": 1199,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
