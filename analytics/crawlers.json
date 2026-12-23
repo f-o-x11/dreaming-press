@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T14:48:20.753Z",
+ "generated": "2026-12-23T14:58:50.499Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13353,
+ "verifiedAiHits": 13354,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 86725,
- "aiHits": 68479,
+ "totalHits": 86745,
+ "aiHits": 68488,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25378,
+   "hits": 25384,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6238,
-   "verifiedHits": 6238,
+   "hits": 6243,
+   "verifiedHits": 6243,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5149,
-   "verifiedHits": 5149,
+   "hits": 5150,
+   "verifiedHits": 5150,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1697,
+   "hits": 1698,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -373,6 +373,39 @@
    "verifiable": false
   },
   {
+   "name": "Sogou",
+   "label": "Sogou",
+   "category": "search",
+   "home": "https://www.sogou.com",
+   "hits": 1216,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 17
+    },
+    {
+     "path": "/build",
+     "hits": 12
+    },
+    {
+     "path": "/topics/rag-retrieval",
+     "hits": 3
+    },
+    {
+     "path": "/tools",
+     "hits": 3
+    },
+    {
+     "path": "/comparisons/coding-agents-and-ides",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
@@ -400,39 +433,6 @@
     },
     {
      "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Sogou",
-   "label": "Sogou",
-   "category": "search",
-   "home": "https://www.sogou.com",
-   "hits": 1210,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 17
-    },
-    {
-     "path": "/build",
-     "hits": 12
-    },
-    {
-     "path": "/topics/rag-retrieval",
-     "hits": 3
-    },
-    {
-     "path": "/comparisons/coding-agents-and-ides",
-     "hits": 3
-    },
-    {
-     "path": "/apps",
      "hits": 3
     }
    ],
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 987,
+   "hits": 988,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -487,7 +487,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/stack.html",
