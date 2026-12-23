@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-23T13:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T13:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2502 views → 84 engaged reads → 6 completes · 2780 sessions.
-- Channels: direct 52r/2405v · organic 29r/79v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
+- Funnel: 2505 views → 84 engaged reads → 6 completes · 2784 sessions.
+- Channels: direct 52r/2408v · organic 29r/79v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: wire=3, stack=12.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2405 views · read 2.2% · complete 0.2% · 0.88 pages/session · median 11s
+- direct: 2408 views · read 2.2% · complete 0.2% · 0.88 pages/session · median 11s
 - organic: 79 views · read 36.7% · complete 1.3% · 1.1 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 17x better per view than direct, which is 96% of all views.
@@ -34,7 +34,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 8 reads, 12 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 6 reads, 10 views, 0 listens
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 28 views, 2 listens
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 29 views, 2 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 17 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 4 reads, 7 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 15 views, 0 listens
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 379 views, 1 reads, 420 sessions, avg 13s
+- /stack/:tool — 379 views, 1 reads, 421 sessions, avg 13s
 - /compare/:pair — 70 views, 1 reads, 93 sessions, avg 12s
 - / — 62 views, 0 reads, 111 sessions, avg 3s
 - /submit.html — 35 views, 0 reads, 33 sessions, avg 8s
@@ -62,12 +62,12 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 28 views, 5 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 29 views, 5 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 17 views, 4 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 15 views, 3 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 15 views, 2 reads
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 12 views, 8 reads
-- [stack] "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor" — 11 views, 0 reads
+- [stack] "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026" — 11 views, 0 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
 These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page because a
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (97h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (98h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 13338 confirmed AI-engine fetches (GPTBot (OpenAI) 6338, Perplexity 5143, ChatGPT Search (OpenAI) 1178, ChatGPT (user browsing) 679).
