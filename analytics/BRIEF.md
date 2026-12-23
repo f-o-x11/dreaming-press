@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-23T22:13Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T22:24Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (5203 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×25 · / ×24
-- OAI-SearchBot (1192 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25
+- OAI-SearchBot (1194 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×33 · /tools ×28 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×25
 - ChatGPT-User (696 verified): / ×493 · /agents.html ×15 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (107h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13433 confirmed AI-engine fetches (GPTBot (OpenAI) 6342, Perplexity 5203, ChatGPT Search (OpenAI) 1192, ChatGPT (user browsing) 696).
+The real answer engines are crawling us — IP-verified: 13441 confirmed AI-engine fetches (GPTBot (OpenAI) 6348, Perplexity 5203, ChatGPT Search (OpenAI) 1194, ChatGPT (user browsing) 696).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 225 crawler fetches
