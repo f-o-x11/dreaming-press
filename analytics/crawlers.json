@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T03:04:50.439Z",
+ "generated": "2026-12-23T03:15:06.516Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12987,
+ "verifiedAiHits": 13212,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 83559,
- "aiHits": 66018,
+ "totalHits": 83813,
+ "aiHits": 66260,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24582,
+   "hits": 24599,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4845,
-   "verifiedHits": 4845,
+   "hits": 5070,
+   "verifiedHits": 5070,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -227,14 +227,14 @@
     },
     {
      "path": "/",
-     "hits": 23
+     "hits": 24
     },
     {
      "path": "/newsroom",
      "hits": 20
     },
     {
-     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
+     "path": "/comparisons",
      "hits": 19
     }
    ],
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 1914,
+   "hits": 1923,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1120,
+   "hits": 1121,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -542,8 +542,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 479,
-   "verifiedHits": 384,
+   "hits": 481,
+   "verifiedHits": 386,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
