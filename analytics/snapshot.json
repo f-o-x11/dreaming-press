@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-23T12:23:21.125Z",
+ "generated": "2026-12-23T12:33:50.961Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 1,
+  "readersNow": 3,
+  "todayReads": 2,
   "avgTimeSec": 12,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2500,
-  "reads": 83,
+  "views": 2501,
+  "reads": 84,
   "completes": 6,
   "plays": 3,
-  "sessions": 2774
+  "sessions": 2777
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2403,
-   "reads": 51,
-   "sessions": 2718
+   "views": 2404,
+   "reads": 52,
+   "sessions": 2721
   },
   {
    "channel": "organic",
@@ -61,11 +61,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2403,
-   "reads": 51,
+   "views": 2404,
+   "reads": 52,
    "completes": 5,
-   "sessions": 2718,
-   "read_rate": 0.021,
+   "sessions": 2721,
+   "read_rate": 0.022,
    "complete_rate": 0.002,
    "pages_per_session": 0.88,
    "median_dwell_sec": 12
@@ -217,15 +217,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2151,
-   "reads": 72,
-   "sessions": 2145
+   "views": 2152,
+   "reads": 73,
+   "sessions": 2146
   },
   {
    "device": "mobile",
    "views": 349,
    "reads": 11,
-   "sessions": 630
+   "sessions": 632
   }
  ],
  "topContent": [
@@ -240,6 +240,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -248,16 +258,6 @@
    "views": 28,
    "reads": 5,
    "plays": 2
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 5,
-   "plays": 0
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -417,8 +417,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 9,
-   "reads": 5,
+   "views": 10,
+   "reads": 6,
    "plays": 0
   },
   {
@@ -544,6 +544,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-24gb-vram-december-2026",
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
    "section": "stack",
@@ -564,16 +574,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "open-source-llm-leaderboard-september-2026-run-locally",
    "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
@@ -589,7 +589,7 @@
    "path": "/stack/:tool",
    "views": 379,
    "reads": 1,
-   "sessions": 419,
+   "sessions": 420,
    "avg_dwell_sec": 13
   },
   {
