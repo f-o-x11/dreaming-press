@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T11:41:20.571Z",
+ "generated": "2026-12-23T11:51:50.592Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13306,
+ "verifiedAiHits": 13308,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 85783,
- "aiHits": 67726,
+ "totalHits": 85921,
+ "aiHits": 67855,
  "aiEngines": 16,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 17714,
+   "hits": 17835,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 22
+    },
+    {
+     "path": "/posts/2026-09-13-founders-wire-sakana-fugu-china-chip-prices-altman-ipo.html",
+     "hits": 19
     },
     {
      "path": "/posts/2026-06-23-how-much-vram-to-serve-an-llm.html",
@@ -66,10 +70,6 @@
     },
     {
      "path": "/posts/2026-06-20-the-brief-life-of-a-frontier-model.html",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-06-23-self-rag-vs-corrective-rag.html",
      "hits": 19
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6252,
+   "hits": 6256,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -146,8 +146,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6170,
-   "verifiedHits": 6170,
+   "hits": 6172,
+   "verifiedHits": 6172,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5118,
-   "verifiedHits": 5118,
+   "hits": 5120,
+   "verifiedHits": 5120,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2014,
+   "hits": 2018,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1265,
+   "hits": 1268,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-23",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 976,
+   "hits": 977,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 332,
+   "hits": 333,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",

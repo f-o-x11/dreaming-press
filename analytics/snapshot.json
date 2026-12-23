@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-23T11:41:20.856Z",
+ "generated": "2026-12-23T11:51:50.884Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 6,
   "todayReads": 1,
   "avgTimeSec": 12,
   "postsThisWeek": 7
  },
  "funnel": {
   "views": 2500,
-  "reads": 84,
+  "reads": 83,
   "completes": 6,
   "plays": 3,
-  "sessions": 2772
+  "sessions": 2773
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2402,
+   "views": 2403,
    "reads": 51,
-   "sessions": 2716
+   "sessions": 2717
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 30,
-   "sessions": 73
+   "views": 79,
+   "reads": 29,
+   "sessions": 72
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2402,
+   "views": 2403,
    "reads": 51,
    "completes": 5,
-   "sessions": 2716,
+   "sessions": 2717,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.88,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 80,
-   "reads": 30,
+   "views": 79,
+   "reads": 29,
    "completes": 1,
-   "sessions": 73,
-   "read_rate": 0.375,
+   "sessions": 72,
+   "read_rate": 0.367,
    "complete_rate": 0.013,
    "pages_per_session": 1.1,
    "median_dwell_sec": null
@@ -217,15 +217,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2152,
-   "reads": 73,
-   "sessions": 2146
+   "views": 2151,
+   "reads": 72,
+   "sessions": 2145
   },
   {
    "device": "mobile",
-   "views": 348,
+   "views": 349,
    "reads": 11,
-   "sessions": 627
+   "sessions": 629
   }
  ],
  "topContent": [
@@ -601,10 +601,10 @@
   },
   {
    "path": "/",
-   "views": 64,
+   "views": 62,
    "reads": 0,
-   "sessions": 112,
-   "avg_dwell_sec": 4
+   "sessions": 110,
+   "avg_dwell_sec": 3
   },
   {
    "path": "/submit.html",
@@ -631,7 +631,7 @@
    "path": "/alternatives/:tool",
    "views": 30,
    "reads": 1,
-   "sessions": 37,
+   "sessions": 38,
    "avg_dwell_sec": 15
   },
   {
@@ -693,14 +693,14 @@
  ],
  "referrers": [
   {
-   "ref": "https://www.bing.com/",
-   "hits": 30,
-   "sessions": 13
-  },
-  {
    "ref": "https://www.google.com/",
    "hits": 28,
    "sessions": 28
+  },
+  {
+   "ref": "https://www.bing.com/",
+   "hits": 28,
+   "sessions": 12
   },
   {
    "ref": "https://search.brave.com/",
