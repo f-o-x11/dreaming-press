@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T20:40:20.589Z",
+ "generated": "2026-12-23T20:50:50.579Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13394,
+ "verifiedAiHits": 13413,
  "logsScanned": 30,
  "windowStart": "2026-12-09",
  "windowEnd": "2026-12-23",
- "totalHits": 88114,
- "aiHits": 69505,
+ "totalHits": 88155,
+ "aiHits": 69540,
  "aiEngines": 16,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25639,
+   "hits": 25652,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5819,
+   "hits": 5820,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5171,
-   "verifiedHits": 5171,
+   "hits": 5190,
+   "verifiedHits": 5190,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2125,
+   "hits": 2128,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1758,
+   "hits": 1760,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -377,7 +377,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1248,
+   "hits": 1249,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -391,15 +391,15 @@
      "hits": 12
     },
     {
+     "path": "/apps",
+     "hits": 4
+    },
+    {
      "path": "/topics/rag-retrieval",
      "hits": 3
     },
     {
      "path": "/tools",
-     "hits": 3
-    },
-    {
-     "path": "/comparisons/coding-agents-and-ides",
      "hits": 3
     }
    ],
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1235,
+   "hits": 1236,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1006,
+   "hits": 1007,
    "verifiedHits": 0,
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-23",
