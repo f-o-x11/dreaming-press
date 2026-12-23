@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-23T07:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-23T07:12Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2504 views → 86 engaged reads → 6 completes · 2764 sessions.
+- Funnel: 2504 views → 86 engaged reads → 6 completes · 2765 sessions.
 - Channels: direct 51r/2402v · organic 32r/83v · referral 2r/12v · social 1r/2v · ai 0r/3v · campaign:chatgpt.com 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · Grok 0r/1v · ChatGPT 0r/1v.
 - Referrers: bing.com, google.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 449 phrases have NO post, 91h ago)
+## Uncovered search demand (227 of 449 phrases have NO post, 92h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -131,7 +131,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 243 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 212 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 186 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 171 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 172 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 113 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 67 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 62 crawler fetches
