@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:42:51.088Z",
+ "generated": "2026-12-24T06:53:21.048Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -12,20 +12,20 @@
   "reads": 79,
   "completes": 7,
   "plays": 3,
-  "sessions": 2855
+  "sessions": 2856
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2440,
+   "views": 2439,
    "reads": 52,
-   "sessions": 2803
+   "sessions": 2804
   },
   {
    "channel": "organic",
-   "views": 75,
+   "views": 76,
    "reads": 24,
-   "sessions": 68
+   "sessions": 69
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2440,
+   "views": 2439,
    "reads": 52,
    "completes": 6,
-   "sessions": 2803,
+   "sessions": 2804,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.87,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 75,
+   "views": 76,
    "reads": 24,
    "completes": 1,
-   "sessions": 68,
-   "read_rate": 0.32,
+   "sessions": 69,
+   "read_rate": 0.316,
    "complete_rate": 0.013,
    "pages_per_session": 1.1,
    "median_dwell_sec": null
@@ -242,7 +242,7 @@
    "device": "mobile",
    "views": 341,
    "reads": 9,
-   "sessions": 667
+   "sessions": 668
   }
  ],
  "topContent": [
@@ -322,7 +322,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 15,
+   "views": 16,
    "reads": 2,
    "plays": 0
   },
@@ -484,7 +484,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 15,
+   "views": 16,
    "reads": 2,
    "plays": 0
   },
@@ -521,6 +521,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 16,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -528,16 +538,6 @@
    "author": "dex",
    "views": 15,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 15,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -606,7 +606,7 @@
    "path": "/stack/:tool",
    "views": 380,
    "reads": 1,
-   "sessions": 431,
+   "sessions": 432,
    "avg_dwell_sec": 12
   },
   {
@@ -694,14 +694,14 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/wire-desk",
+   "path": "/reports/:report",
    "views": 5,
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": null
   },
   {
-   "path": "/reports/:report",
+   "path": "/stack.html",
    "views": 5,
    "reads": 0,
    "sessions": 5,
@@ -711,8 +711,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 29,
-   "sessions": 29
+   "hits": 30,
+   "sessions": 30
   },
   {
    "ref": "https://www.bing.com/",
