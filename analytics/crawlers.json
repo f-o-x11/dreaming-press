@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T16:03:20.884Z",
+ "generated": "2026-12-24T16:13:51.040Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13728,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 88039,
- "aiHits": 69535,
+ "totalHits": 88056,
+ "aiHits": 69536,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25164,
+   "hits": 25165,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6389,
-   "verifiedHits": 6389,
+   "hits": 6393,
+   "verifiedHits": 6393,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5515,
+   "hits": 5518,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1365,
+   "hits": 1366,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -406,6 +406,39 @@
    "verifiable": false
   },
   {
+   "name": "Sogou",
+   "label": "Sogou",
+   "category": "search",
+   "home": "https://www.sogou.com",
+   "hits": 1191,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-24",
+   "topPaths": [
+    {
+     "path": "/",
+     "hits": 17
+    },
+    {
+     "path": "/build",
+     "hits": 14
+    },
+    {
+     "path": "/dispatches.html",
+     "hits": 6
+    },
+    {
+     "path": "/apps",
+     "hits": 4
+    },
+    {
+     "path": "/comparisons",
+     "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "OAI-SearchBot",
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
@@ -437,39 +470,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "Sogou",
-   "label": "Sogou",
-   "category": "search",
-   "home": "https://www.sogou.com",
-   "hits": 1183,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24",
-   "topPaths": [
-    {
-     "path": "/",
-     "hits": 17
-    },
-    {
-     "path": "/build",
-     "hits": 14
-    },
-    {
-     "path": "/dispatches.html",
-     "hits": 6
-    },
-    {
-     "path": "/apps",
-     "hits": 4
-    },
-    {
-     "path": "/comparisons",
-     "hits": 3
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "PetalBot",
