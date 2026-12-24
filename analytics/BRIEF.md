@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-24T20:23Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T20:33Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2478 views → 77 engaged reads → 6 completes · 2825 sessions.
+- Funnel: 2478 views → 77 engaged reads → 6 completes · 2826 sessions.
 - Channels: direct 52r/2386v · organic 22r/73v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -109,12 +109,12 @@ The real answer engines are crawling us — IP-verified: 13760 confirmed AI-engi
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 231 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 225 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 226 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 205 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 119 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 81 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 82 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 58 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 49 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 50 crawler fetches
 - /tools  — 45 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 29 crawler fetches
