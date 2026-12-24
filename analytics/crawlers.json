@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T10:51:50.812Z",
+ "generated": "2026-12-24T11:02:11.324Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13462,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 86174,
- "aiHits": 67924,
+ "totalHits": 86238,
+ "aiHits": 67982,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24811,
+   "hits": 24852,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 18164,
+   "hits": 18181,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -61,15 +61,15 @@
      "hits": 20
     },
     {
+     "path": "/posts/2026-07-22-founders-wire-agentic-security-ga-draco-nexus.html",
+     "hits": 20
+    },
+    {
+     "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
+     "hits": 20
+    },
+    {
      "path": "/posts/2026-09-13-founders-wire-sakana-fugu-china-chip-prices-altman-ipo.html",
-     "hits": 20
-    },
-    {
-     "path": "/posts/2026-06-23-multi-lora-serving-lorax-vs-vllm-vs-sglang.html",
-     "hits": 20
-    },
-    {
-     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
      "hits": 20
     }
    ],
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6307,
-   "verifiedHits": 6307,
+   "hits": 6308,
+   "verifiedHits": 6308,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5457,
+   "hits": 5459,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2310,
+   "hits": 2312,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -443,14 +443,14 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1148,
+   "hits": 1149,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/",
-     "hits": 16
+     "hits": 17
     },
     {
      "path": "/build",
