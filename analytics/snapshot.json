@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-24T15:31:51.318Z",
+ "generated": "2026-12-24T15:42:21.319Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 3,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2475,
+  "views": 2477,
   "reads": 78,
   "completes": 6,
   "plays": 3,
-  "sessions": 2818
+  "sessions": 2819
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2381,
+   "views": 2383,
    "reads": 53,
-   "sessions": 2764
+   "sessions": 2765
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2381,
+   "views": 2383,
    "reads": 53,
    "completes": 6,
-   "sessions": 2764,
+   "sessions": 2765,
    "read_rate": 0.022,
    "complete_rate": 0.003,
    "pages_per_session": 0.86,
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2182,
+   "views": 2183,
    "reads": 69,
    "sessions": 2180
   },
   {
    "device": "mobile",
-   "views": 293,
+   "views": 294,
    "reads": 9,
-   "sessions": 639
+   "sessions": 640
   }
  ],
  "topContent": [
@@ -332,7 +332,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 9,
+   "views": 10,
    "reads": 2,
    "plays": 0
   },
@@ -494,7 +494,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 9,
+   "views": 10,
    "reads": 2,
    "plays": 0
   }
@@ -571,6 +571,16 @@
    "plays": 0
   },
   {
+   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
+   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "priya",
+   "views": 10,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -578,16 +588,6 @@
    "author": "dex",
    "views": 9,
    "reads": 5,
-   "plays": 0
-  },
-  {
-   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
-   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 9,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -604,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 377,
+   "views": 378,
    "reads": 1,
-   "sessions": 433,
+   "sessions": 434,
    "avg_dwell_sec": 12
   },
   {
@@ -620,7 +620,7 @@
    "path": "/",
    "views": 68,
    "reads": 0,
-   "sessions": 119,
+   "sessions": 118,
    "avg_dwell_sec": 4
   },
   {
