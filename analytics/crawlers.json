@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T02:33:40.920Z",
+ "generated": "2026-12-24T02:43:50.730Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13315,
+ "verifiedAiHits": 13316,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 84585,
- "aiHits": 66760,
+ "totalHits": 84592,
+ "aiHits": 66763,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24245,
+   "hits": 24246,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6177,
-   "verifiedHits": 6177,
+   "hits": 6178,
+   "verifiedHits": 6178,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5163,
-   "verifiedHits": 5163,
+   "hits": 5164,
+   "verifiedHits": 5164,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1740,
+   "hits": 1741,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1074,
+   "hits": 1075,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -461,11 +461,11 @@
      "hits": 4
     },
     {
-     "path": "/topics/rag-retrieval",
+     "path": "/comparisons/agent-frameworks",
      "hits": 3
     },
     {
-     "path": "/tools",
+     "path": "/topics/rag-retrieval",
      "hits": 3
     }
    ],
@@ -542,8 +542,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 492,
-   "verifiedHits": 391,
+   "hits": 494,
+   "verifiedHits": 393,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
