@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T07:03:50.813Z",
+ "generated": "2026-12-24T07:14:21.266Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13431,
+ "verifiedAiHits": 13432,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 85359,
- "aiHits": 67296,
+ "totalHits": 85377,
+ "aiHits": 67307,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24529,
+   "hits": 24538,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6241,
-   "verifiedHits": 6241,
+   "hits": 6243,
+   "verifiedHits": 6243,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2263,
+   "hits": 2267,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -259,16 +259,16 @@
      "hits": 6
     },
     {
+     "path": "/posts/vllm-kv-offload-configure-size-measure-how-to.html",
+     "hits": 4
+    },
+    {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 4
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 4
-    },
-    {
-     "path": "/posts/claude-code-vs-code-setup-guide-september-2026.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1120,
+   "hits": 1121,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 981,
+   "hits": 982,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 712,
-   "verifiedHits": 679,
+   "hits": 713,
+   "verifiedHits": 680,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
