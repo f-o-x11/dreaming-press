@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-24T03:35:41.070Z",
+ "generated": "2026-12-24T03:45:51.303Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 5,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2532,
-  "reads": 81,
+  "views": 2533,
+  "reads": 80,
   "completes": 7,
   "plays": 3,
-  "sessions": 2840
+  "sessions": 2842
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2439,
+   "views": 2440,
    "reads": 53,
-   "sessions": 2789
+   "sessions": 2790
   },
   {
    "channel": "organic",
-   "views": 76,
-   "reads": 25,
-   "sessions": 69
+   "views": 75,
+   "reads": 24,
+   "sessions": 68
   },
   {
    "channel": "referral",
@@ -52,6 +52,12 @@
    "sessions": 2
   },
   {
+   "channel": "campaign:perplexity",
+   "views": 1,
+   "reads": 0,
+   "sessions": 1
+  },
+  {
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
@@ -61,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2439,
+   "views": 2440,
    "reads": 53,
    "completes": 6,
-   "sessions": 2789,
+   "sessions": 2790,
    "read_rate": 0.022,
    "complete_rate": 0.002,
    "pages_per_session": 0.87,
@@ -72,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 76,
-   "reads": 25,
+   "views": 75,
+   "reads": 24,
    "completes": 1,
-   "sessions": 69,
-   "read_rate": 0.329,
+   "sessions": 68,
+   "read_rate": 0.32,
    "complete_rate": 0.013,
    "pages_per_session": 1.1,
    "median_dwell_sec": null
@@ -120,6 +126,17 @@
    "reads": 0,
    "completes": 0,
    "sessions": 2,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "campaign:perplexity",
+   "views": 1,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 1,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
@@ -217,28 +234,18 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2193,
+   "views": 2192,
    "reads": 71,
-   "sessions": 2189
+   "sessions": 2188
   },
   {
    "device": "mobile",
-   "views": 339,
-   "reads": 10,
-   "sessions": 652
+   "views": 341,
+   "reads": 9,
+   "sessions": 655
   }
  ],
  "topContent": [
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 7,
-   "plays": 0
-  },
   {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
@@ -246,6 +253,16 @@
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 11,
+   "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
    "reads": 6,
    "plays": 0
   },
@@ -402,22 +419,22 @@
    "plays": 1
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 7,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
    "views": 11,
+   "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
    "reads": 6,
    "plays": 0
   },
@@ -534,16 +551,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 7,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-blender-mcp-server",
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
@@ -561,6 +568,16 @@
    "author": "dex",
    "views": 11,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 6,
    "plays": 0
   },
   {
@@ -596,7 +613,7 @@
    "path": "/compare/:pair",
    "views": 74,
    "reads": 1,
-   "sessions": 97,
+   "sessions": 98,
    "avg_dwell_sec": 12
   },
   {
@@ -699,8 +716,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 25,
-   "sessions": 10
+   "hits": 23,
+   "sessions": 9
   },
   {
    "ref": "https://search.brave.com/",
