@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T14:40:11.345Z",
+ "generated": "2026-12-24T14:50:41.088Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13550,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 87187,
- "aiHits": 68758,
+ "totalHits": 87529,
+ "aiHits": 69088,
  "aiEngines": 13,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 18494,
+   "hits": 18812,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -57,19 +57,19 @@
      "hits": 22
     },
     {
+     "path": "/posts/2026-08-27-founders-wire-instinct-mechanical-turk-jalapeno.html",
+     "hits": 21
+    },
+    {
+     "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
+     "hits": 21
+    },
+    {
      "path": "/posts/2026-08-28-founders-wire-ai-cyber-defense-microduck-vertical-agents.html",
      "hits": 21
     },
     {
-     "path": "/posts/2026-06-23-fine-tuning-embedding-models-for-rag.html",
-     "hits": 21
-    },
-    {
-     "path": "/posts/2026-07-13-founder-shipping-log-agent-frameworks-q2.html",
-     "hits": 21
-    },
-    {
-     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "path": "/posts/2026-09-18-founders-wire-gemini-live-voice-factory-5b-openai-misalignment.html",
      "hits": 21
     }
    ],
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6364,
-   "verifiedHits": 6364,
+   "hits": 6367,
+   "verifiedHits": 6367,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6042,
+   "hits": 6050,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5491,
+   "hits": 5493,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2345,
+   "hits": 2349,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1850,
+   "hits": 1853,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -334,7 +334,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 57
+     "hits": 58
     }
    ],
    "verifiable": false
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1191,
+   "hits": 1193,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1178,
+   "hits": 1179,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 429,
+   "hits": 430,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
