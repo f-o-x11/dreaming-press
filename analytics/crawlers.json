@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T10:20:31.096Z",
+ "generated": "2026-12-24T10:30:51.154Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13454,
+ "verifiedAiHits": 13458,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 85994,
- "aiHits": 67776,
+ "totalHits": 86062,
+ "aiHits": 67826,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24761,
+   "hits": 24771,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 18092,
+   "hits": 18125,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 22
+    },
+    {
+     "path": "/posts/2026-08-27-founders-wire-instinct-mechanical-turk-jalapeno.html",
+     "hits": 20
     },
     {
      "path": "/posts/2026-09-13-founders-wire-sakana-fugu-china-chip-prices-altman-ipo.html",
@@ -66,10 +70,6 @@
     },
     {
      "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
-     "hits": 20
-    },
-    {
-     "path": "/posts/2026-08-21-founders-wire-callosum-alexa-free-rundoo.html",
      "hits": 20
     }
    ],
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6299,
-   "verifiedHits": 6299,
+   "hits": 6303,
+   "verifiedHits": 6303,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5453,
+   "hits": 5457,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5266,
-   "verifiedHits": 5266,
+   "hits": 5268,
+   "verifiedHits": 5268,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2308,
+   "hits": 2310,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1807,
+   "hits": 1810,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1181,
+   "hits": 1182,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1137,
+   "hits": 1143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 717,
-   "verifiedHits": 684,
+   "hits": 719,
+   "verifiedHits": 686,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/",
-     "hits": 476
+     "hits": 478
     },
     {
      "path": "/agents.html",
@@ -542,14 +542,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 497,
+   "hits": 498,
    "verifiedHits": 396,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/",
-     "hits": 36
+     "hits": 37
     },
     {
      "path": "/tools",
