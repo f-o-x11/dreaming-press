@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-24T12:46Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T12:56Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -34,7 +34,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 6 reads, 11 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 6 reads, 10 views, 0 listens
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 29 views, 2 listens
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 30 views, 2 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 16 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 4 reads, 7 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 13 views, 0 listens
@@ -62,7 +62,7 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 29 views, 5 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 30 views, 5 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 16 views, 4 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 16 views, 2 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 13 views, 3 reads
