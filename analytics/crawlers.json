@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T09:28:50.667Z",
+ "generated": "2026-12-24T09:39:21.014Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 13453,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 85770,
- "aiHits": 67583,
+ "totalHits": 85796,
+ "aiHits": 67603,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24718,
+   "hits": 24723,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -47,10 +47,10 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 17966,
+   "hits": 17978,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/build",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6289,
-   "verifiedHits": 6289,
+   "hits": 6295,
+   "verifiedHits": 6295,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -132,7 +132,7 @@
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 35
+     "hits": 36
     },
     {
      "path": "/posts/berkeley-function-calling-leaderboard-bfcl-v4.html",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1796,
+   "hits": 1797,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 992,
+   "hits": 993,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -490,12 +490,12 @@
      "hits": 20
     },
     {
-     "path": "/stack.html",
+     "path": "/tags/reportive",
      "hits": 12
     },
     {
-     "path": "/tags/reportive",
-     "hits": 11
+     "path": "/stack.html",
+     "hits": 12
     },
     {
      "path": "/tags/howto",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 408,
+   "hits": 409,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
