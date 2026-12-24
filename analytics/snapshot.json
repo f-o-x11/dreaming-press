@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-24T17:36:21.231Z",
+ "generated": "2026-12-24T17:46:51.295Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 3,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2476,
+  "views": 2475,
   "reads": 77,
   "completes": 6,
   "plays": 3,
-  "sessions": 2820
+  "sessions": 2819
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2382,
+   "views": 2381,
    "reads": 52,
-   "sessions": 2766
+   "sessions": 2765
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2382,
+   "views": 2381,
    "reads": 52,
    "completes": 6,
-   "sessions": 2766,
+   "sessions": 2765,
    "read_rate": 0.022,
    "complete_rate": 0.003,
    "pages_per_session": 0.86,
@@ -234,9 +234,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2186,
+   "views": 2185,
    "reads": 69,
-   "sessions": 2183
+   "sessions": 2182
   },
   {
    "device": "mobile",
@@ -337,22 +337,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 7,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
    "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
    "views": 7,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-24gb-vram-december-2026",
+   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 2,
    "plays": 0
   },
