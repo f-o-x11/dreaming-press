@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T01:10:31.049Z",
+ "generated": "2026-12-24T01:20:40.853Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13305,
+ "verifiedAiHits": 13307,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 84346,
- "aiHits": 66608,
+ "totalHits": 84358,
+ "aiHits": 66615,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24142,
+   "hits": 24143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6149,
-   "verifiedHits": 6149,
+   "hits": 6152,
+   "verifiedHits": 6152,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5160,
-   "verifiedHits": 5160,
+   "hits": 5161,
+   "verifiedHits": 5161,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1725,
+   "hits": 1727,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 189
+     "hits": 190
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 699,
-   "verifiedHits": 666,
+   "hits": 700,
+   "verifiedHits": 667,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
     {
      "path": "/",
-     "hits": 464
+     "hits": 465
     },
     {
      "path": "/agents.html",
@@ -542,8 +542,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 490,
-   "verifiedHits": 389,
+   "hits": 492,
+   "verifiedHits": 391,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 379,
+   "hits": 381,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
