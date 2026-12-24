@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-24T08:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T08:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 379 views, 1 reads, 431 sessions, avg 12s
-- /compare/:pair — 74 views, 1 reads, 98 sessions, avg 12s
+- /compare/:pair — 75 views, 1 reads, 99 sessions, avg 12s
 - / — 67 views, 0 reads, 118 sessions, avg 4s
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
 - /build — 33 views, 0 reads, 33 sessions
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (116h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (117h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 13448 confirmed AI-engine fetches (GPTBot (OpenAI) 6347, Perplexity 5264, ChatGPT Search (OpenAI) 1157, ChatGPT (user browsing) 680).
