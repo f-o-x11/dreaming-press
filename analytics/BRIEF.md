@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-24T14:19Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T14:30Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2469 views → 78 engaged reads → 5 completes · 2804 sessions.
-- Channels: direct 52r/2374v · organic 23r/76v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
+- Funnel: 2470 views → 77 engaged reads → 5 completes · 2808 sessions.
+- Channels: direct 52r/2376v · organic 22r/75v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,18 +23,18 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2374 views · read 2.2% · complete 0.2% · 0.86 pages/session · median 12s
-- organic: 76 views · read 30.3% · complete 0.0% · 1.1 pages/session · median ?s
+- direct: 2376 views · read 2.2% · complete 0.2% · 0.86 pages/session · median 12s
+- organic: 75 views · read 29.3% · complete 0.0% · 1.09 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: organic converts 14x better per view than direct, which is 96% of all views.
+INSIGHT: organic converts 13x better per view than direct, which is 96% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 6 reads, 11 views, 0 listens
-- [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 6 reads, 10 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 30 views, 2 listens
+- [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 5 reads, 9 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 15 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 4 reads, 7 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 12 views, 0 listens
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 376 views, 1 reads, 430 sessions, avg 12s
+- /stack/:tool — 377 views, 1 reads, 431 sessions, avg 12s
 - /compare/:pair — 78 views, 1 reads, 102 sessions, avg 12s
 - / — 68 views, 0 reads, 119 sessions, avg 4s
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-for-coding-september-2026.html  — 20 retrieval fetches
 
 Per engine:
-- PerplexityBot (5305 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×23
+- PerplexityBot (5306 verified): /authors/dex ×41 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24 · / ×23
 - OAI-SearchBot (1185 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×22
 - ChatGPT-User (689 verified): / ×481 · /agents.html ×15 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (123h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13548 confirmed AI-engine fetches (GPTBot (OpenAI) 6369, Perplexity 5305, ChatGPT Search (OpenAI) 1185, ChatGPT (user browsing) 689).
+The real answer engines are crawling us — IP-verified: 13549 confirmed AI-engine fetches (GPTBot (OpenAI) 6369, Perplexity 5306, ChatGPT Search (OpenAI) 1185, ChatGPT (user browsing) 689).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 226 crawler fetches
@@ -116,7 +116,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 57 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 46 crawler fetches
 - /tools  — 45 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
 - /posts/berkeley-function-calling-leaderboard-bfcl-v4.html  — 26 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.

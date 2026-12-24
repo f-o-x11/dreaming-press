@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-24T14:19:51.202Z",
+ "generated": "2026-12-24T14:30:07.197Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 4,
   "todayReads": 2,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2469,
-  "reads": 78,
+  "views": 2470,
+  "reads": 77,
   "completes": 5,
   "plays": 3,
-  "sessions": 2804
+  "sessions": 2808
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2374,
+   "views": 2376,
    "reads": 52,
-   "sessions": 2750
+   "sessions": 2754
   },
   {
    "channel": "organic",
-   "views": 76,
-   "reads": 23,
+   "views": 75,
+   "reads": 22,
    "sessions": 69
   },
   {
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2374,
+   "views": 2376,
    "reads": 52,
    "completes": 5,
-   "sessions": 2750,
+   "sessions": 2754,
    "read_rate": 0.022,
    "complete_rate": 0.002,
    "pages_per_session": 0.86,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 76,
-   "reads": 23,
+   "views": 75,
+   "reads": 22,
    "completes": 0,
    "sessions": 69,
-   "read_rate": 0.303,
+   "read_rate": 0.293,
    "complete_rate": 0,
-   "pages_per_session": 1.1,
+   "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
   {
@@ -235,14 +235,14 @@
   {
    "device": "desktop",
    "views": 2176,
-   "reads": 69,
-   "sessions": 2173
+   "reads": 68,
+   "sessions": 2174
   },
   {
    "device": "mobile",
-   "views": 293,
+   "views": 294,
    "reads": 9,
-   "sessions": 632
+   "sessions": 635
   }
  ],
  "topContent": [
@@ -257,16 +257,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -275,6 +265,16 @@
    "views": 30,
    "reads": 5,
    "plays": 2
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
+   "plays": 0
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -434,8 +434,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 6,
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -576,8 +576,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 6,
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -604,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 376,
+   "views": 377,
    "reads": 1,
-   "sessions": 430,
+   "sessions": 431,
    "avg_dwell_sec": 12
   },
   {
@@ -726,7 +726,7 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 10,
+   "hits": 8,
    "sessions": 5
   },
   {
