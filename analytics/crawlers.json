@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T12:56:30.939Z",
+ "generated": "2026-12-24T13:06:36.215Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 13541,
+ "verifiedAiHits": 13543,
  "logsScanned": 30,
  "windowStart": "2026-12-10",
  "windowEnd": "2026-12-24",
- "totalHits": 86824,
- "aiHits": 68498,
+ "totalHits": 86874,
+ "aiHits": 68536,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25006,
+   "hits": 25014,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 18394,
+   "hits": 18416,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -113,8 +113,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6336,
-   "verifiedHits": 6336,
+   "hits": 6339,
+   "verifiedHits": 6339,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6026,
+   "hits": 6029,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5478,
+   "hits": 5480,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1836,
+   "hits": 1837,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1353,
+   "hits": 1355,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -410,8 +410,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1179,
-   "verifiedHits": 1179,
+   "hits": 1181,
+   "verifiedHits": 1181,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
    "topPaths": [
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1150,
+   "hits": 1155,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -454,7 +454,7 @@
     },
     {
      "path": "/build",
-     "hits": 13
+     "hits": 14
     },
     {
      "path": "/dispatches.html",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 420,
+   "hits": 422,
    "verifiedHits": 0,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-24",
@@ -597,7 +597,7 @@
      "hits": 7
     },
     {
-     "path": "/posts/north-mini-code-vs-devstral-small-2-vs-qwen3-coder-30b-one-gpu.html",
+     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
      "hits": 6
     }
    ],
