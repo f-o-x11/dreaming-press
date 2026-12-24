@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-24T13:06:36.532Z",
+ "generated": "2026-12-24T13:16:51.407Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 2,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2495,
+  "views": 2477,
   "reads": 78,
   "completes": 5,
   "plays": 3,
-  "sessions": 2828
+  "sessions": 2811
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2399,
+   "views": 2381,
    "reads": 52,
-   "sessions": 2774
+   "sessions": 2757
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2399,
+   "views": 2381,
    "reads": 52,
    "completes": 5,
-   "sessions": 2774,
+   "sessions": 2757,
    "read_rate": 0.022,
    "complete_rate": 0.002,
    "pages_per_session": 0.86,
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2200,
+   "views": 2182,
    "reads": 69,
-   "sessions": 2197
+   "sessions": 2179
   },
   {
    "device": "mobile",
    "views": 295,
    "reads": 9,
-   "sessions": 632
+   "sessions": 633
   }
  ],
  "topContent": [
@@ -282,7 +282,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 15,
    "reads": 4,
    "plays": 0
   },
@@ -302,7 +302,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 3,
    "plays": 0
   },
@@ -342,7 +342,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 8,
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -444,7 +444,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 15,
    "reads": 4,
    "plays": 0
   },
@@ -464,7 +464,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 3,
    "plays": 0
   },
@@ -511,16 +511,6 @@
    "plays": 2
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 16,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -531,12 +521,22 @@
    "plays": 0
   },
   {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 3,
    "plays": 0
   },
@@ -591,13 +591,13 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "slug": "lovable-vs-bolt-vs-v0-vs-replit-ai-app-builder",
+   "title": "Lovable vs Bolt vs v0 vs Replit: Choosing an AI App Builder in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 8,
-   "reads": 2,
+   "reads": 1,
    "plays": 0
   }
  ],
@@ -611,9 +611,9 @@
   },
   {
    "path": "/compare/:pair",
-   "views": 78,
+   "views": 79,
    "reads": 1,
-   "sessions": 102,
+   "sessions": 103,
    "avg_dwell_sec": 12
   },
   {
