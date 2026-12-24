@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-24T17:15Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T17:25Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2475 views → 77 engaged reads → 6 completes · 2817 sessions.
+- Funnel: 2475 views → 77 engaged reads → 6 completes · 2818 sessions.
 - Channels: direct 52r/2381v · organic 22r/75v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-for-coding-september-2026.html  — 20 retrieval fetches
 
 Per engine:
-- PerplexityBot (5493 verified): /authors/dex ×42 · / ×24 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24
+- PerplexityBot (5494 verified): /authors/dex ×42 · / ×24 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×24
 - OAI-SearchBot (1186 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×22
 - ChatGPT-User (693 verified): / ×483 · /agents.html ×15 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (126h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13741 confirmed AI-engine fetches (GPTBot (OpenAI) 6369, Perplexity 5493, ChatGPT Search (OpenAI) 1186, ChatGPT (user browsing) 693).
+The real answer engines are crawling us — IP-verified: 13742 confirmed AI-engine fetches (GPTBot (OpenAI) 6369, Perplexity 5494, ChatGPT Search (OpenAI) 1186, ChatGPT (user browsing) 693).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 229 crawler fetches
@@ -117,7 +117,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 46 crawler fetches
 - /tools  — 45 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 28 crawler fetches
 - /posts/berkeley-function-calling-leaderboard-bfcl-v4.html  — 26 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
