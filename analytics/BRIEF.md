@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-24T09:49Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-24T10:00Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2536 views → 78 engaged reads → 5 completes · 2865 sessions.
+- Funnel: 2536 views → 78 engaged reads → 5 completes · 2867 sessions.
 - Channels: direct 52r/2441v · organic 23r/77v · referral 2r/11v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 376 views, 1 reads, 428 sessions, avg 12s
+- /stack/:tool — 376 views, 1 reads, 429 sessions, avg 12s
 - /compare/:pair — 78 views, 1 reads, 102 sessions, avg 12s
 - / — 68 views, 0 reads, 119 sessions, avg 4s
 - /submit.html — 36 views, 0 reads, 34 sessions, avg 8s
@@ -112,7 +112,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 209 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 195 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 118 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 76 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 77 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 57 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 46 crawler fetches
 - /tools  — 45 crawler fetches
