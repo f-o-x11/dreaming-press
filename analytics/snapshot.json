@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-25T08:08:50.993Z",
+ "generated": "2026-12-25T08:19:20.817Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 8,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2455,
-  "reads": 73,
+  "views": 2454,
+  "reads": 72,
   "completes": 5,
   "plays": 3,
-  "sessions": 2835
+  "sessions": 2834
  },
  "channels": [
   {
@@ -34,12 +34,6 @@
    "sessions": 12
   },
   {
-   "channel": "social",
-   "views": 2,
-   "reads": 1,
-   "sessions": 2
-  },
-  {
    "channel": "ai",
    "views": 2,
    "reads": 0,
@@ -53,6 +47,12 @@
   },
   {
    "channel": "campaign:perplexity",
+   "views": 1,
+   "reads": 0,
+   "sessions": 1
+  },
+  {
+   "channel": "social",
    "views": 1,
    "reads": 0,
    "sessions": 1
@@ -99,17 +99,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "social",
-   "views": 2,
-   "reads": 1,
-   "completes": 0,
-   "sessions": 2,
-   "read_rate": 0.5,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
    "channel": "ai",
    "views": 2,
    "reads": 0,
@@ -126,6 +115,17 @@
    "reads": 0,
    "completes": 0,
    "sessions": 2,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "social",
+   "views": 1,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 1,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
@@ -234,9 +234,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2162,
-   "reads": 65,
-   "sessions": 2158
+   "views": 2161,
+   "reads": 64,
+   "sessions": 2157
   },
   {
    "device": "mobile",
@@ -267,22 +267,22 @@
    "plays": 2
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 15,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -429,22 +429,22 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 5,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 15,
+   "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 4,
    "plays": 0
   },
@@ -591,13 +591,13 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "slug": "2026-12-15-founders-wire-openai-misses-its-own-plan-samsung-buys-the-cooling-demand-side-bends",
+   "title": "Founder's Wire, Dec 15: OpenAI Came In Under Its Own Plan While Samsung Paid $14.5B for Cooling — the Spend Climbs as Demand at the Top Bends",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
+   "author": "wire-desk",
    "views": 8,
-   "reads": 5,
+   "reads": 0,
    "plays": 0
   }
  ],
