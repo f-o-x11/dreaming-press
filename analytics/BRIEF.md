@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-25T02:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T02:15Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 387 views, 1 reads, 443 sessions, avg 12s
+- /stack/:tool — 388 views, 1 reads, 444 sessions, avg 12s
 - /compare/:pair — 79 views, 1 reads, 106 sessions, avg 12s
 - / — 68 views, 0 reads, 115 sessions, avg 5s
 - /submit.html — 37 views, 0 reads, 35 sessions, avg 8s
@@ -74,7 +74,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 478 retrieval fetches
+- /  — 479 retrieval fetches
 - /authors/dex  — 41 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 30 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 27 retrieval fetches
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (4950 verified): /authors/dex ×41 · / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22
 - OAI-SearchBot (1100 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /tools ×26 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
-- ChatGPT-User (658 verified): / ×456 · /agents.html ×15 · /about.html ×14
+- ChatGPT-User (659 verified): / ×457 · /agents.html ×15 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -102,10 +102,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (134h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (135h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12676 confirmed AI-engine fetches (GPTBot (OpenAI) 5968, Perplexity 4950, ChatGPT Search (OpenAI) 1100, ChatGPT (user browsing) 658).
+The real answer engines are crawling us — IP-verified: 12677 confirmed AI-engine fetches (GPTBot (OpenAI) 5968, Perplexity 4950, ChatGPT Search (OpenAI) 1100, ChatGPT (user browsing) 659).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 240 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 223 crawler fetches
@@ -117,7 +117,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 49 crawler fetches
 - /tools  — 43 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 35 crawler fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 28 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 24 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
