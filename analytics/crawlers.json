@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T19:54:50.880Z",
+ "generated": "2026-12-25T20:05:06.360Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12794,
+ "verifiedAiHits": 12795,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 84951,
- "aiHits": 65916,
+ "totalHits": 84967,
+ "aiHits": 65922,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25031,
+   "hits": 25032,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6433,
-   "verifiedHits": 6433,
+   "hits": 6436,
+   "verifiedHits": 6436,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6059,
+   "hits": 6062,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5491,
+   "hits": 5497,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1987,
+   "hits": 1988,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 211
+     "hits": 212
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1450,
+   "hits": 1451,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1139,
-   "verifiedHits": 1139,
+   "hits": 1140,
+   "verifiedHits": 1140,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -454,7 +454,7 @@
     },
     {
      "path": "/tools",
-     "hits": 28
+     "hits": 29
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
