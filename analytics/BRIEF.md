@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-25T21:48Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T21:59Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2484 views → 68 engaged reads → 5 completes · 2884 sessions.
-- Channels: direct 46r/2401v · organic 20r/67v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
+- Funnel: 2482 views → 68 engaged reads → 5 completes · 2882 sessions.
+- Channels: direct 46r/2399v · organic 20r/67v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2401 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
+- direct: 2399 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
 - organic: 67 views · read 29.9% · complete 0.0% · 1.08 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 16x better per view than direct, which is 97% of all views.
@@ -117,7 +117,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 52 crawler fetches
 - /tools  — 48 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 30 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 31 crawler fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 25 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
