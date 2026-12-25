@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-25T09:00Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T09:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2455 views → 72 engaged reads → 5 completes · 2836 sessions.
+- Funnel: 2455 views → 72 engaged reads → 5 completes · 2838 sessions.
 - Channels: direct 50r/2369v · organic 20r/68v · referral 2r/12v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (141h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (142h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 12726 confirmed AI-engine fetches (GPTBot (OpenAI) 5974, Perplexity 4963, ChatGPT Search (OpenAI) 1117, ChatGPT (user browsing) 672).
