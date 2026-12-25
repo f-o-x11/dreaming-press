@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-25T13:40Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T13:51Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,7 +55,7 @@ so what these earn from humans is the other half of the picture.
 - / — 70 views, 0 reads, 116 sessions, avg 5s
 - /submit.html — 37 views, 0 reads, 35 sessions, avg 10s
 - /build — 34 views, 0 reads, 34 sessions
-- /alternatives/:tool — 32 views, 0 reads, 44 sessions, avg 10s
+- /alternatives/:tool — 31 views, 0 reads, 43 sessions, avg 10s
 - /best/:cat — 30 views, 0 reads, 35 sessions, avg 12s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 10s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
