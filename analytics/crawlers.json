@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T17:50:05.816Z",
+ "generated": "2026-12-25T18:00:30.939Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12782,
+ "verifiedAiHits": 12784,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 84674,
- "aiHits": 65749,
+ "totalHits": 84715,
+ "aiHits": 65778,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24949,
+   "hits": 24961,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6395,
-   "verifiedHits": 6395,
+   "hits": 6400,
+   "verifiedHits": 6400,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6025,
+   "hits": 6028,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5454,
+   "hits": 5459,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1977,
+   "hits": 1980,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 89
+     "hits": 90
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1438,
+   "hits": 1440,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 721,
-   "verifiedHits": 688,
+   "hits": 723,
+   "verifiedHits": 690,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 473
+     "hits": 475
     },
     {
      "path": "/agents.html",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 521,
+   "hits": 522,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -641,7 +641,7 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 96,
+   "hits": 104,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-25",
@@ -659,11 +659,11 @@
      "hits": 2
     },
     {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "path": "/posts/how-to-catch-a-silent-model-upgrade-hosted-endpoint-drift.html",
      "hits": 2
     },
     {
-     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 2
     }
    ],

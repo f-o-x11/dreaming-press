@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T17:50:06.103Z",
+ "generated": "2026-12-25T18:00:31.225Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2462,
-  "reads": 71,
+  "views": 2461,
+  "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 2865
+  "sessions": 2864
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2379,
-   "reads": 49,
-   "sessions": 2821
+   "views": 2378,
+   "reads": 48,
+   "sessions": 2820
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2379,
-   "reads": 49,
+   "views": 2378,
+   "reads": 48,
    "completes": 5,
-   "sessions": 2821,
-   "read_rate": 0.021,
+   "sessions": 2820,
+   "read_rate": 0.02,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
    "median_dwell_sec": 12
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2168,
-   "reads": 63,
-   "sessions": 2163
+   "views": 2167,
+   "reads": 62,
+   "sessions": 2162
   },
   {
    "device": "mobile",
@@ -241,16 +241,6 @@
  ],
  "topContent": [
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -259,6 +249,16 @@
    "views": 30,
    "reads": 5,
    "plays": 2
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
+   "plays": 0
   },
   {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
@@ -418,8 +418,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
    "author": "dex",
-   "views": 11,
-   "reads": 6,
+   "views": 10,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -535,16 +535,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 6,
-   "plays": 0
-  },
-  {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
@@ -552,6 +542,16 @@
    "author": "dex",
    "views": 11,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -612,9 +612,9 @@
   },
   {
    "path": "/",
-   "views": 69,
+   "views": 70,
    "reads": 0,
-   "sessions": 115,
+   "sessions": 116,
    "avg_dwell_sec": 5
   },
   {
