@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T20:05:06.686Z",
+ "generated": "2026-12-25T20:15:11.110Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2487,
-  "reads": 69,
+  "views": 2485,
+  "reads": 68,
   "completes": 5,
   "plays": 3,
-  "sessions": 2886
+  "sessions": 2884
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2404,
-   "reads": 47,
-   "sessions": 2842
+   "views": 2402,
+   "reads": 46,
+   "sessions": 2840
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2404,
-   "reads": 47,
+   "views": 2402,
+   "reads": 46,
    "completes": 5,
-   "sessions": 2842,
-   "read_rate": 0.02,
+   "sessions": 2840,
+   "read_rate": 0.019,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
    "median_dwell_sec": 12
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2193,
-   "reads": 61,
-   "sessions": 2187
+   "views": 2191,
+   "reads": 60,
+   "sessions": 2185
   },
   {
    "device": "mobile",
@@ -261,16 +261,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -287,6 +277,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 10,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 8,
    "reads": 3,
    "plays": 0
   },
@@ -423,16 +423,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -449,6 +439,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 10,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 8,
    "reads": 3,
    "plays": 0
   },
@@ -565,16 +565,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "lovable-vs-bolt-vs-v0-vs-replit-ai-app-builder",
    "title": "Lovable vs Bolt vs v0 vs Replit: Choosing an AI App Builder in 2026",
    "section": "wire",
@@ -582,6 +572,16 @@
    "author": "dex",
    "views": 9,
    "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 8,
+   "reads": 3,
    "plays": 0
   },
   {
