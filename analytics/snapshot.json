@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T18:31:20.907Z",
+ "generated": "2026-12-25T18:41:50.959Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2463,
+  "views": 2464,
   "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 2862
+  "sessions": 2864
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2380,
+   "views": 2381,
    "reads": 48,
-   "sessions": 2818
+   "sessions": 2820
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2380,
+   "views": 2381,
    "reads": 48,
    "completes": 5,
-   "sessions": 2818,
+   "sessions": 2820,
    "read_rate": 0.02,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -228,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2169,
+   "views": 2170,
    "reads": 62,
-   "sessions": 2163
+   "sessions": 2164
   },
   {
    "device": "mobile",
    "views": 294,
    "reads": 8,
-   "sessions": 700
+   "sessions": 701
   }
  ],
  "topContent": [
@@ -341,6 +341,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
    "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
@@ -365,16 +375,6 @@
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-keep-a-vector-database-in-sync",
-   "title": "How to Keep a Vector Database in Sync With Your Source Data",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
    "reads": 2,
