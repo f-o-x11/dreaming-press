@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T15:35:06.409Z",
+ "generated": "2026-12-25T15:45:30.625Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12772,
+ "verifiedAiHits": 12774,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 84326,
- "aiHits": 65540,
+ "totalHits": 84363,
+ "aiHits": 65566,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24846,
+   "hits": 24860,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2605,
+   "hits": 2613,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1199,
+   "hits": 1200,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1032,
+   "hits": 1033,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 715,
-   "verifiedHits": 682,
+   "hits": 717,
+   "verifiedHits": 684,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 524,
-   "verifiedHits": 415,
+   "hits": 526,
+   "verifiedHits": 417,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 34
+     "hits": 35
     },
     {
      "path": "/tools",
@@ -575,7 +575,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 512,
+   "hits": 513,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -641,10 +641,10 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 88,
+   "hits": 96,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -655,15 +655,15 @@
      "hits": 6
     },
     {
+     "path": "/posts/how-to-keep-ai-agent-context-portable-interoperable-context-december-2026.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 2
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/how-to-read-an-agent-memory-benchmark.html",
      "hits": 2
     }
    ],
