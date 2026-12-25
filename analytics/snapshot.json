@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T09:31:40.896Z",
+ "generated": "2026-12-25T09:41:51.063Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 4
@@ -17,9 +17,9 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2368,
+   "views": 2369,
    "reads": 50,
-   "sessions": 2790
+   "sessions": 2791
   },
   {
    "channel": "organic",
@@ -34,14 +34,14 @@
    "sessions": 12
   },
   {
-   "channel": "ai",
-   "views": 2,
-   "reads": 0,
-   "sessions": 3
-  },
-  {
    "channel": "campaign:chatgpt.com",
    "views": 2,
+   "reads": 0,
+   "sessions": 2
+  },
+  {
+   "channel": "ai",
+   "views": 1,
    "reads": 0,
    "sessions": 2
   },
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2368,
+   "views": 2369,
    "reads": 50,
    "completes": 5,
-   "sessions": 2790,
+   "sessions": 2791,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -99,17 +99,6 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "ai",
-   "views": 2,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 3,
-   "read_rate": 0,
-   "complete_rate": 0,
-   "pages_per_session": 0.67,
-   "median_dwell_sec": 26
-  },
-  {
    "channel": "campaign:chatgpt.com",
    "views": 2,
    "reads": 0,
@@ -130,6 +119,17 @@
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
+  },
+  {
+   "channel": "ai",
+   "views": 1,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 2,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 0.5,
+   "median_dwell_sec": 2
   },
   {
    "channel": "campaign:perplexity",
@@ -213,12 +213,6 @@
  ],
  "assistants": [
   {
-   "assistant": "Grok",
-   "views": 1,
-   "reads": 0,
-   "sessions": 1
-  },
-  {
    "assistant": "ChatGPT",
    "views": 1,
    "reads": 0,
@@ -234,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2161,
+   "views": 2159,
    "reads": 64,
-   "sessions": 2157
+   "sessions": 2155
   },
   {
    "device": "mobile",
-   "views": 293,
+   "views": 295,
    "reads": 8,
-   "sessions": 682
+   "sessions": 684
   }
  ],
  "topContent": [
@@ -618,9 +612,9 @@
   },
   {
    "path": "/",
-   "views": 71,
+   "views": 70,
    "reads": 0,
-   "sessions": 118,
+   "sessions": 117,
    "avg_dwell_sec": 5
   },
   {
