@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T00:10:50.521Z",
+ "generated": "2026-12-25T00:21:20.523Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12665,
+ "verifiedAiHits": 12668,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 80712,
- "aiHits": 62849,
+ "totalHits": 80733,
+ "aiHits": 62859,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23732,
+   "hits": 23737,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6091,
-   "verifiedHits": 6091,
+   "hits": 6097,
+   "verifiedHits": 6097,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -179,10 +179,10 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5160,
+   "hits": 5163,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/comparisons",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1849,
+   "hits": 1850,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 996,
+   "hits": 997,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 680,
-   "verifiedHits": 654,
+   "hits": 683,
+   "verifiedHits": 657,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 454
+     "hits": 455
     },
     {
      "path": "/agents.html",
@@ -542,10 +542,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 494,
+   "hits": 496,
    "verifiedHits": 401,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
