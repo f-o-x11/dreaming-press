@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-25T21:38Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T21:48Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2484 views → 68 engaged reads → 5 completes · 2885 sessions.
+- Funnel: 2484 views → 68 engaged reads → 5 completes · 2884 sessions.
 - Channels: direct 46r/2401v · organic 20r/67v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 381 views, 1 reads, 438 sessions, avg 12s
+- /stack/:tool — 381 views, 1 reads, 437 sessions, avg 12s
 - /compare/:pair — 87 views, 1 reads, 121 sessions, avg 12s
 - / — 71 views, 0 reads, 116 sessions, avg 5s
 - /submit.html — 39 views, 0 reads, 37 sessions, avg 11s
