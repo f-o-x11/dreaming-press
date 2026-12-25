@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T09:10:50.637Z",
+ "generated": "2026-12-25T09:21:20.645Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12726,
+ "verifiedAiHits": 12728,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 82360,
- "aiHits": 63915,
+ "totalHits": 82419,
+ "aiHits": 63964,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24460,
+   "hits": 24476,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15153,
+   "hits": 15164,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -55,6 +55,10 @@
     {
      "path": "/build",
      "hits": 19
+    },
+    {
+     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
+     "hits": 15
     },
     {
      "path": "/posts/2026-08-27-founders-wire-instinct-mechanical-turk-jalapeno.html",
@@ -67,10 +71,6 @@
     {
      "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
      "hits": 15
-    },
-    {
-     "path": "/posts/2026-08-28-founders-wire-ai-cyber-defense-microduck-vertical-agents.html",
-     "hits": 15
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6241,
-   "verifiedHits": 6241,
+   "hits": 6242,
+   "verifiedHits": 6242,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5893,
+   "hits": 5903,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5327,
+   "hits": 5331,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2508,
+   "hits": 2511,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1906,
+   "hits": 1915,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1394,
+   "hits": 1395,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1185,
+   "hits": 1186,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1117,
-   "verifiedHits": 1117,
+   "hits": 1118,
+   "verifiedHits": 1118,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1021,
+   "hits": 1022,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 705,
-   "verifiedHits": 672,
+   "hits": 706,
+   "verifiedHits": 673,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 463
+     "hits": 464
     },
     {
      "path": "/agents.html",
