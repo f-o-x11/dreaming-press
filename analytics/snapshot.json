@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:30:30.989Z",
+ "generated": "2026-12-25T13:40:51.110Z",
  "windowDays": 14,
  "site": {
   "readersNow": 4,
@@ -8,11 +8,11 @@
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2466,
+  "views": 2465,
   "reads": 71,
   "completes": 5,
   "plays": 3,
-  "sessions": 2860
+  "sessions": 2859
  },
  "channels": [
   {
@@ -34,16 +34,16 @@
    "sessions": 12
   },
   {
-   "channel": "campaign:chatgpt.com",
-   "views": 2,
-   "reads": 0,
-   "sessions": 2
-  },
-  {
    "channel": "ai",
    "views": 1,
    "reads": 0,
    "sessions": 2
+  },
+  {
+   "channel": "campaign:chatgpt.com",
+   "views": 1,
+   "reads": 0,
+   "sessions": 1
   },
   {
    "channel": "campaign:perplexity",
@@ -99,18 +99,18 @@
    "median_dwell_sec": null
   },
   {
-   "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "channel": "social",
+   "views": 1,
    "reads": 0,
    "completes": 0,
-   "sessions": 2,
+   "sessions": 1,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
-   "channel": "social",
+   "channel": "campaign:chatgpt.com",
    "views": 1,
    "reads": 0,
    "completes": 0,
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2172,
+   "views": 2171,
    "reads": 63,
-   "sessions": 2168
+   "sessions": 2167
   },
   {
    "device": "mobile",
@@ -612,9 +612,9 @@
   },
   {
    "path": "/",
-   "views": 71,
+   "views": 70,
    "reads": 0,
-   "sessions": 117,
+   "sessions": 116,
    "avg_dwell_sec": 5
   },
   {
