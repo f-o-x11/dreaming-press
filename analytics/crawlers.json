@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T15:04:20.697Z",
+ "generated": "2026-12-25T15:14:50.809Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12771,
+ "verifiedAiHits": 12772,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 84239,
- "aiHits": 65484,
+ "totalHits": 84273,
+ "aiHits": 65508,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24812,
+   "hits": 24829,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6342,
-   "verifiedHits": 6342,
+   "hits": 6343,
+   "verifiedHits": 6343,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -103,10 +103,43 @@
     },
     {
      "path": "/search",
-     "hits": 22
+     "hits": 23
     }
    ],
    "verifiable": true
+  },
+  {
+   "name": "Amazonbot",
+   "label": "Amazon (Alexa / Rufus)",
+   "category": "ai",
+   "home": "https://developer.amazon.com/amazonbot",
+   "hits": 5988,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-25",
+   "topPaths": [
+    {
+     "path": "/build",
+     "hits": 36
+    },
+    {
+     "path": "/stack.html",
+     "hits": 18
+    },
+    {
+     "path": "/tags/reportive",
+     "hits": 10
+    },
+    {
+     "path": "/dashboard",
+     "hits": 9
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 7
+    }
+   ],
+   "verifiable": false
   },
   {
    "name": "GPTBot",
@@ -142,44 +175,11 @@
    "verifiable": true
   },
   {
-   "name": "Amazonbot",
-   "label": "Amazon (Alexa / Rufus)",
-   "category": "ai",
-   "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5984,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-25",
-   "topPaths": [
-    {
-     "path": "/build",
-     "hits": 36
-    },
-    {
-     "path": "/stack.html",
-     "hits": 18
-    },
-    {
-     "path": "/tags/reportive",
-     "hits": 10
-    },
-    {
-     "path": "/dashboard",
-     "hits": 9
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 7
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Baiduspider",
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5396,
+   "hits": 5400,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2599,
+   "hits": 2603,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1952,
+   "hits": 1954,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1196,
+   "hits": 1197,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 714,
-   "verifiedHits": 681,
+   "hits": 715,
+   "verifiedHits": 682,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 471
+     "hits": 472
     },
     {
      "path": "/agents.html",
