@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T03:17:51.171Z",
+ "generated": "2026-12-25T03:28:21.081Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 12,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2461,
+  "views": 2453,
   "reads": 73,
   "completes": 5,
   "plays": 3,
-  "sessions": 2829
+  "sessions": 2821
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2373,
+   "views": 2365,
    "reads": 50,
-   "sessions": 2780
+   "sessions": 2772
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2373,
+   "views": 2365,
    "reads": 50,
    "completes": 5,
-   "sessions": 2780,
+   "sessions": 2772,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2170,
+   "views": 2163,
    "reads": 65,
-   "sessions": 2165
+   "sessions": 2158
   },
   {
    "device": "mobile",
-   "views": 291,
+   "views": 290,
    "reads": 8,
-   "sessions": 665
+   "sessions": 664
   }
  ],
  "topContent": [
@@ -282,7 +282,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
+   "views": 16,
    "reads": 4,
    "plays": 0
   },
@@ -292,7 +292,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 11,
    "reads": 3,
    "plays": 0
   },
@@ -444,7 +444,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
+   "views": 16,
    "reads": 4,
    "plays": 0
   },
@@ -454,7 +454,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 11,
    "reads": 3,
    "plays": 0
   },
@@ -516,7 +516,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 17,
+   "views": 16,
    "reads": 4,
    "plays": 0
   },
@@ -528,16 +528,6 @@
    "author": "dex",
    "views": 16,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 3,
    "plays": 0
   },
   {
@@ -558,6 +548,16 @@
    "author": "dex",
    "views": 11,
    "reads": 6,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 3,
    "plays": 0
   },
   {
