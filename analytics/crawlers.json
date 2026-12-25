@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T20:25:40.599Z",
+ "generated": "2026-12-25T20:35:50.682Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12796,
+ "verifiedAiHits": 12800,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 85016,
- "aiHits": 65948,
+ "totalHits": 85042,
+ "aiHits": 65963,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25044,
+   "hits": 25052,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6438,
-   "verifiedHits": 6438,
+   "hits": 6443,
+   "verifiedHits": 6443,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 6070,
+   "hits": 6073,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5515,
+   "hits": 5517,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4981,
-   "verifiedHits": 4981,
+   "hits": 4984,
+   "verifiedHits": 4984,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2646,
+   "hits": 2648,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -344,13 +344,17 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1452,
+   "hits": 1454,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/posts/dili-15m-llm-extracts-rules-engine-decides.html",
+     "hits": 3
+    },
+    {
+     "path": "/posts/qwen3-7-flash-vs-gemini-3-6-flash-cheapest-vision-agent.html",
      "hits": 3
     },
     {
@@ -363,10 +367,6 @@
     },
     {
      "path": "/posts/genkit-agents-api-who-owns-agent-state.html",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/freestyle",
      "hits": 3
     }
    ],
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 723,
-   "verifiedHits": 690,
+   "hits": 724,
+   "verifiedHits": 691,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
-     "hits": 475
+     "hits": 476
     },
     {
      "path": "/agents.html",
