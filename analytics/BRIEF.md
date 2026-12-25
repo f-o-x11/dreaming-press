@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-25T05:21Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T05:32Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2424 views → 73 engaged reads → 5 completes · 2794 sessions.
+- Funnel: 2424 views → 73 engaged reads → 5 completes · 2796 sessions.
 - Channels: direct 50r/2336v · organic 20r/69v · referral 2r/12v · social 1r/2v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): Grok 0r/1v · ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -55,7 +55,7 @@ so what these earn from humans is the other half of the picture.
 - / — 69 views, 0 reads, 116 sessions, avg 5s
 - /submit.html — 38 views, 0 reads, 36 sessions, avg 10s
 - /build — 35 views, 0 reads, 35 sessions
-- /alternatives/:tool — 31 views, 0 reads, 41 sessions, avg 10s
+- /alternatives/:tool — 31 views, 0 reads, 43 sessions, avg 10s
 - /best/:cat — 30 views, 0 reads, 35 sessions, avg 12s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 10s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -107,7 +107,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 12691 confirmed AI-engine fetches (GPTBot (OpenAI) 5968, Perplexity 4955, ChatGPT Search (OpenAI) 1101, ChatGPT (user browsing) 667).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 242 crawler fetches
+- /build  — 243 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 224 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 223 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 198 crawler fetches
