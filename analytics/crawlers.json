@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T19:33:50.786Z",
+ "generated": "2026-12-25T19:44:20.790Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12792,
+ "verifiedAiHits": 12794,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 84909,
- "aiHits": 65892,
+ "totalHits": 84935,
+ "aiHits": 65910,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 25018,
+   "hits": 25027,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5485,
+   "hits": 5490,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2639,
+   "hits": 2642,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1985,
+   "hits": 1987,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1962,
+   "hits": 1963,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1137,
-   "verifiedHits": 1137,
+   "hits": 1139,
+   "verifiedHits": 1139,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1048,
+   "hits": 1049,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -538,6 +538,39 @@
    "verifiable": true
   },
   {
+   "name": "DuckAssistBot",
+   "label": "DuckDuckGo AI",
+   "category": "ai",
+   "home": "https://duckduckgo.com/duckassistbot",
+   "hits": 531,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-25",
+   "topPaths": [
+    {
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "hits": 18
+    },
+    {
+     "path": "/posts/open-source-llm-for-coding-september-2026.html",
+     "hits": 12
+    },
+    {
+     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
+     "hits": 11
+    },
+    {
+     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
+     "hits": 9
+    },
+    {
+     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
+     "hits": 9
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Googlebot",
    "label": "Googlebot",
    "category": "search",
@@ -569,39 +602,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "DuckAssistBot",
-   "label": "DuckDuckGo AI",
-   "category": "ai",
-   "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 528,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-25",
-   "topPaths": [
-    {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 18
-    },
-    {
-     "path": "/posts/open-source-llm-for-coding-september-2026.html",
-     "hits": 12
-    },
-    {
-     "path": "/posts/best-llm-for-creative-writing-october-2026.html",
-     "hits": 11
-    },
-    {
-     "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 9
-    },
-    {
-     "path": "/posts/tool-highlight-tinfoil-confidential-llm-inference-cloud-cant-read.html",
-     "hits": 9
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "CCBot",
