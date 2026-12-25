@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-25T11:35Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T11:46Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2446 views → 72 engaged reads → 5 completes · 2838 sessions.
+- Funnel: 2446 views → 72 engaged reads → 5 completes · 2839 sessions.
 - Channels: direct 50r/2363v · organic 20r/66v · referral 2r/12v · campaign:chatgpt.com 0r/2v · ai 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
@@ -52,7 +52,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 379 views, 1 reads, 436 sessions, avg 12s
 - /compare/:pair — 81 views, 1 reads, 113 sessions, avg 12s
-- / — 70 views, 0 reads, 117 sessions, avg 5s
+- / — 71 views, 0 reads, 118 sessions, avg 5s
 - /submit.html — 38 views, 0 reads, 36 sessions, avg 10s
 - /build — 35 views, 0 reads, 35 sessions
 - /alternatives/:tool — 31 views, 0 reads, 43 sessions, avg 10s
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-for-coding-september-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4970 verified): /authors/dex ×41 · / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22
+- PerplexityBot (4972 verified): /authors/dex ×41 · / ×22 · /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html ×22
 - OAI-SearchBot (1120 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×21
 - ChatGPT-User (676 verified): / ×467 · /agents.html ×16 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (144h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12742 confirmed AI-engine fetches (GPTBot (OpenAI) 5976, Perplexity 4970, ChatGPT Search (OpenAI) 1120, ChatGPT (user browsing) 676).
+The real answer engines are crawling us — IP-verified: 12744 confirmed AI-engine fetches (GPTBot (OpenAI) 5976, Perplexity 4972, ChatGPT Search (OpenAI) 1120, ChatGPT (user browsing) 676).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 245 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 229 crawler fetches
