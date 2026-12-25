@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T04:30:11.033Z",
+ "generated": "2026-12-25T04:40:41.084Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 15,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2447,
+  "views": 2421,
   "reads": 73,
   "completes": 5,
   "plays": 3,
-  "sessions": 2817
+  "sessions": 2791
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2359,
+   "views": 2333,
    "reads": 50,
-   "sessions": 2768
+   "sessions": 2742
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2359,
+   "views": 2333,
    "reads": 50,
    "completes": 5,
-   "sessions": 2768,
+   "sessions": 2742,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -234,9 +234,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2159,
+   "views": 2133,
    "reads": 65,
-   "sessions": 2154
+   "sessions": 2128
   },
   {
    "device": "mobile",
@@ -282,7 +282,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 15,
    "reads": 4,
    "plays": 0
   },
@@ -292,7 +292,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 11,
+   "views": 10,
    "reads": 3,
    "plays": 0
   },
@@ -347,16 +347,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
    "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
    "section": "stack",
@@ -371,6 +361,16 @@
    "title": "Agno vs LangGraph vs CrewAI: Choosing an Agent Framework in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-24gb-vram-december-2026",
+   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 4,
    "reads": 2,
@@ -444,7 +444,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 15,
    "reads": 4,
    "plays": 0
   },
@@ -454,7 +454,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 11,
+   "views": 10,
    "reads": 3,
    "plays": 0
   },
@@ -511,16 +511,6 @@
    "plays": 2
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 16,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -528,6 +518,16 @@
    "author": "dex",
    "views": 16,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 15,
+   "reads": 4,
    "plays": 0
   },
   {
@@ -551,16 +551,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
    "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
    "section": "stack",
@@ -568,6 +558,16 @@
    "author": "dex",
    "views": 11,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 3,
    "plays": 0
   },
   {
