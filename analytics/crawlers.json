@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T09:21:20.645Z",
+ "generated": "2026-12-25T09:31:40.536Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12728,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 82419,
- "aiHits": 63964,
+ "totalHits": 82523,
+ "aiHits": 64062,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24476,
+   "hits": 24486,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15164,
+   "hits": 15249,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -57,20 +57,20 @@
      "hits": 19
     },
     {
-     "path": "/posts/2026-06-21-dspy-vs-textgrad-vs-adalflow.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-docling-vs-unstructured-vs-llamaparse.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-08-27-founders-wire-instinct-mechanical-turk-jalapeno.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-composio-vs-arcade-vs-toolhouse.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-22-founders-wire-agentic-security-ga-draco-nexus.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-chroma-vs-weaviate-vs-milvus.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6242,
-   "verifiedHits": 6242,
+   "hits": 6246,
+   "verifiedHits": 6246,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2511,
+   "hits": 2513,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1915,
+   "hits": 1917,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1022,
+   "hits": 1023,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -490,11 +490,11 @@
      "hits": 22
     },
     {
-     "path": "/tags/reportive",
-     "hits": 14
+     "path": "/stack.html",
+     "hits": 15
     },
     {
-     "path": "/stack.html",
+     "path": "/tags/reportive",
      "hits": 14
     },
     {
