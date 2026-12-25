@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T00:42:20.567Z",
+ "generated": "2026-12-25T00:52:50.387Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12669,
  "logsScanned": 30,
  "windowStart": "2026-12-11",
  "windowEnd": "2026-12-25",
- "totalHits": 80813,
- "aiHits": 62926,
+ "totalHits": 80832,
+ "aiHits": 62928,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23790,
+   "hits": 23791,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6099,
-   "verifiedHits": 6099,
+   "hits": 6109,
+   "verifiedHits": 6109,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
    "topPaths": [
@@ -103,7 +103,7 @@
     },
     {
      "path": "/search",
-     "hits": 21
+     "hits": 22
     }
    ],
    "verifiable": true
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5169,
+   "hits": 5171,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -194,7 +194,7 @@
     },
     {
      "path": "/authors/dex",
-     "hits": 22
+     "hits": 23
     },
     {
      "path": "/tools",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1851,
+   "hits": 1852,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1366,
+   "hits": 1368,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-25",
@@ -377,10 +377,10 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1221,
+   "hits": 1224,
    "verifiedHits": 0,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "topPaths": [
     {
      "path": "/",
@@ -395,11 +395,11 @@
      "hits": 6
     },
     {
-     "path": "/apps",
+     "path": "/comparisons",
      "hits": 4
     },
     {
-     "path": "/founders",
+     "path": "/apps",
      "hits": 4
     }
    ],
