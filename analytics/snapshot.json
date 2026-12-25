@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T03:07:20.789Z",
+ "generated": "2026-12-25T03:17:51.171Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 4,
   "todayReads": 0,
   "avgTimeSec": 12,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2465,
+  "views": 2461,
   "reads": 73,
   "completes": 5,
   "plays": 3,
-  "sessions": 2832
+  "sessions": 2829
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2377,
+   "views": 2373,
    "reads": 50,
-   "sessions": 2783
+   "sessions": 2780
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2377,
+   "views": 2373,
    "reads": 50,
    "completes": 5,
-   "sessions": 2783,
+   "sessions": 2780,
    "read_rate": 0.021,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -234,15 +234,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2174,
+   "views": 2170,
    "reads": 65,
-   "sessions": 2169
+   "sessions": 2165
   },
   {
    "device": "mobile",
    "views": 291,
    "reads": 8,
-   "sessions": 664
+   "sessions": 665
   }
  ],
  "topContent": [
@@ -297,22 +297,22 @@
    "plays": 0
   },
   {
-   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
-   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
+   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
+   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 6,
    "reads": 3,
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
+   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
+   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 5,
+   "views": 6,
    "reads": 3,
    "plays": 0
   },
@@ -459,22 +459,22 @@
    "plays": 0
   },
   {
-   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
-   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
+   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
+   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 6,
    "reads": 3,
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
+   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
+   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 5,
+   "views": 6,
    "reads": 3,
    "plays": 0
   },
@@ -604,9 +604,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 383,
+   "views": 379,
    "reads": 1,
-   "sessions": 439,
+   "sessions": 435,
    "avg_dwell_sec": 12
   },
   {
