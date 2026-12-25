@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-25T10:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-25T10:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2451 views → 72 engaged reads → 5 completes · 2835 sessions.
-- Channels: direct 50r/2366v · organic 20r/68v · referral 2r/12v · campaign:chatgpt.com 0r/2v · ai 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
+- Funnel: 2453 views → 72 engaged reads → 5 completes · 2837 sessions.
+- Channels: direct 50r/2368v · organic 20r/68v · referral 2r/12v · campaign:chatgpt.com 0r/2v · ai 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, dash-range.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2366 views · read 2.1% · complete 0.2% · 0.85 pages/session · median 12s
+- direct: 2368 views · read 2.1% · complete 0.2% · 0.85 pages/session · median 12s
 - organic: 68 views · read 29.4% · complete 0.0% · 1.08 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 14x better per view than direct, which is 97% of all views.
@@ -34,7 +34,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Top by engaged reads (eyes that stayed)
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 6 reads, 11 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 5 reads, 30 views, 2 listens
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 15 views, 0 listens
+- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 16 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 7 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 10 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 3 reads, 6 views, 0 listens
@@ -63,8 +63,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 30 views, 5 reads
+- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 16 views, 4 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 16 views, 2 reads
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 15 views, 4 reads
 - [stack] "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor" — 12 views, 0 reads
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 11 views, 6 reads
 - [stack] "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026" — 11 views, 0 reads
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (142h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (143h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 12734 confirmed AI-engine fetches (GPTBot (OpenAI) 5975, Perplexity 4964, ChatGPT Search (OpenAI) 1120, ChatGPT (user browsing) 675).
