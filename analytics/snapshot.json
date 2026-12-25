@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-25T23:21:50.987Z",
+ "generated": "2026-12-25T23:32:11.097Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 2,
-  "avgTimeSec": 20,
+  "avgTimeSec": 19,
   "postsThisWeek": 4
  },
  "funnel": {
-  "views": 2487,
+  "views": 2492,
   "reads": 69,
   "completes": 5,
   "plays": 3,
-  "sessions": 2889
+  "sessions": 2891
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2404,
+   "views": 2409,
    "reads": 47,
-   "sessions": 2845
+   "sessions": 2847
   },
   {
    "channel": "organic",
@@ -61,19 +61,19 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 10
+   "sessions": 11
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2404,
+   "views": 2409,
    "reads": 47,
    "completes": 5,
-   "sessions": 2845,
+   "sessions": 2847,
    "read_rate": 0.02,
    "complete_rate": 0.002,
-   "pages_per_session": 0.84,
+   "pages_per_session": 0.85,
    "median_dwell_sec": 12
   },
   {
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 10,
+   "sessions": 11,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -156,14 +156,14 @@
  ],
  "navSurfaces": [
   {
-   "surface": "mtabbar",
-   "clicks": 3,
+   "surface": "f-cols",
+   "clicks": 4,
    "sessions": 3
   },
   {
-   "surface": "f-cols",
+   "surface": "mtabbar",
    "clicks": 3,
-   "sessions": 2
+   "sessions": 3
   },
   {
    "surface": "dash-range",
@@ -228,9 +228,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2195,
+   "views": 2200,
    "reads": 61,
-   "sessions": 2188
+   "sessions": 2190
   },
   {
    "device": "mobile",
@@ -612,17 +612,17 @@
   },
   {
    "path": "/",
-   "views": 71,
+   "views": 72,
    "reads": 0,
-   "sessions": 115,
+   "sessions": 116,
    "avg_dwell_sec": 5
   },
   {
    "path": "/submit.html",
-   "views": 39,
+   "views": 42,
    "reads": 0,
-   "sessions": 37,
-   "avg_dwell_sec": 11
+   "sessions": 38,
+   "avg_dwell_sec": 10
   },
   {
    "path": "/build",
@@ -734,6 +734,11 @@
    "sessions": 1
   },
   {
+   "ref": "f-cols",
+   "hits": 4,
+   "sessions": 3
+  },
+  {
    "ref": "mtabbar",
    "hits": 3,
    "sessions": 3
@@ -742,11 +747,6 @@
    "ref": "https://www.youtube.com/",
    "hits": 3,
    "sessions": 3
-  },
-  {
-   "ref": "f-cols",
-   "hits": 3,
-   "sessions": 2
   },
   {
    "ref": "dash-range",
