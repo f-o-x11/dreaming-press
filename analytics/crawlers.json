@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T05:56:50.709Z",
+ "generated": "2026-12-26T06:07:20.538Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12532,
+ "verifiedAiHits": 12536,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 80825,
- "aiHits": 62434,
+ "totalHits": 80844,
+ "aiHits": 62448,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23579,
+   "hits": 23581,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6202,
-   "verifiedHits": 6202,
+   "hits": 6203,
+   "verifiedHits": 6203,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5430,
+   "hits": 5434,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5196,
+   "hits": 5199,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -189,11 +189,11 @@
      "hits": 26
     },
     {
-     "path": "/authors/dex",
-     "hits": 23
+     "path": "/wire.html",
+     "hits": 24
     },
     {
-     "path": "/wire.html",
+     "path": "/authors/dex",
      "hits": 23
     },
     {
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1938,
+   "hits": 1941,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -322,7 +322,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 201
+     "hits": 203
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1479,
+   "hits": 1480,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -509,18 +509,18 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 681,
-   "verifiedHits": 652,
+   "hits": 685,
+   "verifiedHits": 656,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/",
-     "hits": 444
+     "hits": 446
     },
     {
      "path": "/agents.html",
-     "hits": 17
+     "hits": 18
     },
     {
      "path": "/about.html",
@@ -542,7 +542,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 556,
+   "hits": 557,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
