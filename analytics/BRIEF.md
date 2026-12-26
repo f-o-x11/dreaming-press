@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-26T20:46Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T20:56Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2605 views → 68 engaged reads → 5 completes · 3030 sessions.
-- Channels: direct 45r/2526v · organic 21r/62v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2604 views → 68 engaged reads → 5 completes · 3029 sessions.
+- Channels: direct 45r/2525v · organic 21r/62v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, nr-head.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2526 views · read 1.8% · complete 0.2% · 0.84 pages/session · median 12s
+- direct: 2525 views · read 1.8% · complete 0.2% · 0.84 pages/session · median 12s
 - organic: 62 views · read 33.9% · complete 0.0% · 1.09 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 19x better per view than direct, which is 97% of all views.
@@ -32,7 +32,7 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 6 reads, 32 views, 2 listens
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 6 reads, 31 views, 2 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 14 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 6 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 12 views, 0 listens
@@ -54,7 +54,7 @@ so what these earn from humans is the other half of the picture.
 - /compare/:pair — 91 views, 1 reads, 125 sessions, avg 12s
 - / — 73 views, 0 reads, 118 sessions, avg 5s
 - /submit.html — 41 views, 0 reads, 37 sessions, avg 9s
-- /build — 37 views, 0 reads, 37 sessions
+- /build — 36 views, 0 reads, 36 sessions
 - /alternatives/:tool — 30 views, 0 reads, 42 sessions, avg 10s
 - /best/:cat — 30 views, 0 reads, 38 sessions, avg 12s
 - /agents.html — 20 views, 0 reads, 19 sessions, avg 7s
@@ -62,7 +62,7 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 32 views, 6 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 31 views, 6 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 14 views, 4 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 13 views, 2 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 12 views, 3 reads
