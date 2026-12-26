@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-26T16:59Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T17:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2616 views → 70 engaged reads → 5 completes · 3034 sessions.
+- Funnel: 2616 views → 70 engaged reads → 5 completes · 3035 sessions.
 - Channels: direct 47r/2536v · organic 21r/62v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, nr-head.
@@ -74,8 +74,8 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 482 retrieval fetches
-- /authors/dex  — 40 retrieval fetches
+- /  — 483 retrieval fetches
+- /authors/dex  — 41 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 29 retrieval fetches
 - /tools  — 28 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 28 retrieval fetches
@@ -86,7 +86,7 @@ sample size dwarfs the engaged-read counts below.
 - /agents.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5033 verified): /authors/dex ×40 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
+- PerplexityBot (5089 verified): /authors/dex ×41 · / ×23 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
 - OAI-SearchBot (1093 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
 - ChatGPT-User (680 verified): / ×460 · /agents.html ×19 · /about.html ×16
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -125,7 +125,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12816 confirmed AI-engine fetches (GPTBot (OpenAI) 6010, Perplexity 5033, ChatGPT Search (OpenAI) 1093, ChatGPT (user browsing) 680).
+The real answer engines are crawling us — IP-verified: 12872 confirmed AI-engine fetches (GPTBot (OpenAI) 6010, Perplexity 5089, ChatGPT Search (OpenAI) 1093, ChatGPT (user browsing) 680).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 248 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 234 crawler fetches
