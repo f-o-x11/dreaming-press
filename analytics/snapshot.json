@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-26T13:21:08.343Z",
+ "generated": "2026-12-26T13:31:38.119Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 6,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2608,
+  "views": 2601,
   "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 3024
+  "sessions": 3017
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2526,
+   "views": 2520,
    "reads": 47,
-   "sessions": 2980
+   "sessions": 2974
   },
   {
    "channel": "organic",
-   "views": 64,
+   "views": 63,
    "reads": 21,
-   "sessions": 59
+   "sessions": 58
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2526,
+   "views": 2520,
    "reads": 47,
    "completes": 5,
-   "sessions": 2980,
+   "sessions": 2974,
    "read_rate": 0.019,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -78,13 +78,13 @@
   },
   {
    "channel": "organic",
-   "views": 64,
+   "views": 63,
    "reads": 21,
    "completes": 0,
-   "sessions": 59,
-   "read_rate": 0.328,
+   "sessions": 58,
+   "read_rate": 0.333,
    "complete_rate": 0,
-   "pages_per_session": 1.08,
+   "pages_per_session": 1.09,
    "median_dwell_sec": null
   },
   {
@@ -223,9 +223,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2292,
+   "views": 2285,
    "reads": 62,
-   "sessions": 2278
+   "sessions": 2271
   },
   {
    "device": "mobile",
@@ -311,7 +311,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -473,7 +473,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -515,7 +515,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 14,
+   "views": 13,
    "reads": 2,
    "plays": 0
   },
@@ -527,16 +527,6 @@
    "author": "dex",
    "views": 12,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "one-skill-md-five-coding-agents-portability",
-   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 0,
    "plays": 0
   },
   {
@@ -557,6 +547,16 @@
    "author": "priya",
    "views": 10,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "one-skill-md-five-coding-agents-portability",
+   "title": "One SKILL.md, Five Coding Agents: What Travels Between Claude Code, Codex, Gemini CLI, Copilot, and Cursor",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
    "plays": 0
   },
   {
@@ -593,9 +593,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 385,
+   "views": 384,
    "reads": 1,
-   "sessions": 439,
+   "sessions": 438,
    "avg_dwell_sec": 12
   },
   {
@@ -700,8 +700,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 23,
-   "sessions": 23
+   "hits": 22,
+   "sessions": 22
   },
   {
    "ref": "https://www.bing.com/",
