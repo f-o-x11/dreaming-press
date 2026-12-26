@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-26T06:28Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T06:38Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (4829 verified): /authors/dex ×40 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
 - OAI-SearchBot (1082 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
-- ChatGPT-User (657 verified): / ×446 · /agents.html ×18 · /about.html ×14
+- ChatGPT-User (658 verified): / ×446 · /agents.html ×18 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (163h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12537 confirmed AI-engine fetches (GPTBot (OpenAI) 5969, Perplexity 4829, ChatGPT Search (OpenAI) 1082, ChatGPT (user browsing) 657).
+The real answer engines are crawling us — IP-verified: 12538 confirmed AI-engine fetches (GPTBot (OpenAI) 5969, Perplexity 4829, ChatGPT Search (OpenAI) 1082, ChatGPT (user browsing) 658).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 237 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 229 crawler fetches
