@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T03:52:10.517Z",
+ "generated": "2026-12-26T04:02:40.667Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12527,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 80570,
- "aiHits": 62256,
+ "totalHits": 80595,
+ "aiHits": 62274,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23453,
+   "hits": 23464,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6166,
-   "verifiedHits": 6166,
+   "hits": 6168,
+   "verifiedHits": 6168,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5403,
+   "hits": 5407,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5178,
+   "hits": 5180,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -311,14 +311,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1928,
+   "hits": 1929,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 205
+     "hits": 206
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1472,
+   "hits": 1474,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
+    {
+     "path": "/posts/migrate-off-github-models-endpoint-swap.html",
+     "hits": 3
+    },
     {
      "path": "/posts/dili-15m-llm-extracts-rules-engine-decides.html",
      "hits": 3
@@ -363,10 +367,6 @@
     },
     {
      "path": "/wire.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/langgraph-per-node-timeouts-how-to.html",
      "hits": 3
     }
    ],
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1139,
+   "hits": 1140,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -542,7 +542,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 553,
+   "hits": 555,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
