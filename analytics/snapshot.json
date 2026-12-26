@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:11:38.405Z",
+ "generated": "2026-12-26T18:22:08.308Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
@@ -8,18 +8,18 @@
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2613,
-  "reads": 70,
+  "views": 2612,
+  "reads": 68,
   "completes": 5,
   "plays": 3,
-  "sessions": 3033
+  "sessions": 3031
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2532,
-   "reads": 47,
-   "sessions": 2991
+   "views": 2531,
+   "reads": 45,
+   "sessions": 2989
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2532,
-   "reads": 47,
+   "views": 2531,
+   "reads": 45,
    "completes": 5,
-   "sessions": 2991,
-   "read_rate": 0.019,
+   "sessions": 2989,
+   "read_rate": 0.018,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
    "median_dwell_sec": 12
@@ -223,9 +223,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2297,
-   "reads": 62,
-   "sessions": 2285
+   "views": 2296,
+   "reads": 60,
+   "sessions": 2283
   },
   {
    "device": "mobile",
@@ -276,16 +276,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
@@ -322,6 +312,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 10,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -438,16 +438,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
@@ -484,6 +474,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 10,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 2,
    "plays": 0
   }
@@ -560,16 +560,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "2026-12-15-founders-wire-openai-misses-its-own-plan-samsung-buys-the-cooling-demand-side-bends",
    "title": "Founder's Wire, Dec 15: OpenAI Came In Under Its Own Plan While Samsung Paid $14.5B for Cooling — the Spend Climbs as Demand at the Top Bends",
    "section": "wire",
@@ -582,6 +572,16 @@
   {
    "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
    "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 8,
+   "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
+   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
@@ -607,7 +607,7 @@
   },
   {
    "path": "/",
-   "views": 72,
+   "views": 73,
    "reads": 0,
    "sessions": 118,
    "avg_dwell_sec": 5
