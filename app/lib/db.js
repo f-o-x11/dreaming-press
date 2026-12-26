@@ -1992,7 +1992,16 @@ const COMPARISON_CLUSTERS = [
   // how-to-WRITE-* slugs carry `write`, not `writing`), both previously orphaned to the
   // catch-all and matching no earlier cluster regex, so first-match-wins rescues 2
   // orphans and poaches nothing.
-  ["Models & LLM APIs",      /(^|-)(gpt|claude|opus|fast-mode|gemini|qwen|qwen3|kimi|glm|minimax|deepseek|hunyuan|hy3|tencent|nemotron|liquid|diffusiongemma|unisound|longcat|poolside|laguna|gemma|small-language-models|mixture-of-experts|vision-language|writing|open-source-llm|open-weight-llms|coding-llm|migrate|migration|closed|responses-api|assistants-api|chat-completions|bedrock|vertex-ai|azure-ai|foundry|price-map)(-|$)/],
+  // `qwen4`/`ergo` added (2026-12-26): the December open-weight model-SELECTION pieces
+  // (qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026, how-to-run-qwen4-
+  // 35b-a3b-locally-december-2026, ergo-vs-glm-5-3-vs-kimi-k3-…) are model guides that
+  // rail beside the other open-weight pages here. `qwen` is bounded `(^|-)qwen(-|$)` so it
+  // never matched `qwen4`; the explicit `qwen4` rescues those two previously-orphaned
+  // slugs. Corpus-scanned (2026-12-26): bounded `qwen4` appears only in those model slugs,
+  // and bounded `ergo` only in ergo-vs-glm (already homed here via glm/kimi) and the new
+  // releases page — both in no earlier cluster regex, so first-match-wins poaches nothing.
+  // `amazon` is deliberately NOT added: it also spells the email/security/ses pages.
+  ["Models & LLM APIs",      /(^|-)(gpt|claude|opus|fast-mode|gemini|qwen|qwen3|qwen4|kimi|glm|minimax|deepseek|ergo|hunyuan|hy3|tencent|nemotron|liquid|diffusiongemma|unisound|longcat|poolside|laguna|gemma|small-language-models|mixture-of-experts|vision-language|writing|open-source-llm|open-weight-llms|coding-llm|migrate|migration|closed|responses-api|assistants-api|chat-completions|bedrock|vertex-ai|azure-ai|foundry|price-map)(-|$)/],
   // Agent SPEND-MANAGEMENT + PRICING is a distinct buyer-intent class from the
   // inference/token-cost pieces already owned by Inference & Gateways (token-cost,
   // cost-optimization, cost-attribution): these are the "how much does an agent cost
