@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-26T23:31Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T23:41Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (5277 verified): /authors/dex ×41 · / ×23 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
-- OAI-SearchBot (1108 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×30 · /tools ×30 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
+- OAI-SearchBot (1109 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×30 · /tools ×30 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
 - ChatGPT-User (686 verified): / ×463 · /agents.html ×20 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -125,7 +125,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13155 confirmed AI-engine fetches (GPTBot (OpenAI) 6084, Perplexity 5277, ChatGPT Search (OpenAI) 1108, ChatGPT (user browsing) 686).
+The real answer engines are crawling us — IP-verified: 13156 confirmed AI-engine fetches (GPTBot (OpenAI) 6084, Perplexity 5277, ChatGPT Search (OpenAI) 1109, ChatGPT (user browsing) 686).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 250 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 238 crawler fetches
