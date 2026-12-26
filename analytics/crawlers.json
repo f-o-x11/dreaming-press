@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T10:27:20.789Z",
+ "generated": "2026-12-26T10:37:50.641Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12562,
+ "verifiedAiHits": 12563,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 82426,
- "aiHits": 63816,
+ "totalHits": 82456,
+ "aiHits": 63839,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23840,
+   "hits": 23844,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15764,
+   "hits": 15774,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5239,
+   "hits": 5243,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2681,
+   "hits": 2684,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -278,14 +278,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2176,
+   "hits": 2180,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 54
+     "hits": 55
     },
     {
      "path": "/authors/priya",
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1970,
+   "hits": 1973,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1056,
+   "hits": 1057,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 696,
-   "verifiedHits": 667,
+   "hits": 697,
+   "verifiedHits": 668,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/",
-     "hits": 453
+     "hits": 454
     },
     {
      "path": "/agents.html",
