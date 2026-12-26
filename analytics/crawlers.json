@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T09:15:06.485Z",
+ "generated": "2026-12-26T09:25:20.879Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12550,
+ "verifiedAiHits": 12552,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 81267,
- "aiHits": 62727,
+ "totalHits": 81327,
+ "aiHits": 62780,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23752,
+   "hits": 23773,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -47,14 +47,22 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15044,
+   "hits": 15067,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/build",
      "hits": 19
+    },
+    {
+     "path": "/posts/2026-07-31-founders-wire-follow-the-compute-amd-anthropic.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-07-23-founders-wire-measure-identify-account-agents-in-production.html",
+     "hits": 15
     },
     {
      "path": "/posts/2026-06-21-docling-vs-unstructured-vs-llamaparse.html",
@@ -62,14 +70,6 @@
     },
     {
      "path": "/posts/2026-06-23-composio-vs-arcade-vs-toolhouse.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-21-chroma-vs-weaviate-vs-milvus.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
      "hits": 15
     }
    ],
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6252,
-   "verifiedHits": 6252,
+   "hits": 6257,
+   "verifiedHits": 6257,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -113,8 +113,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5970,
-   "verifiedHits": 5970,
+   "hits": 5971,
+   "verifiedHits": 5971,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2664,
+   "hits": 2666,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1961,
+   "hits": 1966,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -301,7 +301,7 @@
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
-     "hits": 51
+     "hits": 52
     }
    ],
    "verifiable": false
@@ -509,14 +509,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 691,
-   "verifiedHits": 662,
+   "hits": 692,
+   "verifiedHits": 663,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/",
-     "hits": 449
+     "hits": 450
     },
     {
      "path": "/agents.html",
@@ -542,14 +542,14 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 566,
+   "hits": 568,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 19
+     "hits": 20
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
