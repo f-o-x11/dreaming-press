@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T10:16:50.776Z",
+ "generated": "2026-12-26T10:27:20.789Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12561,
+ "verifiedAiHits": 12562,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 82301,
- "aiHits": 63692,
+ "totalHits": 82426,
+ "aiHits": 63816,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23836,
+   "hits": 23840,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15681,
+   "hits": 15764,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -80,14 +80,14 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6287,
-   "verifiedHits": 6287,
+   "hits": 6288,
+   "verifiedHits": 6288,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 76
+     "hits": 77
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5509,
+   "hits": 5511,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4835,
-   "verifiedHits": 4835,
+   "hits": 4836,
+   "verifiedHits": 4836,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -278,14 +278,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2150,
+   "hits": 2176,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 53
+     "hits": 54
     },
     {
      "path": "/authors/priya",
@@ -641,10 +641,10 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 104,
+   "hits": 112,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -655,15 +655,15 @@
      "hits": 6
     },
     {
+     "path": "/posts/run-671b-moe-single-gpu-ktransformers-vs-llama-cpp.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/how-to-keep-ai-agent-context-portable-interoperable-context-december-2026.html",
      "hits": 2
     },
     {
      "path": "/posts/how-to-catch-a-silent-model-upgrade-hosted-endpoint-drift.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
      "hits": 2
     }
    ],
