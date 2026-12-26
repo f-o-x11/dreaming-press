@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-26T01:37Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T01:47Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2525 views → 70 engaged reads → 5 completes · 2916 sessions.
-- Channels: direct 47r/2442v · organic 21r/67v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
+- Funnel: 2526 views → 70 engaged reads → 5 completes · 2917 sessions.
+- Channels: direct 47r/2443v · organic 21r/67v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, f-cols, mtabbar, youtube.com, dash-range.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2442 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
+- direct: 2443 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
 - organic: 67 views · read 31.3% · complete 0.0% · 1.08 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 16x better per view than direct, which is 97% of all views.
@@ -112,7 +112,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 204 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 198 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 117 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 86 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 88 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 51 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 50 crawler fetches
 - /tools  — 43 crawler fetches
