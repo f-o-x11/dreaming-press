@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-26T06:17:51.220Z",
+ "generated": "2026-12-26T06:28:20.964Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 15,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2551,
+  "views": 2549,
   "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 2953
+  "sessions": 2951
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2469,
+   "views": 2467,
    "reads": 47,
-   "sessions": 2909
+   "sessions": 2907
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2469,
+   "views": 2467,
    "reads": 47,
    "completes": 5,
-   "sessions": 2909,
+   "sessions": 2907,
    "read_rate": 0.019,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -223,15 +223,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2254,
+   "views": 2255,
    "reads": 62,
-   "sessions": 2237
+   "sessions": 2238
   },
   {
    "device": "mobile",
-   "views": 297,
+   "views": 294,
    "reads": 8,
-   "sessions": 717
+   "sessions": 714
   }
  ],
  "topContent": [
@@ -251,7 +251,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 13,
    "reads": 4,
    "plays": 0
   },
@@ -413,7 +413,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 16,
+   "views": 13,
    "reads": 4,
    "plays": 0
   },
@@ -500,16 +500,6 @@
    "plays": 2
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 16,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -517,6 +507,16 @@
    "author": "dex",
    "views": 14,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 4,
    "plays": 0
   },
   {
