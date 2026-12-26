@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T02:39:50.572Z",
+ "generated": "2026-12-26T02:50:05.800Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12512,
+ "verifiedAiHits": 12514,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 80435,
- "aiHits": 62171,
+ "totalHits": 80450,
+ "aiHits": 62181,
  "aiEngines": 13,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6149,
-   "verifiedHits": 6149,
+   "hits": 6151,
+   "verifiedHits": 6151,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5382,
+   "hits": 5388,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -160,12 +160,12 @@
      "hits": 16
     },
     {
-     "path": "/tags/reportive",
+     "path": "/tags/opinionated",
      "hits": 10
     },
     {
-     "path": "/tags/opinionated",
-     "hits": 9
+     "path": "/tags/reportive",
+     "hits": 10
     },
     {
      "path": "/dashboard",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5162,
+   "hits": 5163,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4824,
-   "verifiedHits": 4824,
+   "hits": 4826,
+   "verifiedHits": 4826,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -311,7 +311,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1925,
+   "hits": 1927,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -330,7 +330,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 88
+     "hits": 89
     },
     {
      "path": "/posts/best-llm-for-16gb-vram-november-2026.html",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1135,
+   "hits": 1137,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
