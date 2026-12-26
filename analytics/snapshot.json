@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-26T04:02:40.973Z",
+ "generated": "2026-12-26T04:12:50.830Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 0,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2549,
+  "views": 2544,
   "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 2945
+  "sessions": 2944
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2467,
+   "views": 2462,
    "reads": 47,
-   "sessions": 2901
+   "sessions": 2900
   },
   {
    "channel": "organic",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 11
+   "sessions": 10
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2467,
+   "views": 2462,
    "reads": 47,
    "completes": 5,
-   "sessions": 2901,
+   "sessions": 2900,
    "read_rate": 0.019,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 11,
+   "sessions": 10,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -166,22 +166,12 @@
    "sessions": 3
   },
   {
-   "surface": "dash-range",
-   "clicks": 3,
-   "sessions": 1
-  },
-  {
    "surface": "nr-head",
    "clicks": 2,
    "sessions": 1
   },
   {
    "surface": "dg-title",
-   "clicks": 2,
-   "sessions": 2
-  },
-  {
-   "surface": "btn-stats",
    "clicks": 2,
    "sessions": 2
   },
@@ -197,6 +187,11 @@
   },
   {
    "surface": "legal-links",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
   },
@@ -228,9 +223,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2251,
+   "views": 2246,
    "reads": 62,
-   "sessions": 2229
+   "sessions": 2228
   },
   {
    "device": "mobile",
@@ -612,9 +607,9 @@
   },
   {
    "path": "/",
-   "views": 73,
+   "views": 72,
    "reads": 0,
-   "sessions": 116,
+   "sessions": 115,
    "avg_dwell_sec": 5
   },
   {
@@ -667,13 +662,6 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/dashboard",
-   "views": 7,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": 12
-  },
-  {
    "path": "/stack.html",
    "views": 6,
    "reads": 0,
@@ -696,6 +684,13 @@
   },
   {
    "path": "/authors/dex",
+   "views": 4,
+   "reads": 0,
+   "sessions": 4,
+   "avg_dwell_sec": null
+  },
+  {
+   "path": "/authors/wire-desk",
    "views": 4,
    "reads": 0,
    "sessions": 4,
@@ -749,8 +744,8 @@
    "sessions": 3
   },
   {
-   "ref": "dash-range",
-   "hits": 3,
+   "ref": "nr-head",
+   "hits": 2,
    "sessions": 1
   }
  ]

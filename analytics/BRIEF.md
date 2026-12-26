@@ -1,29 +1,29 @@
-# Analytics brief — auto-exported 2026-12-26T04:02Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T04:12Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2549 views → 70 engaged reads → 5 completes · 2945 sessions.
-- Channels: direct 47r/2467v · organic 21r/66v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
+- Funnel: 2544 views → 70 engaged reads → 5 completes · 2944 sessions.
+- Channels: direct 47r/2462v · organic 21r/66v · referral 2r/12v · ai 0r/1v · campaign:chatgpt.com 0r/1v · campaign:perplexity 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/1v · Kimi 0r/1v.
-- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, f-cols, mtabbar, youtube.com, dash-range.
+- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, f-cols, mtabbar, youtube.com, nr-head.
 - Engaged-read winners by section: stack=12, wire=3.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
 - f-cols: 4 clicks from 3 sessions
 - mtabbar: 3 clicks from 3 sessions
-- dash-range: 3 clicks from 1 sessions
 - nr-head: 2 clicks from 1 sessions
 - dg-title: 2 clicks from 2 sessions
-- btn-stats: 2 clicks from 2 sessions
 - brand: 2 clicks from 1 sessions
 - wire-row: 1 clicks from 1 sessions
+- legal-links: 1 clicks from 1 sessions
+- btn-stats: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2467 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
+- direct: 2462 views · read 1.9% · complete 0.2% · 0.85 pages/session · median 12s
 - organic: 66 views · read 31.8% · complete 0.0% · 1.08 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 17x better per view than direct, which is 97% of all views.
@@ -52,7 +52,7 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 385 views, 1 reads, 440 sessions, avg 12s
 - /compare/:pair — 89 views, 1 reads, 123 sessions, avg 12s
-- / — 73 views, 0 reads, 116 sessions, avg 5s
+- / — 72 views, 0 reads, 115 sessions, avg 5s
 - /submit.html — 42 views, 0 reads, 38 sessions, avg 10s
 - /build — 37 views, 0 reads, 37 sessions
 - /alternatives/:tool — 31 views, 0 reads, 43 sessions, avg 10s
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (160h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (161h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 12527 confirmed AI-engine fetches (GPTBot (OpenAI) 5969, Perplexity 4826, ChatGPT Search (OpenAI) 1081, ChatGPT (user browsing) 651).
