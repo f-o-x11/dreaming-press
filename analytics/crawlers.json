@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T03:00:10.739Z",
+ "generated": "2026-12-26T03:10:40.637Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12514,
+ "verifiedAiHits": 12526,
  "logsScanned": 30,
  "windowStart": "2026-12-12",
  "windowEnd": "2026-12-26",
- "totalHits": 80467,
- "aiHits": 62190,
+ "totalHits": 80502,
+ "aiHits": 62219,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23420,
+   "hits": 23435,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6155,
-   "verifiedHits": 6155,
+   "hits": 6157,
+   "verifiedHits": 6157,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -113,8 +113,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5963,
-   "verifiedHits": 5963,
+   "hits": 5969,
+   "verifiedHits": 5969,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -135,7 +135,7 @@
      "hits": 3
     },
     {
-     "path": "/posts/google-agentic-secops-ga-triage-agent-founders.md",
+     "path": "/posts/jailbreak-vs-prompt-injection.md",
      "hits": 2
     }
    ],
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5166,
+   "hits": 5169,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1469,
+   "hits": 1470,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -443,8 +443,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1074,
-   "verifiedHits": 1074,
+   "hits": 1080,
+   "verifiedHits": 1080,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
    "topPaths": [
@@ -476,7 +476,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1032,
+   "hits": 1033,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
@@ -542,7 +542,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 551,
+   "hits": 552,
    "verifiedHits": 0,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-26",
