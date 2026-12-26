@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-26T09:35Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T09:45Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2566 views → 70 engaged reads → 5 completes · 2972 sessions.
+- Funnel: 2566 views → 70 engaged reads → 5 completes · 2974 sessions.
 - Channels: direct 47r/2483v · organic 21r/65v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, f-cols, mtabbar, youtube.com, nr-head.
@@ -113,7 +113,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 118 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 106 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 53 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 54 crawler fetches
 - /posts/best-llm-for-16gb-vram-november-2026.html  — 52 crawler fetches
 - /tools  — 44 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
