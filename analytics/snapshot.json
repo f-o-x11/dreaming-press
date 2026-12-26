@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-26T07:51:20.859Z",
+ "generated": "2026-12-26T08:01:50.878Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 7,
   "todayReads": 1,
   "avgTimeSec": 15,
   "postsThisWeek": 2
  },
  "funnel": {
-  "views": 2558,
+  "views": 2563,
   "reads": 70,
   "completes": 5,
   "plays": 3,
-  "sessions": 2961
+  "sessions": 2966
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2475,
+   "views": 2479,
    "reads": 47,
-   "sessions": 2916
+   "sessions": 2920
   },
   {
    "channel": "organic",
@@ -34,6 +34,12 @@
    "sessions": 12
   },
   {
+   "channel": "campaign:chatgpt.com",
+   "views": 2,
+   "reads": 0,
+   "sessions": 2
+  },
+  {
    "channel": "campaign:perplexity",
    "views": 2,
    "reads": 0,
@@ -44,12 +50,6 @@
    "views": 1,
    "reads": 0,
    "sessions": 2
-  },
-  {
-   "channel": "campaign:chatgpt.com",
-   "views": 1,
-   "reads": 0,
-   "sessions": 1
   },
   {
    "channel": "social",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2475,
+   "views": 2479,
    "reads": 47,
    "completes": 5,
-   "sessions": 2916,
+   "sessions": 2920,
    "read_rate": 0.019,
    "complete_rate": 0.002,
    "pages_per_session": 0.85,
@@ -99,6 +99,17 @@
    "median_dwell_sec": null
   },
   {
+   "channel": "campaign:chatgpt.com",
+   "views": 2,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 2,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
    "channel": "campaign:perplexity",
    "views": 2,
    "reads": 0,
@@ -111,17 +122,6 @@
   },
   {
    "channel": "social",
-   "views": 1,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 1,
-   "read_rate": 0,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
-   "channel": "campaign:chatgpt.com",
    "views": 1,
    "reads": 0,
    "completes": 0,
@@ -209,9 +209,9 @@
  "assistants": [
   {
    "assistant": "ChatGPT",
-   "views": 1,
+   "views": 2,
    "reads": 0,
-   "sessions": 1
+   "sessions": 2
   },
   {
    "assistant": "Kimi",
@@ -223,15 +223,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2263,
+   "views": 2265,
    "reads": 62,
-   "sessions": 2245
+   "sessions": 2247
   },
   {
    "device": "mobile",
-   "views": 295,
+   "views": 298,
    "reads": 8,
-   "sessions": 717
+   "sessions": 720
   }
  ],
  "topContent": [
@@ -690,11 +690,11 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/wire-desk",
+   "path": "/authors/soren",
    "views": 4,
    "reads": 0,
    "sessions": 4,
-   "avg_dwell_sec": null
+   "avg_dwell_sec": 2
   }
  ],
  "referrers": [
