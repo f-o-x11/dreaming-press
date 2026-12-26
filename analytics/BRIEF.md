@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-26T09:56Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-26T10:06Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -6,11 +6,11 @@ The mission is visitors + time-on-site: make MORE of what already earns reads an
 - Funnel: 2569 views → 70 engaged reads → 5 completes · 2978 sessions.
 - Channels: direct 47r/2486v · organic 21r/65v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · social 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
-- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, f-cols, mtabbar, youtube.com, nr-head.
+- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, f-cols, cn.bing.com, m.baidu.com, mtabbar, youtube.com, nr-head.
 - Engaged-read winners by section: stack=12, wire=3.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
-- f-cols: 4 clicks from 3 sessions
+- f-cols: 5 clicks from 4 sessions
 - mtabbar: 3 clicks from 3 sessions
 - nr-head: 2 clicks from 1 sessions
 - dg-title: 2 clicks from 2 sessions
@@ -50,9 +50,9 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 386 views, 1 reads, 440 sessions, avg 12s
+- /stack/:tool — 385 views, 1 reads, 439 sessions, avg 12s
 - /compare/:pair — 92 views, 1 reads, 126 sessions, avg 12s
-- / — 73 views, 0 reads, 116 sessions, avg 5s
+- / — 74 views, 0 reads, 117 sessions, avg 5s
 - /submit.html — 42 views, 0 reads, 38 sessions, avg 9s
 - /build — 39 views, 0 reads, 39 sessions
 - /alternatives/:tool — 31 views, 0 reads, 43 sessions, avg 10s
@@ -102,12 +102,12 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (166h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (167h old, 227 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 12560 confirmed AI-engine fetches (GPTBot (OpenAI) 5971, Perplexity 4835, ChatGPT Search (OpenAI) 1088, ChatGPT (user browsing) 666).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 239 crawler fetches
+- /build  — 243 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 229 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 228 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
