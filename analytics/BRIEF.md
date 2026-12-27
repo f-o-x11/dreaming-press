@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T20:25Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T20:36Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -86,8 +86,8 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (5111 verified): /authors/dex ×40 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
-- OAI-SearchBot (1057 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×30 · /tools ×29 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
+- PerplexityBot (5114 verified): /authors/dex ×40 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
+- OAI-SearchBot (1058 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×30 · /tools ×29 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
 - ChatGPT-User (671 verified): / ×452 · /agents.html ×22 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -125,7 +125,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12846 confirmed AI-engine fetches (GPTBot (OpenAI) 6007, Perplexity 5111, ChatGPT Search (OpenAI) 1057, ChatGPT (user browsing) 671).
+The real answer engines are crawling us — IP-verified: 12850 confirmed AI-engine fetches (GPTBot (OpenAI) 6007, Perplexity 5114, ChatGPT Search (OpenAI) 1058, ChatGPT (user browsing) 671).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 247 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 241 crawler fetches
