@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T14:24Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T14:34Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4903 verified): /authors/dex ×39 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
-- OAI-SearchBot (1051 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
+- OAI-SearchBot (1052 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
 - ChatGPT-User (656 verified): / ×443 · /agents.html ×20 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -125,12 +125,12 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12616 confirmed AI-engine fetches (GPTBot (OpenAI) 6006, Perplexity 4903, ChatGPT Search (OpenAI) 1051, ChatGPT (user browsing) 656).
+The real answer engines are crawling us — IP-verified: 12618 confirmed AI-engine fetches (GPTBot (OpenAI) 6007, Perplexity 4903, ChatGPT Search (OpenAI) 1052, ChatGPT (user browsing) 656).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 235 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 232 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 234 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 214 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 210 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 211 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 123 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 114 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 63 crawler fetches
