@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T19:03:07.926Z",
+ "generated": "2026-12-27T19:13:38.140Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12824,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 84262,
- "aiHits": 65085,
+ "totalHits": 84287,
+ "aiHits": 65093,
  "aiEngines": 13,
  "bots": [
   {
@@ -80,14 +80,14 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6349,
-   "verifiedHits": 6349,
+   "hits": 6354,
+   "verifiedHits": 6354,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 81
+     "hits": 82
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -95,7 +95,7 @@
     },
     {
      "path": "/build",
-     "hits": 41
+     "hits": 42
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5669,
+   "hits": 5673,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5639,
+   "hits": 5647,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -245,11 +245,15 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2866,
+   "hits": 2870,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 4
+    },
     {
      "path": "/alternatives/cloudflare-agents",
      "hits": 4
@@ -263,10 +267,6 @@
      "hits": 4
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 3
-    },
-    {
      "path": "/posts/pin-your-agent-stack-july-2026-openai-mcp-sdk-breaks.html",
      "hits": 3
     }
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2144,
+   "hits": 2148,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 226
+     "hits": 227
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
