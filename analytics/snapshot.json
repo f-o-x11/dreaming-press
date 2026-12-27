@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-27T07:18:08.259Z",
+ "generated": "2026-12-27T07:28:38.599Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 0,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2607,
+  "views": 2604,
   "reads": 65,
   "completes": 5,
   "plays": 3,
-  "sessions": 3043
+  "sessions": 3041
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2529,
+   "views": 2526,
    "reads": 44,
-   "sessions": 3004
+   "sessions": 3002
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2529,
+   "views": 2526,
    "reads": 44,
    "completes": 5,
-   "sessions": 3004,
+   "sessions": 3002,
    "read_rate": 0.017,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -206,13 +206,13 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2293,
+   "views": 2291,
    "reads": 57,
-   "sessions": 2281
+   "sessions": 2279
   },
   {
    "device": "mobile",
-   "views": 314,
+   "views": 313,
    "reads": 8,
    "sessions": 763
   }
@@ -339,22 +339,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "kv-cache-eviction-streamingllm-vs-h2o-vs-snapkv-vs-quest",
    "title": "KV Cache Eviction: StreamingLLM vs H2O vs SnapKV vs Quest",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-24gb-vram-december-2026",
+   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 3,
    "reads": 2,
    "plays": 0
   },
