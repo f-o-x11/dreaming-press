@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T02:58Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T03:08Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -53,7 +53,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 382 views, 1 reads, 441 sessions, avg 12s
 - /compare/:pair — 92 views, 1 reads, 126 sessions, avg 12s
 - / — 71 views, 0 reads, 116 sessions, avg 5s
-- /submit.html — 43 views, 0 reads, 39 sessions, avg 9s
+- /submit.html — 44 views, 0 reads, 40 sessions, avg 9s
 - /build — 35 views, 0 reads, 35 sessions
 - /alternatives/:tool — 30 views, 0 reads, 42 sessions, avg 10s
 - /best/:cat — 30 views, 0 reads, 38 sessions, avg 12s
