@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T03:40:06.506Z",
+ "generated": "2026-12-27T03:50:08.306Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12517,
+ "verifiedAiHits": 12518,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 80243,
- "aiHits": 61997,
+ "totalHits": 80275,
+ "aiHits": 62015,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23175,
+   "hits": 23190,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6088,
-   "verifiedHits": 6088,
+   "hits": 6094,
+   "verifiedHits": 6094,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5359,
+   "hits": 5360,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -165,7 +165,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 9
+     "hits": 10
     },
     {
      "path": "/dashboard",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2730,
+   "hits": 2736,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1993,
+   "hits": 1994,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -410,11 +410,15 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1130,
+   "hits": 1132,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
+    {
+     "path": "/authors/dex",
+     "hits": 5
+    },
     {
      "path": "/authors/priya",
      "hits": 5
@@ -422,10 +426,6 @@
     {
      "path": "/build",
      "hits": 5
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 4
     },
     {
      "path": "/authors/wire-desk",
@@ -476,14 +476,14 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1035,
-   "verifiedHits": 1035,
+   "hits": 1036,
+   "verifiedHits": 1036,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 28
+     "hits": 29
     },
     {
      "path": "/tools",
