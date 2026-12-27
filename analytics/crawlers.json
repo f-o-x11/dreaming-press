@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T13:42:08.026Z",
+ "generated": "2026-12-27T13:52:38.119Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12600,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 82846,
- "aiHits": 64075,
+ "totalHits": 82875,
+ "aiHits": 64096,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23943,
+   "hits": 23959,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6247,
-   "verifiedHits": 6247,
+   "hits": 6251,
+   "verifiedHits": 6251,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2075,
+   "hits": 2076,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1479,
+   "hits": 1482,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1149,
+   "hits": 1150,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -443,7 +443,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1117,
+   "hits": 1118,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -542,18 +542,18 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 640,
+   "hits": 643,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 24
+     "hits": 25
     },
     {
      "path": "/posts/open-source-llm-for-coding-september-2026.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/posts/best-llm-for-creative-writing-october-2026.html",
