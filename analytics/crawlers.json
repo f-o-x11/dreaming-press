@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T00:13:07.746Z",
+ "generated": "2026-12-27T00:23:37.791Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12418,
+ "verifiedAiHits": 12421,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 79663,
- "aiHits": 61591,
+ "totalHits": 79697,
+ "aiHits": 61607,
  "aiEngines": 13,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6026,
-   "verifiedHits": 6026,
+   "hits": 6032,
+   "verifiedHits": 6032,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -146,10 +146,10 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5302,
+   "hits": 5312,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/build",
@@ -212,10 +212,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4836,
-   "verifiedHits": 4836,
+   "hits": 4839,
+   "verifiedHits": 4839,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2707,
+   "hits": 2710,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1965,
+   "hits": 1966,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -289,7 +289,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 204
+     "hits": 205
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1109,
+   "hits": 1114,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -443,10 +443,10 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1070,
+   "hits": 1071,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/wire.html",
@@ -542,10 +542,10 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 603,
+   "hits": 604,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -575,10 +575,10 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 445,
-   "verifiedHits": 363,
+   "hits": 449,
+   "verifiedHits": 365,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/",
