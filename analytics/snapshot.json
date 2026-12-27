@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-27T10:45:38.714Z",
+ "generated": "2026-12-27T10:55:58.336Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2599,
+  "views": 2597,
   "reads": 64,
   "completes": 5,
   "plays": 3,
-  "sessions": 3038
+  "sessions": 3036
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2523,
+   "views": 2522,
    "reads": 44,
-   "sessions": 2999
+   "sessions": 2998
   },
   {
    "channel": "organic",
-   "views": 59,
+   "views": 58,
    "reads": 18,
-   "sessions": 56
+   "sessions": 55
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2523,
+   "views": 2522,
    "reads": 44,
    "completes": 5,
-   "sessions": 2999,
+   "sessions": 2998,
    "read_rate": 0.017,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 59,
+   "views": 58,
    "reads": 18,
    "completes": 0,
-   "sessions": 56,
-   "read_rate": 0.305,
+   "sessions": 55,
+   "read_rate": 0.31,
    "complete_rate": 0,
    "pages_per_session": 1.05,
    "median_dwell_sec": null
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2282,
+   "views": 2280,
    "reads": 56,
-   "sessions": 2275
+   "sessions": 2273
   },
   {
    "device": "mobile",
@@ -274,7 +274,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 2,
    "plays": 0
   },
@@ -436,7 +436,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 2,
    "plays": 0
   },
@@ -488,7 +488,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 13,
+   "views": 12,
    "reads": 2,
    "plays": 0
   },
@@ -683,8 +683,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 23,
-   "sessions": 23
+   "hits": 22,
+   "sessions": 22
   },
   {
    "ref": "https://www.bing.com/",
