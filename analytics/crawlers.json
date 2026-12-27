@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T00:54:48.046Z",
+ "generated": "2026-12-27T01:04:57.825Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12424,
+ "verifiedAiHits": 12425,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 79772,
- "aiHits": 61665,
+ "totalHits": 79812,
+ "aiHits": 61696,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23027,
+   "hits": 23043,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6042,
-   "verifiedHits": 6042,
+   "hits": 6047,
+   "verifiedHits": 6047,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5317,
+   "hits": 5320,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5175,
+   "hits": 5177,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1969,
+   "hits": 1971,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1116,
+   "hits": 1118,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -443,7 +443,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1073,
+   "hits": 1074,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -476,10 +476,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1029,
-   "verifiedHits": 1029,
+   "hits": 1030,
+   "verifiedHits": 1030,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
@@ -608,10 +608,10 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 128,
+   "hits": 136,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -622,15 +622,15 @@
      "hits": 6
     },
     {
+     "path": "/posts/how-to-write-trigger-evals-for-an-agent-skill.html",
+     "hits": 2
+    },
+    {
      "path": "/posts/run-671b-moe-single-gpu-ktransformers-vs-llama-cpp.html",
      "hits": 2
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/best-vector-database-for-windows-local-rag.html",
      "hits": 2
     }
    ],
