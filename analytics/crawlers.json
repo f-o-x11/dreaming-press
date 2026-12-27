@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T23:20:37.920Z",
+ "generated": "2026-12-27T23:30:58.121Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12908,
+ "verifiedAiHits": 12920,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 85179,
- "aiHits": 65767,
+ "totalHits": 85199,
+ "aiHits": 65786,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24722,
+   "hits": 24724,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6443,
-   "verifiedHits": 6443,
+   "hits": 6444,
+   "verifiedHits": 6444,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5141,
-   "verifiedHits": 5141,
+   "hits": 5153,
+   "verifiedHits": 5153,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2199,
+   "hits": 2204,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -289,7 +289,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 212
+     "hits": 214
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
