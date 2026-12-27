@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T20:36:08.000Z",
+ "generated": "2026-12-27T20:46:10.240Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12850,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 84539,
- "aiHits": 65252,
+ "totalHits": 84564,
+ "aiHits": 65270,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24556,
+   "hits": 24565,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -28,15 +28,15 @@
      "hits": 28
     },
     {
+     "path": "/posts/best-llm-for-writing-2026.html",
+     "hits": 16
+    },
+    {
      "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
      "hits": 15
     },
     {
      "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
      "hits": 15
     }
    ],
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6390,
-   "verifiedHits": 6390,
+   "hits": 6393,
+   "verifiedHits": 6393,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5698,
+   "hits": 5705,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5697,
+   "hits": 5701,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2165,
+   "hits": 2166,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -443,7 +443,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1136,
+   "hits": 1137,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
