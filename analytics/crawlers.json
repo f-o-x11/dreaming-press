@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T09:22:58.067Z",
+ "generated": "2026-12-27T09:33:07.955Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12544,
+ "verifiedAiHits": 12545,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 81151,
- "aiHits": 62612,
+ "totalHits": 81233,
+ "aiHits": 62691,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23601,
+   "hits": 23617,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15167,
+   "hits": 15227,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/build",
      "hits": 19
     },
     {
-     "path": "/posts/2026-07-31-founders-wire-follow-the-compute-amd-anthropic.html",
-     "hits": 15
+     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-08-31-founders-wire-openai-cursor-cutoff-claudeforce-a16z-machine-age.html",
-     "hits": 15
+     "path": "/posts/2026-06-20-agent-deployed-to-achieve-readiness.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-31-founders-wire-mcp-stateless-ships-openai-price-war-kimi-k3.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-agents-vs-workflows.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-19-founders-wire-mcp-auth-production-skills-portable.html",
-     "hits": 15
+     "path": "/posts/2026-06-24-few-shot-vs-zero-shot-vs-chain-of-thought.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5325,
+   "hits": 5326,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1470,
+   "hits": 1471,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1142,
+   "hits": 1143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -443,7 +443,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1102,
+   "hits": 1103,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -509,8 +509,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 677,
-   "verifiedHits": 647,
+   "hits": 678,
+   "verifiedHits": 648,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -542,7 +542,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 625,
+   "hits": 626,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
