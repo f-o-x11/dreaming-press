@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T20:05:08.281Z",
+ "generated": "2026-12-27T20:15:27.939Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12842,
+ "verifiedAiHits": 12843,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 84453,
- "aiHits": 65201,
+ "totalHits": 84477,
+ "aiHits": 65209,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24530,
+   "hits": 24536,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6374,
-   "verifiedHits": 6374,
+   "hits": 6378,
+   "verifiedHits": 6378,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -142,6 +142,39 @@
    "verifiable": true
   },
   {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 5691,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-27",
+   "topPaths": [
+    {
+     "path": "/comparisons",
+     "hits": 24
+    },
+    {
+     "path": "/wire.html",
+     "hits": 24
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 23
+    },
+    {
+     "path": "/tools",
+     "hits": 14
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 12
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Amazonbot",
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
@@ -175,45 +208,12 @@
    "verifiable": false
   },
   {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 5679,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-27",
-   "topPaths": [
-    {
-     "path": "/comparisons",
-     "hits": 24
-    },
-    {
-     "path": "/wire.html",
-     "hits": 24
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 23
-    },
-    {
-     "path": "/tools",
-     "hits": 14
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 12
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "PerplexityBot",
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 5108,
-   "verifiedHits": 5108,
+   "hits": 5109,
+   "verifiedHits": 5109,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2158,
+   "hits": 2159,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
