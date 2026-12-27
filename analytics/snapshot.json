@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-27T10:35:08.747Z",
+ "generated": "2026-12-27T10:45:38.714Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 0,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2598,
+  "views": 2599,
   "reads": 64,
   "completes": 5,
   "plays": 3,
-  "sessions": 3037
+  "sessions": 3038
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2521,
+   "views": 2523,
    "reads": 44,
-   "sessions": 2998
+   "sessions": 2999
   },
   {
    "channel": "organic",
-   "views": 60,
+   "views": 59,
    "reads": 18,
-   "sessions": 57
+   "sessions": 56
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2521,
+   "views": 2523,
    "reads": 44,
    "completes": 5,
-   "sessions": 2998,
+   "sessions": 2999,
    "read_rate": 0.017,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 60,
+   "views": 59,
    "reads": 18,
    "completes": 0,
-   "sessions": 57,
-   "read_rate": 0.3,
+   "sessions": 56,
+   "read_rate": 0.305,
    "complete_rate": 0,
    "pages_per_session": 1.05,
    "median_dwell_sec": null
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2281,
+   "views": 2282,
    "reads": 56,
-   "sessions": 2274
+   "sessions": 2275
   },
   {
    "device": "mobile",
@@ -284,7 +284,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 10,
+   "views": 9,
    "reads": 2,
    "plays": 0
   },
@@ -446,7 +446,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
-   "views": 10,
+   "views": 9,
    "reads": 2,
    "plays": 0
   },
@@ -513,16 +513,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
-   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 10,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "2026-12-26-founders-wire-palo-alto-buys-the-security-agent-factory-buys-the-browser-agent",
    "title": "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now",
    "section": "wire",
@@ -540,6 +530,16 @@
    "author": "dex",
    "views": 9,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
+   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "priya",
+   "views": 9,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 383,
+   "views": 384,
    "reads": 1,
-   "sessions": 443,
+   "sessions": 444,
    "avg_dwell_sec": 12
   },
   {
@@ -687,14 +687,14 @@
    "sessions": 23
   },
   {
-   "ref": "https://search.brave.com/",
-   "hits": 17,
-   "sessions": 11
-  },
-  {
    "ref": "https://www.bing.com/",
    "hits": 16,
    "sessions": 8
+  },
+  {
+   "ref": "https://search.brave.com/",
+   "hits": 16,
+   "sessions": 10
   },
   {
    "ref": "https://duckduckgo.com/",
