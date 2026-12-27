@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T04:41:58.011Z",
+ "generated": "2026-12-27T04:52:07.989Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12519,
+ "verifiedAiHits": 12526,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 80362,
- "aiHits": 62072,
+ "totalHits": 80375,
+ "aiHits": 62083,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,17 +14,17 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23228,
+   "hits": 23230,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
     {
-     "path": "/",
-     "hits": 26
+     "path": "/build",
+     "hits": 27
     },
     {
-     "path": "/build",
+     "path": "/",
      "hits": 26
     },
     {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6102,
-   "verifiedHits": 6102,
+   "hits": 6103,
+   "verifiedHits": 6103,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4852,
-   "verifiedHits": 4852,
+   "hits": 4859,
+   "verifiedHits": 4859,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -223,11 +223,11 @@
     },
     {
      "path": "/",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 19
+     "hits": 20
     },
     {
      "path": "/posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2001,
+   "hits": 2002,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -301,7 +301,7 @@
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
-     "hits": 51
+     "hits": 52
     }
    ],
    "verifiable": false
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1457,
+   "hits": 1458,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
+    {
+     "path": "/posts/2026-08-06-founders-wire-google-deepmind-shakeup-white-house-voluntary-happyrobot.html",
+     "hits": 3
+    },
     {
      "path": "/posts/migrate-off-github-models-endpoint-swap.html",
      "hits": 3
@@ -363,10 +367,6 @@
     },
     {
      "path": "/compare/pydantic-ai-vs-langgraph",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
      "hits": 3
     }
    ],
@@ -443,7 +443,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1086,
+   "hits": 1087,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
