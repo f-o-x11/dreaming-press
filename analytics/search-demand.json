@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-26T11:49:04.785Z",
+ "fetched_at": "2026-12-27T11:35:54.385Z",
  "seeds": 25,
- "phrases": 449,
- "gaps": 224,
+ "phrases": 451,
+ "gaps": 225,
  "top_gaps": [
   {
    "phrase": "ai agent security summit",
@@ -158,18 +158,6 @@
   },
   {
    "phrase": "ai agent security incident breach 2026",
-   "engines": [
-    "bing",
-    "ddg"
-   ],
-   "seeds": [
-    "ai agent security"
-   ],
-   "score": 5,
-   "covered": null
-  },
-  {
-   "phrase": "ai agent security testing",
    "engines": [
     "bing",
     "ddg"
@@ -488,6 +476,18 @@
    ],
    "seeds": [
     "how to deploy llm"
+   ],
+   "score": 5,
+   "covered": null
+  },
+  {
+   "phrase": "fine tune as a verb",
+   "engines": [
+    "bing",
+    "ddg"
+   ],
+   "seeds": [
+    "fine tune vs"
    ],
    "score": 5,
    "covered": null
