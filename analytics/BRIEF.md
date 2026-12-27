@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T05:44Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T05:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -50,13 +50,13 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 383 views, 1 reads, 442 sessions, avg 12s
+- /stack/:tool — 382 views, 1 reads, 441 sessions, avg 12s
 - /compare/:pair — 92 views, 1 reads, 126 sessions, avg 12s
 - / — 71 views, 0 reads, 115 sessions, avg 5s
 - /submit.html — 47 views, 0 reads, 43 sessions, avg 9s
 - /build — 35 views, 0 reads, 35 sessions
+- /best/:cat — 31 views, 0 reads, 39 sessions, avg 12s
 - /alternatives/:tool — 30 views, 0 reads, 42 sessions, avg 10s
-- /best/:cat — 30 views, 0 reads, 38 sessions, avg 12s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 7s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -74,7 +74,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 459 retrieval fetches
+- /  — 460 retrieval fetches
 - /authors/dex  — 39 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 29 retrieval fetches
 - /tools  — 28 retrieval fetches
@@ -86,9 +86,9 @@ sample size dwarfs the engaged-read counts below.
 - /weekly  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4859 verified): /authors/dex ×39 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
+- PerplexityBot (4860 verified): /authors/dex ×39 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
 - OAI-SearchBot (1037 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
-- ChatGPT-User (645 verified): / ×437 · /agents.html ×19 · /about.html ×17
+- ChatGPT-User (646 verified): / ×438 · /agents.html ×19 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -125,7 +125,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12528 confirmed AI-engine fetches (GPTBot (OpenAI) 5987, Perplexity 4859, ChatGPT Search (OpenAI) 1037, ChatGPT (user browsing) 645).
+The real answer engines are crawling us — IP-verified: 12530 confirmed AI-engine fetches (GPTBot (OpenAI) 5987, Perplexity 4860, ChatGPT Search (OpenAI) 1037, ChatGPT (user browsing) 646).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 232 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 229 crawler fetches

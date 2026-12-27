@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:44:38.235Z",
+ "generated": "2026-12-27T05:54:58.200Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 383,
+   "views": 382,
    "reads": 1,
-   "sessions": 442,
+   "sessions": 441,
    "avg_dwell_sec": 12
   },
   {
@@ -610,18 +610,18 @@
    "avg_dwell_sec": null
   },
   {
+   "path": "/best/:cat",
+   "views": 31,
+   "reads": 0,
+   "sessions": 39,
+   "avg_dwell_sec": 12
+  },
+  {
    "path": "/alternatives/:tool",
    "views": 30,
    "reads": 0,
    "sessions": 42,
    "avg_dwell_sec": 10
-  },
-  {
-   "path": "/best/:cat",
-   "views": 30,
-   "reads": 0,
-   "sessions": 38,
-   "avg_dwell_sec": 12
   },
   {
    "path": "/agents.html",
