@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T14:03Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T14:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 386 views, 1 reads, 446 sessions, avg 12s
+- /stack/:tool — 387 views, 1 reads, 447 sessions, avg 12s
 - /compare/:pair — 92 views, 1 reads, 126 sessions, avg 12s
 - / — 70 views, 0 reads, 117 sessions, avg 5s
 - /submit.html — 45 views, 0 reads, 41 sessions, avg 9s
@@ -80,15 +80,15 @@ sample size dwarfs the engaged-read counts below.
 - /tools  — 28 retrieval fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 27 retrieval fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 20 retrieval fetches
+- /agents.html  — 20 retrieval fetches
 - /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 retrieval fetches
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 19 retrieval fetches
-- /agents.html  — 19 retrieval fetches
 - /weekly  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4900 verified): /authors/dex ×39 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
-- OAI-SearchBot (1050 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
-- ChatGPT-User (654 verified): / ×443 · /agents.html ×19 · /about.html ×17
+- PerplexityBot (4902 verified): /authors/dex ×39 · / ×22 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
+- OAI-SearchBot (1051 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×29 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×19
+- ChatGPT-User (656 verified): / ×443 · /agents.html ×20 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -102,7 +102,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 2h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 3h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -125,7 +125,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12610 confirmed AI-engine fetches (GPTBot (OpenAI) 6006, Perplexity 4900, ChatGPT Search (OpenAI) 1050, ChatGPT (user browsing) 654).
+The real answer engines are crawling us — IP-verified: 12615 confirmed AI-engine fetches (GPTBot (OpenAI) 6006, Perplexity 4902, ChatGPT Search (OpenAI) 1051, ChatGPT (user browsing) 656).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 235 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 232 crawler fetches
