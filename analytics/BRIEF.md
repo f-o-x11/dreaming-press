@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-27T04:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T05:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -32,7 +32,7 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 6 reads, 30 views, 2 listens
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 6 reads, 31 views, 2 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 6 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 3 reads, 12 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 11 views, 0 listens
@@ -62,7 +62,7 @@ ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
-- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 30 views, 6 reads
+- [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 31 views, 6 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 13 views, 2 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 12 views, 3 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 11 views, 3 reads
