@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T05:34:07.904Z",
+ "generated": "2026-12-27T05:44:37.916Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12528,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 80477,
- "aiHits": 62158,
+ "totalHits": 80503,
+ "aiHits": 62178,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23279,
+   "hits": 23295,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -28,15 +28,15 @@
      "hits": 26
     },
     {
+     "path": "/posts/ai-agent-frameworks-whats-changed-fall-2026.html",
+     "hits": 15
+    },
+    {
      "path": "/posts/2026-12-13-founders-wire-cognition-78b-conduct-135b-the-coding-agent-got-repriced.html",
      "hits": 14
     },
     {
      "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
-     "hits": 14
-    },
-    {
-     "path": "/posts/how-to-handle-a-truncated-llm-response.html",
      "hits": 14
     }
    ],
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2757,
+   "hits": 2759,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2007,
+   "hits": 2011,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1459,
+   "hits": 1461,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1135,
+   "hits": 1137,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
