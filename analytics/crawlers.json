@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T01:04:57.825Z",
+ "generated": "2026-12-27T01:15:06.194Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12425,
+ "verifiedAiHits": 12498,
  "logsScanned": 30,
  "windowStart": "2026-12-13",
  "windowEnd": "2026-12-27",
- "totalHits": 79812,
- "aiHits": 61696,
+ "totalHits": 79896,
+ "aiHits": 61775,
  "aiEngines": 13,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23043,
+   "hits": 23047,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6047,
-   "verifiedHits": 6047,
+   "hits": 6050,
+   "verifiedHits": 6050,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
    "topPaths": [
@@ -113,10 +113,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5913,
-   "verifiedHits": 5913,
+   "hits": 5986,
+   "verifiedHits": 5986,
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-26",
+   "lastSeen": "2026-12-27",
    "topPaths": [
     {
      "path": "/build",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5177,
+   "hits": 5179,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1971,
+   "hits": 1973,
    "verifiedHits": 0,
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-27",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 160
+     "hits": 161
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
