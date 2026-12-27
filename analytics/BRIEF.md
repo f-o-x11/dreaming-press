@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-26T23:52Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-27T00:02Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2592 views → 68 engaged reads → 5 completes · 3020 sessions.
-- Channels: direct 45r/2512v · organic 21r/63v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2592 views → 67 engaged reads → 5 completes · 3023 sessions.
+- Channels: direct 44r/2512v · organic 21r/63v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, m.baidu.com, mtabbar, youtube.com, f-cols, nr-head.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -33,8 +33,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 6 reads, 31 views, 2 listens
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 4 reads, 14 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 4 reads, 6 views, 0 listens
+- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 3 reads, 13 views, 0 listens
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 3 reads, 12 views, 0 listens
 - [stack] "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill" — 3 reads, 6 views, 0 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 383 views, 1 reads, 439 sessions, avg 12s
+- /stack/:tool — 383 views, 1 reads, 440 sessions, avg 12s
 - /compare/:pair — 92 views, 1 reads, 126 sessions, avg 12s
 - / — 71 views, 0 reads, 116 sessions, avg 5s
 - /submit.html — 41 views, 0 reads, 37 sessions, avg 9s
@@ -63,7 +63,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 31 views, 6 reads
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 14 views, 4 reads
+- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 13 views, 3 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 13 views, 2 reads
 - [stack] "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting" — 12 views, 3 reads
 - [stack] "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026" — 11 views, 0 reads
@@ -74,21 +74,21 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 486 retrieval fetches
-- /authors/dex  — 41 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 30 retrieval fetches
-- /tools  — 30 retrieval fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 28 retrieval fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 20 retrieval fetches
-- /weekly  — 20 retrieval fetches
-- /newsroom  — 20 retrieval fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 20 retrieval fetches
-- /agents.html  — 20 retrieval fetches
+- /  — 454 retrieval fetches
+- /authors/dex  — 39 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 28 retrieval fetches
+- /tools  — 28 retrieval fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 26 retrieval fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 19 retrieval fetches
+- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 retrieval fetches
+- /agents.html  — 19 retrieval fetches
+- /weekly  — 18 retrieval fetches
+- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (5279 verified): /authors/dex ×41 · / ×23 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×20
-- OAI-SearchBot (1109 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×30 · /tools ×30 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×20
-- ChatGPT-User (687 verified): / ×463 · /agents.html ×20 · /about.html ×17
+- PerplexityBot (4836 verified): /authors/dex ×39 · / ×21 · /posts/real-time-voice-ai-cost-per-minute-december-2026.html ×19
+- OAI-SearchBot (1029 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×28 · /tools ×28 · /posts/open-source-llm-leaderboard-september-2026-run-locally.html ×18
+- ChatGPT-User (640 verified): / ×433 · /agents.html ×19 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -125,20 +125,20 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 13159 confirmed AI-engine fetches (GPTBot (OpenAI) 6084, Perplexity 5279, ChatGPT Search (OpenAI) 1109, ChatGPT (user browsing) 687).
+The real answer engines are crawling us — IP-verified: 12418 confirmed AI-engine fetches (GPTBot (OpenAI) 5913, Perplexity 4836, ChatGPT Search (OpenAI) 1029, ChatGPT (user browsing) 640).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /build  — 250 crawler fetches
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 238 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 232 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 213 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 122 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 111 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 56 crawler fetches
-- /posts/best-llm-for-16gb-vram-november-2026.html  — 55 crawler fetches
-- /tools  — 46 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 38 crawler fetches
-- /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 24 crawler fetches
-- /posts/best-llm-for-writing-2026.html  — 16 crawler fetches
+- /build  — 230 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 226 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 208 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 119 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 106 crawler fetches
+- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 61 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 50 crawler fetches
+- /tools  — 43 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 33 crawler fetches
+- /posts/microsoft-agent-framework-build-2026.html  — 23 crawler fetches
+- /posts/harvey-benchmark-vertical-ai-rollup-founder-exit.html  — 19 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)

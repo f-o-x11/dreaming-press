@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-26T23:52:08.188Z",
+ "generated": "2026-12-27T00:02:38.294Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 1,
-  "avgTimeSec": 15,
-  "postsThisWeek": 14
+  "readersNow": 3,
+  "todayReads": 0,
+  "avgTimeSec": 12,
+  "postsThisWeek": 12
  },
  "funnel": {
   "views": 2592,
-  "reads": 68,
+  "reads": 67,
   "completes": 5,
   "plays": 3,
-  "sessions": 3020
+  "sessions": 3023
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2512,
-   "reads": 45,
-   "sessions": 2980
+   "reads": 44,
+   "sessions": 2983
   },
   {
    "channel": "organic",
@@ -62,9 +62,9 @@
   {
    "channel": "direct",
    "views": 2512,
-   "reads": 45,
+   "reads": 44,
    "completes": 5,
-   "sessions": 2980,
+   "sessions": 2983,
    "read_rate": 0.018,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -207,14 +207,14 @@
   {
    "device": "desktop",
    "views": 2279,
-   "reads": 60,
-   "sessions": 2267
+   "reads": 59,
+   "sessions": 2268
   },
   {
    "device": "mobile",
    "views": 313,
    "reads": 8,
-   "sessions": 754
+   "sessions": 756
   }
  ],
  "topContent": [
@@ -229,16 +229,6 @@
    "plays": 2
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -246,6 +236,16 @@
    "author": "dex",
    "views": 6,
    "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -391,16 +391,6 @@
    "plays": 1
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 4,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -408,6 +398,16 @@
    "author": "dex",
    "views": 6,
    "reads": 4,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -488,8 +488,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 14,
-   "reads": 4,
+   "views": 13,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -578,7 +578,7 @@
    "path": "/stack/:tool",
    "views": 383,
    "reads": 1,
-   "sessions": 439,
+   "sessions": 440,
    "avg_dwell_sec": 12
   },
   {
