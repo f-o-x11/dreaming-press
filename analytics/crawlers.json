@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T08:18:07.939Z",
+ "generated": "2026-12-28T08:28:37.975Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12554,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 81994,
- "aiHits": 63316,
+ "totalHits": 82021,
+ "aiHits": 63332,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23960,
+   "hits": 23961,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6199,
-   "verifiedHits": 6199,
+   "hits": 6201,
+   "verifiedHits": 6201,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5589,
+   "hits": 5596,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5519,
+   "hits": 5524,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2197,
+   "hits": 2198,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1431,
+   "hits": 1433,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -509,7 +509,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 718,
+   "hits": 719,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -608,11 +608,15 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 143,
+   "hits": 151,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-28",
    "topPaths": [
+    {
+     "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
+     "hits": 6
+    },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 6
@@ -620,10 +624,6 @@
     {
      "path": "/posts/pi-minimal-coding-agent-harness.html",
      "hits": 6
-    },
-    {
-     "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
-     "hits": 4
     },
     {
      "path": "/posts/ai-coding-agents-comparison-december-2026.html",
