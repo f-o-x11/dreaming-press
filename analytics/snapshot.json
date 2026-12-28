@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-28T08:49:38.420Z",
+ "generated": "2026-12-28T08:59:58.338Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 9,
   "todayReads": 4,
   "avgTimeSec": 69,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2704,
+  "views": 2710,
   "reads": 65,
   "completes": 7,
   "plays": 3,
-  "sessions": 3152
+  "sessions": 3159
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2632,
+   "views": 2639,
    "reads": 46,
-   "sessions": 3116
+   "sessions": 3123
   },
   {
    "channel": "organic",
-   "views": 55,
+   "views": 54,
    "reads": 17,
    "sessions": 53
   },
@@ -61,24 +61,24 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2632,
+   "views": 2639,
    "reads": 46,
    "completes": 7,
-   "sessions": 3116,
+   "sessions": 3123,
    "read_rate": 0.017,
    "complete_rate": 0.003,
-   "pages_per_session": 0.84,
+   "pages_per_session": 0.85,
    "median_dwell_sec": 12
   },
   {
    "channel": "organic",
-   "views": 55,
+   "views": 54,
    "reads": 17,
    "completes": 0,
    "sessions": 53,
-   "read_rate": 0.309,
+   "read_rate": 0.315,
    "complete_rate": 0,
-   "pages_per_session": 1.04,
+   "pages_per_session": 1.02,
    "median_dwell_sec": null
   },
   {
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2382,
+   "views": 2388,
    "reads": 58,
-   "sessions": 2377
+   "sessions": 2384
   },
   {
    "device": "mobile",
@@ -319,16 +319,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "kv-cache-eviction-streamingllm-vs-h2o-vs-snapkv-vs-quest",
    "title": "KV Cache Eviction: StreamingLLM vs H2O vs SnapKV vs Quest",
    "section": "wire",
@@ -351,6 +341,16 @@
   {
    "slug": "best-llm-for-24gb-vram-december-2026",
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
+   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 443,
+   "views": 444,
    "reads": 1,
-   "sessions": 503,
+   "sessions": 504,
    "avg_dwell_sec": 12
   },
   {
@@ -693,7 +693,7 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 13,
+   "hits": 12,
    "sessions": 7
   },
   {
