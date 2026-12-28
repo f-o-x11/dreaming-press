@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-28T08:28:38.303Z",
+ "generated": "2026-12-28T08:39:08.035Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 3,
-  "avgTimeSec": 33,
+  "readersNow": 4,
+  "todayReads": 4,
+  "avgTimeSec": 32,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2699,
-  "reads": 64,
+  "views": 2702,
+  "reads": 65,
   "completes": 7,
   "plays": 3,
-  "sessions": 3146
+  "sessions": 3150
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2626,
-   "reads": 45,
-   "sessions": 3110
+   "views": 2630,
+   "reads": 46,
+   "sessions": 3114
   },
   {
    "channel": "organic",
-   "views": 56,
+   "views": 55,
    "reads": 17,
    "sessions": 53
   },
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2626,
-   "reads": 45,
+   "views": 2630,
+   "reads": 46,
    "completes": 7,
-   "sessions": 3110,
+   "sessions": 3114,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.84,
@@ -72,13 +72,13 @@
   },
   {
    "channel": "organic",
-   "views": 56,
+   "views": 55,
    "reads": 17,
    "completes": 0,
    "sessions": 53,
-   "read_rate": 0.304,
+   "read_rate": 0.309,
    "complete_rate": 0,
-   "pages_per_session": 1.06,
+   "pages_per_session": 1.04,
    "median_dwell_sec": null
   },
   {
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2377,
-   "reads": 57,
-   "sessions": 2371
+   "views": 2380,
+   "reads": 58,
+   "sessions": 2375
   },
   {
    "device": "mobile",
@@ -299,16 +299,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
@@ -325,6 +315,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
+   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   },
@@ -461,10 +461,10 @@
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
    "reads": 2,
@@ -693,7 +693,7 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 14,
+   "hits": 13,
    "sessions": 7
   },
   {
