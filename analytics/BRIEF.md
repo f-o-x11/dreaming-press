@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-28T15:01Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-28T15:11Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -111,7 +111,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 27h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 28h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -138,7 +138,7 @@ The real answer engines are crawling us — IP-verified: 12796 confirmed AI-engi
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 248 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 237 crawler fetches
-- /build  — 235 crawler fetches
+- /build  — 236 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 122 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 114 crawler fetches
