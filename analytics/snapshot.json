@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T11:15:06.661Z",
+ "generated": "2026-12-28T11:25:08.175Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 7,
-  "avgTimeSec": 55,
+  "avgTimeSec": 54,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2720,
+  "views": 2722,
   "reads": 67,
   "completes": 8,
   "plays": 3,
-  "sessions": 3168
+  "sessions": 3170
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2649,
+   "views": 2651,
    "reads": 48,
-   "sessions": 3132
+   "sessions": 3134
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2649,
+   "views": 2651,
    "reads": 48,
    "completes": 8,
-   "sessions": 3132,
+   "sessions": 3134,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.85,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2400,
+   "views": 2401,
    "reads": 61,
-   "sessions": 2396
+   "sessions": 2397
   },
   {
    "device": "mobile",
-   "views": 320,
+   "views": 321,
    "reads": 6,
-   "sessions": 773
+   "sessions": 774
   }
  ],
  "topContent": [
@@ -284,7 +284,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 2,
    "plays": 0
   },
@@ -446,7 +446,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 2,
    "plays": 0
   },
@@ -543,6 +543,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
    "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
    "section": "wire",
@@ -560,16 +570,6 @@
    "author": "dex",
    "views": 9,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
    "plays": 0
   }
  ],
