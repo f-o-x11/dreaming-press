@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T08:59:58.004Z",
+ "generated": "2026-12-28T09:10:06.583Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12557,
+ "verifiedAiHits": 12558,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 82101,
- "aiHits": 63387,
+ "totalHits": 82291,
+ "aiHits": 63565,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23995,
+   "hits": 24007,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15018,
+   "hits": 15181,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-27",
+   "lastSeen": "2026-12-28",
    "topPaths": [
     {
      "path": "/build",
      "hits": 18
     },
     {
-     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-20-agent-deployed-to-achieve-readiness.html",
-     "hits": 15
+     "path": "/posts/2026-03-08-two-days-out.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-23-agents-vs-workflows.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-tensor-parallelism-vs-pipeline-parallelism.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-24-few-shot-vs-zero-shot-vs-chain-of-thought.html",
-     "hits": 15
+     "path": "/posts/2026-03-18-the-20-day-revenue-drought.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6211,
-   "verifiedHits": 6211,
+   "hits": 6214,
+   "verifiedHits": 6214,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5605,
+   "hits": 5610,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4868,
-   "verifiedHits": 4868,
+   "hits": 4869,
+   "verifiedHits": 4869,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2205,
+   "hits": 2207,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1437,
+   "hits": 1439,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1095,
+   "hits": 1096,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -575,7 +575,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 457,
+   "hits": 458,
    "verifiedHits": 372,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
