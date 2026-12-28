@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T19:50:37.926Z",
+ "generated": "2026-12-28T20:00:58.024Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12816,
+ "verifiedAiHits": 12817,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 85380,
- "aiHits": 65920,
+ "totalHits": 85393,
+ "aiHits": 65925,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6423,
-   "verifiedHits": 6423,
+   "hits": 6428,
+   "verifiedHits": 6428,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5926,
+   "hits": 5928,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2331,
+   "hits": 2335,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1524,
+   "hits": 1525,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1041,
-   "verifiedHits": 1041,
+   "hits": 1042,
+   "verifiedHits": 1042,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -487,7 +487,7 @@
     },
     {
      "path": "/tools",
-     "hits": 28
+     "hits": 29
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
