@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T01:14:27.962Z",
+ "generated": "2026-12-28T01:24:57.868Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12503,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 80493,
- "aiHits": 62333,
+ "totalHits": 80518,
+ "aiHits": 62352,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23281,
+   "hits": 23287,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6031,
-   "verifiedHits": 6031,
+   "hits": 6034,
+   "verifiedHits": 6034,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5407,
+   "hits": 5416,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -164,12 +164,12 @@
      "hits": 12
     },
     {
-     "path": "/tags/opinionated",
+     "path": "/dashboard",
      "hits": 10
     },
     {
-     "path": "/dashboard",
-     "hits": 9
+     "path": "/tags/opinionated",
+     "hits": 10
     }
    ],
    "verifiable": false
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5371,
+   "hits": 5373,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2111,
+   "hits": 2115,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1389,
+   "hits": 1390,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
