@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T16:04:08.124Z",
+ "generated": "2026-12-28T16:14:18.990Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12804,
+ "verifiedAiHits": 12805,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 84654,
- "aiHits": 65476,
+ "totalHits": 84677,
+ "aiHits": 65481,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6349,
-   "verifiedHits": 6349,
+   "hits": 6352,
+   "verifiedHits": 6352,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5784,
+   "hits": 5795,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2279,
+   "hits": 2282,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 217
+     "hits": 218
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 105
+     "hits": 106
     },
     {
      "path": "/posts/open-weight-llms-you-actually-run-locally-october-2026.html",
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1499,
+   "hits": 1502,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
+    {
+     "path": "/posts/2026-09-07-founders-wire-anthropic-ipo-gimlet-agent-control-plane.html",
+     "hits": 4
+    },
     {
      "path": "/compare/pydantic-ai-vs-langgraph",
      "hits": 3
@@ -364,10 +368,6 @@
     {
      "path": "/stack/northflank",
      "hits": 3
-    },
-    {
-     "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1142,
+   "hits": 1143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -443,17 +443,17 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1109,
+   "hits": 1110,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
-     "path": "/authors/dex",
-     "hits": 5
+     "path": "/authors/priya",
+     "hits": 6
     },
     {
-     "path": "/authors/priya",
+     "path": "/authors/dex",
      "hits": 5
     },
     {
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 687,
-   "verifiedHits": 656,
+   "hits": 688,
+   "verifiedHits": 657,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
      "path": "/",
-     "hits": 438
+     "hits": 439
     },
     {
      "path": "/agents.html",
