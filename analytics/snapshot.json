@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-28T20:31:59.323Z",
+ "generated": "2026-12-28T20:42:08.371Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 2,
   "todayReads": 8,
-  "avgTimeSec": 39,
+  "avgTimeSec": 38,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2716,
+  "views": 2718,
   "reads": 67,
   "completes": 8,
   "plays": 3,
-  "sessions": 3172
+  "sessions": 3174
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2643,
+   "views": 2644,
    "reads": 48,
-   "sessions": 3136
+   "sessions": 3138
   },
   {
    "channel": "organic",
-   "views": 56,
+   "views": 57,
    "reads": 17,
-   "sessions": 55
+   "sessions": 56
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2643,
+   "views": 2644,
    "reads": 48,
    "completes": 8,
-   "sessions": 3136,
+   "sessions": 3138,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.84,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 56,
+   "views": 57,
    "reads": 17,
    "completes": 0,
-   "sessions": 55,
-   "read_rate": 0.304,
+   "sessions": 56,
+   "read_rate": 0.298,
    "complete_rate": 0,
    "pages_per_session": 1.02,
    "median_dwell_sec": null
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2404,
+   "views": 2406,
    "reads": 61,
-   "sessions": 2401
+   "sessions": 2403
   },
   {
    "device": "mobile",
@@ -523,6 +523,16 @@
    "plays": 0
   },
   {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
    "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
    "section": "stack",
@@ -540,16 +550,6 @@
    "author": "priya",
    "views": 10,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 0,
    "plays": 0
   },
   {
@@ -683,8 +683,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 22,
-   "sessions": 22
+   "hits": 23,
+   "sessions": 23
   },
   {
    "ref": "https://search.brave.com/",
