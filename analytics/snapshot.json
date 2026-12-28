@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T02:46:38.420Z",
+ "generated": "2026-12-28T02:56:48.099Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 5,
   "todayReads": 0,
-  "avgTimeSec": 14,
+  "avgTimeSec": 15,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2605,
+  "views": 2608,
   "reads": 61,
-  "completes": 5,
+  "completes": 6,
   "plays": 3,
-  "sessions": 3048
+  "sessions": 3052
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2532,
+   "views": 2535,
    "reads": 43,
-   "sessions": 3012
+   "sessions": 3016
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2532,
+   "views": 2535,
    "reads": 43,
-   "completes": 5,
-   "sessions": 3012,
+   "completes": 6,
+   "sessions": 3016,
    "read_rate": 0.017,
    "complete_rate": 0.002,
    "pages_per_session": 0.84,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2286,
+   "views": 2288,
    "reads": 54,
-   "sessions": 2279
+   "sessions": 2281
   },
   {
    "device": "mobile",
-   "views": 319,
+   "views": 320,
    "reads": 7,
-   "sessions": 770
+   "sessions": 772
   }
  ],
  "topContent": [
@@ -533,6 +533,16 @@
    "plays": 0
   },
   {
+   "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
+   "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -547,16 +557,6 @@
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
-   "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 9,
    "reads": 0,
@@ -620,7 +620,7 @@
    "path": "/alternatives/:tool",
    "views": 29,
    "reads": 0,
-   "sessions": 43,
+   "sessions": 44,
    "avg_dwell_sec": 10
   },
   {
