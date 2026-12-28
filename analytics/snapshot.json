@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T07:05:08.163Z",
+ "generated": "2026-12-28T07:15:38.314Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 10,
-  "todayReads": 1,
+  "readersNow": 4,
+  "todayReads": 3,
   "avgTimeSec": 13,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2691,
-  "reads": 62,
-  "completes": 6,
+  "views": 2689,
+  "reads": 64,
+  "completes": 7,
   "plays": 3,
-  "sessions": 3137
+  "sessions": 3135
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2618,
-   "reads": 43,
-   "sessions": 3101
+   "views": 2616,
+   "reads": 45,
+   "sessions": 3099
   },
   {
    "channel": "organic",
@@ -61,12 +61,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2618,
-   "reads": 43,
-   "completes": 6,
-   "sessions": 3101,
-   "read_rate": 0.016,
-   "complete_rate": 0.002,
+   "views": 2616,
+   "reads": 45,
+   "completes": 7,
+   "sessions": 3099,
+   "read_rate": 0.017,
+   "complete_rate": 0.003,
    "pages_per_session": 0.84,
    "median_dwell_sec": 12
   },
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2370,
-   "reads": 55,
-   "sessions": 2364
+   "views": 2368,
+   "reads": 57,
+   "sessions": 2362
   },
   {
    "device": "mobile",
@@ -339,6 +339,16 @@
    "plays": 0
   },
   {
+   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
+   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "best-llm-for-24gb-vram-december-2026",
    "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
    "section": "stack",
@@ -355,16 +365,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
-   "reads": 1,
-   "plays": 0
-  },
-  {
-   "slug": "text-generation-inference-tgi-archived-migrate-off",
-   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 1,
    "plays": 0
   }
