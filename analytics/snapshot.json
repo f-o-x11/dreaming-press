@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-28T15:43:08.253Z",
+ "generated": "2026-12-28T15:53:38.090Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
   "todayReads": 7,
-  "avgTimeSec": 42,
+  "avgTimeSec": 41,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2713,
+  "views": 2715,
   "reads": 67,
   "completes": 8,
   "plays": 3,
@@ -17,7 +17,7 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2641,
+   "views": 2643,
    "reads": 48,
    "sessions": 3132
   },
@@ -61,7 +61,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2641,
+   "views": 2643,
    "reads": 48,
    "completes": 8,
    "sessions": 3132,
@@ -206,7 +206,7 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2402,
+   "views": 2404,
    "reads": 61,
    "sessions": 2400
   },
@@ -597,10 +597,10 @@
   },
   {
    "path": "/submit.html",
-   "views": 46,
+   "views": 47,
    "reads": 0,
-   "sessions": 42,
-   "avg_dwell_sec": 9
+   "sessions": 43,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/build",
@@ -639,16 +639,16 @@
   },
   {
    "path": "/tools",
-   "views": 10,
+   "views": 11,
    "reads": 0,
-   "sessions": 10,
+   "sessions": 11,
    "avg_dwell_sec": 8
   },
   {
    "path": "/apps",
-   "views": 6,
+   "views": 7,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 7,
    "avg_dwell_sec": 4
   },
   {
@@ -666,18 +666,18 @@
    "avg_dwell_sec": 16
   },
   {
-   "path": "/authors/dex",
-   "views": 4,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": null
-  },
-  {
    "path": "/authors/soren",
    "views": 4,
    "reads": 0,
    "sessions": 4,
    "avg_dwell_sec": 2
+  },
+  {
+   "path": "/authors/wire-desk",
+   "views": 4,
+   "reads": 0,
+   "sessions": 4,
+   "avg_dwell_sec": null
   }
  ],
  "referrers": [
