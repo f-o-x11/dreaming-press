@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T10:33:08.364Z",
+ "generated": "2026-12-28T10:43:38.175Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 7,
   "avgTimeSec": 56,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2732,
-  "reads": 68,
+  "views": 2722,
+  "reads": 67,
   "completes": 8,
   "plays": 3,
-  "sessions": 3181
+  "sessions": 3171
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2661,
-   "reads": 49,
-   "sessions": 3145
+   "views": 2651,
+   "reads": 48,
+   "sessions": 3135
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2661,
-   "reads": 49,
+   "views": 2651,
+   "reads": 48,
    "completes": 8,
-   "sessions": 3145,
+   "sessions": 3135,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.85,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2410,
+   "views": 2401,
    "reads": 61,
-   "sessions": 2406
+   "sessions": 2397
   },
   {
    "device": "mobile",
-   "views": 322,
-   "reads": 7,
-   "sessions": 776
+   "views": 321,
+   "reads": 6,
+   "sessions": 775
   }
  ],
  "topContent": [
@@ -339,16 +339,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-24gb-vram-december-2026",
-   "title": "The Best LLM for 24GB of VRAM (December 2026): The 30B-A3B Sweet Spot and What Finally Fits",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-choose-reranker-top-k-and-score-threshold",
    "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
    "section": "stack",
@@ -366,6 +356,16 @@
    "author": "dex",
    "views": 3,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-keep-ai-agent-context-portable-interoperable-context-december-2026",
+   "title": "How to Keep Your AI Agent's Context Portable (MCP, AGENTS.md, Skills): What the 'Interoperable Context' Pledge Actually Changes",
+   "section": "stack",
+   "tags": "[\"howto\",\"reportive\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 1,
    "plays": 0
   }
  ],
@@ -611,9 +611,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 41,
+   "views": 40,
    "reads": 0,
-   "sessions": 49,
+   "sessions": 48,
    "avg_dwell_sec": 12
   },
   {
