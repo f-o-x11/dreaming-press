@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-28T02:05:08.443Z",
+ "generated": "2026-12-28T02:15:38.390Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 0,
   "avgTimeSec": 0,
   "postsThisWeek": 12
  },
  "funnel": {
   "views": 2606,
-  "reads": 62,
+  "reads": 61,
   "completes": 5,
   "plays": 3,
   "sessions": 3050
@@ -18,7 +18,7 @@
   {
    "channel": "direct",
    "views": 2533,
-   "reads": 44,
+   "reads": 43,
    "sessions": 3014
   },
   {
@@ -62,7 +62,7 @@
   {
    "channel": "direct",
    "views": 2533,
-   "reads": 44,
+   "reads": 43,
    "completes": 5,
    "sessions": 3014,
    "read_rate": 0.017,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2286,
+   "views": 2287,
    "reads": 54,
-   "sessions": 2279
+   "sessions": 2280
   },
   {
    "device": "mobile",
-   "views": 320,
-   "reads": 8,
-   "sessions": 772
+   "views": 319,
+   "reads": 7,
+   "sessions": 771
   }
  ],
  "topContent": [
@@ -349,22 +349,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "lovable-vs-bolt-vs-v0-vs-replit-ai-app-builder",
    "title": "Lovable vs Bolt vs v0 vs Replit: Choosing an AI App Builder in 2026",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "text-generation-inference-tgi-archived-migrate-off",
+   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 1,
    "plays": 0
   }
@@ -533,16 +533,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-12gb-vram-december-2026",
    "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
    "section": "stack",
@@ -550,6 +540,16 @@
    "author": "dex",
    "views": 9,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 0,
    "plays": 0
   },
   {
