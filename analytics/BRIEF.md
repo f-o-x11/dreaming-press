@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-28T22:04Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-28T22:14Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2717 views → 67 engaged reads → 8 completes · 3175 sessions.
+- Funnel: 2717 views → 67 engaged reads → 8 completes · 3177 sessions.
 - Channels: direct 48r/2643v · organic 17r/57v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
@@ -111,7 +111,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 34h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 35h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -140,7 +140,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 246 crawler fetches
 - /build  — 238 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 213 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 138 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 139 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 116 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 58 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
