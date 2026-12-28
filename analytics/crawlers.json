@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T04:09:48.047Z",
+ "generated": "2026-12-28T04:19:57.892Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12522,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 81070,
- "aiHits": 62726,
+ "totalHits": 81119,
+ "aiHits": 62768,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,18 +14,18 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23557,
+   "hits": 23597,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
-     "path": "/build",
+     "path": "/",
      "hits": 26
     },
     {
-     "path": "/",
-     "hits": 24
+     "path": "/build",
+     "hits": 26
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6101,
-   "verifiedHits": 6101,
+   "hits": 6102,
+   "verifiedHits": 6102,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5435,
+   "hits": 5436,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -179,7 +179,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5428,
+   "hits": 5431,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1403,
+   "hits": 1405,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -410,7 +410,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1101,
+   "hits": 1102,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1079,
+   "hits": 1080,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
