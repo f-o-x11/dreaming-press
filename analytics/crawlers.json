@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T19:30:07.965Z",
+ "generated": "2026-12-28T19:40:12.770Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12815,
+ "verifiedAiHits": 12816,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 85306,
- "aiHits": 65860,
+ "totalHits": 85348,
+ "aiHits": 65894,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24619,
+   "hits": 24636,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6419,
-   "verifiedHits": 6419,
+   "hits": 6421,
+   "verifiedHits": 6421,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5917,
+   "hits": 5923,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5745,
+   "hits": 5757,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -202,7 +202,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 10
+     "hits": 11
     }
    ],
    "verifiable": false
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2068,
+   "hits": 2071,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1157,
+   "hits": 1158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1040,
-   "verifiedHits": 1040,
+   "hits": 1041,
+   "verifiedHits": 1041,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
