@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-28T15:53Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-28T16:04Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2715 views → 67 engaged reads → 8 completes · 3169 sessions.
+- Funnel: 2715 views → 67 engaged reads → 8 completes · 3168 sessions.
 - Channels: direct 48r/2643v · organic 17r/55v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 442 views, 1 reads, 502 sessions, avg 12s
+- /stack/:tool — 442 views, 1 reads, 501 sessions, avg 12s
 - /compare/:pair — 91 views, 1 reads, 126 sessions, avg 13s
 - / — 72 views, 0 reads, 121 sessions, avg 5s
 - /submit.html — 47 views, 0 reads, 43 sessions, avg 8s
@@ -140,7 +140,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 237 crawler fetches
 - /build  — 236 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 124 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 125 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 114 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 66 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
