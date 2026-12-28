@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-28T01:24Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-28T01:34Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2605 views → 62 engaged reads → 5 completes · 3050 sessions.
-- Channels: direct 44r/2532v · organic 16r/56v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2607 views → 62 engaged reads → 5 completes · 3052 sessions.
+- Channels: direct 44r/2534v · organic 16r/56v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
 - Engaged-read winners by section: stack=11, wire=4.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2532 views · read 1.7% · complete 0.2% · 0.84 pages/session · median 12s
+- direct: 2534 views · read 1.7% · complete 0.2% · 0.84 pages/session · median 12s
 - organic: 56 views · read 28.6% · complete 0.0% · 1.06 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 17x better per view than direct, which is 97% of all views.
@@ -63,7 +63,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 
 ## Top by raw views (eyes that arrived)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 30 views, 5 reads
-- [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 12 views, 0 reads
+- [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 14 views, 0 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 11 views, 3 reads
 - [stack] "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026" — 11 views, 0 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 11 views, 0 reads
@@ -128,15 +128,15 @@ search intent, so put the answer in the first screen and use the phrasing in the
 The real answer engines are crawling us — IP-verified: 12503 confirmed AI-engine fetches (GPTBot (OpenAI) 6015, Perplexity 4835, ChatGPT Search (OpenAI) 1021, ChatGPT (user browsing) 632).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /build  — 232 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 215 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 216 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 207 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 199 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 128 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 113 crawler fetches
 - /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 63 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 54 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 55 crawler fetches
 - /tools  — 43 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 33 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 21 crawler fetches
 - /posts/how-to-connect-claude-to-unity-mcp-server-december-2026.html  — 19 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
