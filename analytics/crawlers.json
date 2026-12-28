@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T14:41:08.337Z",
+ "generated": "2026-12-28T14:51:27.922Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12795,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 84386,
- "aiHits": 65297,
+ "totalHits": 84418,
+ "aiHits": 65316,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24305,
+   "hits": 24310,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6324,
-   "verifiedHits": 6324,
+   "hits": 6328,
+   "verifiedHits": 6328,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -103,7 +103,7 @@
     },
     {
      "path": "/",
-     "hits": 31
+     "hits": 32
     }
    ],
    "verifiable": true
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5739,
+   "hits": 5741,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5635,
+   "hits": 5647,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2830,
+   "hits": 2833,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2266,
+   "hits": 2267,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1489,
+   "hits": 1492,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -368,6 +368,39 @@
     {
      "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
      "hits": 3
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "PetalBot",
+   "label": "Petal / Huawei",
+   "category": "ai",
+   "home": "https://webmaster.petalsearch.com/site/petalbot",
+   "hits": 1137,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-28",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 35
+    },
+    {
+     "path": "/tags/opinionated",
+     "hits": 28
+    },
+    {
+     "path": "/stack.html",
+     "hits": 18
+    },
+    {
+     "path": "/tags/reportive",
+     "hits": 16
+    },
+    {
+     "path": "/tags/howto",
+     "hits": 5
     }
    ],
    "verifiable": false
@@ -406,44 +439,11 @@
    "verifiable": false
   },
   {
-   "name": "PetalBot",
-   "label": "Petal / Huawei",
-   "category": "ai",
-   "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1136,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-28",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 35
-    },
-    {
-     "path": "/tags/opinionated",
-     "hits": 28
-    },
-    {
-     "path": "/stack.html",
-     "hits": 18
-    },
-    {
-     "path": "/tags/reportive",
-     "hits": 16
-    },
-    {
-     "path": "/tags/howto",
-     "hits": 5
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "Applebot",
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1107,
+   "hits": 1108,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
