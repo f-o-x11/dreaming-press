@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T04:40:08.138Z",
+ "generated": "2026-12-28T04:50:08.726Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12523,
+ "verifiedAiHits": 12529,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 81165,
- "aiHits": 62800,
+ "totalHits": 81207,
+ "aiHits": 62829,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23615,
+   "hits": 23635,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -36,8 +36,8 @@
      "hits": 19
     },
     {
-     "path": "/posts/ollama-vs-lm-studio-vs-llama-cpp-local-agent-backend.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6104,
-   "verifiedHits": 6104,
+   "hits": 6106,
+   "verifiedHits": 6106,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -142,6 +142,39 @@
    "verifiable": true
   },
   {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 5446,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-28",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 23
+    },
+    {
+     "path": "/comparisons",
+     "hits": 21
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 21
+    },
+    {
+     "path": "/tools",
+     "hits": 13
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 11
+    }
+   ],
+   "verifiable": false
+  },
+  {
    "name": "Amazonbot",
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
@@ -175,45 +208,12 @@
    "verifiable": false
   },
   {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 5439,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-28",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 23
-    },
-    {
-     "path": "/comparisons",
-     "hits": 21
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 21
-    },
-    {
-     "path": "/tools",
-     "hits": 13
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 11
-    }
-   ],
-   "verifiable": false
-  },
-  {
    "name": "PerplexityBot",
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4842,
-   "verifiedHits": 4842,
+   "hits": 4848,
+   "verifiedHits": 4848,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -223,7 +223,7 @@
     },
     {
      "path": "/",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/weekly",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2155,
+   "hits": 2158,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1407,
+   "hits": 1408,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -443,7 +443,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1082,
+   "hits": 1085,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
