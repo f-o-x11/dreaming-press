@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-28T12:28:08.212Z",
+ "generated": "2026-12-28T12:38:18.513Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 7,
-  "avgTimeSec": 51,
+  "avgTimeSec": 50,
   "postsThisWeek": 12
  },
  "funnel": {
-  "views": 2722,
+  "views": 2717,
   "reads": 67,
   "completes": 8,
   "plays": 3,
-  "sessions": 3171
+  "sessions": 3167
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2651,
+   "views": 2645,
    "reads": 48,
-   "sessions": 3135
+   "sessions": 3130
   },
   {
    "channel": "organic",
-   "views": 54,
+   "views": 55,
    "reads": 17,
-   "sessions": 53
+   "sessions": 54
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2651,
+   "views": 2645,
    "reads": 48,
    "completes": 8,
-   "sessions": 3135,
+   "sessions": 3130,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.85,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 54,
+   "views": 55,
    "reads": 17,
    "completes": 0,
-   "sessions": 53,
-   "read_rate": 0.315,
+   "sessions": 54,
+   "read_rate": 0.309,
    "complete_rate": 0,
    "pages_per_session": 1.02,
    "median_dwell_sec": null
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2403,
+   "views": 2405,
    "reads": 61,
-   "sessions": 2399
+   "sessions": 2401
   },
   {
    "device": "mobile",
-   "views": 319,
+   "views": 313,
    "reads": 6,
-   "sessions": 773
+   "sessions": 768
   }
  ],
  "topContent": [
@@ -543,21 +543,21 @@
    "plays": 0
   },
   {
-   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
-   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
+   "views": 10,
+   "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
+   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
    "views": 9,
    "reads": 0,
    "plays": 0
@@ -585,7 +585,7 @@
    "path": "/compare/:pair",
    "views": 92,
    "reads": 1,
-   "sessions": 126,
+   "sessions": 127,
    "avg_dwell_sec": 12
   },
   {
