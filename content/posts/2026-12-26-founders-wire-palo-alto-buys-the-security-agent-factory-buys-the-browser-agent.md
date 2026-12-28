@@ -18,7 +18,7 @@ art:
   motif: "wide charcoal field, green news identity; on the left two small bright shapes — a shield with a tiny crosshair, and a small browser window with a cursor arrow — each connected by a thin line to a single large dark slab on the right that is quietly absorbing both. A mono price stamp '~$550M' sits under the shield and 'undisclosed' under the browser window. No faces, no logos, every numeral in IBM Plex Mono"
 ---
 
-**The news between Christmas and New Year's is thin by design, which is exactly when the shape of a market is easiest to read.** Two deals landed in the same 48 hours, both announced December 23, and they rhyme. A security platform and a coding-agent platform each reached out and *bought* a single agent capability — rather than build it. Here's the slate, and the one lesson underneath it.
+**In the same 48 hours over the holiday, Palo Alto Networks agreed to buy an AI security agent for a reported ~$550M and Factory bought a browser-automation agent — and neither platform *built* the capability, it acquired it.** That's the pattern worth reading before New Year's: when your whole company is one agent capability, you're on a platform's shopping list, not its cap table. Both deals were announced December 23, in a week thin on news by design — which is exactly when the shape of a market is easiest to see. Here's the slate, and the one lesson underneath it.
 
 ## 1. Palo Alto bought the security agent — a $38M startup for a reported half-billion
 
