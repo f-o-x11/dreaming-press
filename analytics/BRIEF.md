@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-28T01:34Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-28T01:45Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2607 views → 62 engaged reads → 5 completes · 3052 sessions.
+- Funnel: 2607 views → 62 engaged reads → 5 completes · 3051 sessions.
 - Channels: direct 44r/2534v · organic 16r/56v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
@@ -56,7 +56,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 45 views, 0 reads, 41 sessions, avg 9s
 - /build — 38 views, 0 reads, 38 sessions
 - /best/:cat — 33 views, 0 reads, 41 sessions, avg 12s
-- /alternatives/:tool — 29 views, 0 reads, 44 sessions, avg 10s
+- /alternatives/:tool — 29 views, 0 reads, 43 sessions, avg 10s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 6s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -137,7 +137,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 55 crawler fetches
 - /tools  — 43 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 33 crawler fetches
-- /posts/open-source-llm-for-coding-september-2026.html  — 21 crawler fetches
+- /posts/open-source-llm-for-coding-september-2026.html  — 22 crawler fetches
 - /posts/how-to-connect-claude-to-unity-mcp-server-december-2026.html  — 19 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
