@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T21:03:07.940Z",
+ "generated": "2026-12-28T21:13:16.771Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12837,
+ "verifiedAiHits": 12842,
  "logsScanned": 30,
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-28",
- "totalHits": 85564,
- "aiHits": 66031,
+ "totalHits": 85585,
+ "aiHits": 66041,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24693,
+   "hits": 24697,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -80,14 +80,14 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6453,
-   "verifiedHits": 6453,
+   "hits": 6459,
+   "verifiedHits": 6459,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 86
+     "hits": 87
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -113,8 +113,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 6024,
-   "verifiedHits": 6024,
+   "hits": 6026,
+   "verifiedHits": 6026,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5961,
+   "hits": 5965,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1530,
+   "hits": 1531,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -476,17 +476,17 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 1050,
-   "verifiedHits": 1050,
+   "hits": 1052,
+   "verifiedHits": 1052,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 29
+     "path": "/tools",
+     "hits": 30
     },
     {
-     "path": "/tools",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 29
     },
     {
@@ -509,7 +509,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 760,
+   "hits": 761,
    "verifiedHits": 0,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 693,
-   "verifiedHits": 662,
+   "hits": 694,
+   "verifiedHits": 663,
    "firstSeen": "2026-12-14",
    "lastSeen": "2026-12-28",
    "topPaths": [
     {
      "path": "/",
-     "hits": 443
+     "hits": 444
     },
     {
      "path": "/agents.html",
