@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T03:45:06.071Z",
+ "generated": "2026-12-29T03:55:08.071Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12231,
+ "verifiedAiHits": 12233,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 81269,
- "aiHits": 62434,
+ "totalHits": 81285,
+ "aiHits": 62446,
  "aiEngines": 12,
  "bots": [
   {
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5853,
+   "hits": 5857,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5508,
+   "hits": 5515,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2315,
+   "hits": 2316,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -476,18 +476,18 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 989,
-   "verifiedHits": 989,
+   "hits": 990,
+   "verifiedHits": 990,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
-     "path": "/tools",
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
      "hits": 28
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 27
+     "path": "/tools",
+     "hits": 28
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -509,7 +509,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 777,
+   "hits": 779,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 642,
-   "verifiedHits": 622,
+   "hits": 643,
+   "verifiedHits": 623,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 423
+     "hits": 424
     },
     {
      "path": "/agents.html",
