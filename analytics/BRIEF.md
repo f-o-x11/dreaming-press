@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-29T04:05Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T04:16Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2713 views → 66 engaged reads → 8 completes · 3175 sessions.
+- Funnel: 2713 views → 66 engaged reads → 8 completes · 3174 sessions.
 - Channels: direct 47r/2639v · organic 17r/57v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
@@ -52,10 +52,10 @@ The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 445 views, 1 reads, 500 sessions, avg 12s
 - /compare/:pair — 90 views, 1 reads, 125 sessions, avg 13s
-- / — 73 views, 0 reads, 124 sessions, avg 5s
+- / — 73 views, 0 reads, 123 sessions, avg 5s
 - /submit.html — 47 views, 0 reads, 43 sessions, avg 8s
 - /best/:cat — 38 views, 0 reads, 46 sessions, avg 12s
-- /build — 38 views, 0 reads, 38 sessions
+- /build — 37 views, 0 reads, 37 sessions
 - /alternatives/:tool — 31 views, 0 reads, 44 sessions, avg 10s
 - /agents.html — 19 views, 0 reads, 18 sessions, avg 6s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -111,7 +111,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 40h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 41h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
