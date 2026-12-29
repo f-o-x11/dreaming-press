@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-29T08:34:58.971Z",
+ "generated": "2026-12-29T08:45:06.524Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2659,
+  "views": 2657,
   "reads": 66,
   "completes": 8,
   "plays": 3,
-  "sessions": 3119
+  "sessions": 3117
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2585,
+   "views": 2583,
    "reads": 46,
-   "sessions": 3083
+   "sessions": 3081
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2585,
+   "views": 2583,
    "reads": 46,
    "completes": 8,
-   "sessions": 3083,
+   "sessions": 3081,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.84,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2341,
+   "views": 2338,
    "reads": 60,
-   "sessions": 2334
+   "sessions": 2331
   },
   {
    "device": "mobile",
-   "views": 318,
+   "views": 319,
    "reads": 6,
-   "sessions": 785
+   "sessions": 786
   }
  ],
  "topContent": [
@@ -234,7 +234,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 3,
    "plays": 0
   },
@@ -396,7 +396,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 3,
    "plays": 0
   },
@@ -508,7 +508,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 3,
    "plays": 0
   },
@@ -576,16 +576,16 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 406,
+   "views": 404,
    "reads": 1,
-   "sessions": 458,
+   "sessions": 456,
    "avg_dwell_sec": 12
   },
   {
    "path": "/compare/:pair",
-   "views": 89,
+   "views": 88,
    "reads": 1,
-   "sessions": 124,
+   "sessions": 123,
    "avg_dwell_sec": 13
   },
   {
