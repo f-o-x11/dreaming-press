@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T16:09:27.254Z",
+ "generated": "2026-12-29T16:19:48.017Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12321,
+ "verifiedAiHits": 12322,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 84174,
- "aiHits": 64583,
+ "totalHits": 84189,
+ "aiHits": 64591,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24143,
+   "hits": 24147,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6192,
+   "hits": 6195,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2440,
+   "hits": 2443,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 226
+     "hits": 227
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1545,
+   "hits": 1548,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 663,
-   "verifiedHits": 643,
+   "hits": 664,
+   "verifiedHits": 644,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 437
+     "hits": 438
     },
     {
      "path": "/agents.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 463,
-   "verifiedHits": 376,
+   "hits": 464,
+   "verifiedHits": 377,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
