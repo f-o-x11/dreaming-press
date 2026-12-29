@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-29T06:30:38.574Z",
+ "generated": "2026-12-29T06:40:58.228Z",
  "windowDays": 14,
  "site": {
   "readersNow": 1,
   "todayReads": 0,
-  "avgTimeSec": 15,
+  "avgTimeSec": 14,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2671,
+  "views": 2667,
   "reads": 65,
   "completes": 8,
   "plays": 3,
-  "sessions": 3134
+  "sessions": 3130
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2596,
+   "views": 2592,
    "reads": 46,
-   "sessions": 3097
+   "sessions": 3093
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2596,
+   "views": 2592,
    "reads": 46,
    "completes": 8,
-   "sessions": 3097,
+   "sessions": 3093,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.84,
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2355,
+   "views": 2351,
    "reads": 59,
-   "sessions": 2350
+   "sessions": 2346
   },
   {
    "device": "mobile",
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 416,
+   "views": 415,
    "reads": 1,
-   "sessions": 469,
+   "sessions": 468,
    "avg_dwell_sec": 12
   },
   {
@@ -597,9 +597,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 47,
+   "views": 46,
    "reads": 0,
-   "sessions": 43,
+   "sessions": 42,
    "avg_dwell_sec": 8
   },
   {
@@ -611,9 +611,9 @@
   },
   {
    "path": "/best/:cat",
-   "views": 34,
+   "views": 33,
    "reads": 0,
-   "sessions": 42,
+   "sessions": 41,
    "avg_dwell_sec": 12
   },
   {
@@ -631,18 +631,18 @@
    "avg_dwell_sec": 6
   },
   {
+   "path": "/topics/:topic",
+   "views": 12,
+   "reads": 0,
+   "sessions": 9,
+   "avg_dwell_sec": 3
+  },
+  {
    "path": "/tools",
    "views": 11,
    "reads": 0,
    "sessions": 11,
    "avg_dwell_sec": 8
-  },
-  {
-   "path": "/topics/:topic",
-   "views": 11,
-   "reads": 0,
-   "sessions": 8,
-   "avg_dwell_sec": 3
   },
   {
    "path": "/apps",
