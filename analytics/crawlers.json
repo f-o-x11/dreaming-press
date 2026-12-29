@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T00:28:57.650Z",
+ "generated": "2026-12-29T00:39:08.003Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12210,
+ "verifiedAiHits": 12211,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 80620,
- "aiHits": 62025,
+ "totalHits": 80644,
+ "aiHits": 62036,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22842,
+   "hits": 22851,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6111,
-   "verifiedHits": 6111,
+   "hits": 6113,
+   "verifiedHits": 6113,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5755,
+   "hits": 5759,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -212,10 +212,10 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4626,
-   "verifiedHits": 4626,
+   "hits": 4627,
+   "verifiedHits": 4627,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/authors/dex",
@@ -245,10 +245,10 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2739,
+   "hits": 2742,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2268,
+   "hits": 2269,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1427,
+   "hits": 1429,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
+    {
+     "path": "/posts/how-to-build-an-agent-as-a-python-class-nvidia-nooa.html",
+     "hits": 3
+    },
     {
      "path": "/compare/pydantic-ai-vs-langgraph",
      "hits": 3
@@ -363,10 +367,6 @@
     },
     {
      "path": "/stack/northflank",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
      "hits": 3
     }
    ],
@@ -443,10 +443,10 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1054,
+   "hits": 1055,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/authors/priya",
@@ -575,7 +575,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 445,
+   "hits": 446,
    "verifiedHits": 362,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
