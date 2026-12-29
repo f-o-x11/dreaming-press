@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T20:25:08.427Z",
+ "generated": "2026-12-29T20:35:09.899Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 1,
-  "avgTimeSec": 15,
+  "avgTimeSec": 14,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2636,
+  "views": 2637,
   "reads": 62,
   "completes": 8,
   "plays": 3,
@@ -19,7 +19,7 @@
    "channel": "direct",
    "views": 2566,
    "reads": 43,
-   "sessions": 3083
+   "sessions": 3082
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "views": 3,
    "reads": 0,
-   "sessions": 2
+   "sessions": 3
   },
   {
    "channel": "campaign:perplexity",
@@ -49,7 +49,7 @@
    "channel": "ai",
    "views": 1,
    "reads": 0,
-   "sessions": 2
+   "sessions": 3
   },
   {
    "channel": "internal-nav",
@@ -64,7 +64,7 @@
    "views": 2566,
    "reads": 43,
    "completes": 8,
-   "sessions": 3083,
+   "sessions": 3082,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.83,
@@ -94,10 +94,10 @@
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "views": 3,
    "reads": 0,
    "completes": 0,
-   "sessions": 2,
+   "sessions": 3,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
@@ -119,11 +119,11 @@
    "views": 1,
    "reads": 0,
    "completes": 0,
-   "sessions": 2,
+   "sessions": 3,
    "read_rate": 0,
    "complete_rate": 0,
-   "pages_per_session": 0.5,
-   "median_dwell_sec": 2
+   "pages_per_session": 0.33,
+   "median_dwell_sec": 3
   },
   {
    "channel": "internal-nav",
@@ -192,9 +192,9 @@
  "assistants": [
   {
    "assistant": "ChatGPT",
-   "views": 2,
+   "views": 3,
    "reads": 0,
-   "sessions": 2
+   "sessions": 3
   },
   {
    "assistant": "Kimi",
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2325,
+   "views": 2326,
    "reads": 56,
-   "sessions": 2325
+   "sessions": 2326
   },
   {
    "device": "mobile",
    "views": 311,
    "reads": 6,
-   "sessions": 793
+   "sessions": 792
   }
  ],
  "topContent": [
@@ -632,10 +632,10 @@
   },
   {
    "path": "/tools",
-   "views": 12,
+   "views": 13,
    "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 8
+   "sessions": 13,
+   "avg_dwell_sec": 7
   },
   {
    "path": "/topics/:topic",
