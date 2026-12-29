@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-29T21:35Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T21:46Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2629 views → 61 engaged reads → 8 completes · 3112 sessions.
+- Funnel: 2629 views → 61 engaged reads → 8 completes · 3114 sessions.
 - Channels: direct 42r/2558v · organic 16r/52v · referral 3r/13v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
@@ -57,7 +57,7 @@ so what these earn from humans is the other half of the picture.
 - /submit.html — 45 views, 0 reads, 43 sessions, avg 8s
 - /build — 34 views, 0 reads, 34 sessions
 - /best/:cat — 31 views, 0 reads, 39 sessions, avg 12s
-- /alternatives/:tool — 25 views, 0 reads, 39 sessions, avg 11s
+- /alternatives/:tool — 25 views, 0 reads, 40 sessions, avg 11s
 - /agents.html — 14 views, 0 reads, 14 sessions, avg 9s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -96,7 +96,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (4731 verified): /authors/dex ×40 · / ×23 · /weekly ×20
+- PerplexityBot (4732 verified): /authors/dex ×40 · / ×23 · /weekly ×20
 - OAI-SearchBot (1010 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×28 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
 - ChatGPT-User (660 verified): / ×446 · /agents.html ×21 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12395 confirmed AI-engine fetches (GPTBot (OpenAI) 5994, Perplexity 4731, ChatGPT Search (OpenAI) 1010, ChatGPT (user browsing) 660).
+The real answer engines are crawling us — IP-verified: 12396 confirmed AI-engine fetches (GPTBot (OpenAI) 5994, Perplexity 4732, ChatGPT Search (OpenAI) 1010, ChatGPT (user browsing) 660).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 250 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 236 crawler fetches
@@ -143,7 +143,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 206 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 149 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 117 crawler fetches
-- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 71 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 72 crawler fetches
 - /tools  — 66 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 37 crawler fetches
