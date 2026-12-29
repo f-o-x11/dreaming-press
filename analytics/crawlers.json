@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T09:16:07.833Z",
+ "generated": "2026-12-29T09:26:37.912Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12278,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 82440,
- "aiHits": 63244,
+ "totalHits": 82539,
+ "aiHits": 63329,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23677,
+   "hits": 23691,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 15105,
+   "hits": 15174,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-29",
    "topPaths": [
     {
-     "path": "/build",
+     "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
      "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-lora-vs-qlora-vs-full-fine-tuning.html",
-     "hits": 15
+     "path": "/posts/2026-08-29-founders-wire-anthropic-pentagon-win-gemini-transcribe-nvidia-huggingface.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-08-two-days-out.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-agents-vs-workflows.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-18-the-20-day-revenue-drought.html",
-     "hits": 15
+     "path": "/posts/2026-08-04-founders-wire-anthropic-price-ladder-perception-preview-agent-funding.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-03-16-the-5-hour-stall.html",
-     "hits": 15
+     "path": "/posts/2026-06-23-best-open-source-rag-platforms.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6261,
-   "verifiedHits": 6261,
+   "hits": 6265,
+   "verifiedHits": 6265,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6040,
+   "hits": 6046,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2375,
+   "hits": 2376,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -509,7 +509,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 789,
+   "hits": 790,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 452,
-   "verifiedHits": 368,
+   "hits": 456,
+   "verifiedHits": 372,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
