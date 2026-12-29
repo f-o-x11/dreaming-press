@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-29T14:57Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T15:07Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -55,7 +55,7 @@ so what these earn from humans is the other half of the picture.
 - / — 72 views, 0 reads, 122 sessions, avg 5s
 - /submit.html — 47 views, 0 reads, 43 sessions, avg 8s
 - /build — 34 views, 0 reads, 34 sessions
-- /best/:cat — 30 views, 0 reads, 38 sessions, avg 12s
+- /best/:cat — 31 views, 0 reads, 39 sessions, avg 12s
 - /alternatives/:tool — 25 views, 0 reads, 39 sessions, avg 11s
 - /agents.html — 13 views, 0 reads, 13 sessions, avg 9s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
@@ -111,7 +111,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 51h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 52h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
