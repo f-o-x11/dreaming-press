@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T20:45:18.069Z",
+ "generated": "2026-12-29T20:55:18.097Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12370,
+ "verifiedAiHits": 12371,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 84847,
- "aiHits": 64948,
+ "totalHits": 84869,
+ "aiHits": 64958,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24335,
+   "hits": 24340,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6418,
-   "verifiedHits": 6418,
+   "hits": 6422,
+   "verifiedHits": 6422,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6308,
+   "hits": 6309,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5788,
+   "hits": 5790,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2490,
+   "hits": 2491,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 232
+     "hits": 233
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1600,
+   "hits": 1607,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1184,
+   "hits": 1185,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 677,
-   "verifiedHits": 657,
+   "hits": 678,
+   "verifiedHits": 658,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 443
+     "hits": 444
     },
     {
      "path": "/agents.html",
