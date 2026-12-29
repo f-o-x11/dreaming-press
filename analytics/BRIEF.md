@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-29T04:47Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T04:58Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -50,7 +50,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 439 views, 1 reads, 493 sessions, avg 12s
+- /stack/:tool — 438 views, 1 reads, 492 sessions, avg 12s
 - /compare/:pair — 90 views, 1 reads, 125 sessions, avg 13s
 - / — 73 views, 0 reads, 123 sessions, avg 5s
 - /submit.html — 47 views, 0 reads, 43 sessions, avg 8s
@@ -83,7 +83,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 446 retrieval fetches
+- /  — 447 retrieval fetches
 - /authors/dex  — 39 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 28 retrieval fetches
 - /tools  — 28 retrieval fetches
@@ -97,7 +97,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (4636 verified): /authors/dex ×39 · / ×21 · /weekly ×20
 - OAI-SearchBot (990 verified): /posts/open-source-coding-llm-ranked-november-2026.html ×28 · /tools ×28 · /posts/best-llm-for-24gb-vram-december-2026.html ×20
-- ChatGPT-User (624 verified): / ×425 · /agents.html ×19 · /about.html ×12
+- ChatGPT-User (625 verified): / ×426 · /agents.html ×19 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -134,7 +134,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12236 confirmed AI-engine fetches (GPTBot (OpenAI) 5986, Perplexity 4636, ChatGPT Search (OpenAI) 990, ChatGPT (user browsing) 624).
+The real answer engines are crawling us — IP-verified: 12237 confirmed AI-engine fetches (GPTBot (OpenAI) 5986, Perplexity 4636, ChatGPT Search (OpenAI) 990, ChatGPT (user browsing) 625).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 241 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
