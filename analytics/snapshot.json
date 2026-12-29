@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-29T21:05:25.716Z",
+ "generated": "2026-12-29T21:15:48.378Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 14,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2636,
-  "reads": 62,
+  "views": 2630,
+  "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3116
+  "sessions": 3113
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2565,
-   "reads": 43,
-   "sessions": 3080
+   "views": 2559,
+   "reads": 42,
+   "sessions": 3077
   },
   {
    "channel": "organic",
@@ -61,11 +61,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2565,
-   "reads": 43,
+   "views": 2559,
+   "reads": 42,
    "completes": 8,
-   "sessions": 3080,
-   "read_rate": 0.017,
+   "sessions": 3077,
+   "read_rate": 0.016,
    "complete_rate": 0.003,
    "pages_per_session": 0.83,
    "median_dwell_sec": 12
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2325,
-   "reads": 56,
-   "sessions": 2324
+   "views": 2319,
+   "reads": 55,
+   "sessions": 2321
   },
   {
    "device": "mobile",
@@ -239,16 +239,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
@@ -275,6 +265,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -401,16 +401,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 8,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
@@ -437,6 +427,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-12gb-vram-december-2026",
+   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 7,
    "reads": 2,
    "plays": 0
   },
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 387,
+   "views": 385,
    "reads": 1,
-   "sessions": 437,
+   "sessions": 435,
    "avg_dwell_sec": 12
   },
   {
@@ -597,9 +597,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 48,
+   "views": 45,
    "reads": 0,
-   "sessions": 44,
+   "sessions": 43,
    "avg_dwell_sec": 8
   },
   {
@@ -632,10 +632,10 @@
   },
   {
    "path": "/tools",
-   "views": 13,
+   "views": 12,
    "reads": 0,
-   "sessions": 13,
-   "avg_dwell_sec": 7
+   "sessions": 12,
+   "avg_dwell_sec": 8
   },
   {
    "path": "/topics/:topic",
