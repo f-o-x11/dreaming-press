@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-29T19:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T20:04Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2638 views → 62 engaged reads → 8 completes · 3119 sessions.
-- Channels: direct 43r/2568v · organic 16r/52v · referral 3r/13v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2637 views → 62 engaged reads → 8 completes · 3118 sessions.
+- Channels: direct 43r/2567v · organic 16r/52v · referral 3r/13v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
 - Engaged-read winners by section: stack=11, wire=4.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2568 views · read 1.7% · complete 0.3% · 0.83 pages/session · median 12s
+- direct: 2567 views · read 1.7% · complete 0.3% · 0.83 pages/session · median 12s
 - organic: 52 views · read 30.8% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 23.1% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 18x better per view than direct, which is 97% of all views.
@@ -95,9 +95,9 @@ sample size dwarfs the engaged-read counts below.
 - /posts/open-source-llm-leaderboard-september-2026-run-locally.html  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (4708 verified): /authors/dex ×40 · / ×23 · /weekly ×20
+- PerplexityBot (4709 verified): /authors/dex ×40 · / ×23 · /weekly ×20
 - OAI-SearchBot (1002 verified): /tools ×29 · /posts/open-source-coding-llm-ranked-november-2026.html ×28 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
-- ChatGPT-User (656 verified): / ×443 · /agents.html ×21 · /about.html ×14
+- ChatGPT-User (657 verified): / ×443 · /agents.html ×21 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -134,7 +134,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12355 confirmed AI-engine fetches (GPTBot (OpenAI) 5989, Perplexity 4708, ChatGPT Search (OpenAI) 1002, ChatGPT (user browsing) 656).
+The real answer engines are crawling us — IP-verified: 12357 confirmed AI-engine fetches (GPTBot (OpenAI) 5989, Perplexity 4709, ChatGPT Search (OpenAI) 1002, ChatGPT (user browsing) 657).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 249 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 233 crawler fetches
@@ -142,9 +142,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 204 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 149 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 117 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 71 crawler fetches
 - /tools  — 65 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
-- /posts/open-weight-llms-you-actually-run-locally-october-2026.html  — 60 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 36 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 26 crawler fetches
 - /posts/best-llm-for-writing-2026.html  — 21 crawler fetches
