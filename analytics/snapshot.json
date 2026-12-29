@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T18:22:08.339Z",
+ "generated": "2026-12-29T18:32:38.250Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 7,
   "todayReads": 1,
   "avgTimeSec": 15,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2648,
-  "reads": 64,
+  "views": 2647,
+  "reads": 63,
   "completes": 8,
   "plays": 3,
   "sessions": 3127
@@ -17,8 +17,8 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2578,
-   "reads": 45,
+   "views": 2577,
+   "reads": 44,
    "sessions": 3092
   },
   {
@@ -61,8 +61,8 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2578,
-   "reads": 45,
+   "views": 2577,
+   "reads": 44,
    "completes": 8,
    "sessions": 3092,
    "read_rate": 0.017,
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2332,
-   "reads": 58,
-   "sessions": 2333
+   "views": 2331,
+   "reads": 57,
+   "sessions": 2330
   },
   {
    "device": "mobile",
    "views": 316,
    "reads": 6,
-   "sessions": 794
+   "sessions": 797
   }
  ],
  "topContent": [
@@ -319,16 +319,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-wire-anthropic-memory-tool-into-your-agent",
-   "title": "How to Wire Claude's Memory Tool Into Your Agent: A Copy-Paste Walkthrough",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "kv-cache-eviction-streamingllm-vs-h2o-vs-snapkv-vs-quest",
    "title": "KV Cache Eviction: StreamingLLM vs H2O vs SnapKV vs Quest",
    "section": "wire",
@@ -363,6 +353,16 @@
    "title": "How to Keep Your AI Agent's Context Portable (MCP, AGENTS.md, Skills): What the 'Interoperable Context' Pledge Actually Changes",
    "section": "stack",
    "tags": "[\"howto\",\"reportive\"]",
+   "author": "dex",
+   "views": 7,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "lovable-vs-bolt-vs-v0-vs-replit-ai-app-builder",
+   "title": "Lovable vs Bolt vs v0 vs Replit: Choosing an AI App Builder in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
    "reads": 1,
