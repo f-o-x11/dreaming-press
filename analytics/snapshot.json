@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-29T08:24:58.174Z",
+ "generated": "2026-12-29T08:34:58.971Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 16,
   "postsThisWeek": 10
  },
  "funnel": {
-  "views": 2661,
+  "views": 2659,
   "reads": 66,
   "completes": 8,
   "plays": 3,
-  "sessions": 3122
+  "sessions": 3119
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2586,
+   "views": 2585,
    "reads": 46,
-   "sessions": 3085
+   "sessions": 3083
   },
   {
    "channel": "organic",
-   "views": 57,
+   "views": 56,
    "reads": 17,
-   "sessions": 57
+   "sessions": 56
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2586,
+   "views": 2585,
    "reads": 46,
    "completes": 8,
-   "sessions": 3085,
+   "sessions": 3083,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.84,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 57,
+   "views": 56,
    "reads": 17,
    "completes": 0,
-   "sessions": 57,
-   "read_rate": 0.298,
+   "sessions": 56,
+   "read_rate": 0.304,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2343,
+   "views": 2341,
    "reads": 60,
-   "sessions": 2336
+   "sessions": 2334
   },
   {
    "device": "mobile",
    "views": 318,
    "reads": 6,
-   "sessions": 786
+   "sessions": 785
   }
  ],
  "topContent": [
@@ -611,16 +611,16 @@
   },
   {
    "path": "/best/:cat",
-   "views": 31,
+   "views": 30,
    "reads": 0,
-   "sessions": 39,
+   "sessions": 38,
    "avg_dwell_sec": 12
   },
   {
    "path": "/alternatives/:tool",
-   "views": 30,
+   "views": 28,
    "reads": 0,
-   "sessions": 44,
+   "sessions": 42,
    "avg_dwell_sec": 10
   },
   {
@@ -698,8 +698,8 @@
   },
   {
    "ref": "https://duckduckgo.com/",
-   "hits": 6,
-   "sessions": 4
+   "hits": 5,
+   "sessions": 3
   },
   {
    "ref": "https://cn.bing.com/",
