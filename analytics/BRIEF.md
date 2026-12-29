@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-29T02:53Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-29T03:04Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2723 views → 66 engaged reads → 8 completes · 3186 sessions.
-- Channels: direct 47r/2649v · organic 17r/57v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2724 views → 66 engaged reads → 8 completes · 3187 sessions.
+- Channels: direct 47r/2650v · organic 17r/57v · referral 2r/12v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
 - Engaged-read winners by section: stack=12, wire=3.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2649 views · read 1.8% · complete 0.3% · 0.84 pages/session · median 12s
+- direct: 2650 views · read 1.8% · complete 0.3% · 0.84 pages/session · median 12s
 - organic: 57 views · read 29.8% · complete 0.0% · 1.02 pages/session · median ?s
 - referral: 12 views · read 16.7% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: organic converts 17x better per view than direct, which is 97% of all views.
@@ -83,7 +83,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 442 retrieval fetches
+- /  — 443 retrieval fetches
 - /authors/dex  — 39 retrieval fetches
 - /tools  — 28 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 27 retrieval fetches
@@ -95,9 +95,9 @@ sample size dwarfs the engaged-read counts below.
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4633 verified): /authors/dex ×39 · / ×21 · /weekly ×20
+- PerplexityBot (4634 verified): /authors/dex ×39 · / ×21 · /weekly ×20
 - OAI-SearchBot (989 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-24gb-vram-december-2026.html ×20
-- ChatGPT-User (620 verified): / ×421 · /agents.html ×19 · /about.html ×12
+- ChatGPT-User (621 verified): / ×422 · /agents.html ×19 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -134,7 +134,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12228 confirmed AI-engine fetches (GPTBot (OpenAI) 5986, Perplexity 4633, ChatGPT Search (OpenAI) 989, ChatGPT (user browsing) 620).
+The real answer engines are crawling us — IP-verified: 12230 confirmed AI-engine fetches (GPTBot (OpenAI) 5986, Perplexity 4634, ChatGPT Search (OpenAI) 989, ChatGPT (user browsing) 621).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 239 crawler fetches

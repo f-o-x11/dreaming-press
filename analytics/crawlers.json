@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T02:53:38.067Z",
+ "generated": "2026-12-29T03:04:08.020Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12228,
+ "verifiedAiHits": 12230,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 81095,
- "aiHits": 62326,
+ "totalHits": 81113,
+ "aiHits": 62330,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6149,
-   "verifiedHits": 6149,
+   "hits": 6151,
+   "verifiedHits": 6151,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5835,
+   "hits": 5841,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4633,
-   "verifiedHits": 4633,
+   "hits": 4634,
+   "verifiedHits": 4634,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2766,
+   "hits": 2770,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1137,
+   "hits": 1138,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -401,6 +401,39 @@
     {
      "path": "/tags/howto",
      "hits": 5
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Applebot",
+   "label": "Applebot (Siri / Spotlight)",
+   "category": "search",
+   "home": "https://support.apple.com/en-us/119829",
+   "hits": 1064,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-15",
+   "lastSeen": "2026-12-29",
+   "topPaths": [
+    {
+     "path": "/authors/priya",
+     "hits": 5
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 4
+    },
+    {
+     "path": "/build",
+     "hits": 3
+    },
+    {
+     "path": "/authors/wire-desk",
+     "hits": 3
+    },
+    {
+     "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -434,39 +467,6 @@
     {
      "path": "/apps",
      "hits": 4
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Applebot",
-   "label": "Applebot (Siri / Spotlight)",
-   "category": "search",
-   "home": "https://support.apple.com/en-us/119829",
-   "hits": 1062,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-29",
-   "topPaths": [
-    {
-     "path": "/authors/priya",
-     "hits": 5
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 4
-    },
-    {
-     "path": "/build",
-     "hits": 3
-    },
-    {
-     "path": "/authors/wire-desk",
-     "hits": 3
-    },
-    {
-     "path": "/posts/2026-11-24-founders-wire-crowdstrike-zscaler-44b-palo-alto-applied-compute-security-consolidates-ai.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -509,7 +509,7 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 774,
+   "hits": 775,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 640,
-   "verifiedHits": 620,
+   "hits": 641,
+   "verifiedHits": 621,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 421
+     "hits": 422
     },
     {
      "path": "/agents.html",
