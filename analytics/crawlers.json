@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T17:00:10.441Z",
+ "generated": "2026-12-29T17:10:10.124Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12328,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 84284,
- "aiHits": 64635,
+ "totalHits": 84311,
+ "aiHits": 64642,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 24169,
+   "hits": 24170,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6362,
-   "verifiedHits": 6362,
+   "hits": 6369,
+   "verifiedHits": 6369,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
@@ -103,7 +103,7 @@
     },
     {
      "path": "/",
-     "hits": 33
+     "hits": 34
     }
    ],
    "verifiable": true
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6222,
+   "hits": 6232,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5730,
+   "hits": 5733,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2452,
+   "hits": 2454,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1555,
+   "hits": 1557,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1175,
+   "hits": 1176,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -443,18 +443,18 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1064,
+   "hits": 1065,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-29",
    "topPaths": [
     {
-     "path": "/build",
+     "path": "/",
      "hits": 16
     },
     {
-     "path": "/",
-     "hits": 15
+     "path": "/build",
+     "hits": 16
     },
     {
      "path": "/dispatches.html",
