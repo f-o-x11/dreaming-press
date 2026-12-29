@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T07:22:08.154Z",
+ "generated": "2026-12-29T07:32:37.764Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12263,
+ "verifiedAiHits": 12264,
  "logsScanned": 30,
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-29",
- "totalHits": 82026,
- "aiHits": 62968,
+ "totalHits": 82047,
+ "aiHits": 62981,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23481,
+   "hits": 23493,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -146,7 +146,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5964,
+   "hits": 5968,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2803,
+   "hits": 2805,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1469,
+   "hits": 1471,
    "verifiedHits": 0,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 645,
-   "verifiedHits": 625,
+   "hits": 646,
+   "verifiedHits": 626,
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-29",
    "topPaths": [
     {
      "path": "/",
-     "hits": 426
+     "hits": 427
     },
     {
      "path": "/agents.html",
