@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T09:20:30.464Z",
+ "generated": "2026-12-30T09:30:38.182Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12475,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 81928,
- "aiHits": 62476,
+ "totalHits": 82314,
+ "aiHits": 62835,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22970,
+   "hits": 22980,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14828,
+   "hits": 15174,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6234,
-   "verifiedHits": 6234,
+   "hits": 6241,
+   "verifiedHits": 6241,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -95,11 +95,11 @@
     },
     {
      "path": "/build",
-     "hits": 44
+     "hits": 45
     },
     {
      "path": "/",
-     "hits": 37
+     "hits": 38
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6068,
+   "hits": 6070,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -128,15 +128,15 @@
     },
     {
      "path": "/comparisons",
-     "hits": 16
+     "hits": 17
     },
     {
      "path": "/tools",
      "hits": 15
     },
     {
-     "path": "/newsroom",
-     "hits": 9
+     "path": "/authors/priya",
+     "hits": 10
     }
    ],
    "verifiable": false
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2925,
+   "hits": 2933,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2480,
+   "hits": 2482,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 229
+     "hits": 230
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1679,
+   "hits": 1683,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1128,
+   "hits": 1129,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -575,17 +575,21 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 463,
+   "hits": 469,
    "verifiedHits": 374,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 31
+     "hits": 33
     },
     {
      "path": "/tools",
+     "hits": 2
+    },
+    {
+     "path": "/submit.html",
      "hits": 2
     },
     {
@@ -594,10 +598,6 @@
     },
     {
      "path": "/posts/outlines-vs-xgrammar-vs-llguidance.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 2
     }
    ],
