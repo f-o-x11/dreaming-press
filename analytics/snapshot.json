@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:38:58.384Z",
+ "generated": "2026-12-30T17:49:08.242Z",
  "windowDays": 14,
  "site": {
   "readersNow": 3,
@@ -8,24 +8,24 @@
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2582,
+  "views": 2585,
   "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3104
+  "sessions": 3107
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2520,
+   "views": 2522,
    "reads": 45,
-   "sessions": 3077
+   "sessions": 3080
   },
   {
    "channel": "organic",
-   "views": 48,
+   "views": 49,
    "reads": 14,
-   "sessions": 48
+   "sessions": 49
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2520,
+   "views": 2522,
    "reads": 45,
    "completes": 8,
-   "sessions": 3077,
+   "sessions": 3080,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 48,
+   "views": 49,
    "reads": 14,
    "completes": 0,
-   "sessions": 48,
-   "read_rate": 0.292,
+   "sessions": 49,
+   "read_rate": 0.286,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2285,
+   "views": 2288,
    "reads": 56,
-   "sessions": 2292
+   "sessions": 2295
   },
   {
    "device": "mobile",
@@ -518,7 +518,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 0,
    "plays": 0
   },
@@ -607,9 +607,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 45,
+   "views": 46,
    "reads": 0,
-   "sessions": 43,
+   "sessions": 44,
    "avg_dwell_sec": 8
   },
   {
@@ -693,8 +693,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 22,
-   "sessions": 22
+   "hits": 23,
+   "sessions": 23
   },
   {
    "ref": "https://search.brave.com/",
