@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-30T11:33:09.361Z",
+ "generated": "2026-12-30T11:43:27.399Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 3,
+  "todayReads": 4,
   "avgTimeSec": 20,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2591,
-  "reads": 58,
+  "views": 2590,
+  "reads": 59,
   "completes": 8,
   "plays": 3,
-  "sessions": 3105
+  "sessions": 3104
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2529,
-   "reads": 42,
-   "sessions": 3077
+   "views": 2528,
+   "reads": 43,
+   "sessions": 3076
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2529,
-   "reads": 42,
+   "views": 2528,
+   "reads": 43,
    "completes": 8,
-   "sessions": 3077,
+   "sessions": 3076,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -207,14 +207,14 @@
   {
    "device": "desktop",
    "views": 2295,
-   "reads": 53,
+   "reads": 54,
    "sessions": 2302
   },
   {
    "device": "mobile",
-   "views": 296,
+   "views": 295,
    "reads": 5,
-   "sessions": 803
+   "sessions": 802
   }
  ],
  "topContent": [
@@ -329,6 +329,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-keep-ai-agent-context-portable-interoperable-context-december-2026",
    "title": "How to Keep Your AI Agent's Context Portable (MCP, AGENTS.md, Skills): What the 'Interoperable Context' Pledge Actually Changes",
    "section": "stack",
@@ -355,16 +365,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
-   "reads": 1,
-   "plays": 0
-  },
-  {
-   "slug": "harden-package-proxy-agent-installs-through",
-   "title": "The Allowlist Isn't Enough: Hardening the Package Proxy Your Agent Installs Through",
-   "section": "stack",
-   "tags": "[\"howto\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
    "reads": 1,
    "plays": 0
   }
@@ -533,16 +533,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "open-source-llm-leaderboard-september-2026-run-locally",
    "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
@@ -550,6 +540,16 @@
    "author": "priya",
    "views": 9,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
+   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 0,
    "plays": 0
   },
   {
