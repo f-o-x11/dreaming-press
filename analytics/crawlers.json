@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T04:35:08.397Z",
+ "generated": "2026-12-30T04:45:27.994Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12442,
+ "verifiedAiHits": 12443,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 80974,
- "aiHits": 61824,
+ "totalHits": 80985,
+ "aiHits": 61828,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6148,
-   "verifiedHits": 6148,
+   "hits": 6150,
+   "verifiedHits": 6150,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -113,14 +113,14 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6010,
+   "hits": 6011,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/wire.html",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/authors/dex",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2435,
+   "hits": 2438,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 157
+     "hits": 158
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -301,7 +301,7 @@
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
-     "hits": 73
+     "hits": 74
     }
    ],
    "verifiable": false
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1606,
+   "hits": 1608,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 637,
-   "verifiedHits": 617,
+   "hits": 638,
+   "verifiedHits": 618,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 421
+     "hits": 422
     },
     {
      "path": "/agents.html",
@@ -575,14 +575,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 458,
-   "verifiedHits": 369,
+   "hits": 460,
+   "verifiedHits": 371,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 29
+     "hits": 30
     },
     {
      "path": "/tools",
