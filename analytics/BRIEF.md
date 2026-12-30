@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-30T22:55Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T23:05Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2545 views → 62 engaged reads → 7 completes · 3065 sessions.
+- Funnel: 2545 views → 62 engaged reads → 7 completes · 3063 sessions.
 - Channels: direct 46r/2484v · organic 14r/47v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 370 views, 1 reads, 425 sessions, avg 11s
-- / — 73 views, 0 reads, 127 sessions, avg 5s
+- / — 73 views, 0 reads, 126 sessions, avg 5s
 - /compare/:pair — 73 views, 1 reads, 105 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
 - /build — 35 views, 0 reads, 35 sessions
@@ -141,7 +141,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 252 crawler fetches
 - /build  — 209 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 196 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 158 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 159 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 118 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 87 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
