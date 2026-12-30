@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T09:10:28.019Z",
+ "generated": "2026-12-30T09:20:30.464Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12474,
+ "verifiedAiHits": 12475,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 81696,
- "aiHits": 62262,
+ "totalHits": 81928,
+ "aiHits": 62476,
  "aiEngines": 12,
  "bots": [
   {
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14622,
+   "hits": 14828,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
-     "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-08-29-founders-wire-anthropic-pentagon-win-gemini-transcribe-nvidia-huggingface.html",
-     "hits": 15
+     "path": "/posts/2026-06-21-chroma-vs-weaviate-vs-milvus.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-06-23-agents-vs-workflows.html",
-     "hits": 15
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-23-best-open-source-rag-platforms.html",
-     "hits": 15
+     "path": "/posts/2026-06-22-agentic-rag-vs-naive-rag.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-21-docling-vs-unstructured-vs-llamaparse.html",
-     "hits": 15
+     "path": "/posts/2026-07-07-agent-tool-approval-becomes-a-framework-default.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-07-07-agent-skills-supply-chain-security.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6229,
-   "verifiedHits": 6229,
+   "hits": 6234,
+   "verifiedHits": 6234,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -95,7 +95,7 @@
     },
     {
      "path": "/build",
-     "hits": 43
+     "hits": 44
     },
     {
      "path": "/",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6060,
+   "hits": 6068,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -127,11 +127,11 @@
      "hits": 20
     },
     {
-     "path": "/tools",
-     "hits": 15
+     "path": "/comparisons",
+     "hits": 16
     },
     {
-     "path": "/comparisons",
+     "path": "/tools",
      "hits": 15
     },
     {
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5718,
+   "hits": 5722,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4978,
-   "verifiedHits": 4978,
+   "hits": 4979,
+   "verifiedHits": 4979,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2478,
+   "hits": 2480,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 117
+     "hits": 118
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1676,
+   "hits": 1679,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -358,15 +358,15 @@
      "hits": 3
     },
     {
+     "path": "/alternatives/exa",
+     "hits": 3
+    },
+    {
      "path": "/posts/how-to-build-an-agent-as-a-python-class-nvidia-nooa.html",
      "hits": 3
     },
     {
      "path": "/comparisons/email-and-transactional-apis",
-     "hits": 3
-    },
-    {
-     "path": "/alternatives/vonage",
      "hits": 3
     }
    ],
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1127,
+   "hits": 1128,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 461,
-   "verifiedHits": 372,
+   "hits": 463,
+   "verifiedHits": 374,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
