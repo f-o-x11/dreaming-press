@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-30T10:32Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T10:42Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 382 views, 1 reads, 432 sessions, avg 11s
-- / — 74 views, 0 reads, 129 sessions, avg 5s
+- / — 73 views, 0 reads, 128 sessions, avg 5s
 - /compare/:pair — 73 views, 1 reads, 105 sessions, avg 13s
 - /submit.html — 45 views, 0 reads, 43 sessions, avg 8s
 - /build — 34 views, 0 reads, 34 sessions
@@ -96,9 +96,9 @@ sample size dwarfs the engaged-read counts below.
 - /agents.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (4986 verified): /authors/dex ×39 · / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21
+- PerplexityBot (4991 verified): /authors/dex ×39 · / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21
 - OAI-SearchBot (955 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-24gb-vram-december-2026.html ×20
-- ChatGPT-User (629 verified): / ×430 · /agents.html ×19 · /about.html ×12
+- ChatGPT-User (630 verified): / ×430 · /agents.html ×19 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12485 confirmed AI-engine fetches (GPTBot (OpenAI) 5915, Perplexity 4986, ChatGPT Search (OpenAI) 955, ChatGPT (user browsing) 629).
+The real answer engines are crawling us — IP-verified: 12491 confirmed AI-engine fetches (GPTBot (OpenAI) 5915, Perplexity 4991, ChatGPT Search (OpenAI) 955, ChatGPT (user browsing) 630).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 245 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 231 crawler fetches
