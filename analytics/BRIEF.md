@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-30T23:35Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T23:45Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -141,9 +141,9 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 252 crawler fetches
 - /build  — 209 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 197 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 160 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 161 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 118 crawler fetches
-- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 87 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 88 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
 - /tools  — 47 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 34 crawler fetches
