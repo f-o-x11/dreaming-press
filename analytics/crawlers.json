@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T14:35:14.520Z",
+ "generated": "2026-12-30T14:45:14.960Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12520,
+ "verifiedAiHits": 12522,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 83265,
- "aiHits": 63555,
+ "totalHits": 83302,
+ "aiHits": 63584,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23416,
+   "hits": 23440,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6326,
-   "verifiedHits": 6326,
+   "hits": 6327,
+   "verifiedHits": 6327,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2978,
+   "hits": 2984,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -278,18 +278,18 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2532,
+   "hits": 2535,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 240
+     "hits": 241
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 192
+     "hits": 193
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 121
+     "hits": 122
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1729,
+   "hits": 1730,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 656,
-   "verifiedHits": 636,
+   "hits": 658,
+   "verifiedHits": 638,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 433
+     "hits": 435
     },
     {
      "path": "/agents.html",

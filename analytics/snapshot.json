@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T14:35:14.812Z",
+ "generated": "2026-12-30T14:45:15.244Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 7,
+  "readersNow": 3,
+  "todayReads": 8,
   "avgTimeSec": 20,
   "postsThisWeek": 7
  },
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2511,
-   "reads": 44,
-   "sessions": 3068
+   "views": 2512,
+   "reads": 45,
+   "sessions": 3069
   },
   {
    "channel": "organic",
-   "views": 50,
-   "reads": 15,
-   "sessions": 50
+   "views": 49,
+   "reads": 14,
+   "sessions": 49
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2511,
-   "reads": 44,
+   "views": 2512,
+   "reads": 45,
    "completes": 8,
-   "sessions": 3068,
+   "sessions": 3069,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 50,
-   "reads": 15,
+   "views": 49,
+   "reads": 14,
    "completes": 0,
-   "sessions": 50,
-   "read_rate": 0.3,
+   "sessions": 49,
+   "read_rate": 0.286,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -216,15 +216,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2282,
+   "views": 2281,
    "reads": 56,
-   "sessions": 2288
+   "sessions": 2286
   },
   {
    "device": "mobile",
-   "views": 292,
+   "views": 293,
    "reads": 5,
-   "sessions": 807
+   "sessions": 809
   }
  ],
  "topContent": [
@@ -239,22 +239,22 @@
    "plays": 2
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
    "reads": 3,
    "plays": 0
   },
@@ -401,22 +401,22 @@
    "plays": 1
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 4,
+   "plays": 0
+  },
+  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
    "reads": 3,
    "plays": 0
   },
