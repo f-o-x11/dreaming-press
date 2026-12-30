@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T03:43:49.814Z",
+ "generated": "2026-12-30T03:54:08.163Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12427,
+ "verifiedAiHits": 12428,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 80691,
- "aiHits": 61588,
+ "totalHits": 80710,
+ "aiHits": 61597,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22629,
+   "hits": 22637,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6142,
-   "verifiedHits": 6142,
+   "hits": 6144,
+   "verifiedHits": 6144,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6000,
+   "hits": 6003,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2853,
+   "hits": 2855,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1596,
+   "hits": 1599,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 947,
-   "verifiedHits": 947,
+   "hits": 948,
+   "verifiedHits": 948,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -487,7 +487,7 @@
     },
     {
      "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 26
+     "hits": 27
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
