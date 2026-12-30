@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:09:21.326Z",
+ "generated": "2026-12-30T18:19:48.553Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2580,
+  "views": 2578,
   "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3102
+  "sessions": 3100
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2517,
+   "views": 2515,
    "reads": 45,
-   "sessions": 3075
+   "sessions": 3073
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2517,
+   "views": 2515,
    "reads": 45,
    "completes": 8,
-   "sessions": 3075,
+   "sessions": 3073,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2285,
+   "views": 2283,
    "reads": 56,
-   "sessions": 2292
+   "sessions": 2290
   },
   {
    "device": "mobile",
@@ -553,16 +553,6 @@
    "plays": 0
   },
   {
-   "slug": "2026-06-22-graphrag-vs-lightrag-vs-graphiti",
-   "title": "GraphRAG vs LightRAG vs Graphiti: Picking a Knowledge-Graph RAG Tool in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
    "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
    "section": "wire",
@@ -581,14 +571,24 @@
    "views": 9,
    "reads": 0,
    "plays": 0
+  },
+  {
+   "slug": "ai-coding-agents-comparison-december-2026",
+   "title": "AI Coding Agents Compared (December 2026): The Benchmarks Are Within Three Points — So Pick on Form Factor, Not the Leaderboard",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 0,
+   "plays": 0
   }
  ],
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 378,
+   "views": 377,
    "reads": 1,
-   "sessions": 430,
+   "sessions": 429,
    "avg_dwell_sec": 11
   },
   {
