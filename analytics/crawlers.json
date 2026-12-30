@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T03:33:48.368Z",
+ "generated": "2026-12-30T03:43:49.814Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12427,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 80668,
- "aiHits": 61573,
+ "totalHits": 80691,
+ "aiHits": 61588,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22618,
+   "hits": 22629,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -28,12 +28,12 @@
      "hits": 24
     },
     {
-     "path": "/posts/best-llm-for-writing-2026.html",
+     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
      "hits": 19
     },
     {
-     "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 18
+     "path": "/posts/best-llm-for-writing-2026.html",
+     "hits": 19
     },
     {
      "path": "/posts/tau-bench-vs-tau2-bench.html",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6137,
-   "verifiedHits": 6137,
+   "hits": 6142,
+   "verifiedHits": 6142,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5482,
+   "hits": 5486,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2851,
+   "hits": 2853,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -263,11 +263,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/vllm-rust-frontend.html",
+     "path": "/posts/how-to-generate-golden-test-set-rag-recall-mrr.html",
      "hits": 2
     },
     {
-     "path": "/posts/qwen3-embedding-vs-embeddinggemma-vs-bge-m3.html",
+     "path": "/posts/vllm-rust-frontend.html",
      "hits": 2
     }
    ],
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1595,
+   "hits": 1596,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
