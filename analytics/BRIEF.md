@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-30T02:01Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T02:11Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2620 views → 61 engaged reads → 8 completes · 3114 sessions.
-- Channels: direct 43r/2550v · organic 15r/51v · referral 3r/13v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2621 views → 61 engaged reads → 8 completes · 3115 sessions.
+- Channels: direct 43r/2551v · organic 15r/51v · referral 3r/13v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, youtube.com, f-cols, nr-head, mtabbar, randomcodeplayer.github.io.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2550 views · read 1.7% · complete 0.3% · 0.83 pages/session · median 12s
+- direct: 2551 views · read 1.7% · complete 0.3% · 0.83 pages/session · median 12s
 - organic: 51 views · read 29.4% · complete 0.0% · 1 pages/session · median ?s
 - referral: 13 views · read 23.1% · complete 0.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
@@ -92,12 +92,12 @@ sample size dwarfs the engaged-read counts below.
 - /weekly  — 20 retrieval fetches
 - /comparisons  — 20 retrieval fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 20 retrieval fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 19 retrieval fetches
 - /agents.html  — 19 retrieval fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 18 retrieval fetches
 
 Per engine:
 - PerplexityBot (4906 verified): /authors/dex ×39 · / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21
-- OAI-SearchBot (945 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×26 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- OAI-SearchBot (946 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×26 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (614 verified): / ×418 · /agents.html ×19 · /about.html ×12
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -112,7 +112,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 62h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 63h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -135,13 +135,13 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12374 confirmed AI-engine fetches (GPTBot (OpenAI) 5909, Perplexity 4906, ChatGPT Search (OpenAI) 945, ChatGPT (user browsing) 614).
+The real answer engines are crawling us — IP-verified: 12375 confirmed AI-engine fetches (GPTBot (OpenAI) 5909, Perplexity 4906, ChatGPT Search (OpenAI) 946, ChatGPT (user browsing) 614).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 234 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 229 crawler fetches
 - /build  — 200 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 189 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 145 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 146 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 110 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 78 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 59 crawler fetches
