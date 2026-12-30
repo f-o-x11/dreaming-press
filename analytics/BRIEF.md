@@ -1,12 +1,12 @@
-# Analytics brief — auto-exported 2026-12-30T12:23Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T12:34Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2586 views → 59 engaged reads → 8 completes · 3101 sessions.
-- Channels: direct 43r/2524v · organic 14r/49v · referral 2r/7v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2582 views → 60 engaged reads → 8 completes · 3097 sessions.
+- Channels: direct 43r/2519v · organic 15r/50v · referral 2r/7v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
-- Referrers: google.com, search.brave.com, bing.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
+- Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
 - Engaged-read winners by section: stack=10, wire=5.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
@@ -23,11 +23,11 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2524 views · read 1.7% · complete 0.3% · 0.82 pages/session · median 12s
-- organic: 49 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
+- direct: 2519 views · read 1.7% · complete 0.3% · 0.82 pages/session · median 12s
+- organic: 50 views · read 30.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: organic converts 17x better per view than direct, which is 98% of all views.
+INSIGHT: organic converts 18x better per view than direct, which is 98% of all views.
 One visitor from organic is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 378 views, 1 reads, 429 sessions, avg 11s
+- /stack/:tool — 376 views, 1 reads, 427 sessions, avg 11s
 - /compare/:pair — 73 views, 1 reads, 105 sessions, avg 13s
 - / — 72 views, 0 reads, 127 sessions, avg 5s
 - /submit.html — 45 views, 0 reads, 43 sessions, avg 8s
@@ -140,7 +140,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 246 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 232 crawler fetches
 - /build  — 205 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 191 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 192 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 152 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 115 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 85 crawler fetches
