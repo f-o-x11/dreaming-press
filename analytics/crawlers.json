@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T07:39:08.134Z",
+ "generated": "2026-12-30T07:49:19.024Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12465,
+ "verifiedAiHits": 12466,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 81472,
- "aiHits": 62127,
+ "totalHits": 81499,
+ "aiHits": 62144,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22891,
+   "hits": 22897,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -47,10 +47,10 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14621,
+   "hits": 14622,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-29",
+   "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6211,
-   "verifiedHits": 6211,
+   "hits": 6212,
+   "verifiedHits": 6212,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5693,
+   "hits": 5697,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2897,
+   "hits": 2900,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2462,
+   "hits": 2467,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 161
+     "hits": 162
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1656,
+   "hits": 1657,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1066,
+   "hits": 1071,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 644,
-   "verifiedHits": 624,
+   "hits": 645,
+   "verifiedHits": 625,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/",
-     "hits": 425
+     "hits": 426
     },
     {
      "path": "/agents.html",
