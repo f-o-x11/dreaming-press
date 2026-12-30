@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T13:15:08.985Z",
+ "generated": "2026-12-30T13:25:09.038Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 7,
   "avgTimeSec": 20,
   "postsThisWeek": 7
@@ -216,15 +216,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2290,
+   "views": 2289,
    "reads": 57,
-   "sessions": 2295
+   "sessions": 2294
   },
   {
    "device": "mobile",
-   "views": 291,
+   "views": 292,
    "reads": 5,
-   "sessions": 806
+   "sessions": 807
   }
  ],
  "topContent": [
@@ -655,13 +655,6 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/apps",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 6
-  },
-  {
    "path": "/stack.html",
    "views": 6,
    "reads": 0,
@@ -674,6 +667,13 @@
    "reads": 0,
    "sessions": 5,
    "avg_dwell_sec": 16
+  },
+  {
+   "path": "/apps",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": null
   },
   {
    "path": "/authors/soren",
