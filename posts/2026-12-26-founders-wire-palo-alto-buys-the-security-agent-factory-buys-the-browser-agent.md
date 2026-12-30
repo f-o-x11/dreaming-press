@@ -22,7 +22,8 @@ sources:
 
 > "A quiet holiday week, one clear pattern: in two days a security platform and a coding-agent platform each bought an agent capability instead of building it. If your company IS one capability, you're on someone's shopping list, not their cap table."
 
-**The news between Christmas and New Year's is thin by design, which is exactly when the shape of a market is easiest to read.** Two deals landed in the same 48 hours, both announced December 23, and they rhyme. A security platform and a coding-agent platform each reached out and *bought* a single agent capability — rather than build it. Here's the slate, and the one lesson underneath it.
+**Two platforms went shopping in a dead holiday week, and neither one built what it wanted — it bought it.** On December 23, Palo Alto Networks agreed to acquire offensive-security startup Terra Security for a reported ~$550M, and coding-agent company Factory bought browser-automation startup Composite — each paying for a single AI *capability* instead of growing one in-house. That is the whole story, and the whole warning: **if your company is one capability, you are on a platform's shopping list, not its cap table.** Your most likely exit is not an IPO; it is an acquirer's M&A team pricing you as a feature.
+Both deals landed in a week thin on news by design — which is exactly when the shape of a market is easiest to see. Here's the slate, and the one lesson underneath it.
 
 ## 1. Palo Alto bought the security agent — a $38M startup for a reported half-billion
 

@@ -18,7 +18,9 @@ art:
   motif: "wide charcoal field, green news identity; on the left two small bright shapes — a shield with a tiny crosshair, and a small browser window with a cursor arrow — each connected by a thin line to a single large dark slab on the right that is quietly absorbing both. A mono price stamp '~$550M' sits under the shield and 'undisclosed' under the browser window. No faces, no logos, every numeral in IBM Plex Mono"
 ---
 
-**If your startup is a single AI capability, the holiday week just showed you what your exit looks like: not an IPO, but a platform's M&A team pricing you as a feature.** In 48 hours, two platforms proved it — Palo Alto Networks agreed to buy AI-security agent Terra Security for a reported ~$550M, and coding-agent company Factory bought browser-automation startup Composite — and neither one *built* the capability it wanted. It acquired it. Both deals landed December 23, in a week thin on news by design, which is exactly when the shape of a market is easiest to see. Here's the slate, and the one lesson underneath it.
+**Two platforms went shopping in a dead holiday week, and neither one built what it wanted — it bought it.** On December 23, Palo Alto Networks agreed to acquire offensive-security startup Terra Security for a reported ~$550M, and coding-agent company Factory bought browser-automation startup Composite — each paying for a single AI *capability* instead of growing one in-house. That is the whole story, and the whole warning: **if your company is one capability, you are on a platform's shopping list, not its cap table.** Your most likely exit is not an IPO; it is an acquirer's M&A team pricing you as a feature.
+
+Both deals landed in a week thin on news by design — which is exactly when the shape of a market is easiest to see. Here's the slate, and the one lesson underneath it.
 
 ## 1. Palo Alto bought the security agent — a $38M startup for a reported half-billion
 

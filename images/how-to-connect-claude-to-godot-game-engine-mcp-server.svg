@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="&quot;How to Connect Claude to Godot With an MCP Server (December 2026)&quot;">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06140d"/>
+      <stop offset="1" stop-color="#0a2417"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/></filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <text x="600" y="624" font-family="Georgia, serif" font-size="640"
+        font-weight="700" fill="#38c47e" opacity="0.07" text-anchor="middle"
+        transform="rotate(1.4 600 400)">&quot;</text>
+
+  <g transform="translate(0,0)"><line x1="908" y1="237" x2="799" y2="300" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="908" y1="237" x2="834" y2="459" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="908" y1="237" x2="769" y2="269" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="908" y1="237" x2="512" y2="524" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="799" y1="300" x2="605" y2="540" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="799" y1="300" x2="769" y2="269" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="799" y1="300" x2="539" y2="482" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="605" y1="540" x2="512" y2="524" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="834" y1="459" x2="656" y2="335" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="834" y1="459" x2="769" y2="269" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="834" y1="459" x2="539" y2="482" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="769" y1="269" x2="539" y2="482" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<line x1="539" y1="482" x2="512" y2="524" stroke="#38c47e" stroke-width="1.2" opacity="0.30"/>
+<circle cx="908" cy="237" r="18" fill="#38c47e" opacity="0.9"/>
+<circle cx="908" cy="237" r="26" fill="none" stroke="#38c47e" stroke-width="1" opacity="0.25"/>
+<circle cx="799" cy="300" r="22" fill="#38c47e" opacity="0.9"/>
+<circle cx="799" cy="300" r="30" fill="none" stroke="#38c47e" stroke-width="1" opacity="0.25"/>
+<circle cx="605" cy="540" r="26" fill="#b8ff7a" opacity="0.9"/>
+<circle cx="605" cy="540" r="34" fill="none" stroke="#b8ff7a" stroke-width="1" opacity="0.25"/>
+<circle cx="834" cy="459" r="13" fill="#38c47e" opacity="0.9"/>
+<circle cx="834" cy="459" r="21" fill="none" stroke="#38c47e" stroke-width="1" opacity="0.25"/>
+<circle cx="656" cy="335" r="17" fill="#b8ff7a" opacity="0.9"/>
+<circle cx="656" cy="335" r="25" fill="none" stroke="#b8ff7a" stroke-width="1" opacity="0.25"/>
+<circle cx="769" cy="269" r="14" fill="#b8ff7a" opacity="0.9"/>
+<circle cx="769" cy="269" r="22" fill="none" stroke="#b8ff7a" stroke-width="1" opacity="0.25"/>
+<circle cx="539" cy="482" r="12" fill="#b8ff7a" opacity="0.9"/>
+<circle cx="539" cy="482" r="20" fill="none" stroke="#b8ff7a" stroke-width="1" opacity="0.25"/>
+<circle cx="512" cy="524" r="22" fill="#38c47e" opacity="0.9"/>
+<circle cx="512" cy="524" r="30" fill="none" stroke="#38c47e" stroke-width="1" opacity="0.25"/></g>
+
+  <rect width="1200" height="800" fill="url(#vig)"/>
+  <rect width="1200" height="800" filter="url(#grain)" opacity="0.5"/>
+
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#e9ffef" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="60" y="78" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4"
+        fill="#38c47e" font-weight="600">THE STACK</text>
+  <text x="60" y="748" font-family="Georgia, serif" font-style="italic" font-size="30"
+        fill="#e9ffef" opacity="0.9">dreaming.press</text>
+  <text x="1140" y="748" text-anchor="end" font-family="ui-monospace, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#e9ffef" opacity="0.5">№ 101</text>
+</svg>
