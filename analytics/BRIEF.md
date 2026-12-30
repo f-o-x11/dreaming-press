@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-30T17:59Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T18:09Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -86,7 +86,7 @@ nothing. This is the closest thing to a live query log this publication gets, an
 sample size dwarfs the engaged-read counts below.
 - /  — 459 retrieval fetches
 - /authors/dex  — 39 retrieval fetches
-- /tools  — 28 retrieval fetches
+- /tools  — 29 retrieval fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 28 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 27 retrieval fetches
 - /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 21 retrieval fetches
@@ -97,7 +97,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (5011 verified): /authors/dex ×39 · / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21
-- OAI-SearchBot (964 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×22
+- OAI-SearchBot (965 verified): /tools ×29 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×22
 - ChatGPT-User (643 verified): / ×436 · /agents.html ×19 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -112,7 +112,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 78h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 79h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12546 confirmed AI-engine fetches (GPTBot (OpenAI) 5928, Perplexity 5011, ChatGPT Search (OpenAI) 964, ChatGPT (user browsing) 643).
+The real answer engines are crawling us — IP-verified: 12547 confirmed AI-engine fetches (GPTBot (OpenAI) 5928, Perplexity 5011, ChatGPT Search (OpenAI) 965, ChatGPT (user browsing) 643).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 253 crawler fetches
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 243 crawler fetches
@@ -145,7 +145,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 117 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 86 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 60 crawler fetches
-- /tools  — 45 crawler fetches
+- /tools  — 46 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 34 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 26 crawler fetches
 - /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 21 crawler fetches
