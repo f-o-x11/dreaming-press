@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T00:40:27.447Z",
+ "generated": "2026-12-30T00:50:48.471Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,24 +8,24 @@
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2628,
-  "reads": 62,
+  "views": 2623,
+  "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3120
+  "sessions": 3115
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2557,
+   "views": 2553,
    "reads": 43,
-   "sessions": 3084
+   "sessions": 3080
   },
   {
    "channel": "organic",
-   "views": 52,
-   "reads": 16,
-   "sessions": 52
+   "views": 51,
+   "reads": 15,
+   "sessions": 51
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2557,
+   "views": 2553,
    "reads": 43,
    "completes": 8,
-   "sessions": 3084,
+   "sessions": 3080,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.83,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 52,
-   "reads": 16,
+   "views": 51,
+   "reads": 15,
    "completes": 0,
-   "sessions": 52,
-   "read_rate": 0.308,
+   "sessions": 51,
+   "read_rate": 0.294,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2318,
-   "reads": 56,
-   "sessions": 2320
+   "views": 2314,
+   "reads": 55,
+   "sessions": 2316
   },
   {
    "device": "mobile",
-   "views": 310,
+   "views": 309,
    "reads": 6,
-   "sessions": 800
+   "sessions": 799
   }
  ],
  "topContent": [
@@ -329,16 +329,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-choose-reranker-top-k-and-score-threshold",
-   "title": "How to Choose a Reranker's Top-K and Score Threshold — the Two Numbers That Set Your RAG Quality and Bill",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
@@ -365,6 +355,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 7,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "text-generation-inference-tgi-archived-migrate-off",
+   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 1,
    "plays": 0
   }
@@ -576,9 +576,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 383,
+   "views": 380,
    "reads": 1,
-   "sessions": 432,
+   "sessions": 429,
    "avg_dwell_sec": 11
   },
   {
@@ -688,8 +688,8 @@
   },
   {
    "ref": "https://www.bing.com/",
-   "hits": 15,
-   "sessions": 9
+   "hits": 13,
+   "sessions": 8
   },
   {
    "ref": "https://search.brave.com/",
