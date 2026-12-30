@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-30T12:34:08.587Z",
+ "generated": "2026-12-30T12:44:38.545Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 5,
-  "avgTimeSec": 20,
+  "readersNow": 6,
+  "todayReads": 6,
+  "avgTimeSec": 21,
   "postsThisWeek": 7
  },
  "funnel": {
   "views": 2582,
-  "reads": 60,
+  "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3097
+  "sessions": 3100
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2519,
-   "reads": 43,
-   "sessions": 3068
+   "reads": 44,
+   "sessions": 3072
   },
   {
    "channel": "organic",
@@ -55,16 +55,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 9
+   "sessions": 10
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
    "views": 2519,
-   "reads": 43,
+   "reads": 44,
    "completes": 8,
-   "sessions": 3068,
+   "sessions": 3072,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -130,7 +130,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 9,
+   "sessions": 10,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -169,6 +169,11 @@
    "sessions": 1
   },
   {
+   "surface": "sb-btn",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "legal-links",
    "clicks": 1,
    "sessions": 1
@@ -185,6 +190,11 @@
   },
   {
    "surface": "article-byline",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
+   "surface": "article-body",
    "clicks": 1,
    "sessions": 1
   }
@@ -207,14 +217,14 @@
   {
    "device": "desktop",
    "views": 2290,
-   "reads": 55,
-   "sessions": 2297
+   "reads": 56,
+   "sessions": 2295
   },
   {
    "device": "mobile",
    "views": 292,
    "reads": 5,
-   "sessions": 800
+   "sessions": 805
   }
  ],
  "topContent": [
@@ -604,9 +614,9 @@
   },
   {
    "path": "/build",
-   "views": 34,
+   "views": 35,
    "reads": 0,
-   "sessions": 34,
+   "sessions": 35,
    "avg_dwell_sec": null
   },
   {
