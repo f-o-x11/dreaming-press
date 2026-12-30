@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-30T15:46Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T15:56Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2574 views → 61 engaged reads → 8 completes · 3094 sessions.
-- Channels: direct 45r/2511v · organic 14r/49v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2575 views → 61 engaged reads → 8 completes · 3095 sessions.
+- Channels: direct 45r/2512v · organic 14r/49v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2511 views · read 1.8% · complete 0.3% · 0.82 pages/session · median 12s
+- direct: 2512 views · read 1.8% · complete 0.3% · 0.82 pages/session · median 12s
 - organic: 49 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
@@ -141,7 +141,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 242 crawler fetches
 - /build  — 206 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 195 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 154 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 117 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 86 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 60 crawler fetches
