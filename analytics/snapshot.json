@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:45:48.608Z",
+ "generated": "2026-12-30T23:55:56.373Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,18 +8,18 @@
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2542,
+  "views": 2541,
   "reads": 62,
   "completes": 7,
   "plays": 3,
-  "sessions": 3058
+  "sessions": 3057
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2481,
+   "views": 2480,
    "reads": 46,
-   "sessions": 3032
+   "sessions": 3031
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2481,
+   "views": 2480,
    "reads": 46,
    "completes": 7,
-   "sessions": 3032,
+   "sessions": 3031,
    "read_rate": 0.019,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2252,
+   "views": 2251,
    "reads": 57,
-   "sessions": 2255
+   "sessions": 2254
   },
   {
    "device": "mobile",
@@ -289,16 +289,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
@@ -315,6 +305,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 2,
    "plays": 0
   },
@@ -451,16 +451,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
@@ -477,6 +467,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 2,
    "plays": 0
   }
