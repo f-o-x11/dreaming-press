@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-30T13:05:08.839Z",
+ "generated": "2026-12-30T13:15:08.985Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 6,
-  "avgTimeSec": 21,
+  "readersNow": 2,
+  "todayReads": 7,
+  "avgTimeSec": 20,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2580,
-  "reads": 61,
+  "views": 2581,
+  "reads": 62,
   "completes": 8,
   "plays": 3,
-  "sessions": 3100
+  "sessions": 3101
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2517,
-   "reads": 44,
-   "sessions": 3072
+   "reads": 45,
+   "sessions": 3073
   },
   {
    "channel": "organic",
-   "views": 50,
+   "views": 51,
    "reads": 15,
-   "sessions": 50
+   "sessions": 51
   },
   {
    "channel": "referral",
@@ -62,21 +62,21 @@
   {
    "channel": "direct",
    "views": 2517,
-   "reads": 44,
+   "reads": 45,
    "completes": 8,
-   "sessions": 3072,
-   "read_rate": 0.017,
+   "sessions": 3073,
+   "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
    "median_dwell_sec": 12
   },
   {
    "channel": "organic",
-   "views": 50,
+   "views": 51,
    "reads": 15,
    "completes": 0,
-   "sessions": 50,
-   "read_rate": 0.3,
+   "sessions": 51,
+   "read_rate": 0.294,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2289,
-   "reads": 56,
-   "sessions": 2294
+   "views": 2290,
+   "reads": 57,
+   "sessions": 2295
   },
   {
    "device": "mobile",
@@ -245,6 +245,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
    "reads": 3,
    "plays": 0
   },
@@ -339,16 +349,6 @@
    "plays": 0
   },
   {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 2,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-ai-agent-context-portable-interoperable-context-december-2026",
    "title": "How to Keep Your AI Agent's Context Portable (MCP, AGENTS.md, Skills): What the 'Interoperable Context' Pledge Actually Changes",
    "section": "stack",
@@ -411,6 +411,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -469,16 +479,6 @@
    "views": 6,
    "reads": 2,
    "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
-   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"practical\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
   }
  ],
  "topViews": [
@@ -523,22 +523,22 @@
    "plays": 0
   },
   {
-   "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
-   "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 12,
    "reads": 0,
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
+   "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
    "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
+   "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 11,
+   "views": 12,
    "reads": 0,
    "plays": 0
   },
@@ -693,8 +693,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 22,
-   "sessions": 22
+   "hits": 23,
+   "sessions": 23
   },
   {
    "ref": "https://www.bing.com/",
