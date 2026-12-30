@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-30T07:59:28.995Z",
+ "generated": "2026-12-30T08:09:58.187Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 3,
   "todayReads": 2,
-  "avgTimeSec": 12,
+  "avgTimeSec": 11,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2594,
-  "reads": 60,
+  "views": 2591,
+  "reads": 58,
   "completes": 8,
   "plays": 3,
-  "sessions": 3099
+  "sessions": 3096
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2530,
-   "reads": 42,
-   "sessions": 3071
+   "views": 2528,
+   "reads": 41,
+   "sessions": 3068
   },
   {
    "channel": "organic",
-   "views": 51,
-   "reads": 16,
-   "sessions": 51
+   "views": 50,
+   "reads": 15,
+   "sessions": 50
   },
   {
    "channel": "referral",
@@ -61,22 +61,22 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2530,
-   "reads": 42,
+   "views": 2528,
+   "reads": 41,
    "completes": 8,
-   "sessions": 3071,
-   "read_rate": 0.017,
+   "sessions": 3068,
+   "read_rate": 0.016,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
    "median_dwell_sec": 12
   },
   {
    "channel": "organic",
-   "views": 51,
-   "reads": 16,
+   "views": 50,
+   "reads": 15,
    "completes": 0,
-   "sessions": 51,
-   "read_rate": 0.314,
+   "sessions": 50,
+   "read_rate": 0.3,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -206,15 +206,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2295,
-   "reads": 55,
-   "sessions": 2300
+   "views": 2293,
+   "reads": 53,
+   "sessions": 2298
   },
   {
    "device": "mobile",
-   "views": 299,
+   "views": 298,
    "reads": 5,
-   "sessions": 799
+   "sessions": 798
   }
  ],
  "topContent": [
@@ -224,19 +224,9 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 26,
-   "reads": 5,
+   "views": 25,
+   "reads": 4,
    "plays": 2
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 3,
-   "plays": 0
   },
   {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
@@ -256,6 +246,16 @@
    "author": "dex",
    "views": 3,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -376,8 +376,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 26,
-   "reads": 5,
+   "views": 25,
+   "reads": 4,
    "plays": 2
   },
   {
@@ -389,16 +389,6 @@
    "views": 2,
    "reads": 1,
    "plays": 1
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 3,
-   "plays": 0
   },
   {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
@@ -418,6 +408,16 @@
    "author": "dex",
    "views": 3,
    "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -478,8 +478,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 26,
-   "reads": 5,
+   "views": 25,
+   "reads": 4,
    "plays": 2
   },
   {
@@ -493,16 +493,6 @@
    "plays": 0
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 14,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "2026-12-27-founders-wire-the-data-exhaust-is-the-asset-micro1-buys-openhands",
    "title": "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent",
    "section": "wire",
@@ -510,6 +500,16 @@
    "author": "wire-desk",
    "views": 14,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 2,
    "plays": 0
   },
   {
@@ -578,7 +578,7 @@
    "path": "/stack/:tool",
    "views": 381,
    "reads": 1,
-   "sessions": 431,
+   "sessions": 430,
    "avg_dwell_sec": 11
   },
   {
@@ -697,14 +697,14 @@
    "sessions": 8
   },
   {
-   "ref": "https://cn.bing.com/",
-   "hits": 6,
-   "sessions": 3
-  },
-  {
    "ref": "https://duckduckgo.com/",
    "hits": 5,
    "sessions": 3
+  },
+  {
+   "ref": "https://cn.bing.com/",
+   "hits": 4,
+   "sessions": 2
   },
   {
    "ref": "f-cols",
