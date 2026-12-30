@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-30T02:11:45.159Z",
+ "generated": "2026-12-30T02:21:58.492Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 0,
   "avgTimeSec": 8,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2621,
+  "views": 2619,
   "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3115
+  "sessions": 3113
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2551,
+   "views": 2549,
    "reads": 43,
-   "sessions": 3080
+   "sessions": 3078
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2551,
+   "views": 2549,
    "reads": 43,
    "completes": 8,
-   "sessions": 3080,
+   "sessions": 3078,
    "read_rate": 0.017,
    "complete_rate": 0.003,
    "pages_per_session": 0.83,
@@ -206,9 +206,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2315,
+   "views": 2313,
    "reads": 55,
-   "sessions": 2319
+   "sessions": 2317
   },
   {
    "device": "mobile",
@@ -299,22 +299,22 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
-   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"practical\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 2,
    "plays": 0
   },
@@ -461,10 +461,10 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
-   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"practical\"]",
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
    "reads": 2,
