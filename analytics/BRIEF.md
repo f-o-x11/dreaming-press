@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-30T14:25Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-30T14:35Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2579 views → 62 engaged reads → 8 completes · 3100 sessions.
-- Channels: direct 45r/2516v · organic 15r/50v · referral 2r/7v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2574 views → 61 engaged reads → 8 completes · 3095 sessions.
+- Channels: direct 44r/2511v · organic 15r/50v · referral 2r/7v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
 - Engaged-read winners by section: stack=10, wire=5.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2516 views · read 1.8% · complete 0.3% · 0.82 pages/session · median 12s
+- direct: 2511 views · read 1.8% · complete 0.3% · 0.82 pages/session · median 12s
 - organic: 50 views · read 30.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
@@ -37,12 +37,12 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
 - [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 3 reads, 3 views, 0 listens
 - [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 3 reads, 3 views, 0 listens
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 13 views, 0 listens
 - [stack] "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)" — 2 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 2 reads, 6 views, 0 listens
 - [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 6 views, 0 listens
 - [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
 - [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 2 reads, 4 views, 0 listens
+- [wire] "KV Cache Eviction: StreamingLLM vs H2O vs SnapKV vs Quest" — 2 reads, 4 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 2 listens, 4 reads
@@ -66,9 +66,9 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 25 views, 4 reads
 - [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 17 views, 0 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 14 views, 0 reads
-- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 13 views, 2 reads
 - [stack] "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One" — 12 views, 0 reads
 - [stack] "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run" — 12 views, 0 reads
+- [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 10 views, 1 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the

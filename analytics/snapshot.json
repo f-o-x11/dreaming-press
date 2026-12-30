@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-30T14:25:14.127Z",
+ "generated": "2026-12-30T14:35:14.812Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 0,
   "todayReads": 7,
   "avgTimeSec": 20,
   "postsThisWeek": 7
  },
  "funnel": {
-  "views": 2579,
-  "reads": 62,
+  "views": 2574,
+  "reads": 61,
   "completes": 8,
   "plays": 3,
-  "sessions": 3100
+  "sessions": 3095
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2516,
-   "reads": 45,
-   "sessions": 3073
+   "views": 2511,
+   "reads": 44,
+   "sessions": 3068
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2516,
-   "reads": 45,
+   "views": 2511,
+   "reads": 44,
    "completes": 8,
-   "sessions": 3073,
+   "sessions": 3068,
    "read_rate": 0.018,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -216,15 +216,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2287,
-   "reads": 57,
-   "sessions": 2292
+   "views": 2282,
+   "reads": 56,
+   "sessions": 2288
   },
   {
    "device": "mobile",
    "views": 292,
    "reads": 5,
-   "sessions": 808
+   "sessions": 807
   }
  ],
  "topContent": [
@@ -266,16 +266,6 @@
    "author": "dex",
    "views": 3,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -346,6 +336,16 @@
    "author": "dex",
    "views": 3,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -431,16 +431,6 @@
    "plays": 0
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "open-source-llm-leaderboard-september-2026-run-locally",
    "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
@@ -479,6 +469,16 @@
    "views": 6,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 4,
+   "reads": 2,
+   "plays": 0
   }
  ],
  "topViews": [
@@ -513,16 +513,6 @@
    "plays": 0
   },
   {
-   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
-   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 13,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "best-llm-for-creative-writing-october-2026",
    "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
@@ -540,6 +530,16 @@
    "author": "dex",
    "views": 12,
    "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "real-time-voice-ai-cost-per-minute-december-2026",
+   "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -683,7 +683,7 @@
    "avg_dwell_sec": 2
   },
   {
-   "path": "/authors",
+   "path": "/authors/dex",
    "views": 3,
    "reads": 0,
    "sessions": 3,
