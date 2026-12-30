@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T04:55:57.812Z",
+ "generated": "2026-12-30T05:06:08.094Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12446,
+ "verifiedAiHits": 12448,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 81010,
- "aiHits": 61840,
+ "totalHits": 81025,
+ "aiHits": 61848,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22680,
+   "hits": 22681,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6150,
-   "verifiedHits": 6150,
+   "hits": 6152,
+   "verifiedHits": 6152,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6021,
+   "hits": 6023,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5660,
+   "hits": 5665,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4968,
-   "verifiedHits": 4968,
+   "hits": 4969,
+   "verifiedHits": 4969,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1610,
+   "hits": 1613,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
+    {
+     "path": "/posts/why-cheap-models-fail-silently-in-long-agent-loops.html",
+     "hits": 3
+    },
     {
      "path": "/posts/how-to-build-an-agent-as-a-python-class-nvidia-nooa.html",
      "hits": 3
@@ -363,10 +367,6 @@
     },
     {
      "path": "/stack/northflank",
-     "hits": 3
-    },
-    {
-     "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
      "hits": 3
     }
    ],
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 638,
-   "verifiedHits": 618,
+   "hits": 639,
+   "verifiedHits": 619,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
