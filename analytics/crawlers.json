@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T06:37:33.188Z",
+ "generated": "2026-12-30T06:47:58.272Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12455,
+ "verifiedAiHits": 12456,
  "logsScanned": 30,
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-30",
- "totalHits": 81238,
- "aiHits": 61961,
+ "totalHits": 81269,
+ "aiHits": 61973,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22756,
+   "hits": 22760,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6181,
-   "verifiedHits": 6181,
+   "hits": 6190,
+   "verifiedHits": 6190,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -99,7 +99,7 @@
     },
     {
      "path": "/",
-     "hits": 36
+     "hits": 37
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5683,
+   "hits": 5687,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2889,
+   "hits": 2895,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -253,6 +253,10 @@
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 4
+    },
+    {
+     "path": "/posts/prefix-caching-mamba-hybrid-models.html",
+     "hits": 3
     },
     {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
@@ -265,10 +269,6 @@
     {
      "path": "/posts/how-to-generate-golden-test-set-rag-recall-mrr.html",
      "hits": 2
-    },
-    {
-     "path": "/posts/vllm-rust-frontend.html",
-     "hits": 2
     }
    ],
    "verifiable": false
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2451,
+   "hits": 2454,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 227
+     "hits": 228
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,13 +344,17 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1640,
+   "hits": 1643,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
     {
      "path": "/posts/why-cheap-models-fail-silently-in-long-agent-loops.html",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/pica",
      "hits": 3
     },
     {
@@ -363,10 +367,6 @@
     },
     {
      "path": "/alternatives/vonage",
-     "hits": 3
-    },
-    {
-     "path": "/stack/northflank",
      "hits": 3
     }
    ],
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1063,
+   "hits": 1064,
    "verifiedHits": 0,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 640,
-   "verifiedHits": 620,
+   "hits": 641,
+   "verifiedHits": 621,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-30",
    "topPaths": [
@@ -564,8 +564,8 @@
      "hits": 10
     },
     {
-     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 5
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 6
     }
    ],
    "verifiable": true
