@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T04:12:07.974Z",
+ "generated": "2026-12-31T04:22:37.804Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 1,
-  "avgTimeSec": 10,
+  "readersNow": 3,
+  "todayReads": 2,
+  "avgTimeSec": 11,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2534,
-  "reads": 62,
+  "views": 2536,
+  "reads": 63,
   "completes": 7,
   "plays": 3,
-  "sessions": 3051
+  "sessions": 3052
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2475,
-   "reads": 47,
-   "sessions": 3026
+   "views": 2477,
+   "reads": 48,
+   "sessions": 3027
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2475,
-   "reads": 47,
+   "views": 2477,
+   "reads": 48,
    "completes": 7,
-   "sessions": 3026,
+   "sessions": 3027,
    "read_rate": 0.019,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -216,18 +216,28 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2246,
-   "reads": 57,
-   "sessions": 2250
+   "views": 2248,
+   "reads": 58,
+   "sessions": 2252
   },
   {
    "device": "mobile",
    "views": 288,
    "reads": 5,
-   "sessions": 801
+   "sessions": 800
   }
  ],
  "topContent": [
+  {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 5,
+   "plays": 0
+  },
   {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
@@ -237,16 +247,6 @@
    "views": 24,
    "reads": 4,
    "plays": 2
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 4,
-   "plays": 0
   },
   {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
@@ -406,8 +406,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 4,
-   "reads": 4,
+   "views": 5,
+   "reads": 5,
    "plays": 0
   },
   {
