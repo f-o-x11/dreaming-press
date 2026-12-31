@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T09:12:07.837Z",
+ "generated": "2026-12-31T09:22:08.120Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 12124,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 80277,
- "aiHits": 60900,
+ "totalHits": 80362,
+ "aiHits": 60982,
  "aiEngines": 12,
  "bots": [
   {
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13982,
+   "hits": 14060,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "topPaths": [
     {
-     "path": "/posts/2026-06-21-chroma-vs-weaviate-vs-milvus.html",
-     "hits": 15
+     "path": "/posts/2026-06-20-agent-deployed-to-achieve-readiness.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-06-23-agents-vs-workflows.html",
-     "hits": 15
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-22-agentic-rag-vs-naive-rag.html",
-     "hits": 15
+     "path": "/posts/2026-07-22-founders-wire-agentic-security-ga-draco-nexus.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-07-07-agent-tool-approval-becomes-a-framework-default.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-07-07-agent-skills-supply-chain-security.html",
-     "hits": 15
+     "path": "/posts/2026-09-04-founders-wire-air-hiddenlayer-agent-security-crusoe.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5607,
+   "hits": 5611,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2947,
+   "hits": 2949,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1657,
+   "hits": 1658,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
