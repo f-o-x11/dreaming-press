@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T16:29:57.730Z",
+ "generated": "2026-12-31T16:39:59.072Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12227,
+ "verifiedAiHits": 12228,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 82018,
- "aiHits": 62282,
+ "totalHits": 82044,
+ "aiHits": 62304,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23021,
+   "hits": 23034,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6332,
-   "verifiedHits": 6332,
+   "hits": 6334,
+   "verifiedHits": 6334,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6187,
+   "hits": 6188,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5694,
+   "hits": 5700,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2692,
+   "hits": 2694,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 254
+     "hits": 255
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1070,
+   "hits": 1071,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 919,
-   "verifiedHits": 919,
+   "hits": 920,
+   "verifiedHits": 920,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
