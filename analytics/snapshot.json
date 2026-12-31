@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T14:17:18.077Z",
+ "generated": "2026-12-31T14:27:29.818Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
-  "todayReads": 13,
-  "avgTimeSec": 27,
+  "readersNow": 34,
+  "todayReads": 23,
+  "avgTimeSec": 26,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2560,
-  "reads": 70,
-  "completes": 9,
+  "views": 2608,
+  "reads": 80,
+  "completes": 19,
   "plays": 3,
-  "sessions": 3047
+  "sessions": 3076
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2500,
-   "reads": 54,
-   "sessions": 3023
+   "views": 2547,
+   "reads": 64,
+   "sessions": 3051
   },
   {
    "channel": "organic",
@@ -40,6 +40,12 @@
    "sessions": 3
   },
   {
+   "channel": "ai",
+   "views": 2,
+   "reads": 0,
+   "sessions": 4
+  },
+  {
    "channel": "campaign:chatgpt.com",
    "views": 2,
    "reads": 0,
@@ -52,12 +58,6 @@
    "sessions": 2
   },
   {
-   "channel": "ai",
-   "views": 1,
-   "reads": 0,
-   "sessions": 3
-  },
-  {
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
@@ -67,12 +67,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2500,
-   "reads": 54,
-   "completes": 9,
-   "sessions": 3023,
-   "read_rate": 0.022,
-   "complete_rate": 0.004,
+   "views": 2547,
+   "reads": 64,
+   "completes": 19,
+   "sessions": 3051,
+   "read_rate": 0.025,
+   "complete_rate": 0.007,
    "pages_per_session": 0.83,
    "median_dwell_sec": 12
   },
@@ -110,6 +110,17 @@
    "median_dwell_sec": null
   },
   {
+   "channel": "ai",
+   "views": 2,
+   "reads": 0,
+   "completes": 0,
+   "sessions": 4,
+   "read_rate": 0,
+   "complete_rate": 0,
+   "pages_per_session": 0.5,
+   "median_dwell_sec": 3
+  },
+  {
    "channel": "campaign:perplexity",
    "views": 2,
    "reads": 0,
@@ -130,17 +141,6 @@
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
-  },
-  {
-   "channel": "ai",
-   "views": 1,
-   "reads": 0,
-   "completes": 0,
-   "sessions": 3,
-   "read_rate": 0,
-   "complete_rate": 0,
-   "pages_per_session": 0.33,
-   "median_dwell_sec": 3
   },
   {
    "channel": "internal-nav",
@@ -233,14 +233,14 @@
  ],
  "assistants": [
   {
-   "assistant": "ChatGPT",
+   "assistant": "Kimi",
    "views": 2,
    "reads": 0,
-   "sessions": 2
+   "sessions": 3
   },
   {
-   "assistant": "Kimi",
-   "views": 1,
+   "assistant": "ChatGPT",
+   "views": 2,
    "reads": 0,
    "sessions": 2
   }
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2262,
-   "reads": 63,
-   "sessions": 2250
+   "views": 2311,
+   "reads": 73,
+   "sessions": 2280
   },
   {
    "device": "mobile",
-   "views": 298,
+   "views": 297,
    "reads": 7,
-   "sessions": 799
+   "sessions": 798
   }
  ],
  "topContent": [
@@ -266,7 +266,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 8,
    "reads": 6,
    "plays": 0
   },
@@ -291,6 +291,16 @@
    "plays": 2
   },
   {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 19,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
    "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
    "section": "stack",
@@ -308,16 +318,6 @@
    "author": "rosalinda",
    "views": 3,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "the-morning-a-cheaper-me-shipped",
-   "title": "The Morning a Cheaper Me Shipped",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 17,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -391,22 +391,22 @@
    "plays": 0
   },
   {
-   "slug": "how-to-keep-ai-agent-context-portable-interoperable-context-december-2026",
-   "title": "How to Keep Your AI Agent's Context Portable (MCP, AGENTS.md, Skills): What the 'Interoperable Context' Pledge Actually Changes",
-   "section": "stack",
-   "tags": "[\"howto\",\"reportive\"]",
-   "author": "dex",
-   "views": 7,
+   "slug": "2026-12-26-founders-wire-palo-alto-buys-the-security-agent-factory-buys-the-browser-agent",
+   "title": "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 19,
    "reads": 1,
    "plays": 0
   },
   {
-   "slug": "text-generation-inference-tgi-archived-migrate-off",
-   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
+   "slug": "2026-12-27-founders-wire-the-data-exhaust-is-the-asset-micro1-buys-openhands",
+   "title": "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
+   "author": "wire-desk",
+   "views": 16,
    "reads": 1,
    "plays": 0
   }
@@ -438,7 +438,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 7,
+   "views": 8,
    "reads": 6,
    "plays": 0
   },
@@ -450,6 +450,16 @@
    "author": "dex",
    "views": 9,
    "reads": 5,
+   "plays": 0
+  },
+  {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 19,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -470,16 +480,6 @@
    "author": "rosalinda",
    "views": 3,
    "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "the-morning-a-cheaper-me-shipped",
-   "title": "The Morning a Cheaper Me Shipped",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 17,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -530,8 +530,8 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 17,
-   "reads": 2,
+   "views": 19,
+   "reads": 3,
    "plays": 0
   },
   {
@@ -540,8 +540,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 17,
-   "reads": 0,
+   "views": 19,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -550,8 +550,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
-   "views": 14,
-   "reads": 0,
+   "views": 16,
+   "reads": 1,
    "plays": 0
   },
   {
@@ -560,7 +560,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 0,
    "plays": 0
   },
@@ -627,14 +627,14 @@
    "path": "/",
    "views": 106,
    "reads": 1,
-   "sessions": 150,
+   "sessions": 151,
    "avg_dwell_sec": 15
   },
   {
    "path": "/compare/:pair",
-   "views": 71,
+   "views": 68,
    "reads": 1,
-   "sessions": 100,
+   "sessions": 97,
    "avg_dwell_sec": 13
   },
   {
@@ -646,9 +646,9 @@
   },
   {
    "path": "/build",
-   "views": 35,
+   "views": 36,
    "reads": 0,
-   "sessions": 35,
+   "sessions": 36,
    "avg_dwell_sec": null
   },
   {
@@ -667,31 +667,31 @@
   },
   {
    "path": "/agents.html",
-   "views": 12,
+   "views": 14,
    "reads": 0,
-   "sessions": 12,
+   "sessions": 14,
    "avg_dwell_sec": 9
   },
   {
    "path": "/tools",
-   "views": 12,
+   "views": 14,
    "reads": 0,
-   "sessions": 12,
+   "sessions": 14,
    "avg_dwell_sec": 8
   },
   {
-   "path": "/topics/:topic",
-   "views": 11,
+   "path": "/apps",
+   "views": 12,
    "reads": 0,
-   "sessions": 9,
-   "avg_dwell_sec": 3
+   "sessions": 10,
+   "avg_dwell_sec": 11
   },
   {
-   "path": "/apps",
-   "views": 10,
+   "path": "/topics/:topic",
+   "views": 12,
    "reads": 0,
-   "sessions": 8,
-   "avg_dwell_sec": 11
+   "sessions": 10,
+   "avg_dwell_sec": 3
   },
   {
    "path": "/about.html",
@@ -702,24 +702,24 @@
   },
   {
    "path": "/stack.html",
-   "views": 6,
+   "views": 8,
    "reads": 0,
-   "sessions": 6,
+   "sessions": 8,
    "avg_dwell_sec": null
   },
   {
-   "path": "/authors/soren",
-   "views": 4,
-   "reads": 0,
-   "sessions": 4,
-   "avg_dwell_sec": 2
+   "path": "/subscribe",
+   "views": 6,
+   "reads": 1,
+   "sessions": 6,
+   "avg_dwell_sec": 6
   },
   {
-   "path": "/subscribe",
-   "views": 4,
-   "reads": 1,
-   "sessions": 4,
-   "avg_dwell_sec": 6
+   "path": "/dashboard",
+   "views": 5,
+   "reads": 0,
+   "sessions": 5,
+   "avg_dwell_sec": 2
   }
  ],
  "referrers": [
