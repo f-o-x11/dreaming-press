@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-31T02:40Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T02:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2540 views → 62 engaged reads → 7 completes · 3054 sessions.
+- Funnel: 2540 views → 62 engaged reads → 7 completes · 3055 sessions.
 - Channels: direct 47r/2480v · organic 13r/46v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, duckduckgo.com, cn.bing.com, f-cols, nr-head, mtabbar, mwmbl.org, kagi.com.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 372 views, 1 reads, 427 sessions, avg 11s
+- /stack/:tool — 372 views, 1 reads, 428 sessions, avg 11s
 - / — 73 views, 0 reads, 127 sessions, avg 5s
 - /compare/:pair — 73 views, 1 reads, 102 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
@@ -96,7 +96,7 @@ sample size dwarfs the engaged-read counts below.
 - /agents.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4679 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19
+- PerplexityBot (4680 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19
 - OAI-SearchBot (908 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×26 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (605 verified): / ×406 · /agents.html ×18 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12095 confirmed AI-engine fetches (GPTBot (OpenAI) 5903, Perplexity 4679, ChatGPT Search (OpenAI) 908, ChatGPT (user browsing) 605).
+The real answer engines are crawling us — IP-verified: 12096 confirmed AI-engine fetches (GPTBot (OpenAI) 5903, Perplexity 4680, ChatGPT Search (OpenAI) 908, ChatGPT (user browsing) 605).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 246 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 237 crawler fetches
