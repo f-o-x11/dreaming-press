@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-31T02:08:37.853Z",
+ "generated": "2026-12-31T02:19:07.767Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 2,
   "todayReads": 1,
-  "avgTimeSec": 12,
+  "avgTimeSec": 10,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2541,
-  "reads": 63,
+  "views": 2540,
+  "reads": 62,
   "completes": 7,
   "plays": 3,
   "sessions": 3054
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 47,
-   "reads": 14,
-   "sessions": 47
+   "views": 46,
+   "reads": 13,
+   "sessions": 46
   },
   {
    "channel": "referral",
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 47,
-   "reads": 14,
+   "views": 46,
+   "reads": 13,
    "completes": 0,
-   "sessions": 47,
-   "read_rate": 0.298,
+   "sessions": 46,
+   "read_rate": 0.283,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -216,8 +216,8 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2252,
-   "reads": 58,
+   "views": 2251,
+   "reads": 57,
    "sessions": 2255
   },
   {
@@ -359,22 +359,22 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-12gb-vram-december-2026",
-   "title": "The Best LLM for 12GB of VRAM (December 2026): The Tier Where gpt-oss-20b Stops Fitting",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 1,
-   "plays": 0
-  },
-  {
    "slug": "text-generation-inference-tgi-archived-migrate-off",
    "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 5,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "harden-package-proxy-agent-installs-through",
+   "title": "The Allowlist Isn't Enough: Hardening the Package Proxy Your Agent Installs Through",
+   "section": "stack",
+   "tags": "[\"howto\",\"opinionated\"]",
+   "author": "dex",
+   "views": 4,
    "reads": 1,
    "plays": 0
   }
@@ -595,7 +595,7 @@
    "path": "/",
    "views": 73,
    "reads": 0,
-   "sessions": 126,
+   "sessions": 127,
    "avg_dwell_sec": 5
   },
   {
@@ -697,13 +697,13 @@
    "sessions": 22
   },
   {
-   "ref": "https://search.brave.com/",
-   "hits": 13,
-   "sessions": 8
-  },
-  {
    "ref": "https://www.bing.com/",
    "hits": 12,
+   "sessions": 7
+  },
+  {
+   "ref": "https://search.brave.com/",
+   "hits": 11,
    "sessions": 7
   },
   {
