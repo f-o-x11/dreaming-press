@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T12:45:58.529Z",
+ "generated": "2026-12-31T12:56:07.651Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 0,
   "todayReads": 9,
   "avgTimeSec": 18,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2521,
+  "views": 2518,
   "reads": 67,
   "completes": 9,
   "plays": 3,
-  "sessions": 3032
+  "sessions": 3029
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2464,
+   "views": 2461,
    "reads": 53,
-   "sessions": 3009
+   "sessions": 3006
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2464,
+   "views": 2461,
    "reads": 53,
    "completes": 9,
-   "sessions": 3009,
+   "sessions": 3006,
    "read_rate": 0.022,
    "complete_rate": 0.004,
    "pages_per_session": 0.82,
@@ -211,9 +211,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2229,
+   "views": 2226,
    "reads": 61,
-   "sessions": 2236
+   "sessions": 2233
   },
   {
    "device": "mobile",
@@ -538,16 +538,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 11,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "ai-coding-agents-comparison-december-2026",
    "title": "AI Coding Agents Compared (December 2026): The Benchmarks Are Within Three Points — So Pick on Form Factor, Not the Leaderboard",
    "section": "stack",
@@ -570,6 +560,16 @@
   {
    "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
    "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 9,
+   "reads": 0,
+   "plays": 0
+  },
+  {
+   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
+   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
