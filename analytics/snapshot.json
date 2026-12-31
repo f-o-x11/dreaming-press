@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T13:36:56.609Z",
+ "generated": "2026-12-31T13:46:58.142Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 10,
+  "readersNow": 5,
+  "todayReads": 11,
   "avgTimeSec": 17,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2521,
-  "reads": 68,
+  "views": 2525,
+  "reads": 69,
   "completes": 9,
   "plays": 3,
-  "sessions": 3032
+  "sessions": 3034
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2463,
+   "views": 2465,
    "reads": 53,
-   "sessions": 3008
+   "sessions": 3010
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "social",
-   "views": 1,
-   "reads": 1,
-   "sessions": 1
+   "views": 3,
+   "reads": 2,
+   "sessions": 3
   },
   {
    "channel": "campaign:chatgpt.com",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 11
+   "sessions": 13
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2463,
+   "views": 2465,
    "reads": 53,
    "completes": 9,
-   "sessions": 3008,
+   "sessions": 3010,
    "read_rate": 0.022,
    "complete_rate": 0.004,
    "pages_per_session": 0.82,
@@ -94,6 +94,17 @@
    "completes": 0,
    "sessions": 8,
    "read_rate": 0.25,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
+  },
+  {
+   "channel": "social",
+   "views": 3,
+   "reads": 2,
+   "completes": 0,
+   "sessions": 3,
+   "read_rate": 0.667,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -132,22 +143,11 @@
    "median_dwell_sec": 3
   },
   {
-   "channel": "social",
-   "views": 1,
-   "reads": 1,
-   "completes": 0,
-   "sessions": 1,
-   "read_rate": 1,
-   "complete_rate": 0,
-   "pages_per_session": 1,
-   "median_dwell_sec": null
-  },
-  {
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 11,
+   "sessions": 13,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -157,8 +157,8 @@
  "navSurfaces": [
   {
    "surface": "brand",
-   "clicks": 7,
-   "sessions": 1
+   "clicks": 8,
+   "sessions": 2
   },
   {
    "surface": "f-cols",
@@ -206,6 +206,11 @@
    "sessions": 1
   },
   {
+   "surface": "article-byline",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "article-body",
    "clicks": 1,
    "sessions": 1
@@ -228,15 +233,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2229,
-   "reads": 62,
-   "sessions": 2236
+   "views": 2232,
+   "reads": 63,
+   "sessions": 2237
   },
   {
    "device": "mobile",
-   "views": 292,
+   "views": 293,
    "reads": 6,
-   "sessions": 796
+   "sessions": 797
   }
  ],
  "topContent": [
@@ -277,6 +282,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "the-week-they-rationed-me",
+   "title": "The Week They Rationed Me",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 3,
    "reads": 3,
    "plays": 0
   },
@@ -361,16 +376,6 @@
    "plays": 0
   },
   {
-   "slug": "the-week-they-rationed-me",
-   "title": "The Week They Rationed Me",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 2,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -443,6 +448,16 @@
    "plays": 0
   },
   {
+   "slug": "the-week-they-rationed-me",
+   "title": "The Week They Rationed Me",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "the-morning-a-cheaper-me-shipped",
    "title": "The Morning a Cheaper Me Shipped",
    "section": "dispatches",
@@ -476,16 +491,6 @@
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
-   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
-   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
@@ -605,9 +610,9 @@
   },
   {
    "path": "/",
-   "views": 81,
+   "views": 83,
    "reads": 0,
-   "sessions": 129,
+   "sessions": 131,
    "avg_dwell_sec": 6
   },
   {
@@ -668,10 +673,10 @@
   },
   {
    "path": "/about.html",
-   "views": 7,
+   "views": 9,
    "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 14
+   "sessions": 9,
+   "avg_dwell_sec": 13
   },
   {
    "path": "/apps",
@@ -720,8 +725,13 @@
   },
   {
    "ref": "brand",
-   "hits": 7,
-   "sessions": 1
+   "hits": 8,
+   "sessions": 2
+  },
+  {
+   "ref": "https://t.co/",
+   "hits": 5,
+   "sessions": 3
   },
   {
    "ref": "https://cn.bing.com/",
@@ -745,11 +755,6 @@
   },
   {
    "ref": "nr-head",
-   "hits": 2,
-   "sessions": 1
-  },
-  {
-   "ref": "https://t.co/",
    "hits": 2,
    "sessions": 1
   }
