@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2026-12-31T06:16Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T06:27Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2529 views → 62 engaged reads → 7 completes · 3043 sessions.
+- Funnel: 2529 views → 62 engaged reads → 7 completes · 3044 sessions.
 - Channels: direct 48r/2471v · organic 12r/44v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, cn.bing.com, f-cols, duckduckgo.com, nr-head, mtabbar, mwmbl.org, kagi.com.
@@ -96,8 +96,8 @@ sample size dwarfs the engaged-read counts below.
 - /comparisons  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4692 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /weekly ×19
-- OAI-SearchBot (910 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- PerplexityBot (4694 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /weekly ×19
+- OAI-SearchBot (911 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (608 verified): / ×408 · /agents.html ×19 · /about.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -135,12 +135,12 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12113 confirmed AI-engine fetches (GPTBot (OpenAI) 5903, Perplexity 4692, ChatGPT Search (OpenAI) 910, ChatGPT (user browsing) 608).
+The real answer engines are crawling us — IP-verified: 12116 confirmed AI-engine fetches (GPTBot (OpenAI) 5903, Perplexity 4694, ChatGPT Search (OpenAI) 911, ChatGPT (user browsing) 608).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 249 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
 - /build  — 205 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 186 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 187 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 110 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 91 crawler fetches
