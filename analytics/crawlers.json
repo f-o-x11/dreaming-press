@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T03:51:07.610Z",
+ "generated": "2026-12-31T04:01:37.922Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12098,
+ "verifiedAiHits": 12099,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 79606,
- "aiHits": 60447,
+ "totalHits": 79622,
+ "aiHits": 60460,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22287,
+   "hits": 22298,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6124,
-   "verifiedHits": 6124,
+   "hits": 6126,
+   "verifiedHits": 6126,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4681,
-   "verifiedHits": 4681,
+   "hits": 4682,
+   "verifiedHits": 4682,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -226,15 +226,15 @@
      "hits": 20
     },
     {
+     "path": "/weekly",
+     "hits": 19
+    },
+    {
      "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
      "hits": 19
     },
     {
      "path": "/comparisons",
-     "hits": 18
-    },
-    {
-     "path": "/posts/2026-12-12-founders-wire-nscale-pauses-45b-anthropic-buildout-risk-flags-rogo-375b-the-inputs-wobble.html",
      "hits": 18
     }
    ],
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2570,
+   "hits": 2571,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1639,
+   "hits": 1640,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
