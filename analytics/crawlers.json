@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T05:45:17.644Z",
+ "generated": "2026-12-31T05:55:47.748Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12111,
+ "verifiedAiHits": 12112,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 79830,
- "aiHits": 60610,
+ "totalHits": 79843,
+ "aiHits": 60620,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22384,
+   "hits": 22388,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6144,
-   "verifiedHits": 6144,
+   "hits": 6145,
+   "verifiedHits": 6145,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5562,
+   "hits": 5566,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2591,
+   "hits": 2592,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 248
+     "hits": 249
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1646,
+   "hits": 1647,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 620,
-   "verifiedHits": 607,
+   "hits": 621,
+   "verifiedHits": 608,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -553,7 +553,7 @@
     },
     {
      "path": "/agents.html",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/about.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 458,
-   "verifiedHits": 369,
+   "hits": 459,
+   "verifiedHits": 370,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [

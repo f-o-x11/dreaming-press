@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:45:17.913Z",
+ "generated": "2026-12-31T05:55:48.077Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,11 +8,11 @@
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2530,
-  "reads": 63,
+  "views": 2529,
+  "reads": 62,
   "completes": 7,
   "plays": 3,
-  "sessions": 3046
+  "sessions": 3045
  },
  "channels": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "channel": "organic",
-   "views": 45,
-   "reads": 13,
-   "sessions": 45
+   "views": 44,
+   "reads": 12,
+   "sessions": 44
   },
   {
    "channel": "referral",
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 45,
-   "reads": 13,
+   "views": 44,
+   "reads": 12,
    "completes": 0,
-   "sessions": 45,
-   "read_rate": 0.289,
+   "sessions": 44,
+   "read_rate": 0.273,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -222,9 +222,9 @@
   },
   {
    "device": "mobile",
-   "views": 288,
-   "reads": 5,
-   "sessions": 800
+   "views": 287,
+   "reads": 4,
+   "sessions": 799
   }
  ],
  "topContent": [
@@ -265,16 +265,6 @@
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
    "views": 5,
-   "reads": 3,
-   "plays": 0
-  },
-  {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
    "reads": 3,
    "plays": 0
   },
@@ -342,6 +332,16 @@
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 2,
@@ -431,16 +431,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -477,6 +467,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 2,
    "plays": 0
   }
@@ -707,11 +707,6 @@
    "sessions": 7
   },
   {
-   "ref": "https://duckduckgo.com/",
-   "hits": 5,
-   "sessions": 3
-  },
-  {
    "ref": "https://cn.bing.com/",
    "hits": 4,
    "sessions": 2
@@ -720,6 +715,11 @@
    "ref": "f-cols",
    "hits": 4,
    "sessions": 4
+  },
+  {
+   "ref": "https://duckduckgo.com/",
+   "hits": 3,
+   "sessions": 2
   },
   {
    "ref": "nr-head",
