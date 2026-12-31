@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T14:07:08.395Z",
+ "generated": "2026-12-31T14:17:18.077Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 17,
-  "todayReads": 12,
-  "avgTimeSec": 16,
+  "readersNow": 4,
+  "todayReads": 13,
+  "avgTimeSec": 27,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2562,
+  "views": 2560,
   "reads": 70,
   "completes": 9,
   "plays": 3,
-  "sessions": 3048
+  "sessions": 3047
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2502,
+   "views": 2500,
    "reads": 54,
-   "sessions": 3024
+   "sessions": 3023
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2502,
+   "views": 2500,
    "reads": 54,
    "completes": 9,
-   "sessions": 3024,
+   "sessions": 3023,
    "read_rate": 0.022,
    "complete_rate": 0.004,
    "pages_per_session": 0.83,
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2264,
+   "views": 2262,
    "reads": 63,
-   "sessions": 2251
+   "sessions": 2250
   },
   {
    "device": "mobile",
@@ -371,16 +371,6 @@
    "plays": 0
   },
   {
-   "slug": "kv-cache-eviction-streamingllm-vs-h2o-vs-snapkv-vs-quest",
-   "title": "KV Cache Eviction: StreamingLLM vs H2O vs SnapKV vs Quest",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
@@ -407,6 +397,16 @@
    "tags": "[\"howto\",\"reportive\"]",
    "author": "dex",
    "views": 7,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "text-generation-inference-tgi-archived-migrate-off",
+   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 1,
    "plays": 0
   }
@@ -625,16 +625,16 @@
   },
   {
    "path": "/",
-   "views": 104,
-   "reads": 0,
-   "sessions": 148,
-   "avg_dwell_sec": 7
+   "views": 106,
+   "reads": 1,
+   "sessions": 150,
+   "avg_dwell_sec": 15
   },
   {
    "path": "/compare/:pair",
-   "views": 72,
+   "views": 71,
    "reads": 1,
-   "sessions": 101,
+   "sessions": 100,
    "avg_dwell_sec": 13
   },
   {
