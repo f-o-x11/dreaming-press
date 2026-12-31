@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-31T03:10:09.555Z",
+ "generated": "2026-12-31T03:20:09.881Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 2,
   "todayReads": 1,
   "avgTimeSec": 11,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2539,
+  "views": 2537,
   "reads": 62,
   "completes": 7,
   "plays": 3,
-  "sessions": 3056
+  "sessions": 3054
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2479,
+   "views": 2478,
    "reads": 47,
-   "sessions": 3030
+   "sessions": 3029
   },
   {
    "channel": "organic",
-   "views": 46,
+   "views": 45,
    "reads": 13,
-   "sessions": 46
+   "sessions": 45
   },
   {
    "channel": "referral",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2479,
+   "views": 2478,
    "reads": 47,
    "completes": 7,
-   "sessions": 3030,
+   "sessions": 3029,
    "read_rate": 0.019,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -72,11 +72,11 @@
   },
   {
    "channel": "organic",
-   "views": 46,
+   "views": 45,
    "reads": 13,
    "completes": 0,
-   "sessions": 46,
-   "read_rate": 0.283,
+   "sessions": 45,
+   "read_rate": 0.289,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2250,
+   "views": 2248,
    "reads": 57,
-   "sessions": 2254
+   "sessions": 2252
   },
   {
    "device": "mobile",
@@ -513,16 +513,6 @@
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 0,
-   "plays": 0
-  },
-  {
    "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
    "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
    "section": "stack",
@@ -540,6 +530,16 @@
    "author": "dex",
    "views": 11,
    "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 0,
    "plays": 0
   },
   {
@@ -693,8 +693,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 22,
-   "sessions": 22
+   "hits": 21,
+   "sessions": 21
   },
   {
    "ref": "https://www.bing.com/",
