@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T13:57:08.344Z",
+ "generated": "2026-12-31T14:07:08.395Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 11,
-  "avgTimeSec": 17,
+  "readersNow": 17,
+  "todayReads": 12,
+  "avgTimeSec": 16,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2525,
-  "reads": 69,
+  "views": 2562,
+  "reads": 70,
   "completes": 9,
   "plays": 3,
-  "sessions": 3034
+  "sessions": 3048
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2465,
-   "reads": 53,
-   "sessions": 3010
+   "views": 2502,
+   "reads": 54,
+   "sessions": 3024
   },
   {
    "channel": "organic",
@@ -61,19 +61,19 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 13
+   "sessions": 21
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2465,
-   "reads": 53,
+   "views": 2502,
+   "reads": 54,
    "completes": 9,
-   "sessions": 3010,
+   "sessions": 3024,
    "read_rate": 0.022,
    "complete_rate": 0.004,
-   "pages_per_session": 0.82,
+   "pages_per_session": 0.83,
    "median_dwell_sec": 12
   },
   {
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 13,
+   "sessions": 21,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -156,8 +156,18 @@
  ],
  "navSurfaces": [
   {
+   "surface": "ht-card",
+   "clicks": 9,
+   "sessions": 7
+  },
+  {
    "surface": "brand",
    "clicks": 8,
+   "sessions": 2
+  },
+  {
+   "surface": "nav-cmp",
+   "clicks": 4,
    "sessions": 2
   },
   {
@@ -166,9 +176,19 @@
    "sessions": 4
   },
   {
+   "surface": "un-body",
+   "clicks": 3,
+   "sessions": 1
+  },
+  {
    "surface": "mtabbar",
    "clicks": 3,
    "sessions": 3
+  },
+  {
+   "surface": "card",
+   "clicks": 3,
+   "sessions": 1
   },
   {
    "surface": "nr-head",
@@ -191,12 +211,12 @@
    "sessions": 1
   },
   {
-   "surface": "ht-card",
+   "surface": "dg-title",
    "clicks": 1,
    "sessions": 1
   },
   {
-   "surface": "dg-title",
+   "surface": "cited-list",
    "clicks": 1,
    "sessions": 1
   },
@@ -207,11 +227,6 @@
   },
   {
    "surface": "article-byline",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "article-body",
    "clicks": 1,
    "sessions": 1
   }
@@ -233,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2232,
+   "views": 2264,
    "reads": 63,
-   "sessions": 2237
+   "sessions": 2251
   },
   {
    "device": "mobile",
-   "views": 293,
-   "reads": 6,
-   "sessions": 797
+   "views": 298,
+   "reads": 7,
+   "sessions": 799
   }
  ],
  "topContent": [
@@ -261,8 +276,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 7,
-   "reads": 4,
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -433,8 +448,8 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 7,
-   "reads": 4,
+   "views": 9,
+   "reads": 5,
    "plays": 0
   },
   {
@@ -570,6 +585,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "open-source-llm-leaderboard-september-2026-run-locally",
    "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
    "section": "stack",
@@ -588,16 +613,6 @@
    "views": 9,
    "reads": 0,
    "plays": 0
-  },
-  {
-   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
-   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 9,
-   "reads": 0,
-   "plays": 0
   }
  ],
  "topPages": [
@@ -610,10 +625,10 @@
   },
   {
    "path": "/",
-   "views": 83,
+   "views": 104,
    "reads": 0,
-   "sessions": 131,
-   "avg_dwell_sec": 6
+   "sessions": 148,
+   "avg_dwell_sec": 7
   },
   {
    "path": "/compare/:pair",
@@ -645,9 +660,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 23,
+   "views": 22,
    "reads": 0,
-   "sessions": 41,
+   "sessions": 40,
    "avg_dwell_sec": 11
   },
   {
@@ -672,18 +687,18 @@
    "avg_dwell_sec": 3
   },
   {
+   "path": "/apps",
+   "views": 10,
+   "reads": 0,
+   "sessions": 8,
+   "avg_dwell_sec": 11
+  },
+  {
    "path": "/about.html",
    "views": 9,
    "reads": 0,
    "sessions": 9,
    "avg_dwell_sec": 13
-  },
-  {
-   "path": "/apps",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 10
   },
   {
    "path": "/stack.html",
@@ -724,6 +739,11 @@
    "sessions": 7
   },
   {
+   "ref": "ht-card",
+   "hits": 9,
+   "sessions": 7
+  },
+  {
    "ref": "brand",
    "hits": 8,
    "sessions": 2
@@ -732,6 +752,11 @@
    "ref": "https://t.co/",
    "hits": 5,
    "sessions": 3
+  },
+  {
+   "ref": "nav-cmp",
+   "hits": 4,
+   "sessions": 2
   },
   {
    "ref": "https://cn.bing.com/",
@@ -744,18 +769,8 @@
    "sessions": 4
   },
   {
-   "ref": "mtabbar",
+   "ref": "un-body",
    "hits": 3,
-   "sessions": 3
-  },
-  {
-   "ref": "https://duckduckgo.com/",
-   "hits": 3,
-   "sessions": 2
-  },
-  {
-   "ref": "nr-head",
-   "hits": 2,
    "sessions": 1
   }
  ]

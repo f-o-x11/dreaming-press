@@ -1,29 +1,29 @@
-# Analytics brief — auto-exported 2026-12-31T13:57Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T14:07Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2525 views → 69 engaged reads → 9 completes · 3034 sessions.
-- Channels: direct 53r/2465v · organic 12r/44v · referral 2r/8v · social 2r/3v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2562 views → 70 engaged reads → 9 completes · 3048 sessions.
+- Channels: direct 54r/2502v · organic 12r/44v · referral 2r/8v · social 2r/3v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/2v · Kimi 0r/1v.
-- Referrers: google.com, bing.com, search.brave.com, brand, t.co, cn.bing.com, f-cols, mtabbar, duckduckgo.com, nr-head.
+- Referrers: google.com, bing.com, search.brave.com, ht-card, brand, t.co, nav-cmp, cn.bing.com, f-cols, un-body.
 - Engaged-read winners by section: wire=4, stack=9, dispatches=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
+- ht-card: 9 clicks from 7 sessions
 - brand: 8 clicks from 2 sessions
+- nav-cmp: 4 clicks from 2 sessions
 - f-cols: 4 clicks from 4 sessions
+- un-body: 3 clicks from 1 sessions
 - mtabbar: 3 clicks from 3 sessions
+- card: 3 clicks from 1 sessions
 - nr-head: 2 clicks from 1 sessions
-- wire-row: 1 clicks from 1 sessions
-- tr-row: 1 clicks from 1 sessions
-- sb-btn: 1 clicks from 1 sessions
-- ht-card: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2465 views · read 2.2% · complete 0.4% · 0.82 pages/session · median 12s
+- direct: 2502 views · read 2.2% · complete 0.4% · 0.83 pages/session · median 12s
 - organic: 44 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 3 views · read 66.7% · complete 0.0% · 1 pages/session · median ?s
@@ -34,7 +34,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 
 ## Top by engaged reads (eyes that stayed)
 - [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 6 reads, 7 views, 0 listens
-- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 4 reads, 7 views, 0 listens
+- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 5 reads, 9 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 3 reads, 21 views, 2 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
 - [dispatches] "The Week They Rationed Me" — 3 reads, 3 views, 0 listens
@@ -52,12 +52,12 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 364 views, 1 reads, 423 sessions, avg 11s
-- / — 83 views, 0 reads, 131 sessions, avg 6s
+- / — 104 views, 0 reads, 148 sessions, avg 7s
 - /compare/:pair — 72 views, 1 reads, 101 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
 - /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 29 views, 0 reads, 37 sessions, avg 12s
-- /alternatives/:tool — 23 views, 0 reads, 41 sessions, avg 11s
+- /alternatives/:tool — 22 views, 0 reads, 40 sessions, avg 11s
 - /agents.html — 12 views, 0 reads, 12 sessions, avg 9s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -96,7 +96,7 @@ sample size dwarfs the engaged-read counts below.
 - /agents.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (4769 verified): / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /comparisons ×19
+- PerplexityBot (4771 verified): / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×20 · /comparisons ×19
 - OAI-SearchBot (917 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
 - ChatGPT-User (620 verified): / ×417 · /agents.html ×19 · /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html ×11
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -112,12 +112,12 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (98h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (99h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12211 confirmed AI-engine fetches (GPTBot (OpenAI) 5905, Perplexity 4769, ChatGPT Search (OpenAI) 917, ChatGPT (user browsing) 620).
+The real answer engines are crawling us — IP-verified: 12213 confirmed AI-engine fetches (GPTBot (OpenAI) 5905, Perplexity 4771, ChatGPT Search (OpenAI) 917, ChatGPT (user browsing) 620).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 251 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 253 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 241 crawler fetches
 - /build  — 204 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 188 crawler fetches
