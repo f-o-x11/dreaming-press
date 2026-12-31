@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-31T06:48Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T06:58Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12116 confirmed AI-engine fetches (GPTBot (OpenAI) 5903, Perplexity 4694, ChatGPT Search (OpenAI) 911, ChatGPT (user browsing) 608).
+The real answer engines are crawling us — IP-verified: 12117 confirmed AI-engine fetches (GPTBot (OpenAI) 5904, Perplexity 4694, ChatGPT Search (OpenAI) 911, ChatGPT (user browsing) 608).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 249 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
@@ -143,7 +143,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 187 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 110 crawler fetches
-- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 91 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 92 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
 - /tools  — 46 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
