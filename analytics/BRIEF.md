@@ -1,29 +1,29 @@
-# Analytics brief — auto-exported 2026-12-31T08:51Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T09:01Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2528 views → 62 engaged reads → 7 completes · 3034 sessions.
-- Channels: direct 48r/2470v · organic 12r/44v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
+- Funnel: 2519 views → 62 engaged reads → 7 completes · 3031 sessions.
+- Channels: direct 48r/2461v · organic 12r/44v · referral 2r/8v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · ai 0r/1v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/3v · Kimi 0r/1v.
 - Referrers: google.com, bing.com, search.brave.com, brand, cn.bing.com, f-cols, mtabbar, duckduckgo.com, nr-head, mwmbl.org.
 - Engaged-read winners by section: wire=5, stack=10.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
-- brand: 9 clicks from 2 sessions
+- brand: 7 clicks from 1 sessions
 - f-cols: 4 clicks from 4 sessions
 - mtabbar: 3 clicks from 3 sessions
 - nr-head: 2 clicks from 1 sessions
-- dg-title: 2 clicks from 2 sessions
 - wire-row: 1 clicks from 1 sessions
 - tr-row: 1 clicks from 1 sessions
 - sb-btn: 1 clicks from 1 sessions
+- ht-card: 1 clicks from 1 sessions
 ACTION: a surface earning clicks deserves more prominence and more entries; one on
 every page earning none is decoration — cut it or move it, do not duplicate it.
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2470 views · read 1.9% · complete 0.3% · 0.82 pages/session · median 12s
+- direct: 2461 views · read 2.0% · complete 0.3% · 0.82 pages/session · median 12s
 - organic: 44 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 371 views, 1 reads, 427 sessions, avg 11s
-- / — 81 views, 0 reads, 129 sessions, avg 6s
+- / — 79 views, 0 reads, 128 sessions, avg 6s
 - /compare/:pair — 73 views, 1 reads, 102 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
 - /build — 35 views, 0 reads, 35 sessions
