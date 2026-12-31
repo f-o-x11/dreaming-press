@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T12:15:10.675Z",
+ "generated": "2026-12-31T12:25:27.731Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12149,
+ "verifiedAiHits": 12205,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 81356,
- "aiHits": 61833,
+ "totalHits": 81428,
+ "aiHits": 61903,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22761,
+   "hits": 22769,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6113,
+   "hits": 6114,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5644,
+   "hits": 5647,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4712,
-   "verifiedHits": 4712,
+   "hits": 4767,
+   "verifiedHits": 4767,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -226,15 +226,15 @@
      "hits": 20
     },
     {
+     "path": "/comparisons",
+     "hits": 19
+    },
+    {
      "path": "/weekly",
      "hits": 19
     },
     {
      "path": "/tags",
-     "hits": 19
-    },
-    {
-     "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
      "hits": 19
     }
    ],
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2647,
+   "hits": 2650,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1061,
+   "hits": 1062,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -428,11 +428,11 @@
      "hits": 3
     },
     {
-     "path": "/authors/wire-desk",
+     "path": "/",
      "hits": 3
     },
     {
-     "path": "/build",
+     "path": "/authors/wire-desk",
      "hits": 3
     }
    ],
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 913,
-   "verifiedHits": 913,
+   "hits": 914,
+   "verifiedHits": 914,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
