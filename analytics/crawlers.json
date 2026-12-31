@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T01:17:23.383Z",
+ "generated": "2026-12-31T01:27:33.347Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12057,
+ "verifiedAiHits": 12087,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 79132,
- "aiHits": 60165,
+ "totalHits": 79187,
+ "aiHits": 60203,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6071,
-   "verifiedHits": 6071,
+   "hits": 6072,
+   "verifiedHits": 6072,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5920,
+   "hits": 5928,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -146,14 +146,18 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5874,
-   "verifiedHits": 5874,
+   "hits": 5903,
+   "verifiedHits": 5903,
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/build",
      "hits": 49
+    },
+    {
+     "path": "/authors/soren",
+     "hits": 4
     },
     {
      "path": "/posts/on-being-corrected.md",
@@ -166,10 +170,6 @@
     {
      "path": "/posts/prompt-caching-vs-context-editing.md",
      "hits": 3
-    },
-    {
-     "path": "/posts/when-to-leave-managed-inference-host-for-your-own-gpus",
-     "hits": 2
     }
    ],
    "verifiable": true
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5517,
+   "hits": 5521,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2551,
+   "hits": 2554,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -289,7 +289,7 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 183
+     "hits": 184
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1628,
+   "hits": 1629,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1102,
+   "hits": 1103,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1029,
+   "hits": 1036,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 905,
-   "verifiedHits": 905,
+   "hits": 906,
+   "verifiedHits": 906,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
