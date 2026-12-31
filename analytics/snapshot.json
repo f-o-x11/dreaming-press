@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T00:46:58.168Z",
+ "generated": "2026-12-31T00:57:03.290Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 0,
+  "readersNow": 2,
+  "todayReads": 1,
   "avgTimeSec": 11,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2543,
-  "reads": 62,
+  "views": 2544,
+  "reads": 63,
   "completes": 7,
   "plays": 3,
-  "sessions": 3058
+  "sessions": 3059
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2482,
-   "reads": 46,
-   "sessions": 3032
+   "views": 2483,
+   "reads": 47,
+   "sessions": 3033
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2482,
-   "reads": 46,
+   "views": 2483,
+   "reads": 47,
    "completes": 7,
-   "sessions": 3032,
+   "sessions": 3033,
    "read_rate": 0.019,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -216,9 +216,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2253,
-   "reads": 57,
-   "sessions": 2256
+   "views": 2254,
+   "reads": 58,
+   "sessions": 2257
   },
   {
    "device": "mobile",
@@ -255,6 +255,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 5,
    "reads": 3,
    "plays": 0
   },
@@ -313,16 +323,6 @@
    "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
-   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
    "views": 5,
    "reads": 2,
@@ -421,6 +421,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 5,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -467,16 +477,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 2,
    "plays": 0
   }
