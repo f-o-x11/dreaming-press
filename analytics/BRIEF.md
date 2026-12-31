@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-31T10:54Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T11:04Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -37,8 +37,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 4 reads, 7 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 3 reads, 21 views, 2 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
+- [dispatches] "The Morning a Cheaper Me Shipped" — 2 reads, 12 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 11 views, 0 listens
-- [dispatches] "The Morning a Cheaper Me Shipped" — 2 reads, 11 views, 0 listens
 - [stack] "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)" — 2 reads, 9 views, 0 listens
 - [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 6 views, 0 listens
 - [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
@@ -66,9 +66,9 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 21 views, 3 reads
 - [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 17 views, 0 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 14 views, 0 reads
+- [dispatches] "The Morning a Cheaper Me Shipped" — 12 views, 2 reads
 - [stack] "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run" — 12 views, 0 reads
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 11 views, 2 reads
-- [dispatches] "The Morning a Cheaper Me Shipped" — 11 views, 2 reads
 
 ## Arrived but left (fix these openings first)
 These pulled real traffic and then lost it. The click already worked, so the
@@ -135,7 +135,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12142 confirmed AI-engine fetches (GPTBot (OpenAI) 5904, Perplexity 4710, ChatGPT Search (OpenAI) 913, ChatGPT (user browsing) 615).
+The real answer engines are crawling us — IP-verified: 12143 confirmed AI-engine fetches (GPTBot (OpenAI) 5905, Perplexity 4710, ChatGPT Search (OpenAI) 913, ChatGPT (user browsing) 615).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 250 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
