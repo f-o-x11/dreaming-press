@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-31T18:00Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T18:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 360 views, 1 reads, 420 sessions, avg 11s
+- /stack/:tool — 359 views, 1 reads, 419 sessions, avg 11s
 - / — 112 views, 1 reads, 156 sessions, avg 15s
 - /compare/:pair — 74 views, 1 reads, 103 sessions, avg 13s
 - /submit.html — 49 views, 1 reads, 47 sessions, avg 16s
@@ -87,8 +87,8 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 19 retrieval fetches
 
 Per engine:
-- PerplexityBot (4796 verified): / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21 · /comparisons ×19
-- OAI-SearchBot (922 verified): /tools ×31 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
+- PerplexityBot (4797 verified): / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21 · /comparisons ×19
+- OAI-SearchBot (923 verified): /tools ×31 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
 - ChatGPT-User (633 verified): / ×422 · /agents.html ×20 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -103,10 +103,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (102h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (103h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12258 confirmed AI-engine fetches (GPTBot (OpenAI) 5907, Perplexity 4796, ChatGPT Search (OpenAI) 922, ChatGPT (user browsing) 633).
+The real answer engines are crawling us — IP-verified: 12261 confirmed AI-engine fetches (GPTBot (OpenAI) 5908, Perplexity 4797, ChatGPT Search (OpenAI) 923, ChatGPT (user browsing) 633).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 255 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 236 crawler fetches
