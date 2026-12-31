@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T10:03:08.264Z",
+ "generated": "2026-12-31T10:13:38.047Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 6,
-  "todayReads": 6,
-  "avgTimeSec": 21,
+  "readersNow": 13,
+  "todayReads": 8,
+  "avgTimeSec": 19,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2520,
-  "reads": 64,
-  "completes": 7,
+  "views": 2531,
+  "reads": 66,
+  "completes": 9,
   "plays": 3,
-  "sessions": 3034
+  "sessions": 3045
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2462,
-   "reads": 50,
-   "sessions": 3010
+   "views": 2473,
+   "reads": 52,
+   "sessions": 3021
   },
   {
    "channel": "organic",
@@ -61,12 +61,12 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2462,
-   "reads": 50,
-   "completes": 7,
-   "sessions": 3010,
-   "read_rate": 0.02,
-   "complete_rate": 0.003,
+   "views": 2473,
+   "reads": 52,
+   "completes": 9,
+   "sessions": 3021,
+   "read_rate": 0.021,
+   "complete_rate": 0.004,
    "pages_per_session": 0.82,
    "median_dwell_sec": 12
   },
@@ -211,9 +211,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2224,
-   "reads": 58,
-   "sessions": 2233
+   "views": 2235,
+   "reads": 60,
+   "sessions": 2244
   },
   {
    "device": "mobile",
@@ -279,6 +279,16 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
    "views": 9,
    "reads": 2,
    "plays": 0
@@ -362,16 +372,6 @@
    "views": 5,
    "reads": 1,
    "plays": 0
-  },
-  {
-   "slug": "harden-package-proxy-agent-installs-through",
-   "title": "The Allowlist Isn't Enough: Hardening the Package Proxy Your Agent Installs Through",
-   "section": "stack",
-   "tags": "[\"howto\",\"opinionated\"]",
-   "author": "dex",
-   "views": 4,
-   "reads": 1,
-   "plays": 0
   }
  ],
  "topListens": [
@@ -446,6 +446,16 @@
    "plays": 0
   },
   {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
@@ -462,16 +472,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 2,
    "plays": 0
   }
@@ -558,18 +558,18 @@
    "plays": 0
   },
   {
-   "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
-   "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
    "views": 9,
-   "reads": 0,
+   "reads": 2,
    "plays": 0
   },
   {
-   "slug": "2026-12-19-founders-wire-the-exit-narrows-the-memory-sells-out-the-open-weights-get-better",
-   "title": "Founder's Wire, Dec 19: The Exit Narrows, Next Year's Memory Sells Out, and the Open Weights You Can Run Yourself Get Better",
+   "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
+   "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
@@ -588,9 +588,9 @@
   },
   {
    "path": "/",
-   "views": 79,
+   "views": 81,
    "reads": 0,
-   "sessions": 128,
+   "sessions": 130,
    "avg_dwell_sec": 6
   },
   {
@@ -657,17 +657,17 @@
    "avg_dwell_sec": 14
   },
   {
+   "path": "/apps",
+   "views": 6,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": 10
+  },
+  {
    "path": "/stack.html",
    "views": 6,
    "reads": 0,
    "sessions": 6,
-   "avg_dwell_sec": null
-  },
-  {
-   "path": "/apps",
-   "views": 5,
-   "reads": 0,
-   "sessions": 5,
    "avg_dwell_sec": null
   },
   {
