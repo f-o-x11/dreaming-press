@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T04:22:37.536Z",
+ "generated": "2026-12-31T04:33:08.031Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12099,
+ "verifiedAiHits": 12103,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 79669,
- "aiHits": 60497,
+ "totalHits": 79688,
+ "aiHits": 60512,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22319,
+   "hits": 22326,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6131,
-   "verifiedHits": 6131,
+   "hits": 6135,
+   "verifiedHits": 6135,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -91,7 +91,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 47
+     "hits": 48
     },
     {
      "path": "/build",
@@ -99,7 +99,7 @@
     },
     {
      "path": "/",
-     "hits": 39
+     "hits": 40
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5542,
+   "hits": 5546,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4682,
-   "verifiedHits": 4682,
+   "hits": 4685,
+   "verifiedHits": 4685,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 618,
-   "verifiedHits": 605,
+   "hits": 619,
+   "verifiedHits": 606,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/",
-     "hits": 406
+     "hits": 407
     },
     {
      "path": "/agents.html",
