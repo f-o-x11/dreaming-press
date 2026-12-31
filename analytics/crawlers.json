@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T00:36:28.354Z",
+ "generated": "2026-12-31T00:46:57.809Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11898,
+ "verifiedAiHits": 11900,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 78885,
- "aiHits": 59966,
+ "totalHits": 78908,
+ "aiHits": 59971,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6052,
-   "verifiedHits": 6052,
+   "hits": 6059,
+   "verifiedHits": 6059,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5901,
+   "hits": 5908,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -179,14 +179,14 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5509,
+   "hits": 5510,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/tags/reportive",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4516,
-   "verifiedHits": 4516,
+   "hits": 4518,
+   "verifiedHits": 4518,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2887,
+   "hits": 2888,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2544,
+   "hits": 2545,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 122
+     "hits": 123
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1099,
+   "hits": 1100,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1025,
+   "hits": 1027,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -575,7 +575,7 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 451,
+   "hits": 452,
    "verifiedHits": 363,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
