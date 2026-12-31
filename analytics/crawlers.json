@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T00:16:07.767Z",
+ "generated": "2026-12-31T00:26:07.780Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11868,
+ "verifiedAiHits": 11896,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 78811,
- "aiHits": 59912,
+ "totalHits": 78851,
+ "aiHits": 59947,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22063,
+   "hits": 22064,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6048,
-   "verifiedHits": 6048,
+   "hits": 6051,
+   "verifiedHits": 6051,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5890,
+   "hits": 5891,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5496,
+   "hits": 5500,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4487,
-   "verifiedHits": 4487,
+   "hits": 4515,
+   "verifiedHits": 4515,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -230,11 +230,11 @@
      "hits": 19
     },
     {
-     "path": "/weekly",
+     "path": "/comparisons",
      "hits": 18
     },
     {
-     "path": "/tags",
+     "path": "/weekly",
      "hits": 18
     }
    ],
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2541,
+   "hits": 2542,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -344,10 +344,10 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1626,
+   "hits": 1627,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-30",
+   "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/alternatives/pica",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1097,
+   "hits": 1098,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
