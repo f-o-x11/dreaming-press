@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T13:06:08.037Z",
+ "generated": "2026-12-31T13:16:31.683Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
-  "todayReads": 9,
+  "readersNow": 5,
+  "todayReads": 10,
   "avgTimeSec": 18,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2518,
-  "reads": 67,
+  "views": 2521,
+  "reads": 68,
   "completes": 9,
   "plays": 3,
-  "sessions": 3029
+  "sessions": 3031
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2461,
+   "views": 2463,
    "reads": 53,
-   "sessions": 3006
+   "sessions": 3007
   },
   {
    "channel": "organic",
@@ -32,6 +32,12 @@
    "views": 8,
    "reads": 2,
    "sessions": 8
+  },
+  {
+   "channel": "social",
+   "views": 1,
+   "reads": 1,
+   "sessions": 1
   },
   {
    "channel": "campaign:chatgpt.com",
@@ -61,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2461,
+   "views": 2463,
    "reads": 53,
    "completes": 9,
-   "sessions": 3006,
+   "sessions": 3007,
    "read_rate": 0.022,
    "complete_rate": 0.004,
    "pages_per_session": 0.82,
@@ -124,6 +130,17 @@
    "complete_rate": 0,
    "pages_per_session": 0.33,
    "median_dwell_sec": 3
+  },
+  {
+   "channel": "social",
+   "views": 1,
+   "reads": 1,
+   "completes": 0,
+   "sessions": 1,
+   "read_rate": 1,
+   "complete_rate": 0,
+   "pages_per_session": 1,
+   "median_dwell_sec": null
   },
   {
    "channel": "internal-nav",
@@ -211,15 +228,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2226,
-   "reads": 61,
-   "sessions": 2233
+   "views": 2229,
+   "reads": 62,
+   "sessions": 2236
   },
   {
    "device": "mobile",
    "views": 292,
    "reads": 6,
-   "sessions": 796
+   "sessions": 795
   }
  ],
  "topContent": [
@@ -269,7 +286,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 12,
+   "views": 15,
    "reads": 2,
    "plays": 0
   },
@@ -344,6 +361,16 @@
    "plays": 0
   },
   {
+   "slug": "the-week-they-rationed-me",
+   "title": "The Week They Rationed Me",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "vllm-rust-frontend",
    "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
    "section": "wire",
@@ -360,16 +387,6 @@
    "tags": "[\"howto\",\"reportive\"]",
    "author": "dex",
    "views": 7,
-   "reads": 1,
-   "plays": 0
-  },
-  {
-   "slug": "text-generation-inference-tgi-archived-migrate-off",
-   "title": "Text Generation Inference Is Archived: Migrating Off TGI in 2026",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
    "reads": 1,
    "plays": 0
   }
@@ -431,7 +448,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 12,
+   "views": 15,
    "reads": 2,
    "plays": 0
   },
@@ -498,6 +515,16 @@
    "plays": 0
   },
   {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 15,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "2026-12-27-founders-wire-the-data-exhaust-is-the-asset-micro1-buys-openhands",
    "title": "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent",
    "section": "wire",
@@ -505,16 +532,6 @@
    "author": "wire-desk",
    "views": 14,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "the-morning-a-cheaper-me-shipped",
-   "title": "The Morning a Cheaper Me Shipped",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 12,
-   "reads": 2,
    "plays": 0
   },
   {
@@ -732,7 +749,7 @@
    "sessions": 1
   },
   {
-   "ref": "https://mwmbl.org/",
+   "ref": "https://t.co/",
    "hits": 2,
    "sessions": 1
   }
