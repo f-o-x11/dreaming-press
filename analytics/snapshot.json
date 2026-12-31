@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T09:52:58.051Z",
+ "generated": "2026-12-31T10:03:08.264Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
-  "todayReads": 5,
-  "avgTimeSec": 22,
+  "readersNow": 6,
+  "todayReads": 6,
+  "avgTimeSec": 21,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2518,
-  "reads": 63,
+  "views": 2520,
+  "reads": 64,
   "completes": 7,
   "plays": 3,
-  "sessions": 3031
+  "sessions": 3034
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2460,
-   "reads": 49,
-   "sessions": 3007
+   "views": 2462,
+   "reads": 50,
+   "sessions": 3010
   },
   {
    "channel": "organic",
@@ -61,10 +61,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2460,
-   "reads": 49,
+   "views": 2462,
+   "reads": 50,
    "completes": 7,
-   "sessions": 3007,
+   "sessions": 3010,
    "read_rate": 0.02,
    "complete_rate": 0.003,
    "pages_per_session": 0.82,
@@ -211,15 +211,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2222,
-   "reads": 57,
-   "sessions": 2231
+   "views": 2224,
+   "reads": 58,
+   "sessions": 2233
   },
   {
    "device": "mobile",
    "views": 296,
    "reads": 6,
-   "sessions": 800
+   "sessions": 801
   }
  ],
  "topContent": [
@@ -249,7 +249,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 21,
    "reads": 3,
    "plays": 2
   },
@@ -381,7 +381,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 21,
    "reads": 3,
    "plays": 2
   },
@@ -483,7 +483,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
-   "views": 22,
+   "views": 21,
    "reads": 3,
    "plays": 2
   },
@@ -583,7 +583,7 @@
    "path": "/stack/:tool",
    "views": 368,
    "reads": 1,
-   "sessions": 424,
+   "sessions": 425,
    "avg_dwell_sec": 11
   },
   {
@@ -651,10 +651,10 @@
   },
   {
    "path": "/about.html",
-   "views": 6,
+   "views": 7,
    "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 16
+   "sessions": 7,
+   "avg_dwell_sec": 14
   },
   {
    "path": "/stack.html",
