@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T19:32:37.974Z",
+ "generated": "2026-12-31T19:42:45.264Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 12315,
+ "verifiedAiHits": 12319,
  "logsScanned": 30,
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-31",
- "totalHits": 82574,
- "aiHits": 62693,
+ "totalHits": 82605,
+ "aiHits": 62712,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23266,
+   "hits": 23275,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6403,
-   "verifiedHits": 6403,
+   "hits": 6405,
+   "verifiedHits": 6405,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -103,7 +103,7 @@
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 33
+     "hits": 34
     }
    ],
    "verifiable": true
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5734,
+   "hits": 5738,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4832,
-   "verifiedHits": 4832,
+   "hits": 4836,
+   "verifiedHits": 4836,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2721,
+   "hits": 2722,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 260
+     "hits": 261
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1153,
+   "hits": 1154,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1076,
+   "hits": 1077,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
@@ -443,7 +443,7 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 1002,
+   "hits": 1011,
    "verifiedHits": 0,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-31",
