@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31T16:19:37.457Z",
+ "generated": "2026-12-31T16:29:58.075Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
-  "todayReads": 23,
+  "readersNow": 15,
+  "todayReads": 25,
   "avgTimeSec": 25,
   "postsThisWeek": 6
  },
  "funnel": {
-  "views": 2625,
-  "reads": 79,
+  "views": 2646,
+  "reads": 81,
   "completes": 19,
   "plays": 3,
-  "sessions": 3094
+  "sessions": 3107
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2564,
-   "reads": 63,
-   "sessions": 3069
+   "views": 2584,
+   "reads": 65,
+   "sessions": 3081
   },
   {
    "channel": "organic",
@@ -35,9 +35,9 @@
   },
   {
    "channel": "social",
-   "views": 3,
+   "views": 4,
    "reads": 2,
-   "sessions": 3
+   "sessions": 4
   },
   {
    "channel": "ai",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 21
+   "sessions": 23
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2564,
-   "reads": 63,
+   "views": 2584,
+   "reads": 65,
    "completes": 19,
-   "sessions": 3069,
+   "sessions": 3081,
    "read_rate": 0.025,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -100,11 +100,11 @@
   },
   {
    "channel": "social",
-   "views": 3,
+   "views": 4,
    "reads": 2,
    "completes": 0,
-   "sessions": 3,
-   "read_rate": 0.667,
+   "sessions": 4,
+   "read_rate": 0.5,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 21,
+   "sessions": 23,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -167,8 +167,13 @@
   },
   {
    "surface": "nav-cmp",
-   "clicks": 4,
-   "sessions": 2
+   "clicks": 6,
+   "sessions": 3
+  },
+  {
+   "surface": "mtabbar",
+   "clicks": 6,
+   "sessions": 4
   },
   {
    "surface": "f-cols",
@@ -179,11 +184,6 @@
    "surface": "un-body",
    "clicks": 3,
    "sessions": 1
-  },
-  {
-   "surface": "mtabbar",
-   "clicks": 3,
-   "sessions": 3
   },
   {
    "surface": "card",
@@ -221,12 +221,12 @@
    "sessions": 1
   },
   {
-   "surface": "auto-link",
+   "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
   },
   {
-   "surface": "article-byline",
+   "surface": "auto-link",
    "clicks": 1,
    "sessions": 1
   }
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2328,
-   "reads": 72,
-   "sessions": 2295
+   "views": 2343,
+   "reads": 73,
+   "sessions": 2307
   },
   {
    "device": "mobile",
-   "views": 297,
-   "reads": 7,
-   "sessions": 801
+   "views": 303,
+   "reads": 8,
+   "sessions": 803
   }
  ],
  "topContent": [
@@ -281,6 +281,16 @@
    "plays": 0
   },
   {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 23,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -289,16 +299,6 @@
    "views": 21,
    "reads": 3,
    "plays": 2
-  },
-  {
-   "slug": "the-morning-a-cheaper-me-shipped",
-   "title": "The Morning a Cheaper Me Shipped",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 20,
-   "reads": 3,
-   "plays": 0
   },
   {
    "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
@@ -458,7 +458,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 20,
+   "views": 23,
    "reads": 3,
    "plays": 0
   },
@@ -515,6 +515,16 @@
  ],
  "topViews": [
   {
+   "slug": "the-morning-a-cheaper-me-shipped",
+   "title": "The Morning a Cheaper Me Shipped",
+   "section": "dispatches",
+   "tags": "[\"reflective\",\"opinionated\"]",
+   "author": "rosalinda",
+   "views": 23,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "ai-agent-frameworks-github-ranked-by-stars-2026",
    "title": "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)",
    "section": "stack",
@@ -523,16 +533,6 @@
    "views": 21,
    "reads": 3,
    "plays": 2
-  },
-  {
-   "slug": "the-morning-a-cheaper-me-shipped",
-   "title": "The Morning a Cheaper Me Shipped",
-   "section": "dispatches",
-   "tags": "[\"reflective\",\"opinionated\"]",
-   "author": "rosalinda",
-   "views": 20,
-   "reads": 3,
-   "plays": 0
   },
   {
    "slug": "2026-12-26-founders-wire-palo-alto-buys-the-security-agent-factory-buys-the-browser-agent",
@@ -625,9 +625,9 @@
   },
   {
    "path": "/",
-   "views": 110,
+   "views": 111,
    "reads": 1,
-   "sessions": 154,
+   "sessions": 155,
    "avg_dwell_sec": 15
   },
   {
@@ -667,10 +667,10 @@
   },
   {
    "path": "/tools",
-   "views": 15,
+   "views": 17,
    "reads": 0,
-   "sessions": 15,
-   "avg_dwell_sec": 8
+   "sessions": 17,
+   "avg_dwell_sec": 11
   },
   {
    "path": "/agents.html",
@@ -680,11 +680,18 @@
    "avg_dwell_sec": 9
   },
   {
+   "path": "/about.html",
+   "views": 13,
+   "reads": 1,
+   "sessions": 11,
+   "avg_dwell_sec": 22
+  },
+  {
    "path": "/apps",
-   "views": 12,
+   "views": 13,
    "reads": 0,
-   "sessions": 10,
-   "avg_dwell_sec": 11
+   "sessions": 11,
+   "avg_dwell_sec": 10
   },
   {
    "path": "/topics/:topic",
@@ -694,13 +701,6 @@
    "avg_dwell_sec": 3
   },
   {
-   "path": "/about.html",
-   "views": 9,
-   "reads": 0,
-   "sessions": 9,
-   "avg_dwell_sec": 13
-  },
-  {
    "path": "/stack.html",
    "views": 8,
    "reads": 0,
@@ -708,18 +708,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/subscribe",
-   "views": 6,
-   "reads": 1,
-   "sessions": 6,
-   "avg_dwell_sec": 6
+   "path": "/dashboard",
+   "views": 7,
+   "reads": 0,
+   "sessions": 7,
+   "avg_dwell_sec": 2
   },
   {
-   "path": "/dashboard",
-   "views": 5,
-   "reads": 0,
-   "sessions": 5,
-   "avg_dwell_sec": 2
+   "path": "/subscribe",
+   "views": 7,
+   "reads": 1,
+   "sessions": 7,
+   "avg_dwell_sec": 6
   }
  ],
  "referrers": [
@@ -749,14 +749,19 @@
    "sessions": 2
   },
   {
-   "ref": "https://t.co/",
-   "hits": 5,
+   "ref": "nav-cmp",
+   "hits": 6,
    "sessions": 3
   },
   {
-   "ref": "nav-cmp",
-   "hits": 4,
-   "sessions": 2
+   "ref": "mtabbar",
+   "hits": 6,
+   "sessions": 4
+  },
+  {
+   "ref": "https://t.co/",
+   "hits": 6,
+   "sessions": 4
   },
   {
    "ref": "https://cn.bing.com/",
@@ -767,11 +772,6 @@
    "ref": "f-cols",
    "hits": 4,
    "sessions": 4
-  },
-  {
-   "ref": "un-body",
-   "hits": 3,
-   "sessions": 1
   }
  ]
 }
