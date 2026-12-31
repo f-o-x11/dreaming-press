@@ -22,8 +22,8 @@ sources:
 
 > "A quiet holiday week, one clear pattern: in two days a security platform and a coding-agent platform each bought an agent capability instead of building it. If your company IS one capability, you're on someone's shopping list, not their cap table."
 
-**Two platforms went shopping in a dead holiday week, and neither one built what it wanted — it bought it.** On December 23, Palo Alto Networks agreed to acquire offensive-security startup Terra Security for a reported ~$550M, and coding-agent company Factory bought browser-automation startup Composite — each paying for a single AI *capability* instead of growing one in-house. That is the whole story, and the whole warning: **if your company is one capability, you are on a platform's shopping list, not its cap table.** Your most likely exit is not an IPO; it is an acquirer's M&A team pricing you as a feature.
-Both deals landed in a week thin on news by design — which is exactly when the shape of a market is easiest to see. Here's the slate, and the one lesson underneath it.
+**On December 23, two platforms each bought an AI capability instead of building it.** Palo Alto Networks agreed to acquire offensive-security startup Terra Security for a reported ~$550M, and coding-agent company Factory bought browser-automation startup Composite. When a capability is narrow enough to be one feature, a platform's fastest move is to *buy* the team doing it best — and in a dead holiday week, two of them did it in 48 hours.
+**The warning for founders, up front: if your company is one capability, you are on a platform's shopping list, not its cap table.** Your likeliest exit is not an IPO — it is an acquirer's M&A team pricing you as a feature. That can be a great outcome (Terra turned $38M into a reported half-billion in about two years) or a cheap one. The whole difference is knowing which game you're in before the offer arrives. Here's the slate, and the one lesson underneath it.
 
 ## 1. Palo Alto bought the security agent — a $38M startup for a reported half-billion
 
