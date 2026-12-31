@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2026-12-31T08:00Z (last 14 days)
+# Analytics brief — auto-exported 2026-12-31T08:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 372 views, 1 reads, 428 sessions, avg 11s
+- /stack/:tool — 371 views, 1 reads, 427 sessions, avg 11s
 - / — 81 views, 0 reads, 129 sessions, avg 6s
 - /compare/:pair — 73 views, 1 reads, 102 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
@@ -112,7 +112,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (225 of 451 phrases have NO post, 92h ago)
+## Uncovered search demand (225 of 451 phrases have NO post, 93h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -142,8 +142,8 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /build  — 205 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 187 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 109 crawler fetches
-- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 92 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 110 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 93 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
 - /tools  — 46 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 33 crawler fetches
