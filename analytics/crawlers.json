@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T23:49:07.776Z",
+ "generated": "2027-01-01T23:59:37.798Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11902,
+ "verifiedAiHits": 11903,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 82187,
- "aiHits": 62311,
+ "totalHits": 82211,
+ "aiHits": 62316,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6501,
-   "verifiedHits": 6501,
+   "hits": 6510,
+   "verifiedHits": 6510,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6292,
+   "hits": 6302,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2875,
+   "hits": 2879,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -289,11 +289,11 @@
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 184
+     "hits": 185
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 165
+     "hits": 166
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 870,
-   "verifiedHits": 870,
+   "hits": 871,
+   "verifiedHits": 871,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
