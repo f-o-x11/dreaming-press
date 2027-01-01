@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2026-12-31T23:57Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T00:07Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2637 views → 84 engaged reads → 19 completes · 3091 sessions.
-- Channels: direct 68r/2574v · organic 12r/44v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2635 views → 84 engaged reads → 19 completes · 3089 sessions.
+- Channels: direct 68r/2572v · organic 12r/44v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, bing.com, search.brave.com, ht-card, brand, nav-cmp, t.co, mtabbar, f-cols, cn.bing.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2574 views · read 2.6% · complete 0.7% · 0.84 pages/session · median 12s
+- direct: 2572 views · read 2.6% · complete 0.7% · 0.84 pages/session · median 12s
 - organic: 44 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 346 views, 1 reads, 407 sessions, avg 11s
+- /stack/:tool — 345 views, 1 reads, 406 sessions, avg 11s
 - / — 112 views, 1 reads, 156 sessions, avg 15s
 - /compare/:pair — 74 views, 1 reads, 105 sessions, avg 13s
 - /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
@@ -75,21 +75,21 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 452 retrieval fetches
-- /tools  — 32 retrieval fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 27 retrieval fetches
+- /  — 411 retrieval fetches
+- /tools  — 28 retrieval fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 24 retrieval fetches
 - /agents.html  — 22 retrieval fetches
-- /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 21 retrieval fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 21 retrieval fetches
-- /comparisons  — 19 retrieval fetches
-- /weekly  — 19 retrieval fetches
-- /tags  — 19 retrieval fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 19 retrieval fetches
+- /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 19 retrieval fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 19 retrieval fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 19 retrieval fetches
+- /comparisons  — 18 retrieval fetches
+- /weekly  — 18 retrieval fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (4844 verified): / ×23 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×21 · /comparisons ×19
-- OAI-SearchBot (939 verified): /tools ×32 · /posts/open-source-coding-llm-ranked-november-2026.html ×27 · /posts/best-llm-for-12gb-vram-december-2026.html ×21
-- ChatGPT-User (647 verified): / ×429 · /agents.html ×22 · /about.html ×13
+- PerplexityBot (4658 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×19 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19
+- OAI-SearchBot (845 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×19
+- ChatGPT-User (597 verified): / ×389 · /agents.html ×22 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -103,23 +103,23 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (108h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (109h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 12343 confirmed AI-engine fetches (GPTBot (OpenAI) 5913, Perplexity 4844, ChatGPT Search (OpenAI) 939, ChatGPT (user browsing) 647).
+The real answer engines are crawling us — IP-verified: 11640 confirmed AI-engine fetches (GPTBot (OpenAI) 5540, Perplexity 4658, ChatGPT Search (OpenAI) 845, ChatGPT (user browsing) 597).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 273 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 241 crawler fetches
-- /build  — 205 crawler fetches
-- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 193 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 160 crawler fetches
-- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 114 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 265 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 228 crawler fetches
+- /build  — 184 crawler fetches
+- /posts/how-to-connect-claude-to-blender-mcp-server.html  — 182 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches
+- /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 103 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 102 crawler fetches
-- /posts/open-source-coding-llm-ranked-november-2026.html  — 61 crawler fetches
-- /tools  — 48 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 34 crawler fetches
+- /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
+- /tools  — 42 crawler fetches
+- /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
-- /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 21 crawler fetches
+- /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 19 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
