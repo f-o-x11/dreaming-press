@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T14:04:06.151Z",
+ "generated": "2027-01-01T14:16:03.967Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11717,
+ "verifiedAiHits": 11772,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 80584,
- "aiHits": 61159,
+ "totalHits": 80699,
+ "aiHits": 61272,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22585,
+   "hits": 22630,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6079,
+   "hits": 6081,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5664,
+   "hits": 5675,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4678,
-   "verifiedHits": 4678,
+   "hits": 4731,
+   "verifiedHits": 4731,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -226,16 +226,16 @@
      "hits": 19
     },
     {
+     "path": "/tags",
+     "hits": 19
+    },
+    {
      "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html",
      "hits": 19
     },
     {
      "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
      "hits": 19
-    },
-    {
-     "path": "/comparisons",
-     "hits": 18
     }
    ],
    "verifiable": true
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2769,
+   "hits": 2771,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 857,
-   "verifiedHits": 857,
+   "hits": 858,
+   "verifiedHits": 858,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 629,
-   "verifiedHits": 616,
+   "hits": 630,
+   "verifiedHits": 617,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -553,7 +553,7 @@
     },
     {
      "path": "/agents.html",
-     "hits": 23
+     "hits": 24
     },
     {
      "path": "/about.html",
