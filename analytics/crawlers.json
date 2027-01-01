@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T02:21:37.639Z",
+ "generated": "2027-01-01T02:31:57.668Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11667,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 77982,
- "aiHits": 59057,
+ "totalHits": 77999,
+ "aiHits": 59073,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21848,
+   "hits": 21861,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6139,
-   "verifiedHits": 6139,
+   "hits": 6140,
+   "verifiedHits": 6140,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2690,
+   "hits": 2692,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1098,
+   "hits": 1099,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -399,7 +399,7 @@
      "hits": 16
     },
     {
-     "path": "/posts/the-tell-is-amazon.md",
+     "path": "/posts/vector-similarity-cosine-vs-dot-product-vs-euclidean.html",
      "hits": 4
     }
    ],
