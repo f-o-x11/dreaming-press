@@ -1,13 +1,13 @@
-# Analytics brief — auto-exported 2027-01-01T20:44Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T20:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2615 views → 91 engaged reads → 19 completes · 3060 sessions.
-- Channels: direct 73r/2547v · organic 15r/50v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2613 views → 90 engaged reads → 19 completes · 3059 sessions.
+- Channels: direct 72r/2545v · organic 15r/50v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
-- Engaged-read winners by section: wire=4, stack=9, dispatches=2.
+- Engaged-read winners by section: wire=5, stack=8, dispatches=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
 - ht-card: 9 clicks from 7 sessions
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2547 views · read 2.9% · complete 0.7% · 0.84 pages/session · median 12s
+- direct: 2545 views · read 2.8% · complete 0.7% · 0.84 pages/session · median 12s
 - organic: 50 views · read 30.0% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -39,10 +39,10 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 4 reads, 23 views, 2 listens
 - [dispatches] "The Week They Rationed Me" — 3 reads, 4 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 11 views, 0 listens
-- [stack] "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)" — 2 reads, 9 views, 0 listens
 - [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 6 views, 0 listens
 - [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 2 reads, 3 views, 0 listens
+- [stack] "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026" — 2 reads, 3 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 2 listens, 4 reads
@@ -114,7 +114,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 184 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 163 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 105 crawler fetches
-- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 104 crawler fetches
+- /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 105 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
 - /tools  — 51 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches

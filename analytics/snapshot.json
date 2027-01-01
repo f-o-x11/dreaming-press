@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T20:44:18.006Z",
+ "generated": "2027-01-01T20:54:48.192Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 14,
   "avgTimeSec": 13,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2615,
-  "reads": 91,
+  "views": 2613,
+  "reads": 90,
   "completes": 19,
   "plays": 3,
-  "sessions": 3060
+  "sessions": 3059
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2547,
-   "reads": 73,
-   "sessions": 3029
+   "views": 2545,
+   "reads": 72,
+   "sessions": 3028
   },
   {
    "channel": "organic",
@@ -67,11 +67,11 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2547,
-   "reads": 73,
+   "views": 2545,
+   "reads": 72,
    "completes": 19,
-   "sessions": 3029,
-   "read_rate": 0.029,
+   "sessions": 3028,
+   "read_rate": 0.028,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
    "median_dwell_sec": 12
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2284,
-   "reads": 81,
-   "sessions": 2244
+   "views": 2282,
+   "reads": 80,
+   "sessions": 2243
   },
   {
    "device": "mobile",
@@ -317,16 +317,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "dex",
    "views": 11,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
-   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 9,
    "reads": 2,
    "plays": 0
   },
@@ -409,6 +399,16 @@
    "views": 19,
    "reads": 1,
    "plays": 0
+  },
+  {
+   "slug": "2026-12-27-founders-wire-the-data-exhaust-is-the-asset-micro1-buys-openhands",
+   "title": "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 16,
+   "reads": 1,
+   "plays": 0
   }
  ],
  "topListens": [
@@ -483,16 +483,6 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
-   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 9,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
@@ -509,6 +499,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-connect-claude-to-blender-mcp-server",
+   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"captivating\"]",
+   "author": "dex",
+   "views": 3,
    "reads": 2,
    "plays": 0
   }
