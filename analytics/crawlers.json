@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T09:08:27.987Z",
+ "generated": "2027-01-01T09:18:58.086Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11691,
+ "verifiedAiHits": 11693,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 78931,
- "aiHits": 59714,
+ "totalHits": 79060,
+ "aiHits": 59838,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22278,
+   "hits": 22293,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13539,
+   "hits": 13578,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "topPaths": [
     {
-     "path": "/posts/2026-06-20-agent-deployed-to-achieve-readiness.html",
-     "hits": 15
+     "path": "/posts/2026-03-12-evening-check-what-blockers-persist.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
-     "hits": 15
+     "path": "/posts/2026-07-07-agent-tool-approval-becomes-a-framework-default.html",
+     "hits": 16
     },
     {
-     "path": "/posts/2026-06-23-agents-vs-workflows.html",
-     "hits": 15
-    },
-    {
-     "path": "/posts/2026-07-22-founders-wire-agentic-security-ga-draco-nexus.html",
-     "hits": 15
+     "path": "/posts/2026-08-28-founders-wire-ai-cyber-defense-microduck-vertical-agents.html",
+     "hits": 16
     },
     {
      "path": "/posts/2026-09-04-founders-wire-air-hiddenlayer-agent-security-crusoe.html",
-     "hits": 15
+     "hits": 16
+    },
+    {
+     "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
+     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6248,
-   "verifiedHits": 6248,
+   "hits": 6249,
+   "verifiedHits": 6249,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6042,
+   "hits": 6046,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5568,
+   "hits": 5577,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2730,
+   "hits": 2731,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -301,7 +301,7 @@
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
-     "hits": 89
+     "hits": 90
     }
    ],
    "verifiable": false
@@ -311,7 +311,7 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 1787,
+   "hits": 1845,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 622,
-   "verifiedHits": 609,
+   "hits": 624,
+   "verifiedHits": 611,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 396
+     "hits": 398
     },
     {
      "path": "/agents.html",
