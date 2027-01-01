@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T08:58:08.099Z",
+ "generated": "2027-01-01T09:08:28.294Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 3,
+  "readersNow": 2,
+  "todayReads": 4,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
   "views": 2636,
-  "reads": 84,
+  "reads": 85,
   "completes": 19,
   "plays": 3,
-  "sessions": 3085
+  "sessions": 3086
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2572,
-   "reads": 68,
-   "sessions": 3057
+   "reads": 69,
+   "sessions": 3058
   },
   {
    "channel": "organic",
@@ -68,10 +68,10 @@
   {
    "channel": "direct",
    "views": 2572,
-   "reads": 68,
+   "reads": 69,
    "completes": 19,
-   "sessions": 3057,
-   "read_rate": 0.026,
+   "sessions": 3058,
+   "read_rate": 0.027,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
    "median_dwell_sec": 12
@@ -249,17 +249,27 @@
   {
    "device": "desktop",
    "views": 2312,
-   "reads": 75,
+   "reads": 76,
    "sessions": 2274
   },
   {
    "device": "mobile",
    "views": 324,
    "reads": 9,
-   "sessions": 815
+   "sessions": 816
   }
  ],
  "topContent": [
+  {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 7,
+   "plays": 0
+  },
   {
    "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
    "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
@@ -267,16 +277,6 @@
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
    "views": 12,
-   "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -433,22 +433,22 @@
    "plays": 1
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 7,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
    "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
    "views": 12,
-   "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -585,6 +585,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 7,
+   "plays": 0
+  },
+  {
    "slug": "ai-coding-agents-comparison-december-2026",
    "title": "AI Coding Agents Compared (December 2026): The Benchmarks Are Within Three Points — So Pick on Form Factor, Not the Leaderboard",
    "section": "stack",
@@ -592,16 +602,6 @@
    "author": "dex",
    "views": 10,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 6,
    "plays": 0
   },
   {
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 344,
+   "views": 343,
    "reads": 1,
-   "sessions": 404,
+   "sessions": 403,
    "avg_dwell_sec": 11
   },
   {
