@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T16:29Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T16:40Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4739 verified): / ×23 · /stack.html ×19 · /tags ×19
-- OAI-SearchBot (858 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- OAI-SearchBot (859 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (618 verified): / ×400 · /agents.html ×24 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (125h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11781 confirmed AI-engine fetches (GPTBot (OpenAI) 5566, Perplexity 4739, ChatGPT Search (OpenAI) 858, ChatGPT (user browsing) 618).
+The real answer engines are crawling us — IP-verified: 11782 confirmed AI-engine fetches (GPTBot (OpenAI) 5566, Perplexity 4739, ChatGPT Search (OpenAI) 859, ChatGPT (user browsing) 618).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 270 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 234 crawler fetches
