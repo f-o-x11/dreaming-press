@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T23:38:37.882Z",
+ "generated": "2027-01-01T23:49:07.776Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11901,
+ "verifiedAiHits": 11902,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 82167,
- "aiHits": 62300,
+ "totalHits": 82187,
+ "aiHits": 62311,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23174,
+   "hits": 23178,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6288,
+   "hits": 6292,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5831,
+   "hits": 5835,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2874,
+   "hits": 2875,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -293,7 +293,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 164
+     "hits": 165
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1176,
+   "hits": 1177,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1064,
+   "hits": 1067,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 647,
-   "verifiedHits": 634,
+   "hits": 648,
+   "verifiedHits": 635,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 409
+     "hits": 410
     },
     {
      "path": "/agents.html",
@@ -575,14 +575,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 459,
-   "verifiedHits": 364,
+   "hits": 461,
+   "verifiedHits": 366,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 34
+     "hits": 35
     },
     {
      "path": "/posts/the-week-they-rationed-me.html",

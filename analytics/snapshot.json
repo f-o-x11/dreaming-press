@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-01T23:38:38.171Z",
+ "generated": "2027-01-01T23:49:08.079Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 15,
   "avgTimeSec": 12,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2605,
+  "views": 2604,
   "reads": 90,
   "completes": 19,
   "plays": 3,
-  "sessions": 3051
+  "sessions": 3049
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2536,
+   "views": 2534,
    "reads": 72,
-   "sessions": 3019
+   "sessions": 3016
   },
   {
    "channel": "organic",
-   "views": 51,
+   "views": 52,
    "reads": 15,
-   "sessions": 51
+   "sessions": 52
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2536,
+   "views": 2534,
    "reads": 72,
    "completes": 19,
-   "sessions": 3019,
+   "sessions": 3016,
    "read_rate": 0.028,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 51,
+   "views": 52,
    "reads": 15,
    "completes": 0,
-   "sessions": 51,
-   "read_rate": 0.294,
+   "sessions": 52,
+   "read_rate": 0.288,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2273,
+   "views": 2272,
    "reads": 80,
-   "sessions": 2237
+   "sessions": 2236
   },
   {
    "device": "mobile",
    "views": 333,
    "reads": 11,
-   "sessions": 819
+   "sessions": 818
   }
  ],
  "topContent": [
@@ -620,7 +620,7 @@
    "path": "/stack/:tool",
    "views": 334,
    "reads": 1,
-   "sessions": 394,
+   "sessions": 393,
    "avg_dwell_sec": 11
   },
   {
@@ -708,25 +708,25 @@
    "avg_dwell_sec": 6
   },
   {
+   "path": "/dashboard",
+   "views": 7,
+   "reads": 0,
+   "sessions": 7,
+   "avg_dwell_sec": 2
+  },
+  {
    "path": "/stack.html",
    "views": 7,
    "reads": 0,
    "sessions": 7,
    "avg_dwell_sec": null
-  },
-  {
-   "path": "/dashboard",
-   "views": 6,
-   "reads": 0,
-   "sessions": 6,
-   "avg_dwell_sec": 2
   }
  ],
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 25,
-   "sessions": 25
+   "hits": 26,
+   "sessions": 26
   },
   {
    "ref": "https://search.brave.com/",
