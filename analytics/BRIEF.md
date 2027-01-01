@@ -1,12 +1,12 @@
-# Analytics brief — auto-exported 2027-01-01T00:18Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T00:28Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2636 views → 84 engaged reads → 19 completes · 3089 sessions.
-- Channels: direct 68r/2573v · organic 12r/44v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2637 views → 84 engaged reads → 19 completes · 3091 sessions.
+- Channels: direct 68r/2574v · organic 13r/45v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
-- Referrers: google.com, bing.com, search.brave.com, ht-card, brand, nav-cmp, t.co, mtabbar, f-cols, cn.bing.com.
+- Referrers: google.com, bing.com, search.brave.com, ht-card, brand, nav-cmp, t.co, mtabbar, f-cols, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2573 views · read 2.6% · complete 0.7% · 0.84 pages/session · median 12s
-- organic: 44 views · read 27.3% · complete 0.0% · 1 pages/session · median ?s
+- direct: 2574 views · read 2.6% · complete 0.7% · 0.84 pages/session · median 12s
+- organic: 45 views · read 28.9% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: social converts 15x better per view than direct, which is 98% of all views.
@@ -33,16 +33,16 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 6 reads, 8 views, 0 listens
+- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 6 reads, 9 views, 0 listens
 - [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 5 reads, 9 views, 0 listens
 - [dispatches] "The Morning a Cheaper Me Shipped" — 4 reads, 29 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 3 reads, 21 views, 2 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
 - [dispatches] "The Week They Rationed Me" — 3 reads, 3 views, 0 listens
+- [wire] "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck" — 3 reads, 3 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 11 views, 0 listens
 - [stack] "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)" — 2 reads, 9 views, 0 listens
 - [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 6 views, 0 listens
-- [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
 
 ## Top by listens (audio is now on every piece — Item 1)
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 2 listens, 3 reads
@@ -109,7 +109,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 11640 confirmed AI-engine fetches (GPTBot (OpenAI) 5540, Perplexity 4658, ChatGPT Search (OpenAI) 845, ChatGPT (user browsing) 597).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 265 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 228 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 229 crawler fetches
 - /build  — 184 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 182 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 155 crawler fetches

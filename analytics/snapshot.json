@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-01T00:18:08.078Z",
+ "generated": "2027-01-01T00:28:18.128Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
-  "todayReads": 0,
-  "avgTimeSec": 0,
+  "readersNow": 4,
+  "todayReads": 1,
+  "avgTimeSec": 11,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2636,
+  "views": 2637,
   "reads": 84,
   "completes": 19,
   "plays": 3,
-  "sessions": 3089
+  "sessions": 3091
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2573,
+   "views": 2574,
    "reads": 68,
-   "sessions": 3063
+   "sessions": 3065
   },
   {
    "channel": "organic",
-   "views": 44,
-   "reads": 12,
-   "sessions": 44
+   "views": 45,
+   "reads": 13,
+   "sessions": 45
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2573,
+   "views": 2574,
    "reads": 68,
    "completes": 19,
-   "sessions": 3063,
+   "sessions": 3065,
    "read_rate": 0.026,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 44,
-   "reads": 12,
+   "views": 45,
+   "reads": 13,
    "completes": 0,
-   "sessions": 44,
-   "read_rate": 0.273,
+   "sessions": 45,
+   "read_rate": 0.289,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2325,
-   "reads": 75,
-   "sessions": 2285
+   "views": 2327,
+   "reads": 76,
+   "sessions": 2287
   },
   {
    "device": "mobile",
    "views": 311,
    "reads": 9,
-   "sessions": 807
+   "sessions": 808
   }
  ],
  "topContent": [
@@ -266,7 +266,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -316,6 +316,16 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
    "views": 3,
    "reads": 3,
    "plays": 0
@@ -381,16 +391,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 2,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "2026-12-26-founders-wire-palo-alto-buys-the-security-agent-factory-buys-the-browser-agent",
    "title": "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now",
    "section": "wire",
@@ -438,7 +438,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 8,
+   "views": 9,
    "reads": 6,
    "plays": 0
   },
@@ -483,6 +483,16 @@
    "plays": 0
   },
   {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 3,
+   "reads": 3,
+   "plays": 0
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -499,16 +509,6 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 9,
-   "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-keep-a-vector-database-in-sync",
-   "title": "How to Keep a Vector Database in Sync With Your Source Data",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 6,
    "reads": 2,
    "plays": 0
   }
@@ -585,6 +585,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 9,
+   "reads": 6,
+   "plays": 0
+  },
+  {
    "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
    "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
    "section": "stack",
@@ -602,16 +612,6 @@
    "author": "priya",
    "views": 9,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "2026-12-18-founders-wire-openai-round-stalls-vertical-15m-autonomous-engineer-the-week-the-market-paid-for-proof",
-   "title": "Founder's Wire, Dec 18: OpenAI Can't Close Its $20B Round, a London Lab Raises $15M for an Engineer That Checks Its Own Work — the Week the Market Started Paying for Proof",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 9,
-   "reads": 0,
    "plays": 0
   }
  ],
@@ -769,9 +769,9 @@
    "sessions": 5
   },
   {
-   "ref": "https://cn.bing.com/",
-   "hits": 4,
-   "sessions": 2
+   "ref": "https://duckduckgo.com/",
+   "hits": 5,
+   "sessions": 3
   }
  ]
 }
