@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T16:50:09.297Z",
+ "generated": "2027-01-01T17:00:10.462Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11785,
+ "verifiedAiHits": 11862,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 81183,
- "aiHits": 61656,
+ "totalHits": 81265,
+ "aiHits": 61734,
  "aiEngines": 12,
  "bots": [
   {
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6116,
+   "hits": 6118,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -179,8 +179,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5566,
-   "verifiedHits": 5566,
+   "hits": 5641,
+   "verifiedHits": 5641,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -201,7 +201,7 @@
      "hits": 2
     },
     {
-     "path": "/posts/china-ai-companion-law-doubao-qwen-agent-shutdown.html",
+     "path": "/posts/ai-coding-agents-compared-december-2026.html",
      "hits": 2
     }
    ],
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2888,
+   "hits": 2890,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2806,
+   "hits": 2807,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -297,7 +297,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 130
+     "hits": 131
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 859,
-   "verifiedHits": 859,
+   "hits": 861,
+   "verifiedHits": 861,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -499,7 +499,7 @@
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 15
+     "hits": 16
     }
    ],
    "verifiable": true
