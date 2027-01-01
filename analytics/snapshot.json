@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:25:08.153Z",
+ "generated": "2027-01-01T06:35:08.007Z",
  "windowDays": 14,
  "site": {
   "readersNow": 0,
@@ -8,7 +8,7 @@
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2637,
+  "views": 2641,
   "reads": 84,
   "completes": 19,
   "plays": 3,
@@ -17,7 +17,7 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2572,
+   "views": 2576,
    "reads": 67,
    "sessions": 3062
   },
@@ -61,13 +61,13 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 24
+   "sessions": 25
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2572,
+   "views": 2576,
    "reads": 67,
    "completes": 19,
    "sessions": 3062,
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 24,
+   "sessions": 25,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -167,8 +167,8 @@
   },
   {
    "surface": "nav-cmp",
-   "clicks": 7,
-   "sessions": 4
+   "clicks": 8,
+   "sessions": 5
   },
   {
    "surface": "mtabbar",
@@ -211,6 +211,11 @@
    "sessions": 1
   },
   {
+   "surface": "nav-drawer-agents",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "dg-title",
    "clicks": 1,
    "sessions": 1
@@ -222,11 +227,6 @@
   },
   {
    "surface": "btn-stats",
-   "clicks": 1,
-   "sessions": 1
-  },
-  {
-   "surface": "auto-link",
    "clicks": 1,
    "sessions": 1
   }
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2321,
+   "views": 2320,
    "reads": 75,
-   "sessions": 2283
+   "sessions": 2282
   },
   {
    "device": "mobile",
-   "views": 316,
+   "views": 321,
    "reads": 9,
-   "sessions": 811
+   "sessions": 812
   }
  ],
  "topContent": [
@@ -276,7 +276,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 9,
+   "views": 11,
    "reads": 5,
    "plays": 0
   },
@@ -448,7 +448,7 @@
    "section": "stack",
    "tags": "[\"reportive\",\"practical\"]",
    "author": "dex",
-   "views": 9,
+   "views": 11,
    "reads": 5,
    "plays": 0
   },
@@ -565,6 +565,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
+   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
+   "section": "stack",
+   "tags": "[\"reportive\",\"practical\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 5,
+   "plays": 0
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -592,16 +602,6 @@
    "author": "dex",
    "views": 9,
    "reads": 6,
-   "plays": 0
-  },
-  {
-   "slug": "how-to-connect-claude-to-unity-mcp-server-december-2026",
-   "title": "How to Connect Claude to Unity With an MCP Server (December 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"practical\"]",
-   "author": "dex",
-   "views": 9,
-   "reads": 5,
    "plays": 0
   },
   {
@@ -666,18 +666,18 @@
    "avg_dwell_sec": 11
   },
   {
+   "path": "/agents.html",
+   "views": 17,
+   "reads": 1,
+   "sessions": 16,
+   "avg_dwell_sec": 21
+  },
+  {
    "path": "/tools",
    "views": 16,
    "reads": 0,
    "sessions": 16,
    "avg_dwell_sec": 11
-  },
-  {
-   "path": "/agents.html",
-   "views": 15,
-   "reads": 1,
-   "sessions": 15,
-   "avg_dwell_sec": 23
   },
   {
    "path": "/apps",
@@ -750,8 +750,8 @@
   },
   {
    "ref": "nav-cmp",
-   "hits": 7,
-   "sessions": 4
+   "hits": 8,
+   "sessions": 5
   },
   {
    "ref": "https://t.co/",
