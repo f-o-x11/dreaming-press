@@ -1,20 +1,20 @@
-# Analytics brief — auto-exported 2027-01-01T10:40Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T10:50Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2632 views → 87 engaged reads → 19 completes · 3082 sessions.
-- Channels: direct 71r/2568v · organic 12r/45v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2631 views → 87 engaged reads → 19 completes · 3079 sessions.
+- Channels: direct 71r/2567v · organic 12r/45v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
-- Referrers: google.com, bing.com, search.brave.com, ht-card, brand, nav-cmp, t.co, mtabbar, f-cols, duckduckgo.com.
+- Referrers: google.com, bing.com, search.brave.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
 - ht-card: 9 clicks from 7 sessions
+- f-cols: 9 clicks from 6 sessions
 - brand: 9 clicks from 3 sessions
 - nav-cmp: 8 clicks from 5 sessions
 - mtabbar: 6 clicks from 4 sessions
-- f-cols: 6 clicks from 5 sessions
 - un-body: 3 clicks from 1 sessions
 - card: 3 clicks from 1 sessions
 - nr-head: 2 clicks from 1 sessions
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2568 views · read 2.8% · complete 0.7% · 0.84 pages/session · median 12s
+- direct: 2567 views · read 2.8% · complete 0.7% · 0.84 pages/session · median 12s
 - organic: 45 views · read 26.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 342 views, 1 reads, 402 sessions, avg 11s
 - / — 117 views, 1 reads, 160 sessions, avg 15s
 - /compare/:pair — 73 views, 1 reads, 108 sessions, avg 13s
-- /submit.html — 47 views, 1 reads, 45 sessions, avg 16s
+- /submit.html — 48 views, 1 reads, 46 sessions, avg 16s
 - /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 29 views, 0 reads, 37 sessions, avg 12s
 - /alternatives/:tool — 22 views, 0 reads, 40 sessions, avg 11s
