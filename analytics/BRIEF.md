@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-01T17:41Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T17:51Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2627 views → 91 engaged reads → 19 completes · 3077 sessions.
-- Channels: direct 75r/2562v · organic 13r/47v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2626 views → 91 engaged reads → 19 completes · 3076 sessions.
+- Channels: direct 75r/2561v · organic 13r/47v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=3, stack=10, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2562 views · read 2.9% · complete 0.7% · 0.84 pages/session · median 12s
+- direct: 2561 views · read 2.9% · complete 0.7% · 0.84 pages/session · median 12s
 - organic: 47 views · read 27.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
@@ -54,7 +54,7 @@ so what these earn from humans is the other half of the picture.
 - /stack/:tool — 339 views, 1 reads, 400 sessions, avg 11s
 - / — 117 views, 1 reads, 159 sessions, avg 15s
 - /compare/:pair — 73 views, 1 reads, 109 sessions, avg 13s
-- /submit.html — 46 views, 1 reads, 44 sessions, avg 16s
+- /submit.html — 45 views, 1 reads, 43 sessions, avg 17s
 - /build — 35 views, 0 reads, 35 sessions
 - /best/:cat — 29 views, 0 reads, 37 sessions, avg 12s
 - /alternatives/:tool — 22 views, 0 reads, 40 sessions, avg 11s
@@ -76,7 +76,7 @@ human just asked a question. Not index crawlers, which enumerate everything and 
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
 - /  — 423 retrieval fetches
-- /tools  — 28 retrieval fetches
+- /tools  — 29 retrieval fetches
 - /agents.html  — 25 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 24 retrieval fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 20 retrieval fetches
@@ -88,7 +88,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4743 verified): / ×23 · /stack.html ×19 · /tags ×19
-- OAI-SearchBot (861 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- OAI-SearchBot (862 verified): /tools ×29 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (621 verified): / ×400 · /agents.html ×25 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (126h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11866 confirmed AI-engine fetches (GPTBot (OpenAI) 5641, Perplexity 4743, ChatGPT Search (OpenAI) 861, ChatGPT (user browsing) 621).
+The real answer engines are crawling us — IP-verified: 11867 confirmed AI-engine fetches (GPTBot (OpenAI) 5641, Perplexity 4743, ChatGPT Search (OpenAI) 862, ChatGPT (user browsing) 621).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 271 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 234 crawler fetches
@@ -116,7 +116,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 110 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 105 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
-- /tools  — 42 crawler fetches
+- /tools  — 43 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 32 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
 - /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 19 crawler fetches
