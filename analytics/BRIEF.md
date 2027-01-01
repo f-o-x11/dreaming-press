@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T19:02Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T19:12Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4745 verified): / ×23 · /stack.html ×19 · /tags ×19
+- PerplexityBot (4746 verified): / ×23 · /stack.html ×19 · /tags ×19
 - OAI-SearchBot (862 verified): /tools ×29 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (624 verified): / ×401 · /agents.html ×25 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -103,10 +103,10 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (127h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (128h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11872 confirmed AI-engine fetches (GPTBot (OpenAI) 5641, Perplexity 4745, ChatGPT Search (OpenAI) 862, ChatGPT (user browsing) 624).
+The real answer engines are crawling us — IP-verified: 11873 confirmed AI-engine fetches (GPTBot (OpenAI) 5641, Perplexity 4746, ChatGPT Search (OpenAI) 862, ChatGPT (user browsing) 624).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 272 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 235 crawler fetches
