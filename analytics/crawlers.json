@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T14:57:22.373Z",
+ "generated": "2027-01-01T15:07:43.403Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11775,
+ "verifiedAiHits": 11780,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 80887,
- "aiHits": 61442,
+ "totalHits": 80939,
+ "aiHits": 61476,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22728,
+   "hits": 22753,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6355,
-   "verifiedHits": 6355,
+   "hits": 6363,
+   "verifiedHits": 6363,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6085,
+   "hits": 6091,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -212,8 +212,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4733,
-   "verifiedHits": 4733,
+   "hits": 4738,
+   "verifiedHits": 4738,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2777,
+   "hits": 2780,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1668,
+   "hits": 1670,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1137,
+   "hits": 1138,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 451,
-   "verifiedHits": 356,
+   "hits": 453,
+   "verifiedHits": 358,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -585,12 +585,12 @@
      "hits": 33
     },
     {
-     "path": "/about.html",
+     "path": "/posts/the-week-they-rationed-me.html",
      "hits": 4
     },
     {
-     "path": "/posts/the-week-they-rationed-me.html",
-     "hits": 3
+     "path": "/about.html",
+     "hits": 4
     },
     {
      "path": "/tools",
