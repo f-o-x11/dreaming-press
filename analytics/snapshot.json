@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-01T15:17:56.941Z",
+ "generated": "2027-01-01T15:28:06.856Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
-  "todayReads": 11,
+  "todayReads": 12,
   "avgTimeSec": 12,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2638,
+  "views": 2635,
   "reads": 91,
   "completes": 19,
   "plays": 3,
-  "sessions": 3086
+  "sessions": 3083
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2574,
+   "views": 2571,
    "reads": 75,
-   "sessions": 3058
+   "sessions": 3055
   },
   {
    "channel": "organic",
-   "views": 45,
-   "reads": 12,
-   "sessions": 45
+   "views": 46,
+   "reads": 13,
+   "sessions": 46
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2574,
+   "views": 2571,
    "reads": 75,
    "completes": 19,
-   "sessions": 3058,
+   "sessions": 3055,
    "read_rate": 0.029,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 45,
-   "reads": 12,
+   "views": 46,
+   "reads": 13,
    "completes": 0,
-   "sessions": 45,
-   "read_rate": 0.267,
+   "sessions": 46,
+   "read_rate": 0.283,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2306,
-   "reads": 82,
-   "sessions": 2265
+   "views": 2304,
+   "reads": 83,
+   "sessions": 2263
   },
   {
    "device": "mobile",
@@ -708,18 +708,18 @@
    "avg_dwell_sec": null
   },
   {
-   "path": "/dashboard",
-   "views": 7,
-   "reads": 0,
-   "sessions": 7,
-   "avg_dwell_sec": 2
-  },
-  {
    "path": "/subscribe",
    "views": 7,
    "reads": 1,
    "sessions": 7,
    "avg_dwell_sec": 6
+  },
+  {
+   "path": "/dashboard",
+   "views": 6,
+   "reads": 0,
+   "sessions": 6,
+   "avg_dwell_sec": 2
   }
  ],
  "referrers": [
@@ -729,13 +729,13 @@
    "sessions": 22
   },
   {
-   "ref": "https://www.bing.com/",
-   "hits": 12,
-   "sessions": 7
+   "ref": "https://search.brave.com/",
+   "hits": 13,
+   "sessions": 8
   },
   {
-   "ref": "https://search.brave.com/",
-   "hits": 11,
+   "ref": "https://www.bing.com/",
+   "hits": 12,
    "sessions": 7
   },
   {
