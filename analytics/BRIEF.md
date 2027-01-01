@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T06:15Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T06:25Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4662 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×19 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19
+- PerplexityBot (4663 verified): / ×22 · /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html ×19 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19
 - OAI-SearchBot (851 verified): /tools ×28 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×19
 - ChatGPT-User (606 verified): / ×393 · /agents.html ×22 · /about.html ×13
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (115h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11680 confirmed AI-engine fetches (GPTBot (OpenAI) 5561, Perplexity 4662, ChatGPT Search (OpenAI) 851, ChatGPT (user browsing) 606).
+The real answer engines are crawling us — IP-verified: 11681 confirmed AI-engine fetches (GPTBot (OpenAI) 5561, Perplexity 4663, ChatGPT Search (OpenAI) 851, ChatGPT (user browsing) 606).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 265 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 232 crawler fetches
