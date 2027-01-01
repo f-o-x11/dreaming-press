@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T02:31:57.668Z",
+ "generated": "2027-01-01T02:41:59.339Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11667,
+ "verifiedAiHits": 11669,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 77999,
- "aiHits": 59073,
+ "totalHits": 78062,
+ "aiHits": 59083,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21861,
+   "hits": 21867,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6140,
-   "verifiedHits": 6140,
+   "hits": 6143,
+   "verifiedHits": 6143,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -95,7 +95,7 @@
     },
     {
      "path": "/",
-     "hits": 45
+     "hits": 46
     },
     {
      "path": "/build",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2692,
+   "hits": 2693,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -344,11 +344,15 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1595,
+   "hits": 1644,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "topPaths": [
+    {
+     "path": "/compare/lancedb-vs-sqlite-vec",
+     "hits": 3
+    },
     {
      "path": "/posts/liquid-ai-lfm2-5-230m-on-device-agent-model.html",
      "hits": 3
@@ -364,10 +368,6 @@
     {
      "path": "/stack/northflank",
      "hits": 3
-    },
-    {
-     "path": "/posts/claude-code-removed-200-subagent-cap-what-governs-a-fleet.html",
-     "hits": 3
     }
    ],
    "verifiable": false
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1099,
+   "hits": 1100,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 996,
+   "hits": 997,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 848,
-   "verifiedHits": 848,
+   "hits": 849,
+   "verifiedHits": 849,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 613,
-   "verifiedHits": 600,
+   "hits": 614,
+   "verifiedHits": 601,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 389
+     "hits": 390
     },
     {
      "path": "/agents.html",
