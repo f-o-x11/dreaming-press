@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:42:08.385Z",
+ "generated": "2027-01-01T18:52:08.094Z",
  "windowDays": 14,
  "site": {
   "readersNow": 2,
@@ -8,18 +8,18 @@
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2623,
-  "reads": 93,
+  "views": 2619,
+  "reads": 91,
   "completes": 19,
   "plays": 3,
-  "sessions": 3073
+  "sessions": 3068
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2556,
-   "reads": 75,
-   "sessions": 3042
+   "views": 2552,
+   "reads": 73,
+   "sessions": 3037
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2556,
-   "reads": 75,
+   "views": 2552,
+   "reads": 73,
    "completes": 19,
-   "sessions": 3042,
+   "sessions": 3037,
    "read_rate": 0.029,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2290,
-   "reads": 83,
-   "sessions": 2251
+   "views": 2286,
+   "reads": 81,
+   "sessions": 2246
   },
   {
    "device": "mobile",
@@ -299,16 +299,6 @@
    "views": 23,
    "reads": 4,
    "plays": 2
-  },
-  {
-   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
-   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 3,
-   "plays": 0
   },
   {
    "slug": "the-week-they-rationed-me",
@@ -409,6 +399,16 @@
    "views": 2,
    "reads": 2,
    "plays": 0
+  },
+  {
+   "slug": "2026-12-26-founders-wire-palo-alto-buys-the-security-agent-factory-buys-the-browser-agent",
+   "title": "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 19,
+   "reads": 1,
+   "plays": 0
   }
  ],
  "topListens": [
@@ -463,16 +463,6 @@
    "plays": 0
   },
   {
-   "slug": "lancedb-vs-sqlite-vec-vs-duckdb",
-   "title": "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 5,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "the-week-they-rationed-me",
    "title": "The Week They Rationed Me",
    "section": "dispatches",
@@ -506,6 +496,16 @@
    "slug": "how-to-keep-a-vector-database-in-sync",
    "title": "How to Keep a Vector Database in Sync With Your Source Data",
    "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
+   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 338,
+   "views": 337,
    "reads": 1,
-   "sessions": 399,
+   "sessions": 398,
    "avg_dwell_sec": 11
   },
   {
