@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T19:12:19.366Z",
+ "generated": "2027-01-01T19:22:58.167Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 2,
   "todayReads": 14,
   "avgTimeSec": 12,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2619,
+  "views": 2618,
   "reads": 91,
   "completes": 19,
   "plays": 3,
-  "sessions": 3068
+  "sessions": 3067
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2552,
+   "views": 2551,
    "reads": 73,
-   "sessions": 3037
+   "sessions": 3036
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2552,
+   "views": 2551,
    "reads": 73,
    "completes": 19,
-   "sessions": 3037,
+   "sessions": 3036,
    "read_rate": 0.029,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2286,
+   "views": 2285,
    "reads": 81,
-   "sessions": 2246
+   "sessions": 2245
   },
   {
    "device": "mobile",
@@ -266,7 +266,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 9,
    "plays": 0
   },
@@ -438,7 +438,7 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 12,
+   "views": 13,
    "reads": 9,
    "plays": 0
   },
@@ -555,6 +555,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 13,
+   "reads": 9,
+   "plays": 0
+  },
+  {
    "slug": "qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026",
    "title": "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run",
    "section": "stack",
@@ -562,16 +572,6 @@
    "author": "dex",
    "views": 13,
    "reads": 0,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 12,
-   "reads": 9,
    "plays": 0
   },
   {
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 337,
+   "views": 336,
    "reads": 1,
-   "sessions": 398,
+   "sessions": 397,
    "avg_dwell_sec": 11
   },
   {
