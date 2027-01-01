@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T04:13:07.729Z",
+ "generated": "2027-01-01T04:23:13.701Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11676,
+ "verifiedAiHits": 11677,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 78269,
- "aiHits": 59229,
+ "totalHits": 78287,
+ "aiHits": 59242,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21979,
+   "hits": 21983,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6174,
-   "verifiedHits": 6174,
+   "hits": 6179,
+   "verifiedHits": 6179,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -95,7 +95,7 @@
     },
     {
      "path": "/",
-     "hits": 46
+     "hits": 47
     },
     {
      "path": "/build",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5467,
+   "hits": 5471,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2697,
+   "hits": 2699,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1102,
+   "hits": 1104,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 616,
-   "verifiedHits": 603,
+   "hits": 617,
+   "verifiedHits": 604,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 390
+     "hits": 391
     },
     {
      "path": "/agents.html",
