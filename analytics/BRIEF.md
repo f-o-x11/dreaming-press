@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T21:25Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T21:35Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (130h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11885 confirmed AI-engine fetches (GPTBot (OpenAI) 5643, Perplexity 4747, ChatGPT Search (OpenAI) 867, ChatGPT (user browsing) 628).
+The real answer engines are crawling us — IP-verified: 11886 confirmed AI-engine fetches (GPTBot (OpenAI) 5644, Perplexity 4747, ChatGPT Search (OpenAI) 867, ChatGPT (user browsing) 628).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 274 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 237 crawler fetches
