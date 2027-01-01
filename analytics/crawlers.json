@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T12:22:07.946Z",
+ "generated": "2027-01-01T12:32:37.863Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 11712,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 80269,
- "aiHits": 60917,
+ "totalHits": 80296,
+ "aiHits": 60936,
  "aiEngines": 12,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14203,
+   "hits": 14213,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6299,
-   "verifiedHits": 6299,
+   "hits": 6301,
+   "verifiedHits": 6301,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2881,
+   "hits": 2882,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1126,
+   "hits": 1127,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -388,7 +388,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 22
+     "hits": 23
     },
     {
      "path": "/tags/reportive",
@@ -410,7 +410,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1022,
+   "hits": 1024,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 441,
-   "verifiedHits": 349,
+   "hits": 444,
+   "verifiedHits": 352,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -585,11 +585,11 @@
      "hits": 32
     },
     {
-     "path": "/posts/the-week-they-rationed-me.html",
-     "hits": 3
+     "path": "/about.html",
+     "hits": 4
     },
     {
-     "path": "/about.html",
+     "path": "/posts/the-week-they-rationed-me.html",
      "hits": 3
     },
     {
@@ -597,7 +597,7 @@
      "hits": 2
     },
     {
-     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.html",
+     "path": "/posts/the-morning-a-cheaper-me-shipped.html",
      "hits": 2
     }
    ],
@@ -608,10 +608,10 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 174,
+   "hits": 182,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -630,7 +630,7 @@
      "hits": 4
     },
     {
-     "path": "/posts/ai-agent-security-jobs.html",
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
      "hits": 2
     }
    ],

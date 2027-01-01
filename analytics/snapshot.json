@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T12:22:08.239Z",
+ "generated": "2027-01-01T12:32:38.132Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 6,
-  "todayReads": 7,
+  "readersNow": 10,
+  "todayReads": 8,
   "avgTimeSec": 13,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2627,
-  "reads": 87,
+  "views": 2629,
+  "reads": 88,
   "completes": 18,
   "plays": 3,
-  "sessions": 3077
+  "sessions": 3079
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2563,
-   "reads": 71,
-   "sessions": 3049
+   "views": 2565,
+   "reads": 72,
+   "sessions": 3051
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2563,
-   "reads": 71,
+   "views": 2565,
+   "reads": 72,
    "completes": 18,
-   "sessions": 3049,
+   "sessions": 3051,
    "read_rate": 0.028,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2308,
-   "reads": 78,
-   "sessions": 2266
+   "views": 2310,
+   "reads": 79,
+   "sessions": 2268
   },
   {
    "device": "mobile",
@@ -286,7 +286,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 33,
+   "views": 35,
    "reads": 4,
    "plays": 0
   },
@@ -371,6 +371,16 @@
    "plays": 0
   },
   {
+   "slug": "temporal-vs-inngest-vs-restate-durable-agents",
+   "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "indexer",
+   "views": 3,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
@@ -397,16 +407,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 16,
-   "reads": 1,
-   "plays": 0
-  },
-  {
-   "slug": "2026-12-24-founders-wire-sap-buys-pigment-mistral-marks-its-own-homework-meta-voice-hits-two-cents",
-   "title": "The Founder's Briefing, Dec 24: The Incumbent Bought the AI-Native App, the Lab Graded Its Own Exam, and Voice Dropped to Two Cents",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 8,
    "reads": 1,
    "plays": 0
   }
@@ -458,7 +458,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 33,
+   "views": 35,
    "reads": 4,
    "plays": 0
   },
@@ -520,7 +520,7 @@
    "section": "dispatches",
    "tags": "[\"reflective\",\"opinionated\"]",
    "author": "rosalinda",
-   "views": 33,
+   "views": 35,
    "reads": 4,
    "plays": 0
   },
@@ -695,9 +695,9 @@
   },
   {
    "path": "/topics/:topic",
-   "views": 12,
+   "views": 13,
    "reads": 0,
-   "sessions": 10,
+   "sessions": 11,
    "avg_dwell_sec": 3
   },
   {
