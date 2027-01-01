@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2027-01-01T20:13Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T20:24Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2615 views → 91 engaged reads → 19 completes · 3062 sessions.
+- Funnel: 2615 views → 91 engaged reads → 19 completes · 3061 sessions.
 - Channels: direct 73r/2547v · organic 15r/50v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
@@ -108,7 +108,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 11881 confirmed AI-engine fetches (GPTBot (OpenAI) 5642, Perplexity 4747, ChatGPT Search (OpenAI) 865, ChatGPT (user browsing) 627).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 273 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 274 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 235 crawler fetches
 - /build  — 189 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 184 crawler fetches
