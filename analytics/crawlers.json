@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T01:09:57.688Z",
+ "generated": "2027-01-01T01:20:06.520Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11641,
+ "verifiedAiHits": 11645,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 77808,
- "aiHits": 58962,
+ "totalHits": 77851,
+ "aiHits": 58984,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21801,
+   "hits": 21810,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6114,
-   "verifiedHits": 6114,
+   "hits": 6116,
+   "verifiedHits": 6116,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5928,
+   "hits": 5944,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -124,7 +124,7 @@
     },
     {
      "path": "/comparisons",
-     "hits": 16
+     "hits": 17
     },
     {
      "path": "/authors/dex",
@@ -146,10 +146,10 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 5540,
-   "verifiedHits": 5540,
+   "hits": 5542,
+   "verifiedHits": 5542,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/build",
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5437,
+   "hits": 5445,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2811,
+   "hits": 2814,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2682,
+   "hits": 2683,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -476,10 +476,10 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 845,
-   "verifiedHits": 845,
+   "hits": 846,
+   "verifiedHits": 846,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/tools",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 611,
-   "verifiedHits": 598,
+   "hits": 612,
+   "verifiedHits": 599,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [

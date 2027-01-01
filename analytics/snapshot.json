@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T01:09:58.036Z",
+ "generated": "2027-01-01T01:20:06.853Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 3,
   "todayReads": 1,
-  "avgTimeSec": 11,
+  "avgTimeSec": 9,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2632,
-  "reads": 83,
+  "views": 2631,
+  "reads": 82,
   "completes": 19,
   "plays": 3,
-  "sessions": 3084
+  "sessions": 3085
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2569,
-   "reads": 67,
-   "sessions": 3058
+   "views": 2568,
+   "reads": 66,
+   "sessions": 3059
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2569,
-   "reads": 67,
+   "views": 2568,
+   "reads": 66,
    "completes": 19,
-   "sessions": 3058,
+   "sessions": 3059,
    "read_rate": 0.026,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2324,
-   "reads": 75,
+   "views": 2323,
+   "reads": 74,
    "sessions": 2283
   },
   {
    "device": "mobile",
    "views": 309,
    "reads": 9,
-   "sessions": 805
+   "sessions": 806
   }
  ],
  "topContent": [
@@ -321,16 +321,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -384,6 +374,16 @@
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "vllm-rust-frontend",
+   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 2,
@@ -483,16 +483,6 @@
    "plays": 0
   },
   {
-   "slug": "vllm-rust-frontend",
-   "title": "vLLM Rewrote Its Frontend in Rust — and the GPU Was Never the Bottleneck",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 3,
-   "plays": 0
-  },
-  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -509,6 +499,16 @@
    "tags": "[\"reportive\",\"howto\"]",
    "author": "priya",
    "views": 9,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 6,
    "reads": 2,
    "plays": 0
   }
@@ -627,7 +627,7 @@
    "path": "/",
    "views": 113,
    "reads": 1,
-   "sessions": 155,
+   "sessions": 156,
    "avg_dwell_sec": 15
   },
   {
