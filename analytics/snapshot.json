@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T10:19:58.152Z",
+ "generated": "2027-01-01T10:30:06.519Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 6,
-  "avgTimeSec": 14,
+  "avgTimeSec": 13,
   "postsThisWeek": 5
  },
  "funnel": {
@@ -17,15 +17,15 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2569,
+   "views": 2568,
    "reads": 71,
    "sessions": 3054
   },
   {
    "channel": "organic",
-   "views": 44,
+   "views": 45,
    "reads": 12,
-   "sessions": 44
+   "sessions": 45
   },
   {
    "channel": "referral",
@@ -67,7 +67,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2569,
+   "views": 2568,
    "reads": 71,
    "completes": 19,
    "sessions": 3054,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 44,
+   "views": 45,
    "reads": 12,
    "completes": 0,
-   "sessions": 44,
-   "read_rate": 0.273,
+   "sessions": 45,
+   "read_rate": 0.267,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -605,13 +605,13 @@
    "plays": 0
   },
   {
-   "slug": "open-source-llm-leaderboard-september-2026-run-locally",
-   "title": "The Open-Source LLM Leaderboard, September 2026: The Best Open-Weight Models to Run Locally (and Which You Can Actually Ship)",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
-   "tags": "[\"reportive\",\"howto\"]",
-   "author": "priya",
-   "views": 9,
-   "reads": 2,
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 10,
+   "reads": 0,
    "plays": 0
   }
  ],
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 21,
-   "sessions": 21
+   "hits": 22,
+   "sessions": 22
   },
   {
    "ref": "https://www.bing.com/",
