@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T14:30:43.530Z",
+ "generated": "2027-01-01T14:37:12.764Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
-  "todayReads": 10,
+  "readersNow": 7,
+  "todayReads": 11,
   "avgTimeSec": 12,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2632,
-  "reads": 90,
-  "completes": 18,
+  "views": 2635,
+  "reads": 91,
+  "completes": 19,
   "plays": 3,
-  "sessions": 3081
+  "sessions": 3084
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2568,
-   "reads": 74,
-   "sessions": 3053
+   "views": 2571,
+   "reads": 75,
+   "sessions": 3056
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2568,
-   "reads": 74,
-   "completes": 18,
-   "sessions": 3053,
+   "views": 2571,
+   "reads": 75,
+   "completes": 19,
+   "sessions": 3056,
    "read_rate": 0.029,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2306,
-   "reads": 81,
-   "sessions": 2265
+   "views": 2307,
+   "reads": 82,
+   "sessions": 2266
   },
   {
    "device": "mobile",
-   "views": 326,
+   "views": 328,
    "reads": 9,
-   "sessions": 820
+   "sessions": 822
   }
  ],
  "topContent": [
@@ -381,6 +381,16 @@
    "plays": 0
   },
   {
+   "slug": "how-to-generate-golden-test-set-rag-recall-mrr",
+   "title": "How to Generate a Golden Test Set and Measure Your RAG Retriever's Recall@k and MRR",
+   "section": "stack",
+   "tags": "[\"reportive\",\"howto\"]",
+   "author": "dex",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
    "slug": "open-source-agent-memory-libraries-mem0-zep-letta-cognee",
    "title": "Open-Source Agent Memory on GitHub: Mem0 vs Zep vs Letta vs Cognee",
    "section": "stack",
@@ -397,16 +407,6 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 19,
-   "reads": 1,
-   "plays": 0
-  },
-  {
-   "slug": "2026-12-27-founders-wire-the-data-exhaust-is-the-asset-micro1-buys-openhands",
-   "title": "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "wire-desk",
-   "views": 16,
    "reads": 1,
    "plays": 0
   }
