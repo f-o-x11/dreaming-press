@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T20:03Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T20:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -52,7 +52,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 336 views, 1 reads, 397 sessions, avg 11s
-- / — 117 views, 1 reads, 159 sessions, avg 15s
+- / — 116 views, 1 reads, 158 sessions, avg 15s
 - /compare/:pair — 73 views, 1 reads, 109 sessions, avg 13s
 - /submit.html — 45 views, 1 reads, 43 sessions, avg 17s
 - /build — 35 views, 0 reads, 35 sessions
@@ -75,7 +75,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 426 retrieval fetches
+- /  — 427 retrieval fetches
 - /tools  — 37 retrieval fetches
 - /agents.html  — 25 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 24 retrieval fetches
@@ -89,7 +89,7 @@ sample size dwarfs the engaged-read counts below.
 Per engine:
 - PerplexityBot (4747 verified): / ×23 · /stack.html ×19 · /tags ×19
 - OAI-SearchBot (865 verified): /tools ×29 · /posts/open-source-coding-llm-ranked-november-2026.html ×24 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
-- ChatGPT-User (626 verified): / ×403 · /agents.html ×25 · /about.html ×14
+- ChatGPT-User (627 verified): / ×404 · /agents.html ×25 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -103,16 +103,16 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (128h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (129h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 11880 confirmed AI-engine fetches (GPTBot (OpenAI) 5642, Perplexity 4747, ChatGPT Search (OpenAI) 865, ChatGPT (user browsing) 626).
+The real answer engines are crawling us — IP-verified: 11881 confirmed AI-engine fetches (GPTBot (OpenAI) 5642, Perplexity 4747, ChatGPT Search (OpenAI) 865, ChatGPT (user browsing) 627).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 273 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 235 crawler fetches
 - /build  — 189 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 184 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 161 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 163 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 105 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 104 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 58 crawler fetches
