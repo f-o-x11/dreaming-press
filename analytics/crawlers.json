@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T06:04:57.820Z",
+ "generated": "2027-01-01T06:15:06.572Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11679,
+ "verifiedAiHits": 11680,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 78491,
- "aiHits": 59381,
+ "totalHits": 78521,
+ "aiHits": 59409,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22069,
+   "hits": 22084,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6203,
-   "verifiedHits": 6203,
+   "hits": 6204,
+   "verifiedHits": 6204,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -179,7 +179,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5509,
+   "hits": 5517,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -278,7 +278,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2708,
+   "hits": 2712,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -344,7 +344,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1653,
+   "hits": 1654,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 618,
-   "verifiedHits": 605,
+   "hits": 619,
+   "verifiedHits": 606,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 392
+     "hits": 393
     },
     {
      "path": "/agents.html",
