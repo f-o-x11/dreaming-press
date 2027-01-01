@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-01T03:42Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T03:52Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
