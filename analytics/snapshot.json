@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-01T09:18:58.401Z",
+ "generated": "2027-01-01T09:29:08.432Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
-  "todayReads": 4,
+  "readersNow": 3,
+  "todayReads": 5,
   "avgTimeSec": 14,
   "postsThisWeek": 5
  },
  "funnel": {
-  "views": 2636,
-  "reads": 85,
+  "views": 2638,
+  "reads": 86,
   "completes": 19,
   "plays": 3,
-  "sessions": 3086
+  "sessions": 3089
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2572,
-   "reads": 69,
-   "sessions": 3058
+   "views": 2574,
+   "reads": 70,
+   "sessions": 3061
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2572,
-   "reads": 69,
+   "views": 2574,
+   "reads": 70,
    "completes": 19,
-   "sessions": 3058,
+   "sessions": 3061,
    "read_rate": 0.027,
    "complete_rate": 0.007,
    "pages_per_session": 0.84,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2312,
-   "reads": 76,
-   "sessions": 2274
+   "views": 2314,
+   "reads": 77,
+   "sessions": 2276
   },
   {
    "device": "mobile",
    "views": 324,
    "reads": 9,
-   "sessions": 816
+   "sessions": 817
   }
  ],
  "topContent": [
@@ -266,8 +266,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 7,
+   "views": 11,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -438,8 +438,8 @@
    "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
-   "reads": 7,
+   "views": 11,
+   "reads": 8,
    "plays": 0
   },
   {
@@ -575,6 +575,16 @@
    "plays": 0
   },
   {
+   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
+   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "dex",
+   "views": 11,
+   "reads": 8,
+   "plays": 0
+  },
+  {
    "slug": "real-time-voice-ai-cost-per-minute-december-2026",
    "title": "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute",
    "section": "stack",
@@ -582,16 +592,6 @@
    "author": "dex",
    "views": 11,
    "reads": 2,
-   "plays": 0
-  },
-  {
-   "slug": "siggraph-2026-agents-enter-art-pipeline-mcp-creative-tools",
-   "title": "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen",
-   "section": "wire",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "dex",
-   "views": 10,
-   "reads": 7,
    "plays": 0
   },
   {
