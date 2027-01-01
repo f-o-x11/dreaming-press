@@ -1,13 +1,13 @@
-# Analytics brief — auto-exported 2027-01-01T06:45Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-01T06:55Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2641 views → 84 engaged reads → 19 completes · 3089 sessions.
-- Channels: direct 67r/2576v · organic 13r/46v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2640 views → 84 engaged reads → 19 completes · 3089 sessions.
+- Channels: direct 68r/2576v · organic 12r/45v · referral 2r/8v · social 2r/5v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, bing.com, search.brave.com, ht-card, brand, nav-cmp, t.co, mtabbar, f-cols, duckduckgo.com.
-- Engaged-read winners by section: wire=5, stack=8, dispatches=2.
+- Engaged-read winners by section: stack=8, wire=5, dispatches=2.
 
 ## NEXT-CLICK SURFACES (what actually earns the second pageview)
 - ht-card: 9 clicks from 7 sessions
@@ -24,7 +24,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
 - direct: 2576 views · read 2.6% · complete 0.7% · 0.84 pages/session · median 12s
-- organic: 46 views · read 28.3% · complete 0.0% · 1 pages/session · median ?s
+- organic: 45 views · read 26.7% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 5 views · read 40.0% · complete 0.0% · 1 pages/session · median ?s
 INSIGHT: social converts 15x better per view than direct, which is 98% of all views.
@@ -33,8 +33,8 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
+- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 6 reads, 12 views, 0 listens
 - [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 6 reads, 9 views, 0 listens
-- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 5 reads, 11 views, 0 listens
 - [dispatches] "The Morning a Cheaper Me Shipped" — 4 reads, 29 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 4 reads, 23 views, 2 listens
 - [stack] "LanceDB vs sqlite-vec vs DuckDB: Embedded Vector Search for AI Agents in 2026" — 3 reads, 6 views, 0 listens
@@ -68,7 +68,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 19 views, 1 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 16 views, 1 reads
 - [stack] "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run" — 13 views, 0 reads
-- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 11 views, 5 reads
+- [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 12 views, 6 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
 These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page because a
