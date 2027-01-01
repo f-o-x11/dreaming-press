@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T12:52:50.308Z",
+ "generated": "2027-01-01T13:02:54.019Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11713,
+ "verifiedAiHits": 11715,
  "logsScanned": 30,
  "windowStart": "2026-12-18",
  "windowEnd": "2027-01-01",
- "totalHits": 80384,
- "aiHits": 61005,
+ "totalHits": 80394,
+ "aiHits": 61014,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22478,
+   "hits": 22482,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6310,
-   "verifiedHits": 6310,
+   "hits": 6311,
+   "verifiedHits": 6311,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -90,11 +90,11 @@
      "hits": 77
     },
     {
-     "path": "/",
-     "hits": 48
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 49
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "path": "/",
      "hits": 48
     },
     {
@@ -278,14 +278,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2756,
+   "hits": 2758,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 268
+     "hits": 269
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -377,7 +377,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1128,
+   "hits": 1129,
    "verifiedHits": 0,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 627,
-   "verifiedHits": 614,
+   "hits": 629,
+   "verifiedHits": 616,
    "firstSeen": "2026-12-18",
    "lastSeen": "2027-01-01",
    "topPaths": [
@@ -553,7 +553,7 @@
     },
     {
      "path": "/agents.html",
-     "hits": 22
+     "hits": 23
     },
     {
      "path": "/about.html",
