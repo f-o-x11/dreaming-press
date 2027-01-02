@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2027-01-02T11:18Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T11:33Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2581 views → 92 engaged reads → 19 completes · 3008 sessions.
+- Funnel: 2581 views → 92 engaged reads → 19 completes · 3009 sessions.
 - Channels: direct 73r/2503v · organic 14r/54v · referral 3r/9v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/4v · Kimi 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
@@ -105,7 +105,27 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (144h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+## Uncovered search demand (227 of 454 phrases have NO post, 0h ago)
+Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
+confirmed by BOTH engines are listed first — two independent indexes agreeing is the
+closest thing to a volume signal we get without a paid keyword tool.
+- "ai agent security summit"  [google+bing+ddg]
+- "ai coding agents comparison"  [google+bing+ddg]
+- "context engineering skill claude"  [google+bing+ddg]
+- "local llm reddit"  [google+bing+ddg]
+- "vibe coding meaning"  [google+bing+ddg]
+- "vibe coding meme"  [google+bing+ddg]
+- "vibe coding reddit"  [google+bing+ddg]
+- "agent memory skill"  [bing+ddg]
+- "ai agent framework latest news"  [bing+ddg]
+- "ai agent framework release update"  [bing+ddg]
+- "ai agent security incident breach 2026"  [bing+ddg]
+- "ai coding agent news august 2026"  [bing+ddg]
+- "ai coding agent news october 2026"  [bing+ddg]
+- "ai coding agent news september 2026"  [bing+ddg]
+ACTION: these are titles waiting to be written. Pick one that also matches a winning
+format above (comparison / how-to / news) and answer it literally — the phrase IS the
+search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6856 confirmed AI-engine fetches (Perplexity 4515, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 804, ChatGPT (user browsing) 626).

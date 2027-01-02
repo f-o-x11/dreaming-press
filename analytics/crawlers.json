@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T11:18:07.137Z",
+ "generated": "2027-01-02T11:33:02.752Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6856,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 74694,
- "aiHits": 55391,
+ "totalHits": 74756,
+ "aiHits": 55407,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21981,
+   "hits": 21985,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6238,
-   "verifiedHits": 6238,
+   "hits": 6248,
+   "verifiedHits": 6248,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -91,7 +91,7 @@
     },
     {
      "path": "/",
-     "hits": 53
+     "hits": 54
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5637,
+   "hits": 5646,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2870,
+   "hits": 2872,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -311,29 +311,29 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1621,
+   "hits": 1657,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
-     "path": "/compare/lancedb-vs-sqlite-vec",
-     "hits": 3
-    },
-    {
-     "path": "/posts/2026-08-30-founders-wire-fable-plateau-openai-hugging-face-report-open-weight-wave.html",
-     "hits": 3
-    },
-    {
-     "path": "/posts/liquid-ai-lfm2-5-230m-on-device-agent-model.html",
-     "hits": 3
-    },
-    {
      "path": "/alternatives/vonage",
+     "hits": 4
+    },
+    {
+     "path": "/compare/pydantic-ai-vs-langgraph",
+     "hits": 4
+    },
+    {
+     "path": "/stack/amp",
      "hits": 3
     },
     {
-     "path": "/alternatives/pica",
+     "path": "/alternatives/zep",
+     "hits": 3
+    },
+    {
+     "path": "/alternatives/morph-cloud",
      "hits": 3
     }
    ],
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1140,
+   "hits": 1141,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
