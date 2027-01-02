@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T14:00Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T14:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2567 views → 92 engaged reads → 19 completes · 2995 sessions.
-- Channels: direct 73r/2489v · organic 14r/54v · referral 3r/9v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2567 views → 92 engaged reads → 19 completes · 2994 sessions.
+- Channels: direct 73r/2490v · organic 14r/54v · referral 3r/8v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/4v · Kimi 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=6, stack=7, dispatches=2.
@@ -23,13 +23,13 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2489 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2490 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 54 views · read 25.9% · complete 0.0% · 1 pages/session · median ?s
-- referral: 9 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
+- referral: 8 views · read 37.5% · complete 0.0% · 1 pages/session · median ?s
 - social: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 0.6 pages/session · median 3s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: referral converts 11x better per view than direct, which is 97% of all views.
+INSIGHT: referral converts 13x better per view than direct, which is 97% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -42,7 +42,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [dispatches] "The Week They Rationed Me" — 4 reads, 5 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 11 views, 0 listens
 - [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
-- [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 5 views, 0 listens
+- [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 4 views, 0 listens
 - [wire] "Context Rot: Why a Bigger Context Window Doesn't Mean Better Recall" — 2 reads, 2 views, 0 listens
 - [stack] "How to Generate a Golden Test Set and Measure Your RAG Retriever's Recall@k and MRR" — 2 reads, 2 views, 0 listens
 
@@ -90,7 +90,7 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4739 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×21 · /stack.html ×19
-- OAI-SearchBot (810 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- OAI-SearchBot (811 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (634 verified): / ×397 · /agents.html ×27 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 454 phrases have NO post, 2h ago)
+## Uncovered search demand (227 of 454 phrases have NO post, 3h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -128,12 +128,12 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7094 confirmed AI-engine fetches (Perplexity 4739, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 810, ChatGPT (user browsing) 634).
+The real answer engines are crawling us — IP-verified: 7095 confirmed AI-engine fetches (Perplexity 4739, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 811, ChatGPT (user browsing) 634).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 263 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 239 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 174 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 164 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 165 crawler fetches
 - /build  — 161 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 106 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 98 crawler fetches
