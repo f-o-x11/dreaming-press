@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T07:01:08.167Z",
+ "generated": "2027-01-02T07:11:38.027Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6812,
+ "verifiedAiHits": 6822,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 73435,
- "aiHits": 54325,
+ "totalHits": 73456,
+ "aiHits": 54344,
  "aiEngines": 12,
  "bots": [
   {
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4494,
-   "verifiedHits": 4494,
+   "hits": 4502,
+   "verifiedHits": 4502,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2837,
+   "hits": 2838,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1608,
+   "hits": 1610,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -443,8 +443,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 909,
-   "verifiedHits": 909,
+   "hits": 910,
+   "verifiedHits": 910,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 625,
-   "verifiedHits": 607,
+   "hits": 626,
+   "verifiedHits": 608,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -561,7 +561,7 @@
     },
     {
      "path": "/tools",
-     "hits": 10
+     "hits": 11
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
@@ -608,10 +608,10 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 174,
+   "hits": 182,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -630,7 +630,7 @@
      "hits": 4
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "path": "/posts/2027-01-01-founders-wire-money-left-the-model-layer-faa-equity-rogo-37x-robbyant-robot-brain.html",
      "hits": 2
     }
    ],
