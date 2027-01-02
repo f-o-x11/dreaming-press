@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T12:09:37.982Z",
+ "generated": "2027-01-02T12:20:08.269Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7058,
+ "verifiedAiHits": 7059,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 75065,
- "aiHits": 55674,
+ "totalHits": 75117,
+ "aiHits": 55724,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22025,
+   "hits": 22042,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -47,11 +47,19 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13976,
+   "hits": 14001,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
+    {
+     "path": "/posts/2026-07-31-founders-wire-follow-the-compute-amd-anthropic.html",
+     "hits": 17
+    },
+    {
+     "path": "/posts/2026-08-18-founders-wire-github-outage-cursor-origin-higgsfield.html",
+     "hits": 17
+    },
     {
      "path": "/posts/2026-06-24-few-shot-vs-zero-shot-vs-chain-of-thought.html",
      "hits": 16
@@ -63,14 +71,6 @@
     {
      "path": "/posts/2026-06-23-best-open-source-rag-platforms.html",
      "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-21-chroma-vs-weaviate-vs-milvus.html",
-     "hits": 16
-    },
-    {
-     "path": "/posts/2026-06-23-agents-vs-workflows.html",
-     "hits": 16
     }
    ],
    "verifiable": false
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6260,
-   "verifiedHits": 6260,
+   "hits": 6261,
+   "verifiedHits": 6261,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6244,
+   "hits": 6245,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5652,
+   "hits": 5656,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,14 +212,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2884,
+   "hits": 2886,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 260
+     "hits": 261
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1142,
+   "hits": 1143,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 645,
-   "verifiedHits": 627,
+   "hits": 646,
+   "verifiedHits": 628,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 394
+     "hits": 395
     },
     {
      "path": "/agents.html",
