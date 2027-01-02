@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T10:16:08.060Z",
+ "generated": "2027-01-02T10:26:58.248Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6849,
+ "verifiedAiHits": 6850,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 74488,
- "aiHits": 55252,
+ "totalHits": 74513,
+ "aiHits": 55264,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21953,
+   "hits": 21957,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13899,
+   "hits": 13904,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6221,
-   "verifiedHits": 6221,
+   "hits": 6222,
+   "verifiedHits": 6222,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6209,
+   "hits": 6215,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,14 +212,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2861,
+   "hits": 2862,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 259
+     "hits": 260
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1618,
+   "hits": 1619,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1136,
+   "hits": 1137,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1024,
+   "hits": 1028,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 642,
-   "verifiedHits": 624,
+   "hits": 643,
+   "verifiedHits": 625,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 391
+     "hits": 392
     },
     {
      "path": "/agents.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 471,
-   "verifiedHits": 369,
+   "hits": 472,
+   "verifiedHits": 370,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -585,11 +585,11 @@
      "hits": 34
     },
     {
-     "path": "/about.html",
-     "hits": 6
+     "path": "/posts/the-week-they-rationed-me.html",
+     "hits": 7
     },
     {
-     "path": "/posts/the-week-they-rationed-me.html",
+     "path": "/about.html",
      "hits": 6
     },
     {
