@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T02:42:48.867Z",
+ "generated": "2027-01-02T02:52:58.217Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6594,
+ "verifiedAiHits": 6741,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72688,
- "aiHits": 53772,
+ "totalHits": 72842,
+ "aiHits": 53920,
  "aiEngines": 12,
  "bots": [
   {
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6117,
-   "verifiedHits": 6117,
+   "hits": 6120,
+   "verifiedHits": 6120,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6086,
+   "hits": 6088,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -179,18 +179,22 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4294,
-   "verifiedHits": 4294,
+   "hits": 4441,
+   "verifiedHits": 4441,
    "firstSeen": "2026-12-19",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 21
+     "hits": 22
     },
     {
      "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
-     "hits": 19
+     "hits": 20
+    },
+    {
+     "path": "/comparisons",
+     "hits": 17
     },
     {
      "path": "/stack.html",
@@ -198,10 +202,6 @@
     },
     {
      "path": "/tags",
-     "hits": 17
-    },
-    {
-     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html",
      "hits": 17
     }
    ],
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2808,
+   "hits": 2809,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1010,
+   "hits": 1011,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",

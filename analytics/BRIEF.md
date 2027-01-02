@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-02T02:42Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T02:52Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -75,19 +75,19 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 402 retrieval fetches
+- /  — 403 retrieval fetches
 - /tools  — 38 retrieval fetches
 - /agents.html  — 24 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 23 retrieval fetches
-- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 19 retrieval fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 retrieval fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 18 retrieval fetches
+- /comparisons  — 17 retrieval fetches
 - /stack.html  — 17 retrieval fetches
 - /tags  — 17 retrieval fetches
-- /posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html  — 17 retrieval fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (4294 verified): / ×21 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×19 · /stack.html ×17
+- PerplexityBot (4441 verified): / ×22 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×20 · /comparisons ×17
 - OAI-SearchBot (795 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×18
 - ChatGPT-User (597 verified): / ×381 · /agents.html ×24 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (135h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6594 confirmed AI-engine fetches (Perplexity 4294, GPTBot (OpenAI) 908, ChatGPT Search (OpenAI) 795, ChatGPT (user browsing) 597).
+The real answer engines are crawling us — IP-verified: 6741 confirmed AI-engine fetches (Perplexity 4441, GPTBot (OpenAI) 908, ChatGPT Search (OpenAI) 795, ChatGPT (user browsing) 597).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 258 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 231 crawler fetches
@@ -119,7 +119,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /tools  — 52 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 28 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
-- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 19 crawler fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
