@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-02T10:37:08.545Z",
+ "generated": "2027-01-02T10:47:16.723Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 4,
+  "readersNow": 5,
   "todayReads": 5,
-  "avgTimeSec": 69,
+  "avgTimeSec": 66,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2583,
+  "views": 2582,
   "reads": 92,
   "completes": 19,
   "plays": 3,
@@ -17,7 +17,7 @@
  "channels": [
   {
    "channel": "direct",
-   "views": 2504,
+   "views": 2503,
    "reads": 73,
    "sessions": 2969
   },
@@ -67,7 +67,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2504,
+   "views": 2503,
    "reads": 73,
    "completes": 19,
    "sessions": 2969,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2255,
+   "views": 2254,
    "reads": 80,
-   "sessions": 2222
+   "sessions": 2221
   },
   {
    "device": "mobile",
    "views": 328,
    "reads": 12,
-   "sessions": 790
+   "sessions": 791
   }
  ],
  "topContent": [
@@ -341,16 +341,6 @@
    "plays": 0
   },
   {
-   "slug": "temporal-vs-inngest-vs-restate-durable-agents",
-   "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
-   "section": "stack",
-   "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "indexer",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "context-rot-why-long-context-degrades",
    "title": "Context Rot: Why a Bigger Context Window Doesn't Mean Better Recall",
    "section": "wire",
@@ -376,6 +366,16 @@
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
+   "views": 2,
+   "reads": 2,
+   "plays": 0
+  },
+  {
+   "slug": "temporal-vs-inngest-vs-restate-durable-agents",
+   "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
+   "section": "stack",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "indexer",
    "views": 2,
    "reads": 2,
    "plays": 0
@@ -503,12 +503,12 @@
    "plays": 0
   },
   {
-   "slug": "temporal-vs-inngest-vs-restate-durable-agents",
-   "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
-   "section": "stack",
+   "slug": "context-rot-why-long-context-degrades",
+   "title": "Context Rot: Why a Bigger Context Window Doesn't Mean Better Recall",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
-   "author": "indexer",
-   "views": 3,
+   "author": "dex",
+   "views": 2,
    "reads": 2,
    "plays": 0
   }
@@ -634,7 +634,7 @@
    "path": "/compare/:pair",
    "views": 74,
    "reads": 1,
-   "sessions": 102,
+   "sessions": 103,
    "avg_dwell_sec": 13
   },
   {
