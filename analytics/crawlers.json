@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T23:59:37.798Z",
+ "generated": "2027-01-02T00:10:06.378Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 11903,
+ "verifiedAiHits": 6552,
  "logsScanned": 30,
- "windowStart": "2026-12-18",
- "windowEnd": "2027-01-01",
- "totalHits": 82211,
- "aiHits": 62316,
+ "windowStart": "2026-12-19",
+ "windowEnd": "2027-01-02",
+ "totalHits": 72248,
+ "aiHits": 53529,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,14 +14,14 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 23178,
+   "hits": 21478,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 31
+     "hits": 29
     },
     {
      "path": "/build",
@@ -29,7 +29,7 @@
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 18
+     "hits": 17
     },
     {
      "path": "/posts/2026-06-22-bentoml-vs-ray-serve-vs-kserve.html",
@@ -37,7 +37,7 @@
     },
     {
      "path": "/posts/best-llm-for-writing-2026.html",
-     "hits": 16
+     "hits": 14
     }
    ],
    "verifiable": false
@@ -47,30 +47,30 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14258,
+   "hits": 13234,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/posts/2026-03-12-evening-check-what-blockers-persist.html",
-     "hits": 16
+     "hits": 15
     },
     {
      "path": "/posts/2026-07-07-agent-tool-approval-becomes-a-framework-default.html",
-     "hits": 16
+     "hits": 15
     },
     {
      "path": "/posts/2026-08-28-founders-wire-ai-cyber-defense-microduck-vertical-agents.html",
-     "hits": 16
+     "hits": 15
     },
     {
      "path": "/posts/2026-09-04-founders-wire-air-hiddenlayer-agent-security-crusoe.html",
-     "hits": 16
+     "hits": 15
     },
     {
-     "path": "/posts/2026-09-25-founders-wire-amazon-agents-seller-central-anthropic-enzyme-safa.html",
-     "hits": 16
+     "path": "/posts/2026-06-27-advisory-to-exploit-window-self-hosted-ai-infrastructure.html",
+     "hits": 15
     }
    ],
    "verifiable": false
@@ -80,30 +80,30 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6510,
-   "verifiedHits": 6510,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "hits": 6070,
+   "verifiedHits": 6070,
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
-     "hits": 79
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 50
+     "hits": 72
     },
     {
      "path": "/",
-     "hits": 49
+     "hits": 48
+    },
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 48
     },
     {
      "path": "/build",
-     "hits": 40
+     "hits": 39
     },
     {
      "path": "/posts/gartner-ai-agent-spending-2026.html",
-     "hits": 32
+     "hits": 28
     }
    ],
    "verifiable": true
@@ -113,22 +113,22 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6302,
+   "hits": 5986,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/wire.html",
-     "hits": 20
+     "hits": 19
     },
     {
      "path": "/comparisons",
-     "hits": 17
+     "hits": 15
     },
     {
      "path": "/authors/dex",
-     "hits": 15
+     "hits": 14
     },
     {
      "path": "/tools",
@@ -146,108 +146,108 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5835,
+   "hits": 5471,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 20
+     "hits": 17
     },
     {
      "path": "/tags/reportive",
-     "hits": 17
+     "hits": 16
     },
     {
      "path": "/tags/opinionated",
      "hits": 14
     },
     {
-     "path": "/stack.html",
-     "hits": 10
+     "path": "/dashboard",
+     "hits": 9
     },
     {
-     "path": "/dashboard",
+     "path": "/stack.html",
      "hits": 9
     }
    ],
    "verifiable": false
   },
   {
-   "name": "GPTBot",
-   "label": "GPTBot (OpenAI)",
+   "name": "PerplexityBot",
+   "label": "Perplexity",
    "category": "ai",
-   "home": "https://openai.com/gptbot",
-   "hits": 5645,
-   "verifiedHits": 5645,
-   "firstSeen": "2026-12-18",
+   "home": "https://www.perplexity.ai/bot",
+   "hits": 4294,
+   "verifiedHits": 4294,
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
-     "path": "/build",
-     "hits": 41
+     "path": "/",
+     "hits": 21
     },
     {
-     "path": "/authors/soren",
-     "hits": 4
+     "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
+     "hits": 19
     },
     {
-     "path": "/posts/on-being-corrected.md",
-     "hits": 3
+     "path": "/stack.html",
+     "hits": 17
     },
     {
-     "path": "/posts/how-to-call-deepseek-v4-flash-responses-api-thinking-mode.md",
-     "hits": 2
+     "path": "/tags",
+     "hits": 17
     },
     {
-     "path": "/posts/ai-coding-agents-compared-december-2026.html",
-     "hits": 2
+     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html",
+     "hits": 17
     }
    ],
    "verifiable": true
   },
   {
-   "name": "PerplexityBot",
-   "label": "Perplexity",
+   "name": "Claude-User",
+   "label": "Claude (user browsing)",
    "category": "ai",
-   "home": "https://www.perplexity.ai/bot",
-   "hits": 4752,
-   "verifiedHits": 4752,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "home": "https://www.anthropic.com",
+   "hits": 2778,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
-     "path": "/",
-     "hits": 23
+     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
+     "hits": 256
     },
     {
-     "path": "/stack.html",
-     "hits": 19
+     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
+     "hits": 172
     },
     {
-     "path": "/tags",
-     "hits": 19
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 154
     },
     {
-     "path": "/posts/2026-12-16-founders-wire-nvidia-wont-ship-chips-its-allowed-to-cloudflare-reserves-86b-compute-gets-locked-up.html",
-     "hits": 19
+     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
+     "hits": 130
     },
     {
-     "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
-     "hits": 19
+     "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
+     "hits": 98
     }
    ],
-   "verifiable": true
+   "verifiable": false
   },
   {
    "name": "YisouSpider",
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2901,
+   "hits": 2708,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
@@ -259,49 +259,16 @@
      "hits": 4
     },
     {
-     "path": "/posts/claude-code-vs-code-setup-guide-september-2026.html",
-     "hits": 3
-    },
-    {
      "path": "/posts/prefix-caching-mamba-hybrid-models.html",
      "hits": 3
     },
     {
      "path": "/posts/how-to-connect-claude-to-a-postgres-database-mcp-server.html",
      "hits": 2
-    }
-   ],
-   "verifiable": false
-  },
-  {
-   "name": "Claude-User",
-   "label": "Claude (user browsing)",
-   "category": "ai",
-   "home": "https://www.anthropic.com",
-   "hits": 2879,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
-   "topPaths": [
-    {
-     "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 276
     },
     {
-     "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
-     "hits": 185
-    },
-    {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 166
-    },
-    {
-     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 134
-    },
-    {
-     "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
-     "hits": 98
+     "path": "/posts/claude-postgres-mcp-server-read-only-december-2026.html",
+     "hits": 2
     }
    ],
    "verifiable": false
@@ -311,14 +278,14 @@
    "label": "ClaudeBot (Anthropic)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2069,
+   "hits": 1927,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/build",
-     "hits": 46
+     "hits": 39
     },
     {
      "path": "/authors/priya",
@@ -333,8 +300,8 @@
      "hits": 6
     },
     {
-     "path": "/tags/opinionated",
-     "hits": 4
+     "path": "/posts/2026-06-23-prefill-vs-decode-llm-inference.html",
+     "hits": 3
     }
    ],
    "verifiable": false
@@ -344,9 +311,9 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1677,
+   "hits": 1590,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
@@ -354,11 +321,11 @@
      "hits": 3
     },
     {
-     "path": "/posts/liquid-ai-lfm2-5-230m-on-device-agent-model.html",
+     "path": "/posts/2026-08-30-founders-wire-fable-plateau-openai-hugging-face-report-open-weight-wave.html",
      "hits": 3
     },
     {
-     "path": "/posts/2026-08-30-founders-wire-fable-plateau-openai-hugging-face-report-open-weight-wave.html",
+     "path": "/posts/liquid-ai-lfm2-5-230m-on-device-agent-model.html",
      "hits": 3
     },
     {
@@ -366,7 +333,7 @@
      "hits": 3
     },
     {
-     "path": "/stack/northflank",
+     "path": "/alternatives/pica",
      "hits": 3
     }
    ],
@@ -377,14 +344,14 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1177,
+   "hits": 1104,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/wire.html",
-     "hits": 31
+     "hits": 28
     },
     {
      "path": "/tags/opinionated",
@@ -392,11 +359,11 @@
     },
     {
      "path": "/tags/reportive",
-     "hits": 19
+     "hits": 18
     },
     {
      "path": "/stack.html",
-     "hits": 19
+     "hits": 16
     },
     {
      "path": "/posts/vector-similarity-cosine-vs-dot-product-vs-euclidean.html",
@@ -410,11 +377,15 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1067,
+   "hits": 996,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
    "topPaths": [
+    {
+     "path": "/authors/dex",
+     "hits": 5
+    },
     {
      "path": "/",
      "hits": 5
@@ -424,11 +395,7 @@
      "hits": 4
     },
     {
-     "path": "/authors/dex",
-     "hits": 4
-    },
-    {
-     "path": "/posts/claude-cowork-vs-chatgpt-work-which-agent-does-your-work-2026.html",
+     "path": "/build",
      "hits": 3
     },
     {
@@ -443,9 +410,9 @@
    "label": "Sogou",
    "category": "search",
    "home": "https://www.sogou.com",
-   "hits": 977,
+   "hits": 928,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
@@ -454,52 +421,52 @@
     },
     {
      "path": "/",
-     "hits": 14
+     "hits": 13
     },
     {
      "path": "/dispatches.html",
      "hits": 6
     },
     {
-     "path": "/authors/priya",
+     "path": "/comparisons",
      "hits": 4
     },
     {
-     "path": "/apps",
+     "path": "/founders",
      "hits": 4
     }
    ],
    "verifiable": false
   },
   {
-   "name": "OAI-SearchBot",
-   "label": "ChatGPT Search (OpenAI)",
+   "name": "GPTBot",
+   "label": "GPTBot (OpenAI)",
    "category": "ai",
-   "home": "https://openai.com/searchbot",
-   "hits": 871,
-   "verifiedHits": 871,
-   "firstSeen": "2026-12-18",
+   "home": "https://openai.com/gptbot",
+   "hits": 870,
+   "verifiedHits": 870,
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
-     "path": "/tools",
-     "hits": 30
+     "path": "/build",
+     "hits": 19
     },
     {
-     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
-     "hits": 24
+     "path": "/authors/soren",
+     "hits": 4
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 20
+     "path": "/posts/how-to-call-deepseek-v4-flash-responses-api-thinking-mode.md",
+     "hits": 2
     },
     {
-     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 18
+     "path": "/posts/ai-coding-agents-compared-december-2026.html",
+     "hits": 2
     },
     {
-     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
-     "hits": 16
+     "path": "/posts/databricks-agent-memory-agent-bricks-explained.html",
+     "hits": 2
     }
    ],
    "verifiable": true
@@ -509,9 +476,9 @@
    "label": "DuckDuckGo AI",
    "category": "ai",
    "home": "https://duckduckgo.com/duckassistbot",
-   "hits": 822,
+   "hits": 799,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
@@ -538,22 +505,55 @@
    "verifiable": false
   },
   {
+   "name": "OAI-SearchBot",
+   "label": "ChatGPT Search (OpenAI)",
+   "category": "ai",
+   "home": "https://openai.com/searchbot",
+   "hits": 794,
+   "verifiedHits": 794,
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-01",
+   "topPaths": [
+    {
+     "path": "/tools",
+     "hits": 30
+    },
+    {
+     "path": "/posts/open-source-coding-llm-ranked-november-2026.html",
+     "hits": 23
+    },
+    {
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 18
+    },
+    {
+     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
+     "hits": 16
+    },
+    {
+     "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
+     "hits": 15
+    }
+   ],
+   "verifiable": true
+  },
+  {
    "name": "ChatGPT-User",
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 648,
-   "verifiedHits": 635,
-   "firstSeen": "2026-12-18",
+   "hits": 606,
+   "verifiedHits": 594,
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 410
+     "hits": 380
     },
     {
      "path": "/agents.html",
-     "hits": 25
+     "hits": 23
     },
     {
      "path": "/about.html",
@@ -575,14 +575,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 461,
-   "verifiedHits": 366,
-   "firstSeen": "2026-12-18",
+   "hits": 441,
+   "verifiedHits": 351,
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
      "path": "/",
-     "hits": 35
+     "hits": 32
     },
     {
      "path": "/posts/the-week-they-rationed-me.html",
@@ -608,9 +608,9 @@
    "label": "Mistral AI",
    "category": "ai",
    "home": "https://mistral.ai",
-   "hits": 182,
+   "hits": 174,
    "verifiedHits": 0,
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-01",
    "topPaths": [
     {
@@ -622,11 +622,11 @@
      "hits": 6
     },
     {
-     "path": "/posts/run-671b-moe-single-gpu-ktransformers-vs-llama-cpp.html",
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
      "hits": 4
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "path": "/posts/run-671b-moe-single-gpu-ktransformers-vs-llama-cpp.html",
      "hits": 4
     },
     {
