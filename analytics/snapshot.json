@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-02T10:05:46.444Z",
+ "generated": "2027-01-02T10:16:08.346Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 3,
+  "readersNow": 9,
   "todayReads": 4,
-  "avgTimeSec": 55,
+  "avgTimeSec": 43,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2568,
+  "views": 2576,
   "reads": 91,
   "completes": 19,
   "plays": 3,
-  "sessions": 2996
+  "sessions": 3001
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2491,
+   "views": 2497,
    "reads": 72,
-   "sessions": 2957
+   "sessions": 2962
   },
   {
    "channel": "organic",
@@ -41,15 +41,15 @@
   },
   {
    "channel": "ai",
-   "views": 2,
+   "views": 3,
    "reads": 0,
-   "sessions": 4
+   "sessions": 5
   },
   {
    "channel": "campaign:chatgpt.com",
-   "views": 2,
+   "views": 3,
    "reads": 0,
-   "sessions": 2
+   "sessions": 3
   },
   {
    "channel": "campaign:perplexity",
@@ -61,16 +61,16 @@
    "channel": "internal-nav",
    "views": 0,
    "reads": 0,
-   "sessions": 25
+   "sessions": 26
   }
  ],
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2491,
+   "views": 2497,
    "reads": 72,
    "completes": 19,
-   "sessions": 2957,
+   "sessions": 2962,
    "read_rate": 0.029,
    "complete_rate": 0.008,
    "pages_per_session": 0.84,
@@ -111,28 +111,28 @@
   },
   {
    "channel": "ai",
-   "views": 2,
+   "views": 3,
    "reads": 0,
    "completes": 0,
-   "sessions": 4,
+   "sessions": 5,
    "read_rate": 0,
    "complete_rate": 0,
-   "pages_per_session": 0.5,
+   "pages_per_session": 0.6,
    "median_dwell_sec": 3
   },
   {
-   "channel": "campaign:perplexity",
-   "views": 2,
+   "channel": "campaign:chatgpt.com",
+   "views": 3,
    "reads": 0,
    "completes": 0,
-   "sessions": 2,
+   "sessions": 3,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
-   "channel": "campaign:chatgpt.com",
+   "channel": "campaign:perplexity",
    "views": 2,
    "reads": 0,
    "completes": 0,
@@ -147,7 +147,7 @@
    "views": 0,
    "reads": 0,
    "completes": 0,
-   "sessions": 25,
+   "sessions": 26,
    "read_rate": 0,
    "complete_rate": 0,
    "pages_per_session": 0,
@@ -211,6 +211,11 @@
    "sessions": 1
   },
   {
+   "surface": "feature",
+   "clicks": 1,
+   "sessions": 1
+  },
+  {
    "surface": "dg-title",
    "clicks": 1,
    "sessions": 1
@@ -224,33 +229,28 @@
    "surface": "btn-stats",
    "clicks": 1,
    "sessions": 1
-  },
-  {
-   "surface": "article-byline",
-   "clicks": 1,
-   "sessions": 1
   }
  ],
  "assistants": [
+  {
+   "assistant": "ChatGPT",
+   "views": 4,
+   "reads": 0,
+   "sessions": 3
+  },
   {
    "assistant": "Kimi",
    "views": 2,
    "reads": 0,
    "sessions": 3
-  },
-  {
-   "assistant": "ChatGPT",
-   "views": 2,
-   "reads": 0,
-   "sessions": 2
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "views": 2240,
+   "views": 2248,
    "reads": 79,
-   "sessions": 2209
+   "sessions": 2214
   },
   {
    "device": "mobile",
@@ -625,9 +625,9 @@
   },
   {
    "path": "/",
-   "views": 119,
+   "views": 120,
    "reads": 1,
-   "sessions": 162,
+   "sessions": 163,
    "avg_dwell_sec": 15
   },
   {
@@ -639,9 +639,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 46,
+   "views": 47,
    "reads": 1,
-   "sessions": 44,
+   "sessions": 45,
    "avg_dwell_sec": 17
   },
   {
@@ -667,10 +667,10 @@
   },
   {
    "path": "/tools",
-   "views": 16,
+   "views": 17,
    "reads": 0,
-   "sessions": 16,
-   "avg_dwell_sec": 11
+   "sessions": 17,
+   "avg_dwell_sec": 13
   },
   {
    "path": "/apps",
