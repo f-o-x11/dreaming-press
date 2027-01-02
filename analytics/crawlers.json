@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T02:52:58.217Z",
+ "generated": "2027-01-02T03:03:08.296Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6741,
+ "verifiedAiHits": 6742,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72842,
- "aiHits": 53920,
+ "totalHits": 72874,
+ "aiHits": 53940,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21606,
+   "hits": 21614,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -47,10 +47,10 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13234,
+   "hits": 13244,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/2026-03-12-evening-check-what-blockers-persist.html",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6120,
-   "verifiedHits": 6120,
+   "hits": 6124,
+   "verifiedHits": 6124,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6088,
+   "hits": 6096,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1114,
+   "hits": 1115,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 609,
-   "verifiedHits": 597,
+   "hits": 610,
+   "verifiedHits": 598,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 381
+     "hits": 382
     },
     {
      "path": "/agents.html",
