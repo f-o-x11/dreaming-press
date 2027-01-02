@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-02T05:58:48.117Z",
+ "generated": "2027-01-02T06:08:58.281Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 1,
+  "readersNow": 3,
   "todayReads": 1,
   "avgTimeSec": 9,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2578,
-  "reads": 90,
+  "views": 2579,
+  "reads": 89,
   "completes": 19,
   "plays": 3,
-  "sessions": 3011
+  "sessions": 3012
  },
  "channels": [
   {
    "channel": "direct",
    "views": 2506,
-   "reads": 72,
+   "reads": 71,
    "sessions": 2977
   },
   {
    "channel": "organic",
-   "views": 52,
+   "views": 53,
    "reads": 14,
-   "sessions": 52
+   "sessions": 53
   },
   {
    "channel": "referral",
@@ -68,21 +68,21 @@
   {
    "channel": "direct",
    "views": 2506,
-   "reads": 72,
+   "reads": 71,
    "completes": 19,
    "sessions": 2977,
-   "read_rate": 0.029,
+   "read_rate": 0.028,
    "complete_rate": 0.008,
    "pages_per_session": 0.84,
    "median_dwell_sec": 12
   },
   {
    "channel": "organic",
-   "views": 52,
+   "views": 53,
    "reads": 14,
    "completes": 0,
-   "sessions": 52,
-   "read_rate": 0.269,
+   "sessions": 53,
+   "read_rate": 0.264,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2246,
-   "reads": 79,
-   "sessions": 2213
+   "views": 2247,
+   "reads": 78,
+   "sessions": 2214
   },
   {
    "device": "mobile",
@@ -341,16 +341,6 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
-   "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
-   "views": 3,
-   "reads": 2,
-   "plays": 0
-  },
-  {
    "slug": "temporal-vs-inngest-vs-restate-durable-agents",
    "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
    "section": "stack",
@@ -407,6 +397,16 @@
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "wire-desk",
    "views": 16,
+   "reads": 1,
+   "plays": 0
+  },
+  {
+   "slug": "2026-12-24-founders-wire-sap-buys-pigment-mistral-marks-its-own-homework-meta-voice-hits-two-cents",
+   "title": "The Founder's Briefing, Dec 24: The Incumbent Bought the AI-Native App, the Lab Graded Its Own Exam, and Voice Dropped to Two Cents",
+   "section": "wire",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "wire-desk",
+   "views": 8,
    "reads": 1,
    "plays": 0
   }
@@ -503,11 +503,11 @@
    "plays": 0
   },
   {
-   "slug": "how-to-connect-claude-to-blender-mcp-server",
-   "title": "How to Connect Claude to Blender with an MCP Server (November 2026)",
+   "slug": "temporal-vs-inngest-vs-restate-durable-agents",
+   "title": "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026",
    "section": "stack",
-   "tags": "[\"reportive\",\"captivating\"]",
-   "author": "dex",
+   "tags": "[\"reportive\",\"opinionated\"]",
+   "author": "indexer",
    "views": 3,
    "reads": 2,
    "plays": 0
@@ -666,18 +666,18 @@
    "avg_dwell_sec": 11
   },
   {
+   "path": "/tools",
+   "views": 16,
+   "reads": 0,
+   "sessions": 16,
+   "avg_dwell_sec": 11
+  },
+  {
    "path": "/apps",
    "views": 15,
    "reads": 0,
    "sessions": 13,
    "avg_dwell_sec": 10
-  },
-  {
-   "path": "/tools",
-   "views": 15,
-   "reads": 0,
-   "sessions": 15,
-   "avg_dwell_sec": 11
   },
   {
    "path": "/agents.html",
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 27,
-   "sessions": 27
+   "hits": 28,
+   "sessions": 28
   },
   {
    "ref": "https://search.brave.com/",
