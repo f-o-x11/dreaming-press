@@ -1,9 +1,9 @@
-# Analytics brief — auto-exported 2027-01-02T12:20Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T12:30Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2576 views → 92 engaged reads → 19 completes · 3006 sessions.
+- Funnel: 2576 views → 92 engaged reads → 19 completes · 3005 sessions.
 - Channels: direct 73r/2498v · organic 14r/54v · referral 3r/9v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/4v · Kimi 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
@@ -35,7 +35,7 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 11 reads, 15 views, 0 listens
+- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 11 reads, 16 views, 0 listens
 - [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 5 reads, 11 views, 0 listens
 - [dispatches] "The Morning a Cheaper Me Shipped" — 4 reads, 47 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 4 reads, 22 views, 2 listens
@@ -68,8 +68,8 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [dispatches] "The Morning a Cheaper Me Shipped" — 47 views, 4 reads
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 22 views, 4 reads
 - [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 19 views, 1 reads
+- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 16 views, 11 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 16 views, 1 reads
-- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 15 views, 11 reads
 - [stack] "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run" — 13 views, 0 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
@@ -77,7 +77,7 @@ These are IP-verified fetches by RETRIEVAL bots — the ones that fetch a page b
 human just asked a question. Not index crawlers, which enumerate everything and mean
 nothing. This is the closest thing to a live query log this publication gets, and its
 sample size dwarfs the engaged-read counts below.
-- /  — 418 retrieval fetches
+- /  — 419 retrieval fetches
 - /tools  — 41 retrieval fetches
 - /agents.html  — 27 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 23 retrieval fetches
@@ -90,8 +90,8 @@ sample size dwarfs the engaged-read counts below.
 
 Per engine:
 - PerplexityBot (4716 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×20 · /stack.html ×19
-- OAI-SearchBot (804 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-24gb-vram-december-2026.html ×18
-- ChatGPT-User (628 verified): / ×395 · /agents.html ×27 · /about.html ×17
+- OAI-SearchBot (806 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-24gb-vram-december-2026.html ×18
+- ChatGPT-User (629 verified): / ×396 · /agents.html ×27 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
 precedes a human click is proven demand; a page with 4 engaged reads is not yet evidence.
@@ -128,10 +128,10 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7059 confirmed AI-engine fetches (Perplexity 4716, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 804, ChatGPT (user browsing) 628).
+The real answer engines are crawling us — IP-verified: 7062 confirmed AI-engine fetches (Perplexity 4716, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 806, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 261 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 235 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 236 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 173 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 163 crawler fetches
 - /build  — 160 crawler fetches
