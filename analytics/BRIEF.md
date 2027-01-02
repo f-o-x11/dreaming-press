@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T04:16Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T04:26Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2584 views → 90 engaged reads → 19 completes · 3022 sessions.
-- Channels: direct 72r/2513v · organic 14r/51v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2583 views → 90 engaged reads → 19 completes · 3021 sessions.
+- Channels: direct 72r/2512v · organic 14r/51v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2513 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2512 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 51 views · read 27.5% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
