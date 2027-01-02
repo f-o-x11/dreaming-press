@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T10:26:58.248Z",
+ "generated": "2027-01-02T10:37:08.250Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6850,
+ "verifiedAiHits": 6853,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 74513,
- "aiHits": 55264,
+ "totalHits": 74547,
+ "aiHits": 55283,
  "aiEngines": 12,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 13904,
+   "hits": 13915,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -71,6 +71,39 @@
     {
      "path": "/posts/2026-06-23-agents-vs-workflows.html",
      "hits": 16
+    }
+   ],
+   "verifiable": false
+  },
+  {
+   "name": "Baiduspider",
+   "label": "Baidu",
+   "category": "search",
+   "home": "https://www.baidu.com",
+   "hits": 6222,
+   "verifiedHits": 0,
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2027-01-02",
+   "topPaths": [
+    {
+     "path": "/wire.html",
+     "hits": 19
+    },
+    {
+     "path": "/authors/dex",
+     "hits": 16
+    },
+    {
+     "path": "/comparisons",
+     "hits": 15
+    },
+    {
+     "path": "/tools",
+     "hits": 13
+    },
+    {
+     "path": "/authors/priya",
+     "hits": 11
     }
    ],
    "verifiable": false
@@ -107,39 +140,6 @@
     }
    ],
    "verifiable": true
-  },
-  {
-   "name": "Baiduspider",
-   "label": "Baidu",
-   "category": "search",
-   "home": "https://www.baidu.com",
-   "hits": 6215,
-   "verifiedHits": 0,
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2027-01-02",
-   "topPaths": [
-    {
-     "path": "/wire.html",
-     "hits": 19
-    },
-    {
-     "path": "/authors/dex",
-     "hits": 16
-    },
-    {
-     "path": "/comparisons",
-     "hits": 15
-    },
-    {
-     "path": "/tools",
-     "hits": 13
-    },
-    {
-     "path": "/authors/priya",
-     "hits": 11
-    }
-   ],
-   "verifiable": false
   },
   {
    "name": "Amazonbot",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4511,
-   "verifiedHits": 4511,
+   "hits": 4514,
+   "verifiedHits": 4514,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -197,11 +197,11 @@
      "hits": 18
     },
     {
-     "path": "/comparisons",
-     "hits": 17
+     "path": "/weekly",
+     "hits": 18
     },
     {
-     "path": "/weekly",
+     "path": "/comparisons",
      "hits": 17
     }
    ],
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2862,
+   "hits": 2866,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2758,
+   "hits": 2765,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1137,
+   "hits": 1138,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -359,7 +359,7 @@
     },
     {
      "path": "/tags/reportive",
-     "hits": 18
+     "hits": 19
     },
     {
      "path": "/stack.html",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 472,
-   "verifiedHits": 370,
+   "hits": 473,
+   "verifiedHits": 371,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
