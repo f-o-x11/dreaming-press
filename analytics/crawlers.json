@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T03:54:57.952Z",
+ "generated": "2027-01-02T04:05:08.048Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6745,
+ "verifiedAiHits": 6786,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72988,
- "aiHits": 54018,
+ "totalHits": 73046,
+ "aiHits": 54066,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21666,
+   "hits": 21671,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6140,
-   "verifiedHits": 6140,
+   "hits": 6144,
+   "verifiedHits": 6144,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -91,7 +91,7 @@
     },
     {
      "path": "/",
-     "hits": 49
+     "hits": 50
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4441,
-   "verifiedHits": 4441,
+   "hits": 4482,
+   "verifiedHits": 4482,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -193,15 +193,15 @@
      "hits": 20
     },
     {
+     "path": "/stack.html",
+     "hits": 18
+    },
+    {
      "path": "/comparisons",
      "hits": 17
     },
     {
-     "path": "/stack.html",
-     "hits": 17
-    },
-    {
-     "path": "/tags",
+     "path": "/weekly",
      "hits": 17
     }
    ],
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2814,
+   "hits": 2815,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1012,
+   "hits": 1013,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -542,7 +542,7 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 612,
+   "hits": 613,
    "verifiedHits": 600,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -575,14 +575,14 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 447,
+   "hits": 452,
    "verifiedHits": 355,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 32
+     "hits": 33
     },
     {
      "path": "/about.html",
