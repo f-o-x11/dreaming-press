@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T16:44Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T16:54Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2599 views → 92 engaged reads → 19 completes · 3025 sessions.
-- Channels: direct 73r/2521v · organic 14r/55v · referral 3r/8v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2598 views → 92 engaged reads → 19 completes · 3023 sessions.
+- Channels: direct 73r/2522v · organic 14r/54v · referral 3r/7v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/4v · Kimi 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=6, stack=7, dispatches=2.
@@ -23,13 +23,13 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2521 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
-- organic: 55 views · read 25.5% · complete 0.0% · 1 pages/session · median ?s
-- referral: 8 views · read 37.5% · complete 0.0% · 1 pages/session · median ?s
+- direct: 2522 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- organic: 54 views · read 25.9% · complete 0.0% · 1 pages/session · median ?s
+- referral: 7 views · read 42.9% · complete 0.0% · 1 pages/session · median ?s
 - social: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 0.6 pages/session · median 3s
 - campaign:chatgpt.com: 3 views · read 0.0% · complete 0.0% · 1 pages/session · median ?s
-INSIGHT: referral converts 13x better per view than direct, which is 97% of all views.
+INSIGHT: referral converts 15x better per view than direct, which is 97% of all views.
 One visitor from referral is worth many from direct. Commission for the channels that read.
 NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece, anywhere.
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
@@ -54,12 +54,12 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
 - /stack/:tool — 328 views, 1 reads, 383 sessions, avg 11s
-- / — 120 views, 1 reads, 164 sessions, avg 15s
-- /compare/:pair — 79 views, 1 reads, 107 sessions, avg 13s
+- / — 121 views, 1 reads, 165 sessions, avg 15s
+- /compare/:pair — 79 views, 1 reads, 106 sessions, avg 13s
 - /submit.html — 47 views, 1 reads, 45 sessions, avg 17s
 - /build — 32 views, 0 reads, 32 sessions
 - /best/:cat — 29 views, 0 reads, 35 sessions, avg 11s
-- /alternatives/:tool — 22 views, 0 reads, 40 sessions, avg 11s
+- /alternatives/:tool — 20 views, 0 reads, 38 sessions, avg 11s
 - /tools — 17 views, 0 reads, 17 sessions, avg 13s
 ACTION: a hub out-earning articles per view is a signal to build MORE tools and
 fewer posts; the reverse means the tools need entry points, not more surface.
@@ -89,8 +89,8 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4772 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×21 · /stack.html ×19
-- OAI-SearchBot (813 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
+- PerplexityBot (4773 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×21 · /stack.html ×19
+- OAI-SearchBot (815 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×20
 - ChatGPT-User (643 verified): / ×403 · /agents.html ×27 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
 adjacent comparison, a deeper version. A page pulled hundreds of times by the bot that
@@ -128,7 +128,7 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7139 confirmed AI-engine fetches (Perplexity 4772, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 813, ChatGPT (user browsing) 643).
+The real answer engines are crawling us — IP-verified: 7156 confirmed AI-engine fetches (Perplexity 4773, GPTBot (OpenAI) 925, ChatGPT Search (OpenAI) 815, ChatGPT (user browsing) 643).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 263 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 242 crawler fetches

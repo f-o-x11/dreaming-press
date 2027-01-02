@@ -1,37 +1,37 @@
 {
- "generated": "2027-01-02T16:44:19.915Z",
+ "generated": "2027-01-02T16:54:58.583Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 2,
+  "readersNow": 1,
   "todayReads": 5,
   "avgTimeSec": 40,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2599,
+  "views": 2598,
   "reads": 92,
   "completes": 19,
   "plays": 3,
-  "sessions": 3025
+  "sessions": 3023
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2521,
+   "views": 2522,
    "reads": 73,
    "sessions": 2986
   },
   {
    "channel": "organic",
-   "views": 55,
+   "views": 54,
    "reads": 14,
-   "sessions": 55
+   "sessions": 54
   },
   {
    "channel": "referral",
-   "views": 8,
+   "views": 7,
    "reads": 3,
-   "sessions": 8
+   "sessions": 7
   },
   {
    "channel": "social",
@@ -67,7 +67,7 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2521,
+   "views": 2522,
    "reads": 73,
    "completes": 19,
    "sessions": 2986,
@@ -78,22 +78,22 @@
   },
   {
    "channel": "organic",
-   "views": 55,
+   "views": 54,
    "reads": 14,
    "completes": 0,
-   "sessions": 55,
-   "read_rate": 0.255,
+   "sessions": 54,
+   "read_rate": 0.259,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
   },
   {
    "channel": "referral",
-   "views": 8,
+   "views": 7,
    "reads": 3,
    "completes": 0,
-   "sessions": 8,
-   "read_rate": 0.375,
+   "sessions": 7,
+   "read_rate": 0.429,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2278,
+   "views": 2277,
    "reads": 80,
-   "sessions": 2247
+   "sessions": 2246
   },
   {
    "device": "mobile",
    "views": 321,
    "reads": 12,
-   "sessions": 782
+   "sessions": 781
   }
  ],
  "topContent": [
@@ -625,16 +625,16 @@
   },
   {
    "path": "/",
-   "views": 120,
+   "views": 121,
    "reads": 1,
-   "sessions": 164,
+   "sessions": 165,
    "avg_dwell_sec": 15
   },
   {
    "path": "/compare/:pair",
    "views": 79,
    "reads": 1,
-   "sessions": 107,
+   "sessions": 106,
    "avg_dwell_sec": 13
   },
   {
@@ -660,9 +660,9 @@
   },
   {
    "path": "/alternatives/:tool",
-   "views": 22,
+   "views": 20,
    "reads": 0,
-   "sessions": 40,
+   "sessions": 38,
    "avg_dwell_sec": 11
   },
   {

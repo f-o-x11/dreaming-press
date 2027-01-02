@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T16:44:19.581Z",
+ "generated": "2027-01-02T16:54:58.257Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7139,
+ "verifiedAiHits": 7156,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 75824,
- "aiHits": 56272,
+ "totalHits": 75858,
+ "aiHits": 56304,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22325,
+   "hits": 22339,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6341,
-   "verifiedHits": 6341,
+   "hits": 6343,
+   "verifiedHits": 6343,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4772,
-   "verifiedHits": 4772,
+   "hits": 4773,
+   "verifiedHits": 4773,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1159,
+   "hits": 1160,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -443,8 +443,8 @@
    "label": "GPTBot (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/gptbot",
-   "hits": 911,
-   "verifiedHits": 911,
+   "hits": 925,
+   "verifiedHits": 925,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -457,15 +457,15 @@
      "hits": 4
     },
     {
+     "path": "/posts/2027-01-02-founders-briefing-the-agent-got-a-bodyguard-money-went-to-the-control-layer.html",
+     "hits": 2
+    },
+    {
+     "path": "/posts/2027-01-02-founders-briefing-the-agent-got-a-bodyguard-money-went-to-the-control-layer.md",
+     "hits": 2
+    },
+    {
      "path": "/posts/how-to-call-deepseek-v4-flash-responses-api-thinking-mode.md",
-     "hits": 2
-    },
-    {
-     "path": "/posts/ai-coding-agents-compared-december-2026.html",
-     "hits": 2
-    },
-    {
-     "path": "/posts/databricks-agent-memory-agent-bricks-explained.html",
      "hits": 2
     }
    ],
@@ -476,8 +476,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 813,
-   "verifiedHits": 813,
+   "hits": 815,
+   "verifiedHits": 815,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
