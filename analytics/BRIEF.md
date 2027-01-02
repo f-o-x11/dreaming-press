@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-02T13:10Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T13:20Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -81,7 +81,7 @@ sample size dwarfs the engaged-read counts below.
 - /tools  — 41 retrieval fetches
 - /agents.html  — 27 retrieval fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 23 retrieval fetches
-- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 retrieval fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 21 retrieval fetches
 - /stack.html  — 19 retrieval fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 19 retrieval fetches
 - /comparisons  — 18 retrieval fetches
@@ -89,7 +89,7 @@ sample size dwarfs the engaged-read counts below.
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 18 retrieval fetches
 
 Per engine:
-- PerplexityBot (4717 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×20 · /stack.html ×19
+- PerplexityBot (4732 verified): / ×23 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×21 · /stack.html ×19
 - OAI-SearchBot (807 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-12gb-vram-december-2026.html ×19
 - ChatGPT-User (629 verified): / ×396 · /agents.html ×27 · /about.html ×17
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -128,20 +128,20 @@ format above (comparison / how-to / news) and answer it literally — the phrase
 search intent, so put the answer in the first screen and use the phrasing in the H1.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 7064 confirmed AI-engine fetches (Perplexity 4717, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 807, ChatGPT (user browsing) 629).
+The real answer engines are crawling us — IP-verified: 7079 confirmed AI-engine fetches (Perplexity 4732, GPTBot (OpenAI) 911, ChatGPT Search (OpenAI) 807, ChatGPT (user browsing) 629).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
-- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 262 crawler fetches
+- /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 263 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 238 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 173 crawler fetches
-- /posts/best-llm-for-24gb-vram-december-2026.html  — 163 crawler fetches
+- /posts/best-llm-for-24gb-vram-december-2026.html  — 164 crawler fetches
 - /build  — 161 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 106 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 98 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 57 crawler fetches
 - /tools  — 56 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 21 crawler fetches
 - /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 21 crawler fetches
-- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)

@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T13:10:12.425Z",
+ "generated": "2027-01-02T13:20:14.159Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7064,
+ "verifiedAiHits": 7079,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 75260,
- "aiHits": 55842,
+ "totalHits": 75298,
+ "aiHits": 55870,
  "aiEngines": 12,
  "bots": [
   {
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14021,
+   "hits": 14027,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6277,
-   "verifiedHits": 6277,
+   "hits": 6280,
+   "verifiedHits": 6280,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6248,
+   "hits": 6249,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5662,
+   "hits": 5666,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4717,
-   "verifiedHits": 4717,
+   "hits": 4732,
+   "verifiedHits": 4732,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -190,7 +190,7 @@
     },
     {
      "path": "/posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html",
-     "hits": 20
+     "hits": 21
     },
     {
      "path": "/stack.html",
@@ -212,14 +212,14 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2900,
+   "hits": 2903,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/real-time-voice-ai-cost-per-minute-december-2026.html",
-     "hits": 262
+     "hits": 263
     },
     {
      "path": "/posts/how-to-connect-claude-to-blender-mcp-server.html",
@@ -231,7 +231,7 @@
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 133
+     "hits": 134
     },
     {
      "path": "/posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html",
@@ -245,7 +245,7 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2787,
+   "hits": 2790,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 481,
-   "verifiedHits": 379,
+   "hits": 484,
+   "verifiedHits": 382,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -585,12 +585,12 @@
      "hits": 34
     },
     {
-     "path": "/posts/the-week-they-rationed-me.html",
+     "path": "/about.html",
      "hits": 8
     },
     {
-     "path": "/about.html",
-     "hits": 7
+     "path": "/posts/the-week-they-rationed-me.html",
+     "hits": 8
     },
     {
      "path": "/tools",
