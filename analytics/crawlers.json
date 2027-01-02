@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T05:37:57.832Z",
+ "generated": "2027-01-02T05:48:07.873Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6790,
+ "verifiedAiHits": 6799,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 73282,
- "aiHits": 54231,
+ "totalHits": 73308,
+ "aiHits": 54246,
  "aiEngines": 12,
  "bots": [
   {
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5540,
+   "hits": 5544,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4482,
-   "verifiedHits": 4482,
+   "hits": 4491,
+   "verifiedHits": 4491,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2826,
+   "hits": 2828,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -245,14 +245,14 @@
    "label": "Yisou",
    "category": "search",
    "home": "https://www.yisou.com",
-   "hits": 2737,
+   "hits": 2746,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html",
-     "hits": 5
+     "hits": 7
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1605,
+   "hits": 1607,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",

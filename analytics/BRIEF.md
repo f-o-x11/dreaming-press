@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T05:37Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T05:48Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2581 views → 90 engaged reads → 19 completes · 3018 sessions.
-- Channels: direct 72r/2509v · organic 14r/52v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2579 views → 90 engaged reads → 19 completes · 3013 sessions.
+- Channels: direct 72r/2507v · organic 14r/52v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2509 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2507 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 52 views · read 26.9% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -87,7 +87,7 @@ sample size dwarfs the engaged-read counts below.
 - /weekly  — 17 retrieval fetches
 
 Per engine:
-- PerplexityBot (4482 verified): / ×22 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×20 · /stack.html ×18
+- PerplexityBot (4491 verified): / ×22 · /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html ×20 · /stack.html ×18
 - OAI-SearchBot (797 verified): /tools ×30 · /posts/open-source-coding-llm-ranked-november-2026.html ×23 · /posts/best-llm-for-24gb-vram-december-2026.html ×18
 - ChatGPT-User (602 verified): / ×385 · /agents.html ×24 · /about.html ×14
 ACTION: write the NEXT piece in the cluster at the top of this list — an updated cut, an
@@ -106,7 +106,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - Search-demand signal STALE (138h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
-The real answer engines are crawling us — IP-verified: 6790 confirmed AI-engine fetches (Perplexity 4482, GPTBot (OpenAI) 909, ChatGPT Search (OpenAI) 797, ChatGPT (user browsing) 602).
+The real answer engines are crawling us — IP-verified: 6799 confirmed AI-engine fetches (Perplexity 4491, GPTBot (OpenAI) 909, ChatGPT Search (OpenAI) 797, ChatGPT (user browsing) 602).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 258 crawler fetches
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 232 crawler fetches
@@ -119,7 +119,7 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /tools  — 52 crawler fetches
 - /posts/gartner-ai-agent-spending-2026.html  — 28 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
-- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 crawler fetches
+- /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 21 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
