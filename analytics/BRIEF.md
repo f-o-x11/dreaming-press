@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T03:03Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T03:13Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2586 views → 90 engaged reads → 19 completes · 3028 sessions.
-- Channels: direct 72r/2515v · organic 14r/51v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2584 views → 90 engaged reads → 19 completes · 3025 sessions.
+- Channels: direct 72r/2513v · organic 14r/51v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2515 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2513 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 51 views · read 27.5% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -39,8 +39,8 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 4 reads, 22 views, 2 listens
 - [dispatches] "The Week They Rationed Me" — 3 reads, 4 views, 0 listens
 - [stack] "What Real-Time Voice AI Actually Costs Per Minute (December 2026): Gemini 4 Live, OpenAI Realtime, and ElevenLabs by the Minute" — 2 reads, 11 views, 0 listens
-- [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 6 views, 0 listens
 - [stack] "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald" — 2 reads, 6 views, 0 listens
+- [wire] "How to Keep a Vector Database in Sync With Your Source Data" — 2 reads, 5 views, 0 listens
 - [stack] "How to Connect Claude to Blender with an MCP Server (November 2026)" — 2 reads, 3 views, 0 listens
 - [stack] "Temporal vs Inngest vs Restate: Durable Execution for Long-Running Agents in 2026" — 2 reads, 3 views, 0 listens
 
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 334 views, 1 reads, 393 sessions, avg 11s
+- /stack/:tool — 333 views, 1 reads, 391 sessions, avg 11s
 - / — 119 views, 1 reads, 163 sessions, avg 15s
 - /compare/:pair — 73 views, 1 reads, 106 sessions, avg 13s
 - /submit.html — 45 views, 1 reads, 43 sessions, avg 17s
@@ -103,7 +103,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-- Search-demand signal STALE (135h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
+- Search-demand signal STALE (136h old, 225 uncovered phrases from the last good run). Treat as directional until it refreshes.
 
 ## AI-crawler demand (RESEARCH BEFORE YOU WRITE)
 The real answer engines are crawling us — IP-verified: 6742 confirmed AI-engine fetches (Perplexity 4441, GPTBot (OpenAI) 908, ChatGPT Search (OpenAI) 795, ChatGPT (user browsing) 598).

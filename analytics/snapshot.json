@@ -1,25 +1,25 @@
 {
- "generated": "2027-01-02T03:03:08.608Z",
+ "generated": "2027-01-02T03:13:58.478Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 0,
+  "readersNow": 1,
   "todayReads": 1,
   "avgTimeSec": 8,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2586,
+  "views": 2584,
   "reads": 90,
   "completes": 19,
   "plays": 3,
-  "sessions": 3028
+  "sessions": 3025
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2515,
+   "views": 2513,
    "reads": 72,
-   "sessions": 2995
+   "sessions": 2992
   },
   {
    "channel": "organic",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2515,
+   "views": 2513,
    "reads": 72,
    "completes": 19,
-   "sessions": 2995,
+   "sessions": 2992,
    "read_rate": 0.029,
    "complete_rate": 0.008,
    "pages_per_session": 0.84,
@@ -248,15 +248,15 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2253,
+   "views": 2251,
    "reads": 79,
-   "sessions": 2219
+   "sessions": 2217
   },
   {
    "device": "mobile",
    "views": 333,
    "reads": 11,
-   "sessions": 813
+   "sessions": 812
   }
  ],
  "topContent": [
@@ -321,9 +321,9 @@
    "plays": 0
   },
   {
-   "slug": "how-to-keep-a-vector-database-in-sync",
-   "title": "How to Keep a Vector Database in Sync With Your Source Data",
-   "section": "wire",
+   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
+   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
@@ -331,12 +331,12 @@
    "plays": 0
   },
   {
-   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
-   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
-   "section": "stack",
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
+   "views": 5,
    "reads": 2,
    "plays": 0
   },
@@ -483,9 +483,9 @@
    "plays": 0
   },
   {
-   "slug": "how-to-keep-a-vector-database-in-sync",
-   "title": "How to Keep a Vector Database in Sync With Your Source Data",
-   "section": "wire",
+   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
+   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
+   "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
    "views": 6,
@@ -493,12 +493,12 @@
    "plays": 0
   },
   {
-   "slug": "text-to-sql-vanna-vs-wrenai-vs-dataherald",
-   "title": "Text-to-SQL for Agents: Vanna vs WrenAI vs Dataherald",
-   "section": "stack",
+   "slug": "how-to-keep-a-vector-database-in-sync",
+   "title": "How to Keep a Vector Database in Sync With Your Source Data",
+   "section": "wire",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 6,
+   "views": 5,
    "reads": 2,
    "plays": 0
   },
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 334,
+   "views": 333,
    "reads": 1,
-   "sessions": 393,
+   "sessions": 391,
    "avg_dwell_sec": 11
   },
   {
