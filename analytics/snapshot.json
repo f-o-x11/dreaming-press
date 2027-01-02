@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-02T04:57:06.612Z",
+ "generated": "2027-01-02T05:07:08.255Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 3,
   "todayReads": 1,
   "avgTimeSec": 9,
   "postsThisWeek": 14
  },
  "funnel": {
-  "views": 2587,
+  "views": 2584,
   "reads": 90,
   "completes": 19,
   "plays": 3,
-  "sessions": 3024
+  "sessions": 3023
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2516,
+   "views": 2512,
    "reads": 72,
-   "sessions": 2991
+   "sessions": 2989
   },
   {
    "channel": "organic",
-   "views": 51,
+   "views": 52,
    "reads": 14,
-   "sessions": 51
+   "sessions": 52
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2516,
+   "views": 2512,
    "reads": 72,
    "completes": 19,
-   "sessions": 2991,
+   "sessions": 2989,
    "read_rate": 0.029,
    "complete_rate": 0.008,
    "pages_per_session": 0.84,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 51,
+   "views": 52,
    "reads": 14,
    "completes": 0,
-   "sessions": 51,
-   "read_rate": 0.275,
+   "sessions": 52,
+   "read_rate": 0.269,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2255,
+   "views": 2252,
    "reads": 79,
-   "sessions": 2220
+   "sessions": 2219
   },
   {
    "device": "mobile",
@@ -625,9 +625,9 @@
   },
   {
    "path": "/",
-   "views": 119,
+   "views": 118,
    "reads": 1,
-   "sessions": 162,
+   "sessions": 161,
    "avg_dwell_sec": 15
   },
   {
@@ -639,9 +639,9 @@
   },
   {
    "path": "/submit.html",
-   "views": 45,
+   "views": 44,
    "reads": 1,
-   "sessions": 43,
+   "sessions": 42,
    "avg_dwell_sec": 17
   },
   {
@@ -666,11 +666,11 @@
    "avg_dwell_sec": 11
   },
   {
-   "path": "/agents.html",
+   "path": "/apps",
    "views": 15,
-   "reads": 1,
-   "sessions": 14,
-   "avg_dwell_sec": 23
+   "reads": 0,
+   "sessions": 13,
+   "avg_dwell_sec": 10
   },
   {
    "path": "/tools",
@@ -680,11 +680,11 @@
    "avg_dwell_sec": 11
   },
   {
-   "path": "/apps",
+   "path": "/agents.html",
    "views": 14,
-   "reads": 0,
-   "sessions": 12,
-   "avg_dwell_sec": 10
+   "reads": 1,
+   "sessions": 13,
+   "avg_dwell_sec": 23
   },
   {
    "path": "/about.html",
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 26,
-   "sessions": 26
+   "hits": 27,
+   "sessions": 27
   },
   {
    "ref": "https://search.brave.com/",
