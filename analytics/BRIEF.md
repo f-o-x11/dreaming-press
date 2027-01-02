@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T14:51Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T15:01Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2585 views → 92 engaged reads → 19 completes · 3011 sessions.
-- Channels: direct 73r/2508v · organic 14r/54v · referral 3r/8v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2587 views → 92 engaged reads → 19 completes · 3013 sessions.
+- Channels: direct 73r/2509v · organic 14r/55v · referral 3r/8v · social 2r/7v · ai 0r/3v · campaign:chatgpt.com 0r/3v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): ChatGPT 0r/4v · Kimi 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=6, stack=7, dispatches=2.
@@ -23,8 +23,8 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2508 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
-- organic: 54 views · read 25.9% · complete 0.0% · 1 pages/session · median ?s
+- direct: 2509 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- organic: 55 views · read 25.5% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 37.5% · complete 0.0% · 1 pages/session · median ?s
 - social: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
 - ai: 3 views · read 0.0% · complete 0.0% · 0.6 pages/session · median 3s
@@ -53,7 +53,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 330 views, 1 reads, 386 sessions, avg 11s
+- /stack/:tool — 329 views, 1 reads, 385 sessions, avg 11s
 - / — 120 views, 1 reads, 163 sessions, avg 15s
 - /compare/:pair — 77 views, 1 reads, 105 sessions, avg 13s
 - /submit.html — 47 views, 1 reads, 45 sessions, avg 17s

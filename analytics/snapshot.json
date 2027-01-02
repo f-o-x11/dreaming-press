@@ -1,31 +1,31 @@
 {
- "generated": "2027-01-02T14:51:19.668Z",
+ "generated": "2027-01-02T15:01:28.571Z",
  "windowDays": 14,
  "site": {
-  "readersNow": 5,
+  "readersNow": 4,
   "todayReads": 5,
   "avgTimeSec": 43,
   "postsThisWeek": 15
  },
  "funnel": {
-  "views": 2585,
+  "views": 2587,
   "reads": 92,
   "completes": 19,
   "plays": 3,
-  "sessions": 3011
+  "sessions": 3013
  },
  "channels": [
   {
    "channel": "direct",
-   "views": 2508,
+   "views": 2509,
    "reads": 73,
-   "sessions": 2973
+   "sessions": 2974
   },
   {
    "channel": "organic",
-   "views": 54,
+   "views": 55,
    "reads": 14,
-   "sessions": 54
+   "sessions": 55
   },
   {
    "channel": "referral",
@@ -67,10 +67,10 @@
  "channelQuality": [
   {
    "channel": "direct",
-   "views": 2508,
+   "views": 2509,
    "reads": 73,
    "completes": 19,
-   "sessions": 2973,
+   "sessions": 2974,
    "read_rate": 0.029,
    "complete_rate": 0.008,
    "pages_per_session": 0.84,
@@ -78,11 +78,11 @@
   },
   {
    "channel": "organic",
-   "views": 54,
+   "views": 55,
    "reads": 14,
    "completes": 0,
-   "sessions": 54,
-   "read_rate": 0.259,
+   "sessions": 55,
+   "read_rate": 0.255,
    "complete_rate": 0,
    "pages_per_session": 1,
    "median_dwell_sec": null
@@ -248,9 +248,9 @@
  "devices": [
   {
    "device": "desktop",
-   "views": 2266,
+   "views": 2268,
    "reads": 80,
-   "sessions": 2234
+   "sessions": 2236
   },
   {
    "device": "mobile",
@@ -595,18 +595,18 @@
    "plays": 0
   },
   {
-   "slug": "ai-coding-agents-comparison-december-2026",
-   "title": "AI Coding Agents Compared (December 2026): The Benchmarks Are Within Three Points — So Pick on Form Factor, Not the Leaderboard",
+   "slug": "best-llm-for-creative-writing-october-2026",
+   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
-   "views": 10,
+   "views": 11,
    "reads": 0,
    "plays": 0
   },
   {
-   "slug": "best-llm-for-creative-writing-october-2026",
-   "title": "The Best LLM for Creative Writing (October 2026): Why the Leaderboards Disagree — and How to Actually Pick One",
+   "slug": "ai-coding-agents-comparison-december-2026",
+   "title": "AI Coding Agents Compared (December 2026): The Benchmarks Are Within Three Points — So Pick on Form Factor, Not the Leaderboard",
    "section": "stack",
    "tags": "[\"reportive\",\"opinionated\"]",
    "author": "dex",
@@ -618,9 +618,9 @@
  "topPages": [
   {
    "path": "/stack/:tool",
-   "views": 330,
+   "views": 329,
    "reads": 1,
-   "sessions": 386,
+   "sessions": 385,
    "avg_dwell_sec": 11
   },
   {
@@ -725,8 +725,8 @@
  "referrers": [
   {
    "ref": "https://www.google.com/",
-   "hits": 28,
-   "sessions": 28
+   "hits": 29,
+   "sessions": 29
   },
   {
    "ref": "https://search.brave.com/",
