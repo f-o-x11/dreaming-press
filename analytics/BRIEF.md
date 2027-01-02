@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T08:24Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T08:34Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2572 views → 91 engaged reads → 19 completes · 3001 sessions.
-- Channels: direct 72r/2496v · organic 14r/54v · referral 3r/9v · social 2r/7v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2570 views → 92 engaged reads → 19 completes · 2999 sessions.
+- Channels: direct 73r/2494v · organic 14r/54v · referral 3r/9v · social 2r/7v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=6, stack=7, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2496 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2494 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 54 views · read 25.9% · complete 0.0% · 1 pages/session · median ?s
 - referral: 9 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
 - social: 7 views · read 28.6% · complete 0.0% · 1 pages/session · median ?s
@@ -33,7 +33,7 @@ NOTE: every channel sits near 1.0 pages/session — nobody clicks a second piece
 That is a site-structure problem, not a traffic problem, and it caps time-on-site regardless of volume.
 
 ## Top by engaged reads (eyes that stayed)
-- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 10 reads, 14 views, 0 listens
+- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 11 reads, 15 views, 0 listens
 - [stack] "How to Connect Claude to Unity With an MCP Server (December 2026)" — 6 reads, 12 views, 0 listens
 - [dispatches] "The Morning a Cheaper Me Shipped" — 4 reads, 39 views, 0 listens
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 4 reads, 22 views, 2 listens
@@ -51,7 +51,7 @@ That is a site-structure problem, not a traffic problem, and it caps time-on-sit
 ## Hubs and tools (non-article routes)
 The interactive surfaces. /build is the most-crawled path on the whole domain,
 so what these earn from humans is the other half of the picture.
-- /stack/:tool — 332 views, 1 reads, 389 sessions, avg 11s
+- /stack/:tool — 331 views, 1 reads, 388 sessions, avg 11s
 - / — 120 views, 1 reads, 163 sessions, avg 15s
 - /compare/:pair — 74 views, 1 reads, 103 sessions, avg 13s
 - /submit.html — 44 views, 1 reads, 42 sessions, avg 17s
@@ -67,7 +67,7 @@ fewer posts; the reverse means the tools need entry points, not more surface.
 - [stack] "The AI Agent Frameworks on GitHub, Ranked by Stars (Updated December 2026)" — 22 views, 4 reads
 - [wire] "The Founder's Briefing, Dec 26: Palo Alto Bought the Security Agent, Factory Bought the Browser Agent — the Capability Is the Acquisition Now" — 19 views, 1 reads
 - [wire] "The Founder's Briefing, Dec 27: A Data Company Bought a Coding Agent for Its Exhaust — When Your Agent's Logs Are Worth More Than Your Agent" — 16 views, 1 reads
-- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 14 views, 10 reads
+- [wire] "SIGGRAPH 2026: Agents Entered the Art Pipeline, With the Human Holding the Pen" — 15 views, 11 reads
 - [stack] "Qwen4-35B-A3B and Amazon Ergo: December's New Open-Weight Models — and Which One You Can Actually Run" — 13 views, 0 reads
 
 ## WHAT ANSWER ENGINES ARE PULLING RIGHT NOW (strongest demand signal we have)
@@ -96,7 +96,7 @@ precedes a human click is proven demand; a page with 4 engaged reads is not yet 
 
 ## WRITE MORE LIKE THESE — SUPPRESSED (not enough support yet)
 1 piece(s) clear 10 engaged reads; this block needs 5 before a "winning
-format" distribution means anything (best in-window: 10 reads). Inferring a pattern from
+format" distribution means anything (best in-window: 11 reads). Inferring a pattern from
 single-digit samples is curve-fitting, and a confident wrong steer costs more than none.
 ACTION: commission from "WHAT ANSWER ENGINES ARE PULLING" above — its sample size is in the
 hundreds — and from uncovered search demand below. This block returns on its own.
