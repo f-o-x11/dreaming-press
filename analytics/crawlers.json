@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T00:10:06.378Z",
+ "generated": "2027-01-02T00:20:08.120Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6552,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72248,
- "aiHits": 53529,
+ "totalHits": 72271,
+ "aiHits": 53535,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21478,
+   "hits": 21483,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6070,
-   "verifiedHits": 6070,
+   "hits": 6072,
+   "verifiedHits": 6072,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 5986,
+   "hits": 5997,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5471,
+   "hits": 5472,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -161,7 +161,7 @@
     },
     {
      "path": "/tags/opinionated",
-     "hits": 14
+     "hits": 15
     },
     {
      "path": "/dashboard",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 996,
+   "hits": 999,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -575,22 +575,22 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 441,
-   "verifiedHits": 351,
+   "hits": 442,
+   "verifiedHits": 352,
    "firstSeen": "2026-12-19",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
      "hits": 32
     },
     {
-     "path": "/posts/the-week-they-rationed-me.html",
+     "path": "/about.html",
      "hits": 5
     },
     {
-     "path": "/about.html",
-     "hits": 4
+     "path": "/posts/the-week-they-rationed-me.html",
+     "hits": 5
     },
     {
      "path": "/tools",
