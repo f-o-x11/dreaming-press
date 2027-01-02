@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T13:00:11.118Z",
+ "generated": "2027-01-02T13:10:12.425Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 7064,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 75225,
- "aiHits": 55815,
+ "totalHits": 75260,
+ "aiHits": 55842,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22090,
+   "hits": 22107,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -47,7 +47,7 @@
    "label": "Meta AI",
    "category": "ai",
    "home": "https://developers.facebook.com/docs/sharing/bot",
-   "hits": 14014,
+   "hits": 14021,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6271,
-   "verifiedHits": 6271,
+   "hits": 6277,
+   "verifiedHits": 6277,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -99,10 +99,10 @@
     },
     {
      "path": "/build",
-     "hits": 40
+     "hits": 41
     },
     {
-     "path": "/posts/gartner-ai-agent-spending-2026.html",
+     "path": "/search",
      "hits": 28
     }
    ],
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6247,
+   "hits": 6248,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2898,
+   "hits": 2900,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1658,
+   "hits": 1659,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -344,7 +344,7 @@
    "label": "Petal / Huawei",
    "category": "ai",
    "home": "https://webmaster.petalsearch.com/site/petalbot",
-   "hits": 1146,
+   "hits": 1147,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",

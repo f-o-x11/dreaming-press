@@ -1,4 +1,4 @@
-# Analytics brief — auto-exported 2027-01-02T13:00Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T13:10Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
@@ -105,7 +105,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 - If AI-assistant referrers appear (chatgpt/perplexity/yuanbao/baidu), front-load a skimmable, citable answer near the top.
 - Reads but low completes → tighten the opening. High completes → write the follow-up.
 
-## Uncovered search demand (227 of 454 phrases have NO post, 1h ago)
+## Uncovered search demand (227 of 454 phrases have NO post, 2h ago)
 Real Google + Bing autocomplete, minus everything the corpus already answers. Phrases
 confirmed by BOTH engines are listed first — two independent indexes agreeing is the
 closest thing to a volume signal we get without a paid keyword tool.
@@ -134,14 +134,14 @@ These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perple
 - /posts/best-llm-for-12gb-vram-december-2026.html  — 238 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 173 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 163 crawler fetches
-- /build  — 160 crawler fetches
+- /build  — 161 crawler fetches
 - /posts/qwen4-35b-a3b-amazon-ergo-open-weight-llm-releases-december-2026.html  — 106 crawler fetches
 - /posts/ai-agent-frameworks-github-ranked-by-stars-2026.html  — 98 crawler fetches
 - /posts/open-source-coding-llm-ranked-november-2026.html  — 57 crawler fetches
 - /tools  — 56 crawler fetches
-- /posts/gartner-ai-agent-spending-2026.html  — 28 crawler fetches
 - /posts/open-source-llm-for-coding-september-2026.html  — 27 crawler fetches
 - /posts/cheapest-gpu-16gb-vram-local-ai-august-2026.html  — 21 crawler fetches
+- /posts/2026-12-17-founders-wire-states-sue-to-cap-frontier-ai-google-rations-its-cyber-model-capability-became-a-hazard.html  — 20 crawler fetches
 Rule: before writing, check this list. A heavily-crawled topic is proven answer-engine demand — write the next piece in that cluster and cross-link it.
 
 ## READY BUT BLOCKED (2 capabilities are one credential away)
