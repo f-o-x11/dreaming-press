@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T04:36:57.269Z",
+ "generated": "2027-01-02T04:46:58.155Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6787,
+ "verifiedAiHits": 6788,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 73157,
- "aiHits": 54148,
+ "totalHits": 73177,
+ "aiHits": 54157,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21739,
+   "hits": 21747,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6157,
-   "verifiedHits": 6157,
+   "hits": 6158,
+   "verifiedHits": 6158,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6110,
+   "hits": 6120,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -123,12 +123,12 @@
      "hits": 19
     },
     {
-     "path": "/comparisons",
+     "path": "/authors/dex",
      "hits": 15
     },
     {
-     "path": "/authors/dex",
-     "hits": 14
+     "path": "/comparisons",
+     "hits": 15
     },
     {
      "path": "/tools",
@@ -542,14 +542,14 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 614,
-   "verifiedHits": 601,
+   "hits": 615,
+   "verifiedHits": 602,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
     {
      "path": "/",
-     "hits": 384
+     "hits": 385
     },
     {
      "path": "/agents.html",
