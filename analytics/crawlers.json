@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T03:13:58.173Z",
+ "generated": "2027-01-02T03:24:06.770Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 6742,
+ "verifiedAiHits": 6743,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72909,
- "aiHits": 53967,
+ "totalHits": 72937,
+ "aiHits": 53984,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21639,
+   "hits": 21649,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6125,
-   "verifiedHits": 6125,
+   "hits": 6131,
+   "verifiedHits": 6131,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6102,
+   "hits": 6107,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5505,
+   "hits": 5509,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2810,
+   "hits": 2812,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -509,8 +509,8 @@
    "label": "ChatGPT Search (OpenAI)",
    "category": "ai",
    "home": "https://openai.com/searchbot",
-   "hits": 795,
-   "verifiedHits": 795,
+   "hits": 796,
+   "verifiedHits": 796,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -523,12 +523,12 @@
      "hits": 23
     },
     {
-     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
      "hits": 18
     },
     {
-     "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
-     "hits": 17
+     "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
+     "hits": 18
     },
     {
      "path": "/posts/open-source-llm-leaderboard-september-2026-run-locally.html",
