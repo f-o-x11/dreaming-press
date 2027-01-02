@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T13:40:13.861Z",
+ "generated": "2027-01-02T13:50:14.064Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
- "verifiedAiHits": 7080,
+ "verifiedAiHits": 7088,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 75343,
- "aiHits": 55903,
+ "totalHits": 75367,
+ "aiHits": 55924,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 22122,
+   "hits": 22130,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6288,
-   "verifiedHits": 6288,
+   "hits": 6291,
+   "verifiedHits": 6291,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -146,7 +146,7 @@
    "label": "Amazon (Alexa / Rufus)",
    "category": "ai",
    "home": "https://developer.amazon.com/amazonbot",
-   "hits": 5673,
+   "hits": 5677,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -179,8 +179,8 @@
    "label": "Perplexity",
    "category": "ai",
    "home": "https://www.perplexity.ai/bot",
-   "hits": 4732,
-   "verifiedHits": 4732,
+   "hits": 4739,
+   "verifiedHits": 4739,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2907,
+   "hits": 2908,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -542,8 +542,8 @@
    "label": "ChatGPT (user browsing)",
    "category": "ai",
    "home": "https://openai.com/bot",
-   "hits": 647,
-   "verifiedHits": 629,
+   "hits": 648,
+   "verifiedHits": 630,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -561,7 +561,7 @@
     },
     {
      "path": "/tools",
-     "hits": 11
+     "hits": 12
     },
     {
      "path": "/posts/ai-agent-frameworks-github-ranked-by-stars-2026.html",
