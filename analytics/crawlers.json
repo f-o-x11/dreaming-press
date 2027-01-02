@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T01:10:57.880Z",
+ "generated": "2027-01-02T01:21:05.946Z",
  "scope": "dreaming.press only (shared-log hits attributed by URL + host-pure per-vhost log); AI-engine counts IP-verified against vendors' published crawler ranges",
  "verifiedAiHits": 6552,
  "logsScanned": 30,
  "windowStart": "2026-12-19",
  "windowEnd": "2027-01-02",
- "totalHits": 72385,
- "aiHits": 53581,
+ "totalHits": 72443,
+ "aiHits": 53617,
  "aiEngines": 12,
  "bots": [
   {
@@ -14,7 +14,7 @@
    "label": "ByteDance / Doubao",
    "category": "ai",
    "home": "https://bytedance.com",
-   "hits": 21508,
+   "hits": 21540,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -80,8 +80,8 @@
    "label": "Bingbot",
    "category": "search",
    "home": "https://www.bing.com/webmasters",
-   "hits": 6082,
-   "verifiedHits": 6082,
+   "hits": 6089,
+   "verifiedHits": 6089,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
@@ -113,7 +113,7 @@
    "label": "Baidu",
    "category": "search",
    "home": "https://www.baidu.com",
-   "hits": 6035,
+   "hits": 6046,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -212,7 +212,7 @@
    "label": "Claude (user browsing)",
    "category": "ai",
    "home": "https://www.anthropic.com",
-   "hits": 2787,
+   "hits": 2791,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -227,7 +227,7 @@
     },
     {
      "path": "/posts/best-llm-for-12gb-vram-december-2026.html",
-     "hits": 154
+     "hits": 155
     },
     {
      "path": "/posts/best-llm-for-24gb-vram-december-2026.html",
@@ -311,7 +311,7 @@
    "label": "Yandex",
    "category": "search",
    "home": "https://yandex.com",
-   "hits": 1593,
+   "hits": 1594,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -377,7 +377,7 @@
    "label": "Applebot (Siri / Spotlight)",
    "category": "search",
    "home": "https://support.apple.com/en-us/119829",
-   "hits": 1005,
+   "hits": 1006,
    "verifiedHits": 0,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
@@ -575,8 +575,8 @@
    "label": "Googlebot",
    "category": "search",
    "home": "https://developers.google.com/search",
-   "hits": 444,
-   "verifiedHits": 352,
+   "hits": 446,
+   "verifiedHits": 354,
    "firstSeen": "2026-12-19",
    "lastSeen": "2027-01-02",
    "topPaths": [
