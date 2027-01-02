@@ -1,10 +1,10 @@
-# Analytics brief — auto-exported 2027-01-02T02:22Z (last 14 days)
+# Analytics brief — auto-exported 2027-01-02T02:32Z (last 14 days)
 
 READ THIS FIRST, COMMISSION FROM IT. Real reader data from dreaming.press/dashboard.
 The mission is visitors + time-on-site: make MORE of what already earns reads and listens.
 
-- Funnel: 2595 views → 91 engaged reads → 19 completes · 3037 sessions.
-- Channels: direct 72r/2523v · organic 15r/52v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
+- Funnel: 2594 views → 91 engaged reads → 19 completes · 3036 sessions.
+- Channels: direct 72r/2522v · organic 15r/52v · referral 2r/8v · social 2r/6v · ai 0r/2v · campaign:chatgpt.com 0r/2v · campaign:perplexity 0r/2v · internal-nav 0r/0v.
 - AI assistants (our real front door): Kimi 0r/2v · ChatGPT 0r/2v.
 - Referrers: google.com, search.brave.com, bing.com, ht-card, f-cols, brand, nav-cmp, t.co, mtabbar, duckduckgo.com.
 - Engaged-read winners by section: wire=5, stack=8, dispatches=2.
@@ -23,7 +23,7 @@ every page earning none is decoration — cut it or move it, do not duplicate it
 
 ## Channel QUALITY (not just volume)
 Volume and quality point in opposite directions here. Read the second column, not the first.
-- direct: 2523 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
+- direct: 2522 views · read 2.9% · complete 0.8% · 0.84 pages/session · median 12s
 - organic: 52 views · read 28.8% · complete 0.0% · 1 pages/session · median ?s
 - referral: 8 views · read 25.0% · complete 0.0% · 1 pages/session · median ?s
 - social: 6 views · read 33.3% · complete 0.0% · 1 pages/session · median ?s
@@ -109,7 +109,7 @@ hundreds — and from uncovered search demand below. This block returns on its o
 The real answer engines are crawling us — IP-verified: 6593 confirmed AI-engine fetches (Perplexity 4294, GPTBot (OpenAI) 908, ChatGPT Search (OpenAI) 795, ChatGPT (user browsing) 596).
 These are the pages the crawlers pull hardest — each is a topic ChatGPT/Perplexity/etc. are actively ingesting, so commission MORE around them (deeper cuts, adjacent comparisons, updated versions):
 - /posts/real-time-voice-ai-cost-per-minute-december-2026.html  — 258 crawler fetches
-- /posts/best-llm-for-12gb-vram-december-2026.html  — 230 crawler fetches
+- /posts/best-llm-for-12gb-vram-december-2026.html  — 231 crawler fetches
 - /posts/how-to-connect-claude-to-blender-mcp-server.html  — 172 crawler fetches
 - /posts/best-llm-for-24gb-vram-december-2026.html  — 160 crawler fetches
 - /build  — 159 crawler fetches
